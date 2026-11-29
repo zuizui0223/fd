@@ -43,6 +43,7 @@
     ".github/workflows/external-gift-continuous-flower-space.yml",
     ".github/workflows/external-gift-floral-replication-coverage.yml",
     ".github/workflows/external-gift-length-holdout.yml",
+    ".github/workflows/external-global-bee-local-dispersion.yml",
     ".github/workflows/external-global-bee-replication-intake.yml",
     ".github/workflows/external-wang-nhm-trait-bridge.yml",
     ".github/workflows/global_bird_source_audit.yml",
@@ -95,6 +96,7 @@
     "docs/EXTERNAL_EUPPOLLNET_SPATIAL_SCALING_20261128.md",
     "docs/EXTERNAL_EUPPOLLNET_SYMMETRY_GRADIENT_20261129.md",
     "docs/EXTERNAL_FLORAL_REPLICATION_INTAKE_20261126.md",
+    "docs/EXTERNAL_GLOBAL_BEE_LOCAL_DISPERSION_20261129.md",
     "docs/EXTERNAL_GLOBAL_BEE_REPLICATION_INTAKE_20261129.md",
     "docs/EXTERNAL_SOURCE_RESEARCH_INDEX.md",
     "docs/legacy_external_workflows/acquire-thousand-island-lake-source.yml",
@@ -159,6 +161,7 @@
     "results/20261128_external_euppollnet/euppollnet_bombus_hoverfly_verified.json",
     "results/20261128_external_euppollnet/euppollnet_symmetry_gradient_verified.json",
     "results/20261128_external_euppollnet/global_bee_intake_attempt1_from_job_log.json",
+    "results/20261128_external_euppollnet/global_bee_intake_attempt2_summary.json",
     "results/20261128_external_euppollnet/spatial_scaling_from_verified_job_log.json",
     "scripts/audit_mdd_bat_diet_metadata.py",
     "scripts/bat_mdd_synonym_audit.py",
@@ -207,6 +210,7 @@
     "scripts/external_gift_floral_replication_coverage.py",
     "scripts/external_gift_length_holdout.py",
     "scripts/external_gift_native_flora_roster.py",
+    "scripts/external_global_bee_local_dispersion.py",
     "scripts/external_global_bee_replication_intake.py",
     "scripts/external_wang_nhm_trait_bridge.py",
     "scripts/global_bird_source_audit.py",
@@ -1072,7 +1076,16 @@
       "scripts/external_global_bee_replication_intake.py",
       ".github/workflows/external-global-bee-replication-intake.yml",
       "docs/EXTERNAL_GLOBAL_BEE_REPLICATION_INTAKE_20261129.md",
-      "results/20261128_external_euppollnet/global_bee_intake_attempt1_from_job_log.json"
+      "results/20261128_external_euppollnet/global_bee_intake_attempt1_from_job_log.json",
+      "results/20261128_external_euppollnet/global_bee_intake_attempt2_summary.json"
+    ]
+  },
+  "external_global_bee_local_dispersion_20261129": {
+    "scope": "Pinned external global matrices and Zenodo ITD, local fixed-margin comparison only, geographically non-European source-title groups. No own inputs.",
+    "paths": [
+      "scripts/external_global_bee_local_dispersion.py",
+      ".github/workflows/external-global-bee-local-dispersion.yml",
+      "docs/EXTERNAL_GLOBAL_BEE_LOCAL_DISPERSION_20261129.md"
     ]
   }
 }

@@ -12,3 +12,7 @@ First outcome-blind inventory the files (metadata, versions, publisher checksums
 ## Attempt 1
 
 Completed run 46264872013, job 141352500999, head 3145f7a0e5e9777b05567c6ebad5852d4b6a6247; ownership check passed. Figshare API resolved but source parser failed on missing camelCase downloadUrl; repair for snake_case or documented file-ID URL, not an outcome-dependent change. Zenodo concept resolves to version record 13366989 (v1.3.0). All five files passed publisher MD5, Table 4 11967 rows, 7399 ITD rows, SHA-256 f5d216603e196fb1a3cd90cdbc493ff7b762246c42cff94866d89e2ee8661300. Strict sex/measurement/ID audit added, no pooling of data levels. [Attempt 1 aggregate](../results/20261128_external_euppollnet/global_bee_intake_attempt1_from_job_log.json). Artifact bytes not independently checked.
+
+## Attempt 2
+
+Run 46265029084 completed successfully: verified 80 matrices in Figshare v3 and both study-title and coordinate/country tables. The corrected URL schema worked. The strict ITD audit failed at decoding the pinned Zenodo table, not download. [Compact verified-run summary](../results/20261128_external_euppollnet/global_bee_intake_attempt2_summary.json). Proceed with strict encoding fallback and pre-specified local endpoint in [global local dispersion](EXTERNAL_GLOBAL_BEE_LOCAL_DISPERSION_20261129.md).

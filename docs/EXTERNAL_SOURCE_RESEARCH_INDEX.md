@@ -83,3 +83,5 @@ The [historical source-classification registry and validator in island PR #353](
 - [Matched floral symmetry moderation](EXTERNAL_EUPPOLLNET_SYMMETRY_GRADIENT_20261129.md): 980 annual quartets/8 linked groups; primary sample and effect gates not met; record fraction contrast exploratory, no demonstrated differential response.
 
 - [Independent global bee network and measured trait intake](EXTERNAL_GLOBAL_BEE_REPLICATION_INTAKE_20261129.md): new Figshare/Zenodo publisher-source audit, empirical replication pending.
+
+- [Geographic replication of local bee size dispersion](EXTERNAL_GLOBAL_BEE_LOCAL_DISPERSION_20261129.md): pinned global matrices and sex/method-specific ITD carriers, protocol frozen before effect estimation; pending results.
