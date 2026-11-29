@@ -26,7 +26,12 @@ INDIRECT=re.compile(r"estimat|proxy|predic|imput|allometr|regression|calculat|in
 
 def read(data):
     try:return pd.read_csv(io.BytesIO(data),dtype=str,keep_default_na=False,encoding="utf-8-sig"),"utf-8-sig"
-    except UnicodeDecodeError:return pd.read_csv(io.BytesIO(data),dtype=str,keep_default_na=False,encoding="cp1252"),"cp1252"
+    except UnicodeDecodeError:
+        try:return pd.read_csv(io.BytesIO(data),dtype=str,keep_default_na=False,encoding="cp1252"),"cp1252"
+        except UnicodeDecodeError:
+            # Latin-1 is a reversible byte mapping, not a claim about source encoding.
+            # Exact scientific-name keys admit ASCII letters only.
+            return pd.read_csv(io.BytesIO(data),dtype=str,keep_default_na=False,encoding="latin-1"),"latin-1-byte-preserving"
 
 def key(s):
     s=" ".join(str(s).replace("_"," ").split())
@@ -121,7 +126,7 @@ def source_networks(data,studies,sites):
             if pd.isna(a.region):audit["excluded_region_networks"]+=1;continue
             if not a.title or not a.authors:audit["excluded_source_metadata"]+=1;continue
             raw=z.read(name);d,enc=read(raw)
-            header=next(csv.reader(io.StringIO(raw.decode(enc,errors="strict"))))
+            header=next(csv.reader(io.StringIO(raw.decode("latin-1" if enc=="latin-1-byte-preserving" else enc,errors="strict"))))
             if len(set(header))!=len(header):audit["duplicate_raw_headers"]+=1;continue
             p=d.iloc[:,0].astype(str);c=list(d.columns[1:])
             v=d.iloc[:,1:].apply(pd.to_numeric,errors="coerce").to_numpy(float)
@@ -197,7 +202,9 @@ def main():
     raw={};pins={}
     for k,(url,sha) in FILES.items():
         raw[k],_=get(url);pins[k]=checks(raw[k]);assert pins[k]["sha256"]==sha
-    tt,ta=traits(raw["traits"]);nets,na=source_networks(raw["networks"],raw["studies"],raw["sites"])
+    tt,ta=traits(raw["traits"])
+    print("FD_GLOBAL_LOCAL_TRAIT_AUDIT",json.dumps(ta,allow_nan=False,default=int),flush=True)
+    nets,na=source_networks(raw["networks"],raw["studies"],raw["sites"])
     out={"pins":pins,"trait_audit":ta,"network_audit":na}
     print("FD_GLOBAL_LOCAL_COMPONENT",json.dumps(out,allow_nan=False,default=int),flush=True)
     for name,t in tt.items():
