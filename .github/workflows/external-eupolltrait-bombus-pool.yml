@@ -1,0 +1,40 @@
+name: External EuPollTrait Bombus pool
+on:
+  pull_request:
+    paths:
+      - scripts/external_eupolltrait_bombus_pool.py
+      - scripts/external_eupolltrait_bombus_replacement.py
+      - scripts/external_eupolltrait_disjoint_validation.py
+      - scripts/external_eupolltrait_intake.py
+      - scripts/external_eupolltrait_month_match.py
+      - scripts/external_eupolltrait_provenance.py
+      - scripts/external_eupolltrait_size_qc_family.py
+      - scripts/external_eupolltrait_size_turnover.py
+      - scripts/external_euppollnet_bee_loss.py
+      - scripts/external_euppollnet_spatial_scaling.py
+      - scripts/external_eupolltrait_floral_symmetry.py
+      - scripts/external_eupolltrait_plant_identity.py
+      - scripts/eupolltrait_plant_swap*.py
+      - scripts/external_wang_nhm_trait_bridge.py
+      - .github/workflows/external-eupolltrait-bombus-pool.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: r-lib/actions/setup-r@v2
+      - run: python -m pip install numpy pandas
+      - run: python scripts/external_eupolltrait_bombus_pool.py --self-test
+      - run: python -u scripts/external_eupolltrait_bombus_pool.py --out /tmp/bombus_pool.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: external-eupolltrait-bombus-pool
+          path: /tmp/bombus_pool.json
+          if-no-files-found: error

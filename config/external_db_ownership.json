@@ -11,6 +11,7 @@
     ".github/workflows/external-emln-trait-turnover.yml",
     ".github/workflows/external-eupolltrait-bee-genus-composition.yml",
     ".github/workflows/external-eupolltrait-bombus-context.yml",
+    ".github/workflows/external-eupolltrait-bombus-pool.yml",
     ".github/workflows/external-eupolltrait-bombus-replacement.yml",
     ".github/workflows/external-eupolltrait-disjoint-validation.yml",
     ".github/workflows/external-eupolltrait-energy.yml",
@@ -155,6 +156,7 @@
     "scripts/external_emln_trait_turnover.py",
     "scripts/external_eupolltrait_bee_genus_composition.py",
     "scripts/external_eupolltrait_bombus_context.py",
+    "scripts/external_eupolltrait_bombus_pool.py",
     "scripts/external_eupolltrait_bombus_replacement.py",
     "scripts/external_eupolltrait_disjoint_validation.py",
     "scripts/external_eupolltrait_energy.py",
@@ -993,6 +995,13 @@
       "results/20261128_external_euppollnet/eupolltrait_bombus_replacement_verified.json",
       "scripts/plot_eupolltrait_bombus_replacement.py",
       "results/20261128_external_euppollnet/bee_size_bombus_replacement.svg"
+    ]
+  },
+  "external_eupolltrait_bombus_pool_20261129": {
+    "scope": "Compare the nearest non-bumblebee visitor size on the focal plant with body sizes recorded on other flowers at the same sites, using the paired focal Bombus records, equal candidate richness and pinned external sources.",
+    "paths": [
+      "scripts/external_eupolltrait_bombus_pool.py",
+      ".github/workflows/external-eupolltrait-bombus-pool.yml"
     ]
   }
 }
