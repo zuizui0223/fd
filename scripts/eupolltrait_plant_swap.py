@@ -23,7 +23,7 @@ def _cross_distance(values):
     return mean_distance
 
 
-def _quartet(a1, b1, a2, b2, distance):
+def _quartet(a1, b1, a2, b2, distance, size_mean=None):
     shared = (a1 | b1) & (a2 | b2)
     if shared:
         a1, b1, a2, b2 = (species - shared for species in (a1, b1, a2, b2))
@@ -31,10 +31,14 @@ def _quartet(a1, b1, a2, b2, distance):
         return None
     same = (distance(a1, a2) + distance(b1, b2)) / 2
     swapped = (distance(a1, b2) + distance(b1, a2)) / 2
-    return same, swapped, bool(shared), (a1 == b1 or a2 == b2)
+    match = same, swapped, bool(shared), (a1 == b1 or a2 == b2)
+    if size_mean is None:
+        return match
+    # Each site receives equal weight even when observed species richness differs.
+    return (*match, (size_mean(a1) + size_mean(a2)) / 2, (size_mean(b1) + size_mean(b2)) / 2)
 
 
-def contrast_rows(visits, traits, month=False):
+def contrast_rows(visits, traits, month=False, include_size_means=False):
     """Return a row per eligible study-time, site pair and unordered plant pair.
 
     Visits are positive, exact-name, trait-linked binary interactions or their
@@ -53,6 +57,11 @@ def contrast_rows(visits, traits, month=False):
     if not np.isfinite(values).all():
         raise ValueError("Species log2 ITDs must be finite.")
     distance = _cross_distance(values)
+
+    @lru_cache(maxsize=32768)
+    def size_mean(species):
+        return float(values[sorted(species)].mean())
+
     links["bee"] = links["name"].map(index)
     diagnostics = {
         "input_visits": len(visits),
@@ -84,17 +93,20 @@ def contrast_rows(visits, traits, month=False):
             diagnostics["site_pairs_with_two_shared_plants"] += 1
             diagnostics["candidate_quartets"] += comb(len(shared_plants), 2)
             for a, b in combinations(shared_plants, 2):
-                contrast = _quartet(first[a], first[b], second[a], second[b], distance)
+                contrast = _quartet(first[a], first[b], second[a], second[b], distance,
+                                    size_mean if include_size_means else None)
                 if contrast is None:
                     diagnostics["excluded_empty_after_turnover"] += 1
                     continue
-                same, swapped, removed, identical = contrast
+                same, swapped, removed, identical, *means = contrast
                 diagnostics["eligible_with_shared_bees_removed"] += int(removed)
                 diagnostics["eligible_with_identical_plant_sets_at_either_site"] += int(identical)
-                records.append((*time, s1, s2, a, b, same, swapped, swapped - same))
+                records.append((*time, s1, s2, a, b, same, swapped, swapped - same, *means))
     diagnostics["eligible_quartets"] = len(records)
     assert len(records) + diagnostics["excluded_empty_after_turnover"] == diagnostics["candidate_quartets"]
     output_cols = ["study", *period[1:], "site_a", "site_b", "plant_a", "plant_b", "same", "swapped", "gain"]
+    if include_size_means:
+        output_cols += ["plant_a_mean_log2_itd", "plant_b_mean_log2_itd"]
     return pd.DataFrame.from_records(records, columns=output_cols), diagnostics
 
 

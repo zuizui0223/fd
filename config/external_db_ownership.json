@@ -11,6 +11,7 @@
     ".github/workflows/external-emln-trait-turnover.yml",
     ".github/workflows/external-eupolltrait-disjoint-validation.yml",
     ".github/workflows/external-eupolltrait-energy.yml",
+    ".github/workflows/external-eupolltrait-floral-symmetry.yml",
     ".github/workflows/external-eupolltrait-intake.yml",
     ".github/workflows/external-eupolltrait-local-dispersion.yml",
     ".github/workflows/external-eupolltrait-magnitude.yml",
@@ -140,6 +141,7 @@
     "scripts/external_emln_trait_turnover.py",
     "scripts/external_eupolltrait_disjoint_validation.py",
     "scripts/external_eupolltrait_energy.py",
+    "scripts/external_eupolltrait_floral_symmetry.py",
     "scripts/external_eupolltrait_intake.py",
     "scripts/external_eupolltrait_local_dispersion.py",
     "scripts/external_eupolltrait_magnitude.py",
@@ -929,6 +931,13 @@
       "results/20261128_external_euppollnet/bee_size_plant_identity.svg",
       "scripts/plot_eupolltrait_plant_identity.py",
       "results/20261128_external_euppollnet/eupolltrait_plant_identity_verified.json"
+    ]
+  },
+  "external_eupolltrait_floral_symmetry_20261129": {
+    "scope": "Exact species joins to public Wang floral symmetry classifications, EuPPollNet interactions and EuPollTrait bee sizes. Compare visitor-size separation between plant alternatives within shared survey, year, site pair and focal plant.",
+    "paths": [
+      "scripts/external_eupolltrait_floral_symmetry.py",
+      ".github/workflows/external-eupolltrait-floral-symmetry.yml"
     ]
   }
 }
