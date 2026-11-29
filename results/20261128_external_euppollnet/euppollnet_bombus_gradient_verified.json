@@ -1,0 +1,4355 @@
+{
+  "receipt": {
+    "run_id": 46249068823,
+    "job_id": 141302862284,
+    "head_sha": "cd2293fe5b1a87e4ea6ff819163b6bb022538230",
+    "boundary_run_id": 46249068733,
+    "artifact_id": 15305390950,
+    "artifact_zip_sha256": "129803e26ff8d72b857e59b0f6297191314ba9fe2aeef15d814a3282dad63647",
+    "member_sha256": "698f82499a2c3310063675f09d573d4b2e5a2a537f8e20615b7f0d2da735f618",
+    "artifact_zip_verified": true,
+    "log_archive_canonical_fingerprint": "e68dba3e",
+    "canonical_utf16_length": 71555
+  },
+  "result": {
+    "network_source_pins": {
+      "Interaction_data.csv.gz": {
+        "sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+        "expected_sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+        "bytes": 2374060,
+        "git_blob": "6e639d4af81feee76eefa6804622f8b901c39feb"
+      },
+      "Metadata.csv": {
+        "sha256": "adb396f31e7e7e3257425872b92d56c1051ca05849c6228a39675a71364d4833",
+        "expected_sha256": null,
+        "bytes": 28483,
+        "git_blob": "f9708e2f2b142ab2437a8be9d16e33aaefdef0ed"
+      }
+    },
+    "trait_source_pins": {
+      "archive_sha256": "b6e6b2c0b9f4c348e11185382d3f604610d1aad4181b0088b18a146f6180f782",
+      "dwc_taxon_core_bees_hoverflies.csv": {
+        "sha256": "17e487ecfe775858b786ca0e4e0e60529d5b7adfc670d18bde00d8f2ee193a2c",
+        "encoding": "utf-8-sig"
+      },
+      "dwc_mof_bees_hoverflies.csv": {
+        "sha256": "4c8f13913775483d458ed5e4f7946e6518873ed3b455a209b775bfa9c1cc310d",
+        "encoding": "cp1252"
+      },
+      "trait_metadata.csv": {
+        "sha256": "fae52c364472e36958e49864d509fb3e8c7828aee8b795ae6a4c7ce470292378",
+        "encoding": "utf-8-sig"
+      }
+    },
+    "trait_audit": {
+      "raw_rows": 2386,
+      "exact_f_rows": 1754,
+      "excluded": {},
+      "original_subset_species": 1668,
+      "restored_source_f_species": 86,
+      "retained_species": 1754,
+      "range_mm": [
+        0.63,
+        8.019999999999998
+      ],
+      "definition": "Published female ITD, explicitly workers for social bees; exact F/ITD_F_mm. Species-level measurements, visit sex unknown."
+    },
+    "metadata_components": {
+      "all_studies": 54,
+      "components": 26,
+      "component_sizes": [
+        9,
+        7,
+        5,
+        4,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "studies_without_valid_orcid": 2,
+      "studies_without_doi": 16,
+      "studies_without_either": 1,
+      "invalid_orcid_study_token_count": 0
+    },
+    "scope": "Continuous non-focal Bombus record share, not occupancy or loss. Conditional on recorded visitors; no actual pollination or causal inference.",
+    "validation": {
+      "flow": {
+        "candidate_focal_pairs": 21028,
+        "background_eligible_pairs": 11456,
+        "focal_eligible_pairs": 4839
+      },
+      "primary": {
+        "pairs": 4839,
+        "informative_pairs": 4284,
+        "plants": 220,
+        "genera": 142,
+        "site_pairs": 1439,
+        "studies": 17,
+        "groups": 10,
+        "metrics": {
+          "bombus_fraction": {
+            "estimate": 0.01298991953797771,
+            "group_ci95": [
+              0.00030237663644535034,
+              0.023391523181664972
+            ],
+            "crossed_ci95": [
+              -0.007207682704115908,
+              0.0352035786268343
+            ],
+            "delete_group_range": [
+              0.010130080601646834,
+              0.018966499913876493
+            ],
+            "delete_genus_range": [
+              0.009923744196959941,
+              0.016556168621636575
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "bombus_presence5": {
+            "estimate": 0.01158438986808485,
+            "group_ci95": [
+              -0.008272705568891868,
+              0.03190523186613801
+            ],
+            "crossed_ci95": [
+              -0.017032159244314244,
+              0.041570980546092165
+            ],
+            "delete_group_range": [
+              0.004169489338486993,
+              0.01921278860153933
+            ],
+            "delete_genus_range": [
+              0.008106841480667747,
+              0.01554807740409759
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "hoverfly_fraction": {
+            "estimate": 0.004620654393791218,
+            "group_ci95": [
+              -0.0077670437422171,
+              0.016268891566288204
+            ],
+            "crossed_ci95": [
+              -0.016395192518593858,
+              0.025254569891612247
+            ],
+            "delete_group_range": [
+              -0.00019913515196321344,
+              0.010335315189759081
+            ],
+            "delete_genus_range": [
+              0.001528715188292249,
+              0.007848920019967417
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "hoverfly_presence5": {
+            "estimate": 0.0017973462426913766,
+            "group_ci95": [
+              -0.02011927008114906,
+              0.02076811516542871
+            ],
+            "crossed_ci95": [
+              -0.03699415046046946,
+              0.03658757546484893
+            ],
+            "delete_group_range": [
+              -0.0068038081810808245,
+              0.007541605631216221
+            ],
+            "delete_genus_range": [
+              -0.0028782713438137834,
+              0.005800783325793657
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "hoverfly_species5": {
+            "estimate": 0.01317041309524422,
+            "group_ci95": [
+              -0.01148642692160371,
+              0.03452675321142129
+            ],
+            "crossed_ci95": [
+              -0.04516914906968423,
+              0.06887205897237995
+            ],
+            "delete_group_range": [
+              0.007964086533194062,
+              0.020420233429146447
+            ],
+            "delete_genus_range": [
+              0.004266243854455632,
+              0.02116496981771006
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "other_bee_species5": {
+            "estimate": -0.04459078380631146,
+            "group_ci95": [
+              -0.08127175486062534,
+              -0.008352826168150043
+            ],
+            "crossed_ci95": [
+              -0.11203015689857984,
+              0.026403131005911625
+            ],
+            "delete_group_range": [
+              -0.053991164434128054,
+              -0.036019456965235085
+            ],
+            "delete_genus_range": [
+              -0.05320085228407055,
+              -0.0386934166168135
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "bombus_species5": {
+            "estimate": 0.014721588008220167,
+            "group_ci95": [
+              -0.015647497870843522,
+              0.05118589611035025
+            ],
+            "crossed_ci95": [
+              -0.03373424270854385,
+              0.07606669149533336
+            ],
+            "delete_group_range": [
+              0.00655649522019477,
+              0.024337586693917473
+            ],
+            "delete_genus_range": [
+              0.005958164298326516,
+              0.022920389975366554
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "total_species5": {
+            "estimate": -0.016698782702847074,
+            "group_ci95": [
+              -0.05370384251181241,
+              0.024157255048196002
+            ],
+            "crossed_ci95": [
+              -0.10252023957601158,
+              0.0658250687165812
+            ],
+            "delete_group_range": [
+              -0.028951776829588247,
+              -0.0034623047406663796
+            ],
+            "delete_genus_range": [
+              -0.02589834079850145,
+              -0.0016953393047196585
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          }
+        },
+        "mean_abs_predictor_difference": 0.12536912521012541,
+        "largest_group_xx_share": 0.2411889617364211,
+        "sample_gate": true
+      },
+      "background_depth50": {
+        "pairs": 3686,
+        "informative_pairs": 3247,
+        "plants": 200,
+        "genera": 128,
+        "site_pairs": 1065,
+        "studies": 14,
+        "groups": 10,
+        "metrics": {
+          "bombus_fraction": {
+            "estimate": 0.009861731481441632,
+            "group_ci95": [
+              0.003652278079784696,
+              0.01845162632067485
+            ],
+            "crossed_ci95": [
+              -0.006157214992110903,
+              0.030401676595824646
+            ],
+            "delete_group_range": [
+              0.0076933076246182225,
+              0.01209460592020593
+            ],
+            "delete_genus_range": [
+              0.0059530855055947565,
+              0.014946264582908847
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "bombus_presence5": {
+            "estimate": 0.016175022750466096,
+            "group_ci95": [
+              0.0003537847510223897,
+              0.0351493561291802
+            ],
+            "crossed_ci95": [
+              -0.008199717377158267,
+              0.04865844423068462
+            ],
+            "delete_group_range": [
+              0.008879179090958119,
+              0.020918417780293255
+            ],
+            "delete_genus_range": [
+              0.011955494953900877,
+              0.019068745839766355
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "hoverfly_fraction": {
+            "estimate": 0.00974978450907593,
+            "group_ci95": [
+              -0.0035924157406909867,
+              0.026710839320767992
+            ],
+            "crossed_ci95": [
+              -0.006903286999919039,
+              0.03311743180966811
+            ],
+            "delete_group_range": [
+              0.003804836329698928,
+              0.01595041081361269
+            ],
+            "delete_genus_range": [
+              0.007511315469807342,
+              0.01111773927152659
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "hoverfly_presence5": {
+            "estimate": 0.012826936361014939,
+            "group_ci95": [
+              -0.005608671234414194,
+              0.0339667578979588
+            ],
+            "crossed_ci95": [
+              -0.016461161021219212,
+              0.04780244603165731
+            ],
+            "delete_group_range": [
+              0.00504047783089327,
+              0.020187492797274803
+            ],
+            "delete_genus_range": [
+              0.009512757272588714,
+              0.01639091870732876
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "hoverfly_species5": {
+            "estimate": 0.03353102083456104,
+            "group_ci95": [
+              -0.002286197710482019,
+              0.07763581919296461
+            ],
+            "crossed_ci95": [
+              -0.015578276489066454,
+              0.10035029356794671
+            ],
+            "delete_group_range": [
+              0.020421575297434706,
+              0.049987033478511377
+            ],
+            "delete_genus_range": [
+              0.025541473402361712,
+              0.03840153783992443
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "other_bee_species5": {
+            "estimate": -0.06385773039373528,
+            "group_ci95": [
+              -0.11891349081772137,
+              -0.021876155661154938
+            ],
+            "crossed_ci95": [
+              -0.1504416733067924,
+              0.013743236708391778
+            ],
+            "delete_group_range": [
+              -0.08044325770374999,
+              -0.04712591995998731
+            ],
+            "delete_genus_range": [
+              -0.07189245414705371,
+              -0.05447114286808708
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "bombus_species5": {
+            "estimate": 0.023650078992909263,
+            "group_ci95": [
+              -0.0013283598657399629,
+              0.05285858948945869
+            ],
+            "crossed_ci95": [
+              -0.024071983149727458,
+              0.08358629012757188
+            ],
+            "delete_group_range": [
+              0.0168733268536741,
+              0.03030403871182212
+            ],
+            "delete_genus_range": [
+              0.014658461086686513,
+              0.036854809988164206
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "total_species5": {
+            "estimate": -0.006676630566264935,
+            "group_ci95": [
+              -0.049036943597479024,
+              0.035485290976691786
+            ],
+            "crossed_ci95": [
+              -0.08305015264473278,
+              0.07510311814023382
+            ],
+            "delete_group_range": [
+              -0.02067052630979798,
+              0.01040254318636357
+            ],
+            "delete_genus_range": [
+              -0.014552516465072166,
+              0.003363893681034959
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          }
+        },
+        "mean_abs_predictor_difference": 0.11603624450078116,
+        "largest_group_xx_share": 0.21533723043668138,
+        "sample_gate": true
+      },
+      "both_backgrounds_bombus_recorded": {
+        "pairs": 3556,
+        "informative_pairs": 3554,
+        "plants": 199,
+        "genera": 132,
+        "site_pairs": 1023,
+        "studies": 17,
+        "groups": 10,
+        "metrics": {
+          "bombus_fraction": {
+            "estimate": 0.012655265821385639,
+            "group_ci95": [
+              0.0001557770008676535,
+              0.022104691377909762
+            ],
+            "crossed_ci95": [
+              -0.007385122359972286,
+              0.03522340904345654
+            ],
+            "delete_group_range": [
+              0.009949323663324737,
+              0.018275761687357582
+            ],
+            "delete_genus_range": [
+              0.009447969623267617,
+              0.016636409557083676
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "bombus_presence5": {
+            "estimate": 0.009225355783330306,
+            "group_ci95": [
+              -0.008737832569059256,
+              0.025491324919650893
+            ],
+            "crossed_ci95": [
+              -0.019056691523551918,
+              0.038877121391552756
+            ],
+            "delete_group_range": [
+              0.00341062067504376,
+              0.015964789896969565
+            ],
+            "delete_genus_range": [
+              0.005442350530514193,
+              0.01423994136573956
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "hoverfly_fraction": {
+            "estimate": 0.006406658572852275,
+            "group_ci95": [
+              -0.006358754049706685,
+              0.017393525612363736
+            ],
+            "crossed_ci95": [
+              -0.014775598787430651,
+              0.027257597803525654
+            ],
+            "delete_group_range": [
+              0.0022149950494628184,
+              0.011745408435887722
+            ],
+            "delete_genus_range": [
+              0.003451980581126109,
+              0.009520622318916315
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "hoverfly_presence5": {
+            "estimate": 0.00572582184265775,
+            "group_ci95": [
+              -0.01889982224461215,
+              0.024761830807209093
+            ],
+            "crossed_ci95": [
+              -0.03567435780764344,
+              0.04159500895296665
+            ],
+            "delete_group_range": [
+              -0.0015877070056590206,
+              0.01243015771444622
+            ],
+            "delete_genus_range": [
+              0.0013835105881265955,
+              0.009647965452167303
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "hoverfly_species5": {
+            "estimate": 0.019201234891310464,
+            "group_ci95": [
+              -0.0080807829531113,
+              0.04091665997023104
+            ],
+            "crossed_ci95": [
+              -0.04236963873180136,
+              0.07610162103374331
+            ],
+            "delete_group_range": [
+              0.010094726373633792,
+              0.025863991793781987
+            ],
+            "delete_genus_range": [
+              0.01077782752823619,
+              0.027015068854215805
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "other_bee_species5": {
+            "estimate": -0.043324990374138755,
+            "group_ci95": [
+              -0.07687646329719748,
+              -0.009599684524503882
+            ],
+            "crossed_ci95": [
+              -0.10878094280285575,
+              0.028517431740104036
+            ],
+            "delete_group_range": [
+              -0.052262888135525154,
+              -0.034871741741101955
+            ],
+            "delete_genus_range": [
+              -0.05162317098198383,
+              -0.038603819218422444
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "bombus_species5": {
+            "estimate": 0.014252862651550043,
+            "group_ci95": [
+              -0.01606670019777046,
+              0.048054879878926766
+            ],
+            "crossed_ci95": [
+              -0.03511340725434972,
+              0.07592762160646005
+            ],
+            "delete_group_range": [
+              0.005769146768797647,
+              0.023311618581956302
+            ],
+            "delete_genus_range": [
+              0.0053614618020659316,
+              0.023206337500858935
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "total_species5": {
+            "estimate": -0.009870892831278295,
+            "group_ci95": [
+              -0.05327142420818195,
+              0.03665506374275745
+            ],
+            "crossed_ci95": [
+              -0.09929412131027207,
+              0.07612834176748397
+            ],
+            "delete_group_range": [
+              -0.029672356313679978,
+              0.004279170758805392
+            ],
+            "delete_genus_range": [
+              -0.01897466676992488,
+              0.004694586215757578
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          }
+        },
+        "mean_abs_predictor_difference": 0.13008858783801913,
+        "largest_group_xx_share": 0.22832050922506336,
+        "sample_gate": true
+      },
+      "species_fraction_exposure": {
+        "pairs": 4839,
+        "informative_pairs": 4189,
+        "plants": 220,
+        "genera": 142,
+        "site_pairs": 1439,
+        "studies": 17,
+        "groups": 10,
+        "metrics": {
+          "bombus_fraction": {
+            "estimate": 0.004469603147175801,
+            "group_ci95": [
+              -0.011787904082865275,
+              0.027310496190505382
+            ],
+            "crossed_ci95": [
+              -0.024249274430758513,
+              0.034786822073528574
+            ],
+            "delete_group_range": [
+              -0.0021955903390142415,
+              0.010381944561025267
+            ],
+            "delete_genus_range": [
+              0.0030773511534147834,
+              0.009017197689862816
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "bombus_presence5": {
+            "estimate": 0.0191861825077388,
+            "group_ci95": [
+              0.006031148181022879,
+              0.0439034589474153
+            ],
+            "crossed_ci95": [
+              -0.004853245221797417,
+              0.05251581872894242
+            ],
+            "delete_group_range": [
+              0.011240464931686872,
+              0.025099568681087366
+            ],
+            "delete_genus_range": [
+              0.016059806278305364,
+              0.02161706116605301
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "hoverfly_fraction": {
+            "estimate": 0.004826048724472824,
+            "group_ci95": [
+              -0.001820622300407117,
+              0.011842394379475062
+            ],
+            "crossed_ci95": [
+              -0.013709353525432896,
+              0.027726667948925705
+            ],
+            "delete_group_range": [
+              0.0017197911268318463,
+              0.0063459380478953975
+            ],
+            "delete_genus_range": [
+              0.0026722415555146544,
+              0.008155471113881053
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "hoverfly_presence5": {
+            "estimate": 0.006628855616215638,
+            "group_ci95": [
+              -0.018943556254876294,
+              0.03686013637478991
+            ],
+            "crossed_ci95": [
+              -0.04074646980107468,
+              0.0738305887372042
+            ],
+            "delete_group_range": [
+              -0.004886770574209488,
+              0.014048377101231206
+            ],
+            "delete_genus_range": [
+              -0.00217361543797106,
+              0.013875190761314053
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "hoverfly_species5": {
+            "estimate": 0.040194156784283716,
+            "group_ci95": [
+              0.013528733121353288,
+              0.06752745308849457
+            ],
+            "crossed_ci95": [
+              -0.031696650309289524,
+              0.12591272444428692
+            ],
+            "delete_group_range": [
+              0.028104890963084717,
+              0.04730501584488001
+            ],
+            "delete_genus_range": [
+              0.03221903487041061,
+              0.050957058974909264
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "other_bee_species5": {
+            "estimate": -0.0685850388992647,
+            "group_ci95": [
+              -0.11791892826765454,
+              -0.011783316367094409
+            ],
+            "crossed_ci95": [
+              -0.16936467066407698,
+              0.023385895048207487
+            ],
+            "delete_group_range": [
+              -0.09180505061068876,
+              -0.05588106851409214
+            ],
+            "delete_genus_range": [
+              -0.08466067551357194,
+              -0.05633675047564879
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "bombus_species5": {
+            "estimate": 0.00522050541907433,
+            "group_ci95": [
+              -0.03401967699885042,
+              0.04928232844043663
+            ],
+            "crossed_ci95": [
+              -0.08221046669812357,
+              0.07880787614883752
+            ],
+            "delete_group_range": [
+              -0.0044106192187922276,
+              0.0227788260690939
+            ],
+            "delete_genus_range": [
+              -0.00006307651292387266,
+              0.026261656531779854
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "total_species5": {
+            "estimate": -0.023170376695906658,
+            "group_ci95": [
+              -0.06028849298249491,
+              0.03188218575079023
+            ],
+            "crossed_ci95": [
+              -0.15120285782125678,
+              0.12312574863419631
+            ],
+            "delete_group_range": [
+              -0.045263664992359835,
+              -0.012501973434468372
+            ],
+            "delete_genus_range": [
+              -0.045607537913675264,
+              0.0050636348133916665
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          }
+        },
+        "mean_abs_predictor_difference": 0.11469342605943658,
+        "largest_group_xx_share": 0.23500121511468336,
+        "sample_gate": true
+      },
+      "nonbombus": {
+        "pairs": 4100,
+        "informative_pairs": 3567,
+        "plants": 191,
+        "genera": 128,
+        "site_pairs": 1363,
+        "studies": 15,
+        "groups": 10,
+        "metrics": {
+          "nonbombus_hoverfly_fraction": {
+            "estimate": 0.004655058827678428,
+            "group_ci95": [
+              -0.00653763103731306,
+              0.01879313732045369
+            ],
+            "crossed_ci95": [
+              -0.020146682707730998,
+              0.028518472507523485
+            ],
+            "delete_group_range": [
+              0.0008351118109703356,
+              0.007758535760613364
+            ],
+            "delete_genus_range": [
+              0.0019095457636178884,
+              0.008499492451412438
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "nonbombus_hoverfly_presence5": {
+            "estimate": -0.004778987052085286,
+            "group_ci95": [
+              -0.031994628323892965,
+              0.011367343658563915
+            ],
+            "crossed_ci95": [
+              -0.04825734355940588,
+              0.025138387650556943
+            ],
+            "delete_group_range": [
+              -0.010341716403606602,
+              0.0035636695073716943
+            ],
+            "delete_genus_range": [
+              -0.010154057121979804,
+              0.0012327048466066195
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "nonbombus_hoverfly_species5": {
+            "estimate": 0.018090354967964222,
+            "group_ci95": [
+              -0.030808281664558408,
+              0.060110851145640805
+            ],
+            "crossed_ci95": [
+              -0.05894103494238921,
+              0.09601588669442788
+            ],
+            "delete_group_range": [
+              0.004820574372639165,
+              0.033916849006845745
+            ],
+            "delete_genus_range": [
+              0.006803889246665376,
+              0.027987715535664946
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          }
+        },
+        "mean_abs_predictor_difference": 0.12553270320896598,
+        "largest_group_xx_share": 0.2497436314979629,
+        "sample_gate": true
+      },
+      "nonbombus_common_support": {
+        "pairs": 4057,
+        "informative_pairs": 3524,
+        "plants": 191,
+        "genera": 128,
+        "site_pairs": 1330,
+        "studies": 14,
+        "groups": 10,
+        "metrics": {
+          "nonbombus_hoverfly_fraction": {
+            "estimate": 0.007864617782613784,
+            "group_ci95": [
+              -0.00382718397050707,
+              0.02171254954468213
+            ],
+            "crossed_ci95": [
+              -0.015683303556086995,
+              0.03086109115052464
+            ],
+            "delete_group_range": [
+              0.003763236045804462,
+              0.011336670765539018
+            ],
+            "delete_genus_range": [
+              0.005095263461880805,
+              0.011796762606478443
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "nonbombus_hoverfly_presence5": {
+            "estimate": -0.0031764170077617964,
+            "group_ci95": [
+              -0.03174513133511999,
+              0.013159352779945557
+            ],
+            "crossed_ci95": [
+              -0.04975795222661769,
+              0.028435459124391195
+            ],
+            "delete_group_range": [
+              -0.0089601396271447,
+              0.00603145432461855
+            ],
+            "delete_genus_range": [
+              -0.008902937250274676,
+              0.0033817718287934015
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "nonbombus_hoverfly_species5": {
+            "estimate": 0.010935990774748596,
+            "group_ci95": [
+              -0.04029465927297437,
+              0.06022914783252739
+            ],
+            "crossed_ci95": [
+              -0.07498938558289335,
+              0.09636960462461827
+            ],
+            "delete_group_range": [
+              -0.0060531314759646885,
+              0.030271276667347854
+            ],
+            "delete_genus_range": [
+              -0.0015146849594507897,
+              0.021382210960222976
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          }
+        },
+        "mean_abs_predictor_difference": 0.12860911271475214,
+        "largest_group_xx_share": 0.23064204793828333,
+        "sample_gate": true
+      },
+      "nonbombus_adjusted": {
+        "pairs": 4057,
+        "informative_pairs": 3524,
+        "plants": 191,
+        "genera": 128,
+        "site_pairs": 1330,
+        "studies": 14,
+        "groups": 10,
+        "metrics": {
+          "nonbombus_hoverfly_fraction": {
+            "estimate": -0.0068586661244240815,
+            "group_ci95": [
+              -0.021506318306144395,
+              0.011231406250335514
+            ],
+            "crossed_ci95": [
+              -0.03287935700781248,
+              0.01827512915455008
+            ],
+            "delete_group_range": [
+              -0.012499802215865611,
+              -0.001400240654774889
+            ],
+            "delete_genus_range": [
+              -0.009271321137857237,
+              -0.0026333551328792033
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "nonbombus_hoverfly_presence5": {
+            "estimate": -0.01326954769930454,
+            "group_ci95": [
+              -0.0312394888234312,
+              0.001067479008080475
+            ],
+            "crossed_ci95": [
+              -0.05504040260815426,
+              0.01764896498300464
+            ],
+            "delete_group_range": [
+              -0.017982511232494242,
+              -0.008102090365898528
+            ],
+            "delete_genus_range": [
+              -0.018723535874633768,
+              -0.007119847348258871
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "nonbombus_hoverfly_species5": {
+            "estimate": -0.02851471058010463,
+            "group_ci95": [
+              -0.09165485176258567,
+              0.02264326433853478
+            ],
+            "crossed_ci95": [
+              -0.13177102201656865,
+              0.06023566269943553
+            ],
+            "delete_group_range": [
+              -0.042006209885882634,
+              -0.0016377879127938387
+            ],
+            "delete_genus_range": [
+              -0.04191252461770002,
+              -0.014144761310995046
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          }
+        },
+        "mean_abs_predictor_difference": 0.12860911271475214,
+        "largest_group_xx_share": 0.23064204793828333,
+        "sample_gate": true
+      },
+      "size": {
+        "pairs": 4062,
+        "informative_pairs": 3536,
+        "plants": 187,
+        "genera": 128,
+        "site_pairs": 1315,
+        "studies": 15,
+        "groups": 10,
+        "metrics": {
+          "itd": {
+            "estimate": 0.008822835892217619,
+            "group_ci95": [
+              -0.011570834781338307,
+              0.03144737541021848
+            ],
+            "crossed_ci95": [
+              -0.028707771428860603,
+              0.04682815451516669
+            ],
+            "delete_group_range": [
+              0.005828684945212398,
+              0.02036183622022052
+            ],
+            "delete_genus_range": [
+              0.0034293080957241316,
+              0.01428678136865334
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "itd_nonbombus": {
+            "estimate": 0.0029226793282166952,
+            "group_ci95": [
+              -0.01224864327087506,
+              0.019535591709873075
+            ],
+            "crossed_ci95": [
+              -0.0325503260776218,
+              0.0349028218338237
+            ],
+            "delete_group_range": [
+              0.00028519881719112745,
+              0.011545589052026912
+            ],
+            "delete_genus_range": [
+              -0.0027323130320643044,
+              0.007833770977147264
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "itd_bombus_component": {
+            "estimate": 0.005900156564000928,
+            "group_ci95": [
+              -0.002085918594059939,
+              0.014614552488892938
+            ],
+            "crossed_ci95": [
+              -0.013850958456140856,
+              0.02742860481994192
+            ],
+            "delete_group_range": [
+              0.004390442904726235,
+              0.00881624716819362
+            ],
+            "delete_genus_range": [
+              0.003285283416263652,
+              0.012365579562253233
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          }
+        },
+        "mean_abs_predictor_difference": 0.13219559386578708,
+        "largest_group_xx_share": 0.23413953399379006,
+        "sample_gate": true
+      },
+      "size_common_support": {
+        "pairs": 4051,
+        "informative_pairs": 3525,
+        "plants": 185,
+        "genera": 127,
+        "site_pairs": 1306,
+        "studies": 14,
+        "groups": 10,
+        "metrics": {
+          "itd": {
+            "estimate": 0.004414581576776432,
+            "group_ci95": [
+              -0.013635348191933433,
+              0.02992015350221677
+            ],
+            "crossed_ci95": [
+              -0.031345584623561566,
+              0.041327999648099564
+            ],
+            "delete_group_range": [
+              0.0015393117462394537,
+              0.014925373658628812
+            ],
+            "delete_genus_range": [
+              -0.0012758447253251842,
+              0.00971401233317919
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "itd_nonbombus": {
+            "estimate": 0.00043698817601727055,
+            "group_ci95": [
+              -0.01303808284628977,
+              0.017149131346433238
+            ],
+            "crossed_ci95": [
+              -0.03472642805553062,
+              0.03184515868153652
+            ],
+            "delete_group_range": [
+              -0.0015787928774575995,
+              0.008494795122693223
+            ],
+            "delete_genus_range": [
+              -0.0055305842125593346,
+              0.005265906524531194
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "itd_bombus_component": {
+            "estimate": 0.003977593400759165,
+            "group_ci95": [
+              -0.003374605218066497,
+              0.014919157026057641
+            ],
+            "crossed_ci95": [
+              -0.016751986270699827,
+              0.0262820944253557
+            ],
+            "delete_group_range": [
+              0.0018879331183815613,
+              0.006430578535935594
+            ],
+            "delete_genus_range": [
+              0.0012263896703977374,
+              0.01024830842738754
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          }
+        },
+        "mean_abs_predictor_difference": 0.1392893426310394,
+        "largest_group_xx_share": 0.2414576864196869,
+        "sample_gate": true
+      },
+      "size_adjusted": {
+        "pairs": 4051,
+        "informative_pairs": 3525,
+        "plants": 185,
+        "genera": 127,
+        "site_pairs": 1306,
+        "studies": 14,
+        "groups": 10,
+        "metrics": {
+          "itd": {
+            "estimate": -0.0002803343899698033,
+            "group_ci95": [
+              -0.018686874487555995,
+              0.026002936937116368
+            ],
+            "crossed_ci95": [
+              -0.0336272557367457,
+              0.0371623388892831
+            ],
+            "delete_group_range": [
+              -0.004082041858895569,
+              0.012097865888827126
+            ],
+            "delete_genus_range": [
+              -0.0053154410339232,
+              0.006483030016473145
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "itd_nonbombus": {
+            "estimate": -0.003530103686687375,
+            "group_ci95": [
+              -0.017380862385389523,
+              0.015120845370651717
+            ],
+            "crossed_ci95": [
+              -0.037659890111568346,
+              0.02822445171211596
+            ],
+            "delete_group_range": [
+              -0.006122833199012378,
+              0.005999186278202157
+            ],
+            "delete_genus_range": [
+              -0.010200289517518344,
+              0.0025067780625934732
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "itd_bombus_component": {
+            "estimate": 0.0032497692967175776,
+            "group_ci95": [
+              -0.0045053588059611625,
+              0.014486026041715387
+            ],
+            "crossed_ci95": [
+              -0.018228174817773158,
+              0.026479881147872048
+            ],
+            "delete_group_range": [
+              0.0011015148575387451,
+              0.006098679610624976
+            ],
+            "delete_genus_range": [
+              0.0011371714702653414,
+              0.009761776152557938
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          }
+        },
+        "mean_abs_predictor_difference": 0.1392893426310394,
+        "largest_group_xx_share": 0.2414576864196869,
+        "sample_gate": true
+      }
+    },
+    "validation_same_month": {
+      "flow": {
+        "candidate_focal_pairs": 4227,
+        "background_eligible_pairs": 2688,
+        "focal_eligible_pairs": 1201
+      },
+      "primary": {
+        "pairs": 1201,
+        "informative_pairs": 1021,
+        "plants": 99,
+        "genera": 75,
+        "site_pairs": 401,
+        "studies": 7,
+        "groups": 5,
+        "metrics": {
+          "bombus_fraction": {
+            "estimate": 0.0542550211292898,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              0.04686107344328388,
+              0.058596781157942916
+            ],
+            "delete_genus_range": [
+              0.04341743975081445,
+              0.062310082196046494
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "bombus_presence5": {
+            "estimate": 0.07690073913193754,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              0.06713189930779279,
+              0.09329644210073373
+            ],
+            "delete_genus_range": [
+              0.061668169903751166,
+              0.08801411162288611
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "hoverfly_fraction": {
+            "estimate": -0.015744718519487926,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              -0.031210907376129228,
+              0.0005849457800998904
+            ],
+            "delete_genus_range": [
+              -0.022034715632815744,
+              -0.008961998084405783
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "hoverfly_presence5": {
+            "estimate": -0.019545939225604752,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              -0.03721259323278306,
+              0.00569145812407458
+            ],
+            "delete_genus_range": [
+              -0.022955617032517694,
+              -0.01217907947895323
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "hoverfly_species5": {
+            "estimate": -0.019448656415281807,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              -0.04084418464661517,
+              0.02448503003620089
+            ],
+            "delete_genus_range": [
+              -0.029644574464127497,
+              -0.0038283041188439935
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "other_bee_species5": {
+            "estimate": -0.08890989049647265,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              -0.09793159221880705,
+              -0.07685996245871726
+            ],
+            "delete_genus_range": [
+              -0.10594842586992267,
+              -0.07423708332555086
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "bombus_species5": {
+            "estimate": 0.1359242168273897,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              0.10307254727094108,
+              0.19624991421292481
+            ],
+            "delete_genus_range": [
+              0.10582271588595339,
+              0.15590330561478535
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "total_species5": {
+            "estimate": 0.027565669915635218,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              -0.029965628478453552,
+              0.1228033520303186
+            ],
+            "delete_genus_range": [
+              0.00641946721014692,
+              0.048233276243957936
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          }
+        },
+        "mean_abs_predictor_difference": 0.08360492154007507,
+        "largest_group_xx_share": 0.5223674566937949,
+        "sample_gate": false
+      },
+      "background_depth50": {
+        "pairs": 902,
+        "informative_pairs": 781,
+        "plants": 87,
+        "genera": 67,
+        "site_pairs": 311,
+        "studies": 7,
+        "groups": 5,
+        "metrics": {
+          "bombus_fraction": {
+            "estimate": 0.043731803425260216,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              0.02898223093417512,
+              0.05436730006300817
+            ],
+            "delete_genus_range": [
+              0.03325884466213237,
+              0.04916116246007755
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "bombus_presence5": {
+            "estimate": 0.0677456145486289,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              0.050894219620676494,
+              0.08665959560448251
+            ],
+            "delete_genus_range": [
+              0.053099361954627944,
+              0.07963977869178054
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "hoverfly_fraction": {
+            "estimate": -0.007598477908150283,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              -0.01750233844656566,
+              0.0023489283870026067
+            ],
+            "delete_genus_range": [
+              -0.011667838073189694,
+              -0.004177069798903501
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "hoverfly_presence5": {
+            "estimate": -0.003063998452422953,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              -0.00808257905011812,
+              0.002767883495464246
+            ],
+            "delete_genus_range": [
+              -0.006624030787181874,
+              0.002136867744228522
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "hoverfly_species5": {
+            "estimate": 0.00264059577966865,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              -0.016509938580106052,
+              0.03425746630847771
+            ],
+            "delete_genus_range": [
+              -0.005130069107291866,
+              0.01904608009764226
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "other_bee_species5": {
+            "estimate": -0.07100468109542654,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              -0.09849947358366953,
+              -0.059236692894847405
+            ],
+            "delete_genus_range": [
+              -0.08046379682115787,
+              -0.06228148935890096
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "bombus_species5": {
+            "estimate": 0.14895220004868873,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              0.12243716066738365,
+              0.22028286897319654
+            ],
+            "delete_genus_range": [
+              0.12040323162096207,
+              0.16744480519524757
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "total_species5": {
+            "estimate": 0.08058811473293083,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              0.04023732793838314,
+              0.1560408616980048
+            ],
+            "delete_genus_range": [
+              0.06094633719231817,
+              0.11011299461412734
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          }
+        },
+        "mean_abs_predictor_difference": 0.09003617989927969,
+        "largest_group_xx_share": 0.44973258639753,
+        "sample_gate": false
+      },
+      "both_backgrounds_bombus_recorded": {
+        "pairs": 797,
+        "informative_pairs": 790,
+        "plants": 88,
+        "genera": 70,
+        "site_pairs": 274,
+        "studies": 6,
+        "groups": 4,
+        "metrics": {
+          "bombus_fraction": {
+            "estimate": 0.046558247942933666,
+            "group_ci95": [
+              0.02519899093788196,
+              0.06496083988002951
+            ],
+            "crossed_ci95": [
+              0.009313045682722485,
+              0.1068728177544238
+            ],
+            "delete_group_range": [
+              0.034428312924213,
+              0.05799688780178941
+            ],
+            "delete_genus_range": [
+              0.03582487095470829,
+              0.05356004959912753
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "bombus_presence5": {
+            "estimate": 0.07411062614171487,
+            "group_ci95": [
+              0.05891694453716802,
+              0.10892003631591764
+            ],
+            "crossed_ci95": [
+              0.016321823770039705,
+              0.19051354487940458
+            ],
+            "delete_group_range": [
+              0.06472264667463722,
+              0.09012630216330252
+            ],
+            "delete_genus_range": [
+              0.05913092862961193,
+              0.08545640188247772
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "hoverfly_fraction": {
+            "estimate": -0.007314032063426136,
+            "group_ci95": [
+              -0.03459545255115269,
+              0.005788144093462035
+            ],
+            "crossed_ci95": [
+              -0.05107363657038145,
+              0.014237999835271367
+            ],
+            "delete_group_range": [
+              -0.01719706521857615,
+              0.000344541317459233
+            ],
+            "delete_genus_range": [
+              -0.012948686589514046,
+              -0.003990869442931702
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "hoverfly_presence5": {
+            "estimate": -0.01008794127860646,
+            "group_ci95": [
+              -0.029203274413629746,
+              0.009483806319630418
+            ],
+            "crossed_ci95": [
+              -0.04956976365894029,
+              0.02436136281467678
+            ],
+            "delete_group_range": [
+              -0.019728267374107322,
+              0.0030512563654204717
+            ],
+            "delete_genus_range": [
+              -0.013362468656100522,
+              -0.0038442920029644815
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "hoverfly_species5": {
+            "estimate": 0.002240570918543343,
+            "group_ci95": [
+              -0.01952623728718246,
+              0.07794090812438986
+            ],
+            "crossed_ci95": [
+              -0.07358351725143128,
+              0.12401339724215064
+            ],
+            "delete_group_range": [
+              -0.006728422258731516,
+              0.021579027927750977
+            ],
+            "delete_genus_range": [
+              -0.00785689260150894,
+              0.01740074026880386
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "other_bee_species5": {
+            "estimate": -0.0871248979729807,
+            "group_ci95": [
+              -0.16515901321323453,
+              -0.055854863869916595
+            ],
+            "crossed_ci95": [
+              -0.28136762506655205,
+              -0.00983709636803537
+            ],
+            "delete_group_range": [
+              -0.10266375986149495,
+              -0.07525254353330332
+            ],
+            "delete_genus_range": [
+              -0.104163557033316,
+              -0.0715489767314158
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "bombus_species5": {
+            "estimate": 0.13296015136360548,
+            "group_ci95": [
+              0.08316581859364523,
+              0.24420341112897684
+            ],
+            "crossed_ci95": [
+              0.039192405623609775,
+              0.3560171865863783
+            ],
+            "delete_group_range": [
+              0.09991105321864502,
+              0.1926188786512075
+            ],
+            "delete_genus_range": [
+              0.10338317681344387,
+              0.15278049117967646
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "total_species5": {
+            "estimate": 0.04807582430916823,
+            "group_ci95": [
+              -0.06759880106826704,
+              0.19854573378066026
+            ],
+            "crossed_ci95": [
+              -0.13047150474595415,
+              0.29307686553675527
+            ],
+            "delete_group_range": [
+              -0.00584537735855377,
+              0.13320515965917948
+            ],
+            "delete_genus_range": [
+              0.027379094322757307,
+              0.07071487949882269
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          }
+        },
+        "mean_abs_predictor_difference": 0.09995504211768304,
+        "largest_group_xx_share": 0.5171318927934812,
+        "sample_gate": false
+      },
+      "species_fraction_exposure": {
+        "pairs": 1201,
+        "informative_pairs": 992,
+        "plants": 99,
+        "genera": 75,
+        "site_pairs": 401,
+        "studies": 7,
+        "groups": 5,
+        "metrics": {
+          "bombus_fraction": {
+            "estimate": 0.011873221510262641,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              0.009228847293293747,
+              0.020114617827408296
+            ],
+            "delete_genus_range": [
+              -0.004709690527681581,
+              0.030155135767578226
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "bombus_presence5": {
+            "estimate": 0.05207592230697585,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              0.043364974844010244,
+              0.06280596861565067
+            ],
+            "delete_genus_range": [
+              0.02624577508641445,
+              0.07868228322605259
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "hoverfly_fraction": {
+            "estimate": 0.0008821391734618262,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              -0.006309506711468174,
+              0.004672888409905673
+            ],
+            "delete_genus_range": [
+              -0.0077934390052838325,
+              0.004974942788295028
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "hoverfly_presence5": {
+            "estimate": 0.0037370481582463776,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              -0.01175590061238337,
+              0.01229957429045867
+            ],
+            "delete_genus_range": [
+              -0.006928469520917132,
+              0.007588897393227111
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "hoverfly_species5": {
+            "estimate": 0.054671307026014054,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              0.043638815932035675,
+              0.06801458605723715
+            ],
+            "delete_genus_range": [
+              0.040911872531839734,
+              0.06604353733750717
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "other_bee_species5": {
+            "estimate": -0.128147996450348,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              -0.15751018715819498,
+              -0.09972554011420529
+            ],
+            "delete_genus_range": [
+              -0.14600677643569027,
+              -0.07832162441342141
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "bombus_species5": {
+            "estimate": 0.07112519582712731,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              0.05499258820365562,
+              0.09258174389472866
+            ],
+            "delete_genus_range": [
+              0.014692992124545131,
+              0.12257482476433125
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "total_species5": {
+            "estimate": -0.00235149359720665,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              -0.057564891915689635,
+              0.05379140366295565
+            ],
+            "delete_genus_range": [
+              -0.06376831900897859,
+              0.04199847393485372
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          }
+        },
+        "mean_abs_predictor_difference": 0.08201759460356048,
+        "largest_group_xx_share": 0.39011368848757866,
+        "sample_gate": false
+      },
+      "nonbombus": {
+        "pairs": 1096,
+        "informative_pairs": 925,
+        "plants": 88,
+        "genera": 66,
+        "site_pairs": 390,
+        "studies": 7,
+        "groups": 5,
+        "metrics": {
+          "nonbombus_hoverfly_fraction": {
+            "estimate": 0.0016054469534605659,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              -0.004913451330655709,
+              0.0035265663234508135
+            ],
+            "delete_genus_range": [
+              -0.0038965921128582314,
+              0.007515949267254043
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "nonbombus_hoverfly_presence5": {
+            "estimate": 0.0029767751500894284,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              -0.00533891413068587,
+              0.007487685186441398
+            ],
+            "delete_genus_range": [
+              -0.0053233753983162714,
+              0.013465194705294331
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "nonbombus_hoverfly_species5": {
+            "estimate": 0.040169723707397596,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              0.025384630940989594,
+              0.06475154523899078
+            ],
+            "delete_genus_range": [
+              0.029663357586031277,
+              0.06636123173528646
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          }
+        },
+        "mean_abs_predictor_difference": 0.08724649240999108,
+        "largest_group_xx_share": 0.5012961312350983,
+        "sample_gate": false
+      },
+      "nonbombus_common_support": {
+        "pairs": 1092,
+        "informative_pairs": 922,
+        "plants": 87,
+        "genera": 66,
+        "site_pairs": 387,
+        "studies": 7,
+        "groups": 5,
+        "metrics": {
+          "nonbombus_hoverfly_fraction": {
+            "estimate": 0.002431381440440193,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              -0.003252305882300508,
+              0.004926801925818684
+            ],
+            "delete_genus_range": [
+              -0.0030150479989793783,
+              0.008567148860591388
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "nonbombus_hoverfly_presence5": {
+            "estimate": 0.0029775826203143466,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              -0.005330011172067132,
+              0.007485555949509167
+            ],
+            "delete_genus_range": [
+              -0.005320266988051117,
+              0.013460373054280758
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "nonbombus_hoverfly_species5": {
+            "estimate": 0.04024014676461772,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              0.025384630940989597,
+              0.06487116176065555
+            ],
+            "delete_genus_range": [
+              0.02974000134080459,
+              0.06643652821137808
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          }
+        },
+        "mean_abs_predictor_difference": 0.0875992797317722,
+        "largest_group_xx_share": 0.501077036851087,
+        "sample_gate": false
+      },
+      "nonbombus_adjusted": {
+        "pairs": 1092,
+        "informative_pairs": 922,
+        "plants": 87,
+        "genera": 66,
+        "site_pairs": 387,
+        "studies": 7,
+        "groups": 5,
+        "metrics": {
+          "nonbombus_hoverfly_fraction": {
+            "estimate": -0.0029625407884562222,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              -0.016872088286123292,
+              0.0013488883886119787
+            ],
+            "delete_genus_range": [
+              -0.008067772202319953,
+              0.0030402084080368595
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "nonbombus_hoverfly_presence5": {
+            "estimate": -0.005956197774544106,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              -0.02644005869782297,
+              0.00198751276113397
+            ],
+            "delete_genus_range": [
+              -0.010202187041250588,
+              0.004774372510388143
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "nonbombus_hoverfly_species5": {
+            "estimate": 0.015059697425521495,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              0.005337430641674953,
+              0.021300035602465402
+            ],
+            "delete_genus_range": [
+              0.002849216179511179,
+              0.0390435345383827
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          }
+        },
+        "mean_abs_predictor_difference": 0.0875992797317722,
+        "largest_group_xx_share": 0.501077036851087,
+        "sample_gate": false
+      },
+      "size": {
+        "pairs": 1074,
+        "informative_pairs": 914,
+        "plants": 85,
+        "genera": 66,
+        "site_pairs": 366,
+        "studies": 7,
+        "groups": 5,
+        "metrics": {
+          "itd": {
+            "estimate": 0.028611443079486296,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              0.011329405372000995,
+              0.04512556417107324
+            ],
+            "delete_genus_range": [
+              0.016046159313076947,
+              0.035905092954333785
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "itd_nonbombus": {
+            "estimate": 0.007147923832155112,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              -0.01838850428666192,
+              0.027693672511282377
+            ],
+            "delete_genus_range": [
+              -0.0023488037951119992,
+              0.01464483190159919
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "itd_bombus_component": {
+            "estimate": 0.021463519247331173,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              0.017431891659790835,
+              0.029717909658662896
+            ],
+            "delete_genus_range": [
+              0.01698117815787805,
+              0.02791729159709684
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          }
+        },
+        "mean_abs_predictor_difference": 0.08325446045934895,
+        "largest_group_xx_share": 0.4574288916174052,
+        "sample_gate": false
+      },
+      "size_common_support": {
+        "pairs": 1074,
+        "informative_pairs": 914,
+        "plants": 85,
+        "genera": 66,
+        "site_pairs": 366,
+        "studies": 7,
+        "groups": 5,
+        "metrics": {
+          "itd": {
+            "estimate": 0.028611443079486296,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              0.011329405372000995,
+              0.04512556417107324
+            ],
+            "delete_genus_range": [
+              0.016046159313076947,
+              0.035905092954333785
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "itd_nonbombus": {
+            "estimate": 0.007147923832155112,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              -0.01838850428666192,
+              0.027693672511282377
+            ],
+            "delete_genus_range": [
+              -0.0023488037951119992,
+              0.01464483190159919
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "itd_bombus_component": {
+            "estimate": 0.021463519247331173,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              0.017431891659790835,
+              0.029717909658662896
+            ],
+            "delete_genus_range": [
+              0.01698117815787805,
+              0.02791729159709684
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          }
+        },
+        "mean_abs_predictor_difference": 0.08325446045934895,
+        "largest_group_xx_share": 0.4574288916174052,
+        "sample_gate": false
+      },
+      "size_adjusted": {
+        "pairs": 1074,
+        "informative_pairs": 914,
+        "plants": 85,
+        "genera": 66,
+        "site_pairs": 366,
+        "studies": 7,
+        "groups": 5,
+        "metrics": {
+          "itd": {
+            "estimate": 0.02878788444589309,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              0.008045181128043404,
+              0.07519540925400447
+            ],
+            "delete_genus_range": [
+              0.015436089005651878,
+              0.03574904318433028
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "itd_nonbombus": {
+            "estimate": 0.007120228327143242,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              -0.02055370621651895,
+              0.06131678038600547
+            ],
+            "delete_genus_range": [
+              -0.0029833233294671987,
+              0.015257877428681167
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "itd_bombus_component": {
+            "estimate": 0.021667656118749833,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              0.013878628867998967,
+              0.028598887344562337
+            ],
+            "delete_genus_range": [
+              0.016812245787466037,
+              0.027825637274328144
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          }
+        },
+        "mean_abs_predictor_difference": 0.08325446045934895,
+        "largest_group_xx_share": 0.4574288916174052,
+        "sample_gate": false
+      }
+    },
+    "discovery": {
+      "flow": {
+        "candidate_focal_pairs": 1562,
+        "background_eligible_pairs": 747,
+        "focal_eligible_pairs": 368
+      },
+      "primary": {
+        "pairs": 368,
+        "informative_pairs": 262,
+        "plants": 80,
+        "genera": 59,
+        "site_pairs": 129,
+        "studies": 10,
+        "groups": 8,
+        "metrics": {
+          "bombus_fraction": {
+            "estimate": 0.016163320103181666,
+            "group_ci95": [
+              -0.004357321662358159,
+              0.03184775921221494
+            ],
+            "crossed_ci95": [
+              -0.01979786680130861,
+              0.05205500508691199
+            ],
+            "delete_group_range": [
+              0.00634311354089651,
+              0.02582328632315993
+            ],
+            "delete_genus_range": [
+              0.009512367662920481,
+              0.020423508295026087
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "bombus_presence5": {
+            "estimate": 0.027143793392165726,
+            "group_ci95": [
+              -0.040066330763724095,
+              0.06204058321856801
+            ],
+            "crossed_ci95": [
+              -0.06418280576393012,
+              0.1023628074039222
+            ],
+            "delete_group_range": [
+              -0.011724042211494128,
+              0.037966521794161746
+            ],
+            "delete_genus_range": [
+              0.003733938260607077,
+              0.034909326841006026
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "hoverfly_fraction": {
+            "estimate": 0.010216008618046122,
+            "group_ci95": [
+              -0.007665588302188883,
+              0.015937171498948206
+            ],
+            "crossed_ci95": [
+              -0.021384699914779527,
+              0.04712785637539714
+            ],
+            "delete_group_range": [
+              0.006257674558702115,
+              0.012463754880613527
+            ],
+            "delete_genus_range": [
+              0.005320917030776123,
+              0.0146097030767501
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "hoverfly_presence5": {
+            "estimate": 0.00002765939797799758,
+            "group_ci95": [
+              -0.051854985188917305,
+              0.013859341839561284
+            ],
+            "crossed_ci95": [
+              -0.08161831586112257,
+              0.046550465246716154
+            ],
+            "delete_group_range": [
+              -0.016259404275716222,
+              0.00411657197247855
+            ],
+            "delete_genus_range": [
+              -0.00762698380983847,
+              0.008634836394304528
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "hoverfly_species5": {
+            "estimate": 0.038076788404980494,
+            "group_ci95": [
+              -0.00933679593416132,
+              0.08874317509726955
+            ],
+            "crossed_ci95": [
+              -0.0593756458305714,
+              0.15021771744720402
+            ],
+            "delete_group_range": [
+              0.022478522402060146,
+              0.04934262957635028
+            ],
+            "delete_genus_range": [
+              0.026453280079026222,
+              0.048316983869802495
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "other_bee_species5": {
+            "estimate": -0.06657263599865969,
+            "group_ci95": [
+              -0.2048390921123868,
+              -0.002938076832963264
+            ],
+            "crossed_ci95": [
+              -0.28488026367574387,
+              0.08315346491817423
+            ],
+            "delete_group_range": [
+              -0.12726767255163388,
+              -0.04424841794129166
+            ],
+            "delete_genus_range": [
+              -0.12288282499312082,
+              -0.04902768890848719
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "bombus_species5": {
+            "estimate": 0.03248950647793939,
+            "group_ci95": [
+              -0.03497642643441109,
+              0.06986961091570888
+            ],
+            "crossed_ci95": [
+              -0.06642440187561535,
+              0.11251044775348823
+            ],
+            "delete_group_range": [
+              -0.0021899062687792234,
+              0.045567896179036116
+            ],
+            "delete_genus_range": [
+              0.009967492486919291,
+              0.04043863893012536
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "total_species5": {
+            "estimate": 0.003993658884260238,
+            "group_ci95": [
+              -0.174101394097704,
+              0.0793783879060032
+            ],
+            "crossed_ci95": [
+              -0.2617605097268744,
+              0.1462680235160694
+            ],
+            "delete_group_range": [
+              -0.08011494924406276,
+              0.03300848932347929
+            ],
+            "delete_genus_range": [
+              -0.04046518565815169,
+              0.01960338926318909
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          }
+        },
+        "mean_abs_predictor_difference": 0.08419668505487078,
+        "largest_group_xx_share": 0.43930806966746117,
+        "sample_gate": false
+      },
+      "background_depth50": {
+        "pairs": 269,
+        "informative_pairs": 190,
+        "plants": 72,
+        "genera": 55,
+        "site_pairs": 93,
+        "studies": 9,
+        "groups": 8,
+        "metrics": {
+          "bombus_fraction": {
+            "estimate": 0.019806562271960933,
+            "group_ci95": [
+              -0.0018919801847638751,
+              0.036175877725290344
+            ],
+            "crossed_ci95": [
+              -0.01748528238892936,
+              0.059832658848432405
+            ],
+            "delete_group_range": [
+              0.009037710209635648,
+              0.03017169082221425
+            ],
+            "delete_genus_range": [
+              0.009944587974091354,
+              0.02518515874347961
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "bombus_presence5": {
+            "estimate": 0.04244317380350128,
+            "group_ci95": [
+              -0.02182981642355048,
+              0.08817117945245935
+            ],
+            "crossed_ci95": [
+              -0.04671390285048915,
+              0.13633603949116993
+            ],
+            "delete_group_range": [
+              -0.005111790995939274,
+              0.058507674275347234
+            ],
+            "delete_genus_range": [
+              0.008355830483033854,
+              0.053968884410169046
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "hoverfly_fraction": {
+            "estimate": 0.011673015763055919,
+            "group_ci95": [
+              -0.013831565426169437,
+              0.01713450043332819
+            ],
+            "crossed_ci95": [
+              -0.026018283321489415,
+              0.05774257658673604
+            ],
+            "delete_group_range": [
+              0.007365314158078364,
+              0.014329263516792135
+            ],
+            "delete_genus_range": [
+              0.004383007892833292,
+              0.01589720805960844
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "hoverfly_presence5": {
+            "estimate": 0.002414408935492323,
+            "group_ci95": [
+              -0.06930502125913057,
+              0.020940515437854763
+            ],
+            "crossed_ci95": [
+              -0.08891344999010843,
+              0.061569041810035835
+            ],
+            "delete_group_range": [
+              -0.02000283120359113,
+              0.009835770808505352
+            ],
+            "delete_genus_range": [
+              -0.008986055308729054,
+              0.010174056255041404
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "hoverfly_species5": {
+            "estimate": 0.03907631870028188,
+            "group_ci95": [
+              -0.019035325174835627,
+              0.07615244528640043
+            ],
+            "crossed_ci95": [
+              -0.06137945288573817,
+              0.14890421569444356
+            ],
+            "delete_group_range": [
+              0.02645831297594589,
+              0.047548660787404017
+            ],
+            "delete_genus_range": [
+              0.02675764656880591,
+              0.04968773864259109
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "other_bee_species5": {
+            "estimate": -0.0696606070191384,
+            "group_ci95": [
+              -0.22127430669659756,
+              -0.00926163098940737
+            ],
+            "crossed_ci95": [
+              -0.33868969553831707,
+              0.12099892404060365
+            ],
+            "delete_group_range": [
+              -0.1423627411774992,
+              -0.050273538742229645
+            ],
+            "delete_genus_range": [
+              -0.1615484496609529,
+              -0.04506687400821004
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "bombus_species5": {
+            "estimate": 0.04711303105033291,
+            "group_ci95": [
+              -0.0227740518079055,
+              0.09542567488430273
+            ],
+            "crossed_ci95": [
+              -0.04943907629504915,
+              0.14647130479977655
+            ],
+            "delete_group_range": [
+              0.0036927367659305033,
+              0.06499202794807729
+            ],
+            "delete_genus_range": [
+              0.014263927336907914,
+              0.0599068707429785
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "total_species5": {
+            "estimate": 0.016528742731476403,
+            "group_ci95": [
+              -0.204018874753169,
+              0.10651401297710074
+            ],
+            "crossed_ci95": [
+              -0.29572719355565524,
+              0.18245112712246248
+            ],
+            "delete_group_range": [
+              -0.0928293638809183,
+              0.04829347126431809
+            ],
+            "delete_genus_range": [
+              -0.05195384027538333,
+              0.03594898335065167
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          }
+        },
+        "mean_abs_predictor_difference": 0.09353437561419416,
+        "largest_group_xx_share": 0.4696073005691886,
+        "sample_gate": false
+      },
+      "both_backgrounds_bombus_recorded": {
+        "pairs": 141,
+        "informative_pairs": 139,
+        "plants": 55,
+        "genera": 40,
+        "site_pairs": 42,
+        "studies": 9,
+        "groups": 8,
+        "metrics": {
+          "bombus_fraction": {
+            "estimate": 0.01391409060936916,
+            "group_ci95": [
+              -0.006670260003249316,
+              0.04754659887271253
+            ],
+            "crossed_ci95": [
+              -0.02480884817725374,
+              0.08255099226294875
+            ],
+            "delete_group_range": [
+              0.005008339763128053,
+              0.030597959058855418
+            ],
+            "delete_genus_range": [
+              0.004412701004622705,
+              0.020318346198798538
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "bombus_presence5": {
+            "estimate": 0.013825246808379295,
+            "group_ci95": [
+              -0.060582972309229044,
+              0.09302060634588764
+            ],
+            "crossed_ci95": [
+              -0.0953353104421795,
+              0.17849855694784733
+            ],
+            "delete_group_range": [
+              -0.017354411280242153,
+              0.023609842459473705
+            ],
+            "delete_genus_range": [
+              -0.015290461852198857,
+              0.025007854295934488
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "hoverfly_fraction": {
+            "estimate": 0.04548949088728829,
+            "group_ci95": [
+              -0.02603443023684688,
+              0.16433344868461838
+            ],
+            "crossed_ci95": [
+              -0.041275159789923514,
+              0.20945671746216646
+            ],
+            "delete_group_range": [
+              0.002634333498840808,
+              0.06698901229492112
+            ],
+            "delete_genus_range": [
+              0.004955229390994681,
+              0.05573887053694585
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "hoverfly_presence5": {
+            "estimate": 0.041236739306148816,
+            "group_ci95": [
+              -0.11266685864326827,
+              0.2515558069023029
+            ],
+            "crossed_ci95": [
+              -0.14838654851466243,
+              0.31671561430411066
+            ],
+            "delete_group_range": [
+              -0.0367788170089026,
+              0.07143041402995345
+            ],
+            "delete_genus_range": [
+              -0.024010148051106153,
+              0.06318255164738686
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "hoverfly_species5": {
+            "estimate": 0.1049677714751962,
+            "group_ci95": [
+              -0.06864451484443637,
+              0.32196679004993795
+            ],
+            "crossed_ci95": [
+              -0.13266952527252357,
+              0.39680866502439
+            ],
+            "delete_group_range": [
+              0.026754728293095425,
+              0.14788529567472175
+            ],
+            "delete_genus_range": [
+              0.0370482566942693,
+              0.13174434893123538
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "other_bee_species5": {
+            "estimate": -0.24808327419370352,
+            "group_ci95": [
+              -0.5957557956351265,
+              -0.1005303391990238
+            ],
+            "crossed_ci95": [
+              -0.693776662823205,
+              -0.033547576229036154
+            ],
+            "delete_group_range": [
+              -0.35496299642106655,
+              -0.1345223296357785
+            ],
+            "delete_genus_range": [
+              -0.2727593368319782,
+              -0.1423301782990832
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "bombus_species5": {
+            "estimate": 0.021863562549270403,
+            "group_ci95": [
+              -0.052309165307371265,
+              0.1100199323549203
+            ],
+            "crossed_ci95": [
+              -0.09685477992206497,
+              0.1995888830056659
+            ],
+            "delete_group_range": [
+              -0.007905209822452661,
+              0.038198241439538455
+            ],
+            "delete_genus_range": [
+              -0.0069650480948008,
+              0.036961406685535915
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "total_species5": {
+            "estimate": -0.12125194016923685,
+            "group_ci95": [
+              -0.32164290980698557,
+              -0.038552649271644084
+            ],
+            "crossed_ci95": [
+              -0.41408241182223754,
+              0.11653003019588234
+            ],
+            "delete_group_range": [
+              -0.16887945930680628,
+              -0.08576552865268747
+            ],
+            "delete_genus_range": [
+              -0.15362188158463208,
+              -0.0805821271356571
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          }
+        },
+        "mean_abs_predictor_difference": 0.08915592131818283,
+        "largest_group_xx_share": 0.4520177704143347,
+        "sample_gate": false
+      },
+      "species_fraction_exposure": {
+        "pairs": 368,
+        "informative_pairs": 254,
+        "plants": 80,
+        "genera": 59,
+        "site_pairs": 129,
+        "studies": 10,
+        "groups": 8,
+        "metrics": {
+          "bombus_fraction": {
+            "estimate": 0.023117975824017676,
+            "group_ci95": [
+              0.0003254757796533846,
+              0.04330992160365947
+            ],
+            "crossed_ci95": [
+              -0.011405579115322119,
+              0.08191433668437259
+            ],
+            "delete_group_range": [
+              0.01625460125364468,
+              0.026000465181418242
+            ],
+            "delete_genus_range": [
+              0.012498490751371551,
+              0.030942668265163342
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "bombus_presence5": {
+            "estimate": 0.026455926432767382,
+            "group_ci95": [
+              -0.02121268129335032,
+              0.08221100264084455
+            ],
+            "crossed_ci95": [
+              -0.05886883554781029,
+              0.14167422313375555
+            ],
+            "delete_group_range": [
+              0.011046227019259438,
+              0.03658970332499447
+            ],
+            "delete_genus_range": [
+              0.01629498342241362,
+              0.04641793191345413
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "hoverfly_fraction": {
+            "estimate": -0.00399832684784938,
+            "group_ci95": [
+              -0.03545064407667411,
+              0.008346548209623097
+            ],
+            "crossed_ci95": [
+              -0.0579308981343057,
+              0.03696855024167493
+            ],
+            "delete_group_range": [
+              -0.01667951794088909,
+              0.0008639947011957185
+            ],
+            "delete_genus_range": [
+              -0.011202216863342185,
+              0.0019408500351612186
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "hoverfly_presence5": {
+            "estimate": -0.02646828378799025,
+            "group_ci95": [
+              -0.10625887025877388,
+              -0.0033662735082696247
+            ],
+            "crossed_ci95": [
+              -0.14535703235798728,
+              0.02309629364834134
+            ],
+            "delete_group_range": [
+              -0.03943663965263363,
+              -0.009872064319995344
+            ],
+            "delete_genus_range": [
+              -0.03219433642482045,
+              -0.018150025084762524
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "hoverfly_species5": {
+            "estimate": -0.02514563463622681,
+            "group_ci95": [
+              -0.14238280575679158,
+              0.023804668753022264
+            ],
+            "crossed_ci95": [
+              -0.1991595873405755,
+              0.07993394737871544
+            ],
+            "delete_group_range": [
+              -0.05927263393257532,
+              -0.0036123676383650796
+            ],
+            "delete_genus_range": [
+              -0.04463987411871957,
+              -0.007866789894402143
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "other_bee_species5": {
+            "estimate": -0.07923581388955435,
+            "group_ci95": [
+              -0.24395840789328813,
+              0.2390455429171357
+            ],
+            "crossed_ci95": [
+              -0.32589433246246463,
+              0.32021683389017036
+            ],
+            "delete_group_range": [
+              -0.14945416231288908,
+              0.07055251880298172
+            ],
+            "delete_genus_range": [
+              -0.11734075384055133,
+              -0.020836913094349558
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "bombus_species5": {
+            "estimate": 0.05215911787341418,
+            "group_ci95": [
+              -0.022212892764662838,
+              0.09688627983933666
+            ],
+            "crossed_ci95": [
+              -0.05939969670317769,
+              0.1949301930902733
+            ],
+            "delete_group_range": [
+              0.02638645296276572,
+              0.0633138370942137
+            ],
+            "delete_genus_range": [
+              0.02296520606817699,
+              0.07092291907404358
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "total_species5": {
+            "estimate": -0.05222233065236699,
+            "group_ci95": [
+              -0.21062209018279962,
+              0.20870093268171994
+            ],
+            "crossed_ci95": [
+              -0.2876206611170529,
+              0.2815531871157423
+            ],
+            "delete_group_range": [
+              -0.11727535130109334,
+              0.03766633783317207
+            ],
+            "delete_genus_range": [
+              -0.07709321927259814,
+              0.005446131860974381
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          }
+        },
+        "mean_abs_predictor_difference": 0.06340751613012238,
+        "largest_group_xx_share": 0.446290761136862,
+        "sample_gate": false
+      },
+      "nonbombus": {
+        "pairs": 360,
+        "informative_pairs": 255,
+        "plants": 76,
+        "genera": 58,
+        "site_pairs": 128,
+        "studies": 10,
+        "groups": 8,
+        "metrics": {
+          "nonbombus_hoverfly_fraction": {
+            "estimate": 0.011505125213342113,
+            "group_ci95": [
+              -0.005773866196339957,
+              0.021079896616032344
+            ],
+            "crossed_ci95": [
+              -0.02315400623323783,
+              0.05159252187795635
+            ],
+            "delete_group_range": [
+              0.006248163247867491,
+              0.014192327313666063
+            ],
+            "delete_genus_range": [
+              0.005441981315493843,
+              0.01743093833234752
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "nonbombus_hoverfly_presence5": {
+            "estimate": 0.004418614789875542,
+            "group_ci95": [
+              -0.050780377632886,
+              0.027040222925034225
+            ],
+            "crossed_ci95": [
+              -0.08705635600122305,
+              0.06775672616624434
+            ],
+            "delete_group_range": [
+              -0.015347978567013261,
+              0.009602043044683501
+            ],
+            "delete_genus_range": [
+              -0.005021404289113777,
+              0.014478574426948753
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "nonbombus_hoverfly_species5": {
+            "estimate": 0.06012091982011571,
+            "group_ci95": [
+              0.00521590696382837,
+              0.14208063458633557
+            ],
+            "crossed_ci95": [
+              -0.049493113691416,
+              0.2073224889695698
+            ],
+            "delete_group_range": [
+              0.03642212927331959,
+              0.07056335790854132
+            ],
+            "delete_genus_range": [
+              0.046506469675989266,
+              0.07315463295781119
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          }
+        },
+        "mean_abs_predictor_difference": 0.07951838128576773,
+        "largest_group_xx_share": 0.36965615512862204,
+        "sample_gate": false
+      },
+      "nonbombus_common_support": {
+        "pairs": 360,
+        "informative_pairs": 255,
+        "plants": 76,
+        "genera": 58,
+        "site_pairs": 128,
+        "studies": 10,
+        "groups": 8,
+        "metrics": {
+          "nonbombus_hoverfly_fraction": {
+            "estimate": 0.011505125213342113,
+            "group_ci95": [
+              -0.005773866196339957,
+              0.021079896616032344
+            ],
+            "crossed_ci95": [
+              -0.02315400623323783,
+              0.05159252187795635
+            ],
+            "delete_group_range": [
+              0.006248163247867491,
+              0.014192327313666063
+            ],
+            "delete_genus_range": [
+              0.005441981315493843,
+              0.01743093833234752
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "nonbombus_hoverfly_presence5": {
+            "estimate": 0.004418614789875542,
+            "group_ci95": [
+              -0.050780377632886,
+              0.027040222925034225
+            ],
+            "crossed_ci95": [
+              -0.08705635600122305,
+              0.06775672616624434
+            ],
+            "delete_group_range": [
+              -0.015347978567013261,
+              0.009602043044683501
+            ],
+            "delete_genus_range": [
+              -0.005021404289113777,
+              0.014478574426948753
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "nonbombus_hoverfly_species5": {
+            "estimate": 0.06012091982011571,
+            "group_ci95": [
+              0.00521590696382837,
+              0.14208063458633557
+            ],
+            "crossed_ci95": [
+              -0.049493113691416,
+              0.2073224889695698
+            ],
+            "delete_group_range": [
+              0.03642212927331959,
+              0.07056335790854132
+            ],
+            "delete_genus_range": [
+              0.046506469675989266,
+              0.07315463295781119
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          }
+        },
+        "mean_abs_predictor_difference": 0.07951838128576773,
+        "largest_group_xx_share": 0.36965615512862204,
+        "sample_gate": false
+      },
+      "nonbombus_adjusted": {
+        "pairs": 360,
+        "informative_pairs": 255,
+        "plants": 76,
+        "genera": 58,
+        "site_pairs": 128,
+        "studies": 10,
+        "groups": 8,
+        "metrics": {
+          "nonbombus_hoverfly_fraction": {
+            "estimate": 0.013871001726199277,
+            "group_ci95": [
+              -0.008758201892631918,
+              0.033675167462717405
+            ],
+            "crossed_ci95": [
+              -0.03137936336389848,
+              0.0686105768725284
+            ],
+            "delete_group_range": [
+              0.008885198922935766,
+              0.02046178395994518
+            ],
+            "delete_genus_range": [
+              0.00719704832376119,
+              0.02069454897041566
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "nonbombus_hoverfly_presence5": {
+            "estimate": -0.018752876438749427,
+            "group_ci95": [
+              -0.08830444903918595,
+              0.004723644269208209
+            ],
+            "crossed_ci95": [
+              -0.15075954471013295,
+              0.05870823675382822
+            ],
+            "delete_group_range": [
+              -0.0336943584975124,
+              -0.007834160221170637
+            ],
+            "delete_genus_range": [
+              -0.030060151022892112,
+              0.002345935317468797
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "nonbombus_hoverfly_species5": {
+            "estimate": 0.038742632591533904,
+            "group_ci95": [
+              -0.033154754174549154,
+              0.13302101937147479
+            ],
+            "crossed_ci95": [
+              -0.10602616315198085,
+              0.22370990160712115
+            ],
+            "delete_group_range": [
+              0.019345801682397804,
+              0.05664811420138635
+            ],
+            "delete_genus_range": [
+              0.024128698344381038,
+              0.0625173915819993
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          }
+        },
+        "mean_abs_predictor_difference": 0.07951838128576773,
+        "largest_group_xx_share": 0.36965615512862204,
+        "sample_gate": false
+      },
+      "size": {
+        "pairs": 343,
+        "informative_pairs": 241,
+        "plants": 74,
+        "genera": 57,
+        "site_pairs": 129,
+        "studies": 10,
+        "groups": 8,
+        "metrics": {
+          "itd": {
+            "estimate": 0.0009997350762891934,
+            "group_ci95": [
+              -0.030467190043726843,
+              0.062464950561385894
+            ],
+            "crossed_ci95": [
+              -0.05590330125584417,
+              0.09404743178410839
+            ],
+            "delete_group_range": [
+              -0.008174364777037278,
+              0.018074127795890065
+            ],
+            "delete_genus_range": [
+              -0.006920559925950099,
+              0.006837558028794495
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "itd_nonbombus": {
+            "estimate": -0.020529602872012602,
+            "group_ci95": [
+              -0.050100331332655824,
+              0.03490664723562531
+            ],
+            "crossed_ci95": [
+              -0.07286773657066549,
+              0.06711848008693388
+            ],
+            "delete_group_range": [
+              -0.02916456761463572,
+              -0.00032202655656550093
+            ],
+            "delete_genus_range": [
+              -0.028412994743725224,
+              -0.015278525160035134
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "itd_bombus_component": {
+            "estimate": 0.0215293379483018,
+            "group_ci95": [
+              -0.0072231085449951955,
+              0.04972574675953782
+            ],
+            "crossed_ci95": [
+              -0.022835548546391925,
+              0.06846146833522448
+            ],
+            "delete_group_range": [
+              0.014316683531759083,
+              0.0261801796566643
+            ],
+            "delete_genus_range": [
+              0.015073649890948263,
+              0.02571495873481942
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          }
+        },
+        "mean_abs_predictor_difference": 0.08605073696359809,
+        "largest_group_xx_share": 0.4172957298805492,
+        "sample_gate": false
+      },
+      "size_common_support": {
+        "pairs": 343,
+        "informative_pairs": 241,
+        "plants": 74,
+        "genera": 57,
+        "site_pairs": 129,
+        "studies": 10,
+        "groups": 8,
+        "metrics": {
+          "itd": {
+            "estimate": 0.0009997350762891934,
+            "group_ci95": [
+              -0.030467190043726843,
+              0.062464950561385894
+            ],
+            "crossed_ci95": [
+              -0.05590330125584417,
+              0.09404743178410839
+            ],
+            "delete_group_range": [
+              -0.008174364777037278,
+              0.018074127795890065
+            ],
+            "delete_genus_range": [
+              -0.006920559925950099,
+              0.006837558028794495
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "itd_nonbombus": {
+            "estimate": -0.020529602872012602,
+            "group_ci95": [
+              -0.050100331332655824,
+              0.03490664723562531
+            ],
+            "crossed_ci95": [
+              -0.07286773657066549,
+              0.06711848008693388
+            ],
+            "delete_group_range": [
+              -0.02916456761463572,
+              -0.00032202655656550093
+            ],
+            "delete_genus_range": [
+              -0.028412994743725224,
+              -0.015278525160035134
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "itd_bombus_component": {
+            "estimate": 0.0215293379483018,
+            "group_ci95": [
+              -0.0072231085449951955,
+              0.04972574675953782
+            ],
+            "crossed_ci95": [
+              -0.022835548546391925,
+              0.06846146833522448
+            ],
+            "delete_group_range": [
+              0.014316683531759083,
+              0.0261801796566643
+            ],
+            "delete_genus_range": [
+              0.015073649890948263,
+              0.02571495873481942
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          }
+        },
+        "mean_abs_predictor_difference": 0.08605073696359809,
+        "largest_group_xx_share": 0.4172957298805492,
+        "sample_gate": false
+      },
+      "size_adjusted": {
+        "pairs": 343,
+        "informative_pairs": 241,
+        "plants": 74,
+        "genera": 57,
+        "site_pairs": 129,
+        "studies": 10,
+        "groups": 8,
+        "metrics": {
+          "itd": {
+            "estimate": -0.0012206218404796608,
+            "group_ci95": [
+              -0.028243332926969438,
+              0.04351297878324137
+            ],
+            "crossed_ci95": [
+              -0.05737476100887644,
+              0.07648175907293585
+            ],
+            "delete_group_range": [
+              -0.00879812699347547,
+              0.013800567842094909
+            ],
+            "delete_genus_range": [
+              -0.008705897410576435,
+              0.004622413812699076
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "itd_nonbombus": {
+            "estimate": -0.02290533508938512,
+            "group_ci95": [
+              -0.04746794187129799,
+              0.021072804600790203
+            ],
+            "crossed_ci95": [
+              -0.07405273324821215,
+              0.0571838287003091
+            ],
+            "delete_group_range": [
+              -0.029995336191253535,
+              -0.004567977079252336
+            ],
+            "delete_genus_range": [
+              -0.030330833796805786,
+              -0.01789641292405493
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "itd_bombus_component": {
+            "estimate": 0.02168471324890546,
+            "group_ci95": [
+              -0.006581344394634253,
+              0.04759987748752381
+            ],
+            "crossed_ci95": [
+              -0.022946274051174935,
+              0.06665477843774559
+            ],
+            "delete_group_range": [
+              0.014669783329830679,
+              0.02624079901701868
+            ],
+            "delete_genus_range": [
+              0.015265528392258877,
+              0.025875096973977548
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          }
+        },
+        "mean_abs_predictor_difference": 0.08605073696359809,
+        "largest_group_xx_share": 0.4172957298805492,
+        "sample_gate": false
+      }
+    },
+    "discovery_same_month": {
+      "flow": {
+        "candidate_focal_pairs": 288,
+        "background_eligible_pairs": 92,
+        "focal_eligible_pairs": 64
+      },
+      "primary": {
+        "pairs": 64,
+        "informative_pairs": 60,
+        "plants": 26,
+        "genera": 24,
+        "site_pairs": 9,
+        "studies": 4,
+        "groups": 4,
+        "metrics": {
+          "bombus_fraction": {
+            "estimate": 0.020533191587150956,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              -0.0034959795427466868,
+              0.04391521580990902
+            ],
+            "delete_genus_range": [
+              -0.0022460662692549978,
+              0.025714756129848585
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "bombus_presence5": {
+            "estimate": 0.007355234559584556,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              0.00015313835275660576,
+              0.014307023855664259
+            ],
+            "delete_genus_range": [
+              -0.004221279810286048,
+              0.014460490768526528
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "hoverfly_fraction": {
+            "estimate": 0.019072254950919434,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              0.016620836220035358,
+              0.02060870233133957
+            ],
+            "delete_genus_range": [
+              0.01321649208999632,
+              0.02803882812163394
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "hoverfly_presence5": {
+            "estimate": 0.015898427888341105,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              0.005895815992910303,
+              0.025286783102506073
+            ],
+            "delete_genus_range": [
+              0.007734531652001116,
+              0.019556298206967207
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "hoverfly_species5": {
+            "estimate": 0.06043342768734311,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              0.04901919967968596,
+              0.06916265462319202
+            ],
+            "delete_genus_range": [
+              0.04604791140653202,
+              0.07668361515553508
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "other_bee_species5": {
+            "estimate": -0.11618668521713349,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              -0.1598182572413821,
+              -0.08314227410388282
+            ],
+            "delete_genus_range": [
+              -0.1452923910549772,
+              -0.09066378275074728
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "bombus_species5": {
+            "estimate": 0.045437592358702546,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              -0.0003637919717071462,
+              0.08970991734202453
+            ],
+            "delete_genus_range": [
+              0.00022604877904970532,
+              0.05954240907787163
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "total_species5": {
+            "estimate": -0.010315665171087849,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              -0.034486866395904016,
+              -0.0009456852761655603
+            ],
+            "delete_genus_range": [
+              -0.029900709970960275,
+              0.0015475660449135221
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          }
+        },
+        "mean_abs_predictor_difference": 0.1396668722791661,
+        "largest_group_xx_share": 0.49141581199344825,
+        "sample_gate": false
+      },
+      "background_depth50": {
+        "pairs": 49,
+        "informative_pairs": 46,
+        "plants": 24,
+        "genera": 22,
+        "site_pairs": 8,
+        "studies": 3,
+        "groups": 3,
+        "metrics": {
+          "bombus_fraction": {
+            "estimate": 0.01692110775576402,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              -0.029286974456873067,
+              0.05267949254886357
+            ],
+            "delete_genus_range": [
+              -0.019197340701273335,
+              0.032820578312252525
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "bombus_presence5": {
+            "estimate": -0.00521967212930566,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              -0.03978407908415955,
+              0.02152818895589073
+            ],
+            "delete_genus_range": [
+              -0.025953176493242264,
+              0.013055602954162403
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "hoverfly_fraction": {
+            "estimate": 0.026857776336346957,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              0.019148117917065173,
+              0.036820433546139876
+            ],
+            "delete_genus_range": [
+              0.014201348102757255,
+              0.03405860209297844
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "hoverfly_presence5": {
+            "estimate": 0.021915957857122175,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              0.008799072206393865,
+              0.03206653372883743
+            ],
+            "delete_genus_range": [
+              0.010053602783465976,
+              0.02622331954727918
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "hoverfly_species5": {
+            "estimate": 0.07305824297735071,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              0.0694593212619298,
+              0.07584328882599813
+            ],
+            "delete_genus_range": [
+              0.05842674447735175,
+              0.08677517533952181
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "other_bee_species5": {
+            "estimate": -0.10590400803223331,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              -0.15099440583511478,
+              -0.047636812219794704
+            ],
+            "delete_genus_range": [
+              -0.12523449638869624,
+              -0.06853175896888035
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "bombus_species5": {
+            "estimate": 0.046387215758756414,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              -0.041329459531940234,
+              0.1142672591975272
+            ],
+            "delete_genus_range": [
+              -0.026988540037205917,
+              0.06848541426854905
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "total_species5": {
+            "estimate": 0.013541450703873826,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              -0.01950695048980515,
+              0.03911614218841055
+            ],
+            "delete_genus_range": [
+              -0.008745123666564459,
+              0.027678187682608008
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          }
+        },
+        "mean_abs_predictor_difference": 0.15843011371182927,
+        "largest_group_xx_share": 0.5637437344884354,
+        "sample_gate": false
+      },
+      "both_backgrounds_bombus_recorded": {
+        "pairs": 54,
+        "informative_pairs": 54,
+        "plants": 21,
+        "genera": 19,
+        "site_pairs": 8,
+        "studies": 3,
+        "groups": 3,
+        "metrics": {
+          "bombus_fraction": {
+            "estimate": 0.01923980964573185,
+            "group_ci95": [
+              -0.0041811677707196656,
+              0.046076867877280825
+            ],
+            "crossed_ci95": null,
+            "delete_group_range": [
+              -0.004002921433519698,
+              0.043915215809909
+            ],
+            "delete_genus_range": [
+              -0.0026950134059052955,
+              0.024608390126513034
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "bombus_presence5": {
+            "estimate": 0.005709083628228296,
+            "group_ci95": [
+              -0.002451761326256069,
+              0.01501126285631961
+            ],
+            "crossed_ci95": null,
+            "delete_group_range": [
+              -0.002347240890804022,
+              0.01430702385566425
+            ],
+            "delete_genus_range": [
+              -0.006437352562606427,
+              0.013084420528957096
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "hoverfly_fraction": {
+            "estimate": 0.019007290347187095,
+            "group_ci95": [
+              0,
+              0.02127242381026102
+            ],
+            "crossed_ci95": null,
+            "delete_group_range": [
+              0.016620836220035358,
+              0.02036556433093142
+            ],
+            "delete_genus_range": [
+              0.012879966872883465,
+              0.028386787541093025
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "hoverfly_presence5": {
+            "estimate": 0.01575734152253811,
+            "group_ci95": [
+              0,
+              0.02653148214275038
+            ],
+            "crossed_ci95": null,
+            "delete_group_range": [
+              0.00642619759144785,
+              0.025286783102506073
+            ],
+            "delete_genus_range": [
+              0.008019320189918284,
+              0.021133439786277252
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "hoverfly_species5": {
+            "estimate": 0.06051966016032969,
+            "group_ci95": [
+              0,
+              0.07256706907485484
+            ],
+            "crossed_ci95": null,
+            "delete_group_range": [
+              0.05008577865267222,
+              0.06916265462319202
+            ],
+            "delete_genus_range": [
+              0.04687208460323234,
+              0.0773345550517211
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "other_bee_species5": {
+            "estimate": -0.11621374674641431,
+            "group_ci95": [
+              -0.3325909961685825,
+              -0.0748259678072092
+            ],
+            "crossed_ci95": null,
+            "delete_group_range": [
+              -0.15981825724138204,
+              -0.08581468547728577
+            ],
+            "delete_genus_range": [
+              -0.14678584951913132,
+              -0.09220118055065912
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "bombus_species5": {
+            "estimate": 0.04214899683873378,
+            "group_ci95": [
+              -0.0029940592715389557,
+              0.09412573597594745
+            ],
+            "crossed_ci95": null,
+            "delete_group_range": [
+              -0.002866420265458219,
+              0.08970991734202455
+            ],
+            "delete_genus_range": [
+              -0.001662299664878495,
+              0.05495057443517388
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "total_species5": {
+            "estimate": -0.013545089747350867,
+            "group_ci95": [
+              -0.3325909961685825,
+              0.015378993054642002
+            ],
+            "crossed_ci95": null,
+            "delete_group_range": [
+              -0.03859532709007182,
+              -0.0009456852761655602
+            ],
+            "delete_genus_range": [
+              -0.03460191960742673,
+              0.002727100468785391
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          }
+        },
+        "mean_abs_predictor_difference": 0.19436304283618072,
+        "largest_group_xx_share": 0.5130407803491371,
+        "sample_gate": false
+      },
+      "species_fraction_exposure": {
+        "pairs": 64,
+        "informative_pairs": 57,
+        "plants": 26,
+        "genera": 24,
+        "site_pairs": 9,
+        "studies": 4,
+        "groups": 4,
+        "metrics": {
+          "bombus_fraction": {
+            "estimate": 0.0640261928515682,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              0.012606414509862416,
+              0.07924685680991697
+            ],
+            "delete_genus_range": [
+              0.0035368592811023335,
+              0.08415835851675887
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "bombus_presence5": {
+            "estimate": 0.02369580194665758,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              0.012713280291087094,
+              0.05487548759922484
+            ],
+            "delete_genus_range": [
+              0.010455396013150459,
+              0.04339591580672069
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "hoverfly_fraction": {
+            "estimate": 0.020347715989752924,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              0.012311542834154128,
+              0.04290767618731714
+            ],
+            "delete_genus_range": [
+              0.009342583998377153,
+              0.03125024310465848
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "hoverfly_presence5": {
+            "estimate": 0.0202394883102808,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              0.0013723638693813654,
+              0.025915529632214322
+            ],
+            "delete_genus_range": [
+              0.006171388628241354,
+              0.024979977527749612
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "hoverfly_species5": {
+            "estimate": 0.08169376023796442,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              0.07563868845680666,
+              0.09306901474108804
+            ],
+            "delete_genus_range": [
+              0.040713553343459725,
+              0.11605929777898273
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "other_bee_species5": {
+            "estimate": -0.287810825171552,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              -0.3689006055974202,
+              -0.2723266422508529
+            ],
+            "delete_genus_range": [
+              -0.31738897443935854,
+              -0.23898881972155903
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "bombus_species5": {
+            "estimate": 0.11909964732977238,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              0.05340334665106591,
+              0.13750045304979922
+            ],
+            "delete_genus_range": [
+              -0.0004238439302210386,
+              0.16464749630178138
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "total_species5": {
+            "estimate": -0.08701741760381526,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              -0.22242824420526638,
+              -0.05918750074424701
+            ],
+            "delete_genus_range": [
+              -0.12335336587279738,
+              -0.0736976064441893
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          }
+        },
+        "mean_abs_predictor_difference": 0.06950752242265722,
+        "largest_group_xx_share": 0.7460069554980747,
+        "sample_gate": false
+      },
+      "nonbombus": {
+        "pairs": 58,
+        "informative_pairs": 54,
+        "plants": 24,
+        "genera": 23,
+        "site_pairs": 9,
+        "studies": 4,
+        "groups": 4,
+        "metrics": {
+          "nonbombus_hoverfly_fraction": {
+            "estimate": 0.023944956152906628,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              0.01607098688908884,
+              0.03167948100508602
+            ],
+            "delete_genus_range": [
+              0.01724527910972802,
+              0.03276009902759803
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "nonbombus_hoverfly_presence5": {
+            "estimate": 0.01914510890443277,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              0.002939672311967405,
+              0.036658939868894604
+            ],
+            "delete_genus_range": [
+              0.004974480164807457,
+              0.02233086538475264
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "nonbombus_hoverfly_species5": {
+            "estimate": 0.08086757210967656,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              0.041856611765741014,
+              0.1211869662314571
+            ],
+            "delete_genus_range": [
+              0.06813524639266562,
+              0.09686824523014588
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          }
+        },
+        "mean_abs_predictor_difference": 0.1356223016805314,
+        "largest_group_xx_share": 0.5216092032583406,
+        "sample_gate": false
+      },
+      "nonbombus_common_support": {
+        "pairs": 58,
+        "informative_pairs": 54,
+        "plants": 24,
+        "genera": 23,
+        "site_pairs": 9,
+        "studies": 4,
+        "groups": 4,
+        "metrics": {
+          "nonbombus_hoverfly_fraction": {
+            "estimate": 0.023944956152906628,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              0.01607098688908884,
+              0.03167948100508602
+            ],
+            "delete_genus_range": [
+              0.01724527910972802,
+              0.03276009902759803
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "nonbombus_hoverfly_presence5": {
+            "estimate": 0.01914510890443277,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              0.002939672311967405,
+              0.036658939868894604
+            ],
+            "delete_genus_range": [
+              0.004974480164807457,
+              0.02233086538475264
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "nonbombus_hoverfly_species5": {
+            "estimate": 0.08086757210967656,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              0.041856611765741014,
+              0.1211869662314571
+            ],
+            "delete_genus_range": [
+              0.06813524639266562,
+              0.09686824523014588
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          }
+        },
+        "mean_abs_predictor_difference": 0.1356223016805314,
+        "largest_group_xx_share": 0.5216092032583406,
+        "sample_gate": false
+      },
+      "nonbombus_adjusted": {
+        "pairs": 58,
+        "informative_pairs": 54,
+        "plants": 24,
+        "genera": 23,
+        "site_pairs": 9,
+        "studies": 4,
+        "groups": 4,
+        "metrics": {
+          "nonbombus_hoverfly_fraction": {
+            "estimate": 0.02386165817617721,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              0.01693483531293459,
+              0.032463300816250734
+            ],
+            "delete_genus_range": [
+              0.011152384838516233,
+              0.03527613552355764
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "nonbombus_hoverfly_presence5": {
+            "estimate": 0.015034855557502115,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              0.0010234889918963137,
+              0.03102601250018598
+            ],
+            "delete_genus_range": [
+              0.0011003763547053553,
+              0.019132273968027413
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "nonbombus_hoverfly_species5": {
+            "estimate": 0.06670937292771,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              0.038844217725674604,
+              0.10384766083620979
+            ],
+            "delete_genus_range": [
+              0.04029868598701761,
+              0.10248547685359347
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          }
+        },
+        "mean_abs_predictor_difference": 0.1356223016805314,
+        "largest_group_xx_share": 0.5216092032583406,
+        "sample_gate": false
+      },
+      "size": {
+        "pairs": 50,
+        "informative_pairs": 46,
+        "plants": 22,
+        "genera": 20,
+        "site_pairs": 9,
+        "studies": 4,
+        "groups": 4,
+        "metrics": {
+          "itd": {
+            "estimate": 0.021426776352071224,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              -0.0010673251782439296,
+              0.05645110356696355
+            ],
+            "delete_genus_range": [
+              0.011811624655611119,
+              0.027536033353639487
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "itd_nonbombus": {
+            "estimate": -0.0003151210149210633,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              -0.027096020875447668,
+              0.039022373142454055
+            ],
+            "delete_genus_range": [
+              -0.016809155735319672,
+              0.010596666622306412
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "itd_bombus_component": {
+            "estimate": 0.021741897366992287,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              0.017428730424509483,
+              0.02602869569720374
+            ],
+            "delete_genus_range": [
+              0.015574850722786356,
+              0.03267174997635895
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          }
+        },
+        "mean_abs_predictor_difference": 0.1494780477853401,
+        "largest_group_xx_share": 0.5416904111383456,
+        "sample_gate": false
+      },
+      "size_common_support": {
+        "pairs": 50,
+        "informative_pairs": 46,
+        "plants": 22,
+        "genera": 20,
+        "site_pairs": 9,
+        "studies": 4,
+        "groups": 4,
+        "metrics": {
+          "itd": {
+            "estimate": 0.021426776352071224,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              -0.0010673251782439296,
+              0.05645110356696355
+            ],
+            "delete_genus_range": [
+              0.011811624655611119,
+              0.027536033353639487
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "itd_nonbombus": {
+            "estimate": -0.0003151210149210633,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              -0.027096020875447668,
+              0.039022373142454055
+            ],
+            "delete_genus_range": [
+              -0.016809155735319672,
+              0.010596666622306412
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "itd_bombus_component": {
+            "estimate": 0.021741897366992287,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              0.017428730424509483,
+              0.02602869569720374
+            ],
+            "delete_genus_range": [
+              0.015574850722786356,
+              0.03267174997635895
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          }
+        },
+        "mean_abs_predictor_difference": 0.1494780477853401,
+        "largest_group_xx_share": 0.5416904111383456,
+        "sample_gate": false
+      },
+      "size_adjusted": {
+        "pairs": 50,
+        "informative_pairs": 46,
+        "plants": 22,
+        "genera": 20,
+        "site_pairs": 9,
+        "studies": 4,
+        "groups": 4,
+        "metrics": {
+          "itd": {
+            "estimate": 0.01602356268991935,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              0.001083319047261648,
+              0.047912696389640415
+            ],
+            "delete_genus_range": [
+              0.0003491010054947416,
+              0.022117483733858575
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "itd_nonbombus": {
+            "estimate": -0.006895715052406138,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              -0.024819912994016403,
+              0.02903872172662809
+            ],
+            "delete_genus_range": [
+              -0.021235579830415845,
+              0.0028397977691823366
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          },
+          "itd_bombus_component": {
+            "estimate": 0.022919277742325484,
+            "group_ci95": null,
+            "crossed_ci95": null,
+            "delete_group_range": [
+              0.018873974663012306,
+              0.026448501367771757
+            ],
+            "delete_genus_range": [
+              0.016708671782623887,
+              0.03331189267935743
+            ],
+            "positive_gate": false,
+            "negative_gate": false
+          }
+        },
+        "mean_abs_predictor_difference": 0.1494780477853401,
+        "largest_group_xx_share": 0.5416904111383456,
+        "sample_gate": false
+      }
+    }
+  }
+}
