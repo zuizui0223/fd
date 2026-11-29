@@ -1,0 +1,27 @@
+name: External EuPollTrait size conservation excluding Bombus
+on:
+  pull_request:
+    paths:
+      - scripts/external_eupolltrait_non_bombus.py
+      - .github/workflows/external-eupolltrait-non-bombus.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  external:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install numpy pandas
+      - run: python scripts/check_external_source_boundary.py
+      - run: python scripts/external_eupolltrait_non_bombus.py --self-test
+      - run: python -u scripts/external_eupolltrait_non_bombus.py --out /tmp/non_bombus.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: external-eupolltrait-non-bombus
+          path: /tmp/non_bombus.json
+          if-no-files-found: error

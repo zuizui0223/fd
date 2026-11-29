@@ -1,0 +1,1776 @@
+{
+  "receipt": {
+    "run_id": 46274919183,
+    "job_id": 141383892017,
+    "head_sha": "81c18a8a4444d1783d175fc14302b9c4d0fdd384",
+    "artifact_id": 15315946031,
+    "reported_archive_digest": "sha256:1650b30ea68409a3e50a672dce957f158c51b96bd565fde67b2ddd05e853a677",
+    "archive_bytes_independently_checked": false,
+    "boundary_run": 46274919137
+  },
+  "result": {
+    "source_pins": {
+      "archive_sha256": "b6e6b2c0b9f4c348e11185382d3f604610d1aad4181b0088b18a146f6180f782",
+      "dwc_taxon_core_bees_hoverflies.csv": {
+        "sha256": "17e487ecfe775858b786ca0e4e0e60529d5b7adfc670d18bde00d8f2ee193a2c",
+        "encoding": "utf-8-sig"
+      },
+      "dwc_mof_bees_hoverflies.csv": {
+        "sha256": "4c8f13913775483d458ed5e4f7946e6518873ed3b455a209b775bfa9c1cc310d",
+        "encoding": "cp1252"
+      },
+      "trait_metadata.csv": {
+        "sha256": "fae52c364472e36958e49864d509fb3e8c7828aee8b795ae6a4c7ce470292378",
+        "encoding": "utf-8-sig"
+      }
+    },
+    "network_source_pins": {
+      "Interaction_data.csv.gz": {
+        "sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+        "expected_sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+        "bytes": 2374060,
+        "git_blob": "6e639d4af81feee76eefa6804622f8b901c39feb"
+      },
+      "Metadata.csv": {
+        "sha256": "adb396f31e7e7e3257425872b92d56c1051ca05849c6228a39675a71364d4833",
+        "expected_sha256": null,
+        "bytes": 28483,
+        "git_blob": "f9708e2f2b142ab2437a8be9d16e33aaefdef0ed"
+      }
+    },
+    "selection": {
+      "raw_rows": 2386,
+      "exact_f_rows": 1754,
+      "excluded": {},
+      "original_subset_species": 1668,
+      "restored_source_f_species": 86,
+      "retained_species": 1754,
+      "range_mm": [
+        0.63,
+        8.019999999999998
+      ],
+      "definition": "Published female ITD, explicitly workers for social bees; exact F/ITD_F_mm. Species-level measurements, visit sex unknown."
+    },
+    "scope_audit": {
+      "discovery_metadata_studies": 18,
+      "discovery_study_ids": [
+        "10_Vanbergen",
+        "11_Clough",
+        "14_Dupont",
+        "15_Magrach",
+        "18_Bartomeus",
+        "1_Bartomeus",
+        "20_Hoiss",
+        "26_Castro",
+        "27_Castro",
+        "2_Petanidou",
+        "48_Lara-Romero",
+        "49_Hervias-Parejo",
+        "50_Hervias-Parejo",
+        "51_Petanidou",
+        "52_Hadrava",
+        "54_Lazaro",
+        "8_Biella",
+        "9_Heleno"
+      ],
+      "exact_doi_overlap_excluded_study_ids": [],
+      "validation_candidate_studies": 34,
+      "validation_study_years": 45,
+      "validation_study_ids": [
+        "12_Ockinger",
+        "16_Manincor",
+        "17_Fisogni",
+        "19_Jauker",
+        "21_Hopfenmuller",
+        "23_Holzschuh",
+        "24_Holzschuh",
+        "25_Holzschuh",
+        "28_Sutter",
+        "29_Magrach",
+        "30_Smith",
+        "31_Roberts",
+        "32_ORourke",
+        "33_Power",
+        "34_Stanley",
+        "35_Mullen",
+        "36_Larkin",
+        "37_White",
+        "38_Maurer",
+        "39_Schweiger",
+        "3_Michez",
+        "40_Knight",
+        "41_Knight",
+        "42_Knight",
+        "43_Knight",
+        "44_Knight",
+        "45_Knight",
+        "46_Knight",
+        "47_Benadi",
+        "4_Marini",
+        "53_Libran-embid",
+        "5_Marini",
+        "6_Marini",
+        "7_Scheper"
+      ],
+      "validation_labels": {
+        "bees and syrphids": 21,
+        "bees, syrphids and butterflies": 8,
+        "hymenoptera, diptera and lepidoptera": 7,
+        "hymenoptera, syrphids, bombylids and coleoptera": 4,
+        "bees, syrphids, conopids, tachinid flies and butterflies": 2,
+        "bees": 1,
+        "hymenoptera": 1,
+        "hymenoptera and lpidoptera": 1
+      },
+      "shared_discovery_study_suffix_ids": [
+        "29_Magrach"
+      ],
+      "excluded_scope_labels": [
+        "bumblebees"
+      ],
+      "limitations": "Study ID/DOI disjointness, not certified independent field observations; scope labels document intended taxa, not complete detection."
+    },
+    "metadata_components": {
+      "all_studies": 54,
+      "components": 26,
+      "component_sizes": [
+        9,
+        7,
+        5,
+        4,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "studies_without_valid_orcid": 2,
+      "studies_without_doi": 16,
+      "studies_without_either": 1,
+      "invalid_orcid_study_token_count": 0
+    },
+    "removed_bombus_trait_species": 58,
+    "non_bombus_trait_species": 1696,
+    "panels": {
+      "validation": {
+        "network": {
+          "network_visit_rows": 409943,
+          "visitor_species": 462,
+          "studies_with_visits": 34,
+          "family_count": 6,
+          "eligible_sites": 447,
+          "frozen_sites": 0,
+          "candidate_pairs": 13195,
+          "rejected_conditional_support": 602,
+          "accepted_draw_quantiles": [
+            0,
+            143,
+            251,
+            352,
+            399
+          ]
+        },
+        "network_name_audit": {
+          "name_collisions": 0,
+          "family_conflicts": 0
+        },
+        "original_trait_linked_bombus_species": 39,
+        "original_trait_linked_bombus_records": 29007,
+        "all_exclusive_sizes": {
+          "cross": {
+            "name_audit": {
+              "input_pairs": 12593,
+              "exact_name_pairs": 12593,
+              "colliding_exact_names": 0
+            },
+            "comparisons": 12593,
+            "site_pairs": 5469,
+            "study_count": 19,
+            "component_count": 12,
+            "plant_species": 316,
+            "plant_genera": 182,
+            "contributing_component_sizes": [
+              4,
+              3,
+              2,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "largest_component_weight_fraction": 0.21052631578947367,
+            "study_equal_with_component_bootstrap": true,
+            "estimate": 0.025314210931855128,
+            "observed": 0.5845957610565383,
+            "null": 0.6099099719883935,
+            "gate": true,
+            "supported": false,
+            "crossed_component_plant_genus_valid_draws": 9999,
+            "crossed_component_plant_genus_ci": [
+              -0.04793905855040092,
+              0.10495956623412231
+            ],
+            "component_valid_draws": 9999,
+            "component_ci": [
+              -0.01738951626755169,
+              0.07564511980716522
+            ],
+            "plant_genus_valid_draws": 9999,
+            "plant_genus_ci": [
+              -0.021556386146249728,
+              0.0693120951814913
+            ],
+            "leave_component_range": [
+              0.009468476046644926,
+              0.03515176148996655
+            ],
+            "leave_plant_genus_range": [
+              0.015173166466215972,
+              0.040996580086046286
+            ]
+          },
+          "lower": {
+            "name_audit": {
+              "input_pairs": 12593,
+              "exact_name_pairs": 12593,
+              "colliding_exact_names": 0
+            },
+            "comparisons": 12593,
+            "site_pairs": 5469,
+            "study_count": 19,
+            "component_count": 12,
+            "plant_species": 316,
+            "plant_genera": 182,
+            "contributing_component_sizes": [
+              4,
+              3,
+              2,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "largest_component_weight_fraction": 0.21052631578947367,
+            "study_equal_with_component_bootstrap": true,
+            "estimate": 0.015150521708456906,
+            "observed": 0.4985314369262785,
+            "null": 0.5136819586347354,
+            "gate": true,
+            "supported": false,
+            "crossed_component_plant_genus_valid_draws": 9999,
+            "crossed_component_plant_genus_ci": [
+              -0.0561964031157158,
+              0.0993135047593388
+            ],
+            "component_valid_draws": 9999,
+            "component_ci": [
+              -0.028107621418678622,
+              0.07164180746231993
+            ],
+            "plant_genus_valid_draws": 9999,
+            "plant_genus_ci": [
+              -0.03148130442505676,
+              0.059289110300060135
+            ],
+            "leave_component_range": [
+              -0.0031830876455669187,
+              0.024103672768913162
+            ],
+            "leave_plant_genus_range": [
+              0.0038969436455220134,
+              0.03064631190360998
+            ]
+          },
+          "upper": {
+            "name_audit": {
+              "input_pairs": 12593,
+              "exact_name_pairs": 12593,
+              "colliding_exact_names": 0
+            },
+            "comparisons": 12593,
+            "site_pairs": 5469,
+            "study_count": 19,
+            "component_count": 12,
+            "plant_species": 316,
+            "plant_genera": 182,
+            "contributing_component_sizes": [
+              4,
+              3,
+              2,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "largest_component_weight_fraction": 0.21052631578947367,
+            "study_equal_with_component_bootstrap": true,
+            "estimate": 0.02092840519357346,
+            "observed": 0.4977391309676161,
+            "null": 0.5186675361611897,
+            "gate": true,
+            "supported": false,
+            "crossed_component_plant_genus_valid_draws": 9999,
+            "crossed_component_plant_genus_ci": [
+              -0.04972494352126022,
+              0.09740937011125828
+            ],
+            "component_valid_draws": 9999,
+            "component_ci": [
+              -0.020163187664302726,
+              0.06996892147098714
+            ],
+            "plant_genus_valid_draws": 9999,
+            "plant_genus_ci": [
+              -0.024057261517992534,
+              0.0633685428248762
+            ],
+            "leave_component_range": [
+              0.005569816112928243,
+              0.030435287394991337
+            ],
+            "leave_plant_genus_range": [
+              0.0105533777146776,
+              0.03580185918958272
+            ]
+          },
+          "lower_minus_upper": {
+            "name_audit": {
+              "input_pairs": 12593,
+              "exact_name_pairs": 12593,
+              "colliding_exact_names": 0
+            },
+            "comparisons": 12593,
+            "site_pairs": 5469,
+            "study_count": 19,
+            "component_count": 12,
+            "plant_species": 316,
+            "plant_genera": 182,
+            "contributing_component_sizes": [
+              4,
+              3,
+              2,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "largest_component_weight_fraction": 0.21052631578947367,
+            "study_equal_with_component_bootstrap": true,
+            "estimate": -0.005777883485116569,
+            "observed": 0.0007923059586624193,
+            "null": -0.004985577526454151,
+            "gate": true,
+            "supported": false,
+            "crossed_component_plant_genus_valid_draws": 9999,
+            "crossed_component_plant_genus_ci": [
+              -0.03006665125761878,
+              0.023321414028567036
+            ],
+            "component_valid_draws": 9999,
+            "component_ci": [
+              -0.02142120711168581,
+              0.012829875436402178
+            ],
+            "plant_genus_valid_draws": 9999,
+            "plant_genus_ci": [
+              -0.019338407865653214,
+              0.00814985016220274
+            ],
+            "leave_component_range": [
+              -0.010439083816894786,
+              -0.0004102239141358316
+            ],
+            "leave_plant_genus_range": [
+              -0.009343925361718106,
+              -0.004185390644130842
+            ]
+          }
+        },
+        "both_exclusive_ge2_descriptive": {
+          "cross": {
+            "name_audit": {
+              "input_pairs": 3940,
+              "exact_name_pairs": 3940,
+              "colliding_exact_names": 0
+            },
+            "comparisons": 3940,
+            "site_pairs": 2699,
+            "study_count": 16,
+            "component_count": 10,
+            "plant_species": 165,
+            "plant_genera": 109,
+            "contributing_component_sizes": [
+              4,
+              3,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "largest_component_weight_fraction": 0.25,
+            "study_equal_with_component_bootstrap": true,
+            "estimate": 0.052743568567119814,
+            "observed": 0.5575850544564152,
+            "null": 0.610328623023535,
+            "gate": true,
+            "supported": true,
+            "crossed_component_plant_genus_valid_draws": 9999,
+            "crossed_component_plant_genus_ci": [
+              0.011318931964226352,
+              0.09841304414733217
+            ],
+            "component_valid_draws": 9999,
+            "component_ci": [
+              0.029034470466088796,
+              0.07550197874318211
+            ],
+            "plant_genus_valid_draws": 9999,
+            "plant_genus_ci": [
+              0.023693870234862423,
+              0.08084315810672153
+            ],
+            "leave_component_range": [
+              0.04492995794205834,
+              0.05757156895967843
+            ],
+            "leave_plant_genus_range": [
+              0.04252030954391918,
+              0.057670016532287566
+            ]
+          },
+          "lower": {
+            "name_audit": {
+              "input_pairs": 3940,
+              "exact_name_pairs": 3940,
+              "colliding_exact_names": 0
+            },
+            "comparisons": 3940,
+            "site_pairs": 2699,
+            "study_count": 16,
+            "component_count": 10,
+            "plant_species": 165,
+            "plant_genera": 109,
+            "contributing_component_sizes": [
+              4,
+              3,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "largest_component_weight_fraction": 0.25,
+            "study_equal_with_component_bootstrap": true,
+            "estimate": 0.015499233311859865,
+            "observed": 0.3178246206534143,
+            "null": 0.3333238539652742,
+            "gate": true,
+            "supported": false,
+            "crossed_component_plant_genus_valid_draws": 9999,
+            "crossed_component_plant_genus_ci": [
+              -0.0257516164250206,
+              0.06740611304891594
+            ],
+            "component_valid_draws": 9999,
+            "component_ci": [
+              -0.011905663149674617,
+              0.05638969493459525
+            ],
+            "plant_genus_valid_draws": 9999,
+            "plant_genus_ci": [
+              -0.010295530836453029,
+              0.03788440502136307
+            ],
+            "leave_component_range": [
+              0.002051542986556554,
+              0.021459251793348986
+            ],
+            "leave_plant_genus_range": [
+              0.010409226305499748,
+              0.020157668166225842
+            ]
+          },
+          "upper": {
+            "name_audit": {
+              "input_pairs": 3940,
+              "exact_name_pairs": 3940,
+              "colliding_exact_names": 0
+            },
+            "comparisons": 3940,
+            "site_pairs": 2699,
+            "study_count": 16,
+            "component_count": 10,
+            "plant_species": 165,
+            "plant_genera": 109,
+            "contributing_component_sizes": [
+              4,
+              3,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "largest_component_weight_fraction": 0.25,
+            "study_equal_with_component_bootstrap": true,
+            "estimate": 0.02194463031384679,
+            "observed": 0.3371743084950346,
+            "null": 0.35911893880888135,
+            "gate": true,
+            "supported": false,
+            "crossed_component_plant_genus_valid_draws": 9999,
+            "crossed_component_plant_genus_ci": [
+              -0.021828278399775573,
+              0.06438373614035199
+            ],
+            "component_valid_draws": 9999,
+            "component_ci": [
+              -0.0022519981012313964,
+              0.048934197038939135
+            ],
+            "plant_genus_valid_draws": 9999,
+            "plant_genus_ci": [
+              -0.007023983639186819,
+              0.04781592140618992
+            ],
+            "leave_component_range": [
+              0.015788726722328762,
+              0.03505135022077685
+            ],
+            "leave_plant_genus_range": [
+              0.016713779653063834,
+              0.02759538261230047
+            ]
+          },
+          "lower_minus_upper": {
+            "name_audit": {
+              "input_pairs": 3940,
+              "exact_name_pairs": 3940,
+              "colliding_exact_names": 0
+            },
+            "comparisons": 3940,
+            "site_pairs": 2699,
+            "study_count": 16,
+            "component_count": 10,
+            "plant_species": 165,
+            "plant_genera": 109,
+            "contributing_component_sizes": [
+              4,
+              3,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "largest_component_weight_fraction": 0.25,
+            "study_equal_with_component_bootstrap": true,
+            "estimate": -0.006445397001986904,
+            "observed": -0.019349687841620247,
+            "null": -0.02579508484360715,
+            "gate": true,
+            "supported": false,
+            "crossed_component_plant_genus_valid_draws": 9999,
+            "crossed_component_plant_genus_ci": [
+              -0.0572710933459841,
+              0.046101140448062426
+            ],
+            "component_valid_draws": 9999,
+            "component_ci": [
+              -0.04153402289611274,
+              0.026629930464466843
+            ],
+            "plant_genus_valid_draws": 9999,
+            "plant_genus_ci": [
+              -0.03552631140656328,
+              0.023336408713557008
+            ],
+            "leave_component_range": [
+              -0.015328492961241892,
+              0.0040968034456285544
+            ],
+            "leave_plant_genus_range": [
+              -0.013805656274475152,
+              0.00043738192129764595
+            ]
+          }
+        },
+        "neither_focal_site_has_bombus_record_descriptive": {
+          "cross": {
+            "name_audit": {
+              "input_pairs": 8159,
+              "exact_name_pairs": 8159,
+              "colliding_exact_names": 0
+            },
+            "comparisons": 8159,
+            "site_pairs": 4389,
+            "study_count": 18,
+            "component_count": 11,
+            "plant_species": 253,
+            "plant_genera": 154,
+            "contributing_component_sizes": [
+              4,
+              3,
+              2,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "largest_component_weight_fraction": 0.2222222222222222,
+            "study_equal_with_component_bootstrap": true,
+            "estimate": 0.03280740957664029,
+            "observed": 0.5861900796730589,
+            "null": 0.6189974892496992,
+            "gate": true,
+            "supported": false,
+            "crossed_component_plant_genus_valid_draws": 9999,
+            "crossed_component_plant_genus_ci": [
+              -0.04758978132383108,
+              0.09348235725982001
+            ],
+            "component_valid_draws": 9999,
+            "component_ci": [
+              -0.009427626508832969,
+              0.06485507649496114
+            ],
+            "plant_genus_valid_draws": 9999,
+            "plant_genus_ci": [
+              -0.01526297870687317,
+              0.07735196941244869
+            ],
+            "leave_component_range": [
+              0.022000581782175743,
+              0.04332585704466358
+            ],
+            "leave_plant_genus_range": [
+              0.026871490355124757,
+              0.05025644734507941
+            ]
+          },
+          "lower": {
+            "name_audit": {
+              "input_pairs": 8159,
+              "exact_name_pairs": 8159,
+              "colliding_exact_names": 0
+            },
+            "comparisons": 8159,
+            "site_pairs": 4389,
+            "study_count": 18,
+            "component_count": 11,
+            "plant_species": 253,
+            "plant_genera": 154,
+            "contributing_component_sizes": [
+              4,
+              3,
+              2,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "largest_component_weight_fraction": 0.2222222222222222,
+            "study_equal_with_component_bootstrap": true,
+            "estimate": 0.016602142346629583,
+            "observed": 0.5060625478750971,
+            "null": 0.5226646902217266,
+            "gate": true,
+            "supported": false,
+            "crossed_component_plant_genus_valid_draws": 9999,
+            "crossed_component_plant_genus_ci": [
+              -0.05558677866189963,
+              0.07492625398670567
+            ],
+            "component_valid_draws": 9999,
+            "component_ci": [
+              -0.018876708490706273,
+              0.04630735290748204
+            ],
+            "plant_genus_valid_draws": 9999,
+            "plant_genus_ci": [
+              -0.029698364086495822,
+              0.058405965977611954
+            ],
+            "leave_component_range": [
+              0.009337350895437333,
+              0.02616733880112284
+            ],
+            "leave_plant_genus_range": [
+              0.011395223976820803,
+              0.033547639369530306
+            ]
+          },
+          "upper": {
+            "name_audit": {
+              "input_pairs": 8159,
+              "exact_name_pairs": 8159,
+              "colliding_exact_names": 0
+            },
+            "comparisons": 8159,
+            "site_pairs": 4389,
+            "study_count": 18,
+            "component_count": 11,
+            "plant_species": 253,
+            "plant_genera": 154,
+            "contributing_component_sizes": [
+              4,
+              3,
+              2,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "largest_component_weight_fraction": 0.2222222222222222,
+            "study_equal_with_component_bootstrap": true,
+            "estimate": 0.024609937645881055,
+            "observed": 0.505194997355598,
+            "null": 0.5298049350014792,
+            "gate": true,
+            "supported": false,
+            "crossed_component_plant_genus_valid_draws": 9999,
+            "crossed_component_plant_genus_ci": [
+              -0.05686661433583764,
+              0.08529126001570114
+            ],
+            "component_valid_draws": 9999,
+            "component_ci": [
+              -0.01949118311424838,
+              0.059870207905644034
+            ],
+            "plant_genus_valid_draws": 9999,
+            "plant_genus_ci": [
+              -0.0210651291490626,
+              0.06691153466513024
+            ],
+            "leave_component_range": [
+              0.01207697465349777,
+              0.034646180882683224
+            ],
+            "leave_plant_genus_range": [
+              0.019147497832591526,
+              0.040470292020945806
+            ]
+          },
+          "lower_minus_upper": {
+            "name_audit": {
+              "input_pairs": 8159,
+              "exact_name_pairs": 8159,
+              "colliding_exact_names": 0
+            },
+            "comparisons": 8159,
+            "site_pairs": 4389,
+            "study_count": 18,
+            "component_count": 11,
+            "plant_species": 253,
+            "plant_genera": 154,
+            "contributing_component_sizes": [
+              4,
+              3,
+              2,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "largest_component_weight_fraction": 0.2222222222222222,
+            "study_equal_with_component_bootstrap": true,
+            "estimate": -0.008007795299251481,
+            "observed": 0.0008675505194989641,
+            "null": -0.007140244779752518,
+            "gate": true,
+            "supported": false,
+            "crossed_component_plant_genus_valid_draws": 9999,
+            "crossed_component_plant_genus_ci": [
+              -0.031406311208457605,
+              0.02348607107329987
+            ],
+            "component_valid_draws": 9999,
+            "component_ci": [
+              -0.020919872558180383,
+              0.010622414290164858
+            ],
+            "plant_genus_valid_draws": 9999,
+            "plant_genus_ci": [
+              -0.022722604526142585,
+              0.008152548397429396
+            ],
+            "leave_component_range": [
+              -0.011869677507104139,
+              -0.002739623758060452
+            ],
+            "leave_plant_genus_range": [
+              -0.011831396396978604,
+              -0.005097241721589008
+            ]
+          }
+        },
+        "excluding_discovery_components_descriptive": {
+          "cross": {
+            "name_audit": {
+              "input_pairs": 10205,
+              "exact_name_pairs": 10205,
+              "colliding_exact_names": 0
+            },
+            "comparisons": 10205,
+            "site_pairs": 4568,
+            "study_count": 14,
+            "component_count": 10,
+            "plant_species": 272,
+            "plant_genera": 164,
+            "contributing_component_sizes": [
+              3,
+              2,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "largest_component_weight_fraction": 0.21428571428571427,
+            "study_equal_with_component_bootstrap": true,
+            "estimate": 0.025853130915146762,
+            "observed": 0.5883105577019794,
+            "null": 0.6141636886171261,
+            "gate": true,
+            "supported": false,
+            "crossed_component_plant_genus_valid_draws": 9999,
+            "crossed_component_plant_genus_ci": [
+              -0.06719160800276357,
+              0.12485462546497618
+            ],
+            "component_valid_draws": 9999,
+            "component_ci": [
+              -0.02816868166076654,
+              0.09203699795147108
+            ],
+            "plant_genus_valid_draws": 9999,
+            "plant_genus_ci": [
+              -0.03297433284377427,
+              0.08009332697857675
+            ],
+            "leave_component_range": [
+              0.003954337995878145,
+              0.03987948086968655
+            ],
+            "leave_plant_genus_range": [
+              0.012114464045596695,
+              0.04737495953484531
+            ]
+          },
+          "lower": {
+            "name_audit": {
+              "input_pairs": 10205,
+              "exact_name_pairs": 10205,
+              "colliding_exact_names": 0
+            },
+            "comparisons": 10205,
+            "site_pairs": 4568,
+            "study_count": 14,
+            "component_count": 10,
+            "plant_species": 272,
+            "plant_genera": 164,
+            "contributing_component_sizes": [
+              3,
+              2,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "largest_component_weight_fraction": 0.21428571428571427,
+            "study_equal_with_component_bootstrap": true,
+            "estimate": 0.015231599748765482,
+            "observed": 0.49976688979495487,
+            "null": 0.5149984895437203,
+            "gate": true,
+            "supported": false,
+            "crossed_component_plant_genus_valid_draws": 9999,
+            "crossed_component_plant_genus_ci": [
+              -0.07466090891954306,
+              0.12140716349854619
+            ],
+            "component_valid_draws": 9999,
+            "component_ci": [
+              -0.039227602705269385,
+              0.09090753791388956
+            ],
+            "plant_genus_valid_draws": 9999,
+            "plant_genus_ci": [
+              -0.04270725122441815,
+              0.06931890677648121
+            ],
+            "leave_component_range": [
+              -0.010147161046012999,
+              0.027634507220190195
+            ],
+            "leave_plant_genus_range": [
+              -0.00012169098779598948,
+              0.03627544433907281
+            ]
+          },
+          "upper": {
+            "name_audit": {
+              "input_pairs": 10205,
+              "exact_name_pairs": 10205,
+              "colliding_exact_names": 0
+            },
+            "comparisons": 10205,
+            "site_pairs": 4568,
+            "study_count": 14,
+            "component_count": 10,
+            "plant_species": 272,
+            "plant_genera": 164,
+            "contributing_component_sizes": [
+              3,
+              2,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "largest_component_weight_fraction": 0.21428571428571427,
+            "study_equal_with_component_bootstrap": true,
+            "estimate": 0.024707500917025196,
+            "observed": 0.4937237893978838,
+            "null": 0.518431290314909,
+            "gate": true,
+            "supported": false,
+            "crossed_component_plant_genus_valid_draws": 9999,
+            "crossed_component_plant_genus_ci": [
+              -0.06628056639029394,
+              0.1219323337257089
+            ],
+            "component_valid_draws": 9999,
+            "component_ci": [
+              -0.02755177309684634,
+              0.08712461519730072
+            ],
+            "plant_genus_valid_draws": 9999,
+            "plant_genus_ci": [
+              -0.031212174986539897,
+              0.0781309390165361
+            ],
+            "leave_component_range": [
+              0.0037324618610127215,
+              0.03880543332294248
+            ],
+            "leave_plant_genus_range": [
+              0.010833628619834753,
+              0.04537152823606462
+            ]
+          },
+          "lower_minus_upper": {
+            "name_audit": {
+              "input_pairs": 10205,
+              "exact_name_pairs": 10205,
+              "colliding_exact_names": 0
+            },
+            "comparisons": 10205,
+            "site_pairs": 4568,
+            "study_count": 14,
+            "component_count": 10,
+            "plant_species": 272,
+            "plant_genera": 164,
+            "contributing_component_sizes": [
+              3,
+              2,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "largest_component_weight_fraction": 0.21428571428571427,
+            "study_equal_with_component_bootstrap": true,
+            "estimate": -0.009475901168259736,
+            "observed": 0.006043100397070987,
+            "null": -0.003432800771188748,
+            "gate": true,
+            "supported": false,
+            "crossed_component_plant_genus_valid_draws": 9999,
+            "crossed_component_plant_genus_ci": [
+              -0.03845243825818946,
+              0.027173457692060986
+            ],
+            "component_valid_draws": 9999,
+            "component_ci": [
+              -0.028340049130672073,
+              0.014786959939019486
+            ],
+            "plant_genus_valid_draws": 9999,
+            "plant_genus_ci": [
+              -0.026627192307753934,
+              0.007903670629947063
+            ],
+            "leave_component_range": [
+              -0.016214333757117512,
+              -0.0026769466149631645
+            ],
+            "leave_plant_genus_range": [
+              -0.014614333959740482,
+              -0.007346430236190205
+            ]
+          }
+        }
+      },
+      "discovery": {
+        "network": {
+          "network_visit_rows": 34037,
+          "visitor_species": 456,
+          "studies_with_visits": 16,
+          "family_count": 6,
+          "eligible_sites": 108,
+          "frozen_sites": 0,
+          "candidate_pairs": 1060,
+          "rejected_conditional_support": 43,
+          "accepted_draw_quantiles": [
+            0,
+            156,
+            229.5,
+            319,
+            394
+          ]
+        },
+        "network_name_audit": {
+          "name_collisions": 0,
+          "family_conflicts": 0
+        },
+        "original_trait_linked_bombus_species": 28,
+        "original_trait_linked_bombus_records": 11127,
+        "all_exclusive_sizes": {
+          "cross": {
+            "name_audit": {
+              "input_pairs": 1017,
+              "exact_name_pairs": 1017,
+              "colliding_exact_names": 0
+            },
+            "comparisons": 1017,
+            "site_pairs": 453,
+            "study_count": 12,
+            "component_count": 9,
+            "plant_species": 148,
+            "plant_genera": 103,
+            "contributing_component_sizes": [
+              3,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "largest_component_weight_fraction": 0.24999999999999997,
+            "study_equal_with_component_bootstrap": true,
+            "estimate": 0.062331473466502384,
+            "observed": 0.5817919645103143,
+            "null": 0.6441234379768168,
+            "gate": false,
+            "supported": false,
+            "crossed_component_plant_genus_valid_draws": 9999,
+            "crossed_component_plant_genus_ci": [
+              -0.037727900945905876,
+              0.1369517923461275
+            ],
+            "component_valid_draws": 9999,
+            "component_ci": [
+              -0.00721129765823347,
+              0.10854967152337189
+            ],
+            "plant_genus_valid_draws": 9999,
+            "plant_genus_ci": [
+              0.015657713234708586,
+              0.10722481823260739
+            ],
+            "leave_component_range": [
+              0.045968901962487346,
+              0.08190348421101903
+            ],
+            "leave_plant_genus_range": [
+              0.054554832610826234,
+              0.06935075232620574
+            ]
+          },
+          "lower": {
+            "name_audit": {
+              "input_pairs": 1017,
+              "exact_name_pairs": 1017,
+              "colliding_exact_names": 0
+            },
+            "comparisons": 1017,
+            "site_pairs": 453,
+            "study_count": 12,
+            "component_count": 9,
+            "plant_species": 148,
+            "plant_genera": 103,
+            "contributing_component_sizes": [
+              3,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "largest_component_weight_fraction": 0.24999999999999997,
+            "study_equal_with_component_bootstrap": true,
+            "estimate": 0.058900247701665374,
+            "observed": 0.46563797543300106,
+            "null": 0.5245382231346664,
+            "gate": false,
+            "supported": false,
+            "crossed_component_plant_genus_valid_draws": 9999,
+            "crossed_component_plant_genus_ci": [
+              -0.04094788485599623,
+              0.13289191515304483
+            ],
+            "component_valid_draws": 9999,
+            "component_ci": [
+              -0.010136163842780571,
+              0.10446853431636549
+            ],
+            "plant_genus_valid_draws": 9999,
+            "plant_genus_ci": [
+              0.013553730169776814,
+              0.10216515672132702
+            ],
+            "leave_component_range": [
+              0.03843834001190232,
+              0.076164969470861
+            ],
+            "leave_plant_genus_range": [
+              0.05081167723100404,
+              0.06488943742396253
+            ]
+          },
+          "upper": {
+            "name_audit": {
+              "input_pairs": 1017,
+              "exact_name_pairs": 1017,
+              "colliding_exact_names": 0
+            },
+            "comparisons": 1017,
+            "site_pairs": 453,
+            "study_count": 12,
+            "component_count": 9,
+            "plant_species": 148,
+            "plant_genera": 103,
+            "contributing_component_sizes": [
+              3,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "largest_component_weight_fraction": 0.24999999999999997,
+            "study_equal_with_component_bootstrap": true,
+            "estimate": 0.05057959188330976,
+            "observed": 0.4586595950473335,
+            "null": 0.5092391869306432,
+            "gate": false,
+            "supported": false,
+            "crossed_component_plant_genus_valid_draws": 9999,
+            "crossed_component_plant_genus_ci": [
+              -0.04956294803615039,
+              0.12957102833381035
+            ],
+            "component_valid_draws": 9999,
+            "component_ci": [
+              -0.019753568407833117,
+              0.09814223578508713
+            ],
+            "plant_genus_valid_draws": 9999,
+            "plant_genus_ci": [
+              0.003557374630423023,
+              0.09683550944341021
+            ],
+            "leave_component_range": [
+              0.033572446921672154,
+              0.0683085056226218
+            ],
+            "leave_plant_genus_range": [
+              0.04173459815643428,
+              0.05891563949945848
+            ]
+          },
+          "lower_minus_upper": {
+            "name_audit": {
+              "input_pairs": 1017,
+              "exact_name_pairs": 1017,
+              "colliding_exact_names": 0
+            },
+            "comparisons": 1017,
+            "site_pairs": 453,
+            "study_count": 12,
+            "component_count": 9,
+            "plant_species": 148,
+            "plant_genera": 103,
+            "contributing_component_sizes": [
+              3,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "largest_component_weight_fraction": 0.24999999999999997,
+            "study_equal_with_component_bootstrap": true,
+            "estimate": 0.008320655818355538,
+            "observed": 0.006978380385667569,
+            "null": 0.015299036204023104,
+            "gate": false,
+            "supported": false,
+            "crossed_component_plant_genus_valid_draws": 9999,
+            "crossed_component_plant_genus_ci": [
+              -0.041084233761980914,
+              0.055834351890566764
+            ],
+            "component_valid_draws": 9999,
+            "component_ci": [
+              -0.009354991081394952,
+              0.024033698300924076
+            ],
+            "plant_genus_valid_draws": 9999,
+            "plant_genus_ci": [
+              -0.022318001627079163,
+              0.04066899424574403
+            ],
+            "leave_component_range": [
+              0.00272527098092451,
+              0.01362238448833673
+            ],
+            "leave_plant_genus_range": [
+              0.0012998477990605005,
+              0.013685509847764808
+            ]
+          }
+        },
+        "both_exclusive_ge2_descriptive": {
+          "cross": {
+            "name_audit": {
+              "input_pairs": 285,
+              "exact_name_pairs": 285,
+              "colliding_exact_names": 0
+            },
+            "comparisons": 285,
+            "site_pairs": 225,
+            "study_count": 10,
+            "component_count": 8,
+            "plant_species": 60,
+            "plant_genera": 45,
+            "contributing_component_sizes": [
+              2,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "largest_component_weight_fraction": 0.2,
+            "study_equal_with_component_bootstrap": true,
+            "estimate": 0.05564884753901208,
+            "observed": 0.6069024437810716,
+            "null": 0.6625512913200836,
+            "gate": false,
+            "supported": false,
+            "crossed_component_plant_genus_valid_draws": 9999,
+            "crossed_component_plant_genus_ci": [
+              -0.04327127105079069,
+              0.15722365464149998
+            ],
+            "component_valid_draws": 9999,
+            "component_ci": [
+              -0.016306805947762466,
+              0.1280919087319683
+            ],
+            "plant_genus_valid_draws": 9999,
+            "plant_genus_ci": [
+              -0.000055748084351049104,
+              0.10949794618760023
+            ],
+            "leave_component_range": [
+              0.033617358775558735,
+              0.07318600983849406
+            ],
+            "leave_plant_genus_range": [
+              0.04553397832841483,
+              0.07146099396945
+            ]
+          },
+          "lower": {
+            "name_audit": {
+              "input_pairs": 285,
+              "exact_name_pairs": 285,
+              "colliding_exact_names": 0
+            },
+            "comparisons": 285,
+            "site_pairs": 225,
+            "study_count": 10,
+            "component_count": 8,
+            "plant_species": 60,
+            "plant_genera": 45,
+            "contributing_component_sizes": [
+              2,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "largest_component_weight_fraction": 0.2,
+            "study_equal_with_component_bootstrap": true,
+            "estimate": 0.03357757304643268,
+            "observed": 0.32753797313747746,
+            "null": 0.36111554618391006,
+            "gate": false,
+            "supported": false,
+            "crossed_component_plant_genus_valid_draws": 9999,
+            "crossed_component_plant_genus_ci": [
+              -0.04775182579058853,
+              0.1226561392983236
+            ],
+            "component_valid_draws": 9999,
+            "component_ci": [
+              -0.019398032767346963,
+              0.09452735501940315
+            ],
+            "plant_genus_valid_draws": 9999,
+            "plant_genus_ci": [
+              -0.017406272274393987,
+              0.08609961472839511
+            ],
+            "leave_component_range": [
+              0.01789942886302488,
+              0.048807858743521004
+            ],
+            "leave_plant_genus_range": [
+              0.023516641074280278,
+              0.04484039885430078
+            ]
+          },
+          "upper": {
+            "name_audit": {
+              "input_pairs": 285,
+              "exact_name_pairs": 285,
+              "colliding_exact_names": 0
+            },
+            "comparisons": 285,
+            "site_pairs": 225,
+            "study_count": 10,
+            "component_count": 8,
+            "plant_species": 60,
+            "plant_genera": 45,
+            "contributing_component_sizes": [
+              2,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "largest_component_weight_fraction": 0.2,
+            "study_equal_with_component_bootstrap": true,
+            "estimate": 0.01770997897548155,
+            "observed": 0.3454618745984035,
+            "null": 0.36317185357388504,
+            "gate": false,
+            "supported": false,
+            "crossed_component_plant_genus_valid_draws": 9999,
+            "crossed_component_plant_genus_ci": [
+              -0.0794154520025969,
+              0.1003882435947692
+            ],
+            "component_valid_draws": 9999,
+            "component_ci": [
+              -0.04922409187759347,
+              0.06989074411568781
+            ],
+            "plant_genus_valid_draws": 9999,
+            "plant_genus_ci": [
+              -0.03571263006407707,
+              0.0662504548685776
+            ],
+            "leave_component_range": [
+              -0.000427302957353666,
+              0.034126241106204366
+            ],
+            "leave_plant_genus_range": [
+              0.008943622930909854,
+              0.03317400589139632
+            ]
+          },
+          "lower_minus_upper": {
+            "name_audit": {
+              "input_pairs": 285,
+              "exact_name_pairs": 285,
+              "colliding_exact_names": 0
+            },
+            "comparisons": 285,
+            "site_pairs": 225,
+            "study_count": 10,
+            "component_count": 8,
+            "plant_species": 60,
+            "plant_genera": 45,
+            "contributing_component_sizes": [
+              2,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "largest_component_weight_fraction": 0.2,
+            "study_equal_with_component_bootstrap": true,
+            "estimate": 0.015867594070951098,
+            "observed": -0.01792390146092608,
+            "null": -0.002056307389974977,
+            "gate": false,
+            "supported": false,
+            "crossed_component_plant_genus_valid_draws": 9999,
+            "crossed_component_plant_genus_ci": [
+              -0.057604505340023655,
+              0.11269251173993657
+            ],
+            "component_valid_draws": 9999,
+            "component_ci": [
+              -0.03803641002419616,
+              0.09130076602066538
+            ],
+            "plant_genus_valid_draws": 9999,
+            "plant_genus_ci": [
+              -0.02426840702244393,
+              0.06045725103306052
+            ],
+            "leave_component_range": [
+              -0.0010814560461001907,
+              0.04150930347467715
+            ],
+            "leave_plant_genus_range": [
+              0.006528070911097197,
+              0.023746306681152966
+            ]
+          }
+        },
+        "neither_focal_site_has_bombus_record_descriptive": {
+          "cross": {
+            "name_audit": {
+              "input_pairs": 823,
+              "exact_name_pairs": 823,
+              "colliding_exact_names": 0
+            },
+            "comparisons": 823,
+            "site_pairs": 422,
+            "study_count": 12,
+            "component_count": 9,
+            "plant_species": 125,
+            "plant_genera": 91,
+            "contributing_component_sizes": [
+              3,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "largest_component_weight_fraction": 0.24999999999999997,
+            "study_equal_with_component_bootstrap": true,
+            "estimate": 0.05171048384236105,
+            "observed": 0.6006196665821232,
+            "null": 0.6523301504244843,
+            "gate": false,
+            "supported": false,
+            "crossed_component_plant_genus_valid_draws": 9999,
+            "crossed_component_plant_genus_ci": [
+              -0.10287762137334175,
+              0.17109864744420397
+            ],
+            "component_valid_draws": 9999,
+            "component_ci": [
+              -0.05296923821904167,
+              0.11870457197977716
+            ],
+            "plant_genus_valid_draws": 9999,
+            "plant_genus_ci": [
+              -0.0307388448185912,
+              0.13442776847106283
+            ],
+            "leave_component_range": [
+              0.027718662709970268,
+              0.08367057168012718
+            ],
+            "leave_plant_genus_range": [
+              0.034630007985188574,
+              0.08367057168012718
+            ]
+          },
+          "lower": {
+            "name_audit": {
+              "input_pairs": 823,
+              "exact_name_pairs": 823,
+              "colliding_exact_names": 0
+            },
+            "comparisons": 823,
+            "site_pairs": 422,
+            "study_count": 12,
+            "component_count": 9,
+            "plant_species": 125,
+            "plant_genera": 91,
+            "contributing_component_sizes": [
+              3,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "largest_component_weight_fraction": 0.24999999999999997,
+            "study_equal_with_component_bootstrap": true,
+            "estimate": 0.034802858111203795,
+            "observed": 0.4918169183395211,
+            "null": 0.5266197764507249,
+            "gate": false,
+            "supported": false,
+            "crossed_component_plant_genus_valid_draws": 9999,
+            "crossed_component_plant_genus_ci": [
+              -0.1502633955315317,
+              0.16043770801856383
+            ],
+            "component_valid_draws": 9999,
+            "component_ci": [
+              -0.09334587402793557,
+              0.111559794671638
+            ],
+            "plant_genus_valid_draws": 9999,
+            "plant_genus_ci": [
+              -0.06156679876584464,
+              0.12509939759675115
+            ],
+            "leave_component_range": [
+              0.0038384983707034546,
+              0.07609185366779227
+            ],
+            "leave_plant_genus_range": [
+              0.017958057927181963,
+              0.07609185366779227
+            ]
+          },
+          "upper": {
+            "name_audit": {
+              "input_pairs": 823,
+              "exact_name_pairs": 823,
+              "colliding_exact_names": 0
+            },
+            "comparisons": 823,
+            "site_pairs": 422,
+            "study_count": 12,
+            "component_count": 9,
+            "plant_species": 125,
+            "plant_genera": 91,
+            "contributing_component_sizes": [
+              3,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "largest_component_weight_fraction": 0.24999999999999997,
+            "study_equal_with_component_bootstrap": true,
+            "estimate": 0.07856663059196863,
+            "observed": 0.44934470001185794,
+            "null": 0.5279113306038266,
+            "gate": false,
+            "supported": false,
+            "crossed_component_plant_genus_valid_draws": 9999,
+            "crossed_component_plant_genus_ci": [
+              -0.03455679562958032,
+              0.1762010105860734
+            ],
+            "component_valid_draws": 9999,
+            "component_ci": [
+              0.01181771805102209,
+              0.1303221904725026
+            ],
+            "plant_genus_valid_draws": 9999,
+            "plant_genus_ci": [
+              0.007602637481814067,
+              0.1416128558060309
+            ],
+            "leave_component_range": [
+              0.06655260785759505,
+              0.10049533299892709
+            ],
+            "leave_plant_genus_range": [
+              0.06393209511318539,
+              0.09778150929484274
+            ]
+          },
+          "lower_minus_upper": {
+            "name_audit": {
+              "input_pairs": 823,
+              "exact_name_pairs": 823,
+              "colliding_exact_names": 0
+            },
+            "comparisons": 823,
+            "site_pairs": 422,
+            "study_count": 12,
+            "component_count": 9,
+            "plant_species": 125,
+            "plant_genera": 91,
+            "contributing_component_sizes": [
+              3,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "largest_component_weight_fraction": 0.24999999999999997,
+            "study_equal_with_component_bootstrap": true,
+            "estimate": -0.04376377248076496,
+            "observed": 0.04247221832766318,
+            "null": -0.0012915541531017722,
+            "gate": false,
+            "supported": false,
+            "crossed_component_plant_genus_valid_draws": 9999,
+            "crossed_component_plant_genus_ci": [
+              -0.2602642618188407,
+              0.04716943543152778
+            ],
+            "component_valid_draws": 9999,
+            "component_ci": [
+              -0.18969067370340628,
+              0.020756815248534108
+            ],
+            "plant_genus_valid_draws": 9999,
+            "plant_genus_ci": [
+              -0.15108567622615027,
+              0.03172524412106492
+            ],
+            "leave_component_range": [
+              -0.0651935704921044,
+              0.00953924581019711
+            ],
+            "leave_plant_genus_range": [
+              -0.053157204509391966,
+              0.00953924581019711
+            ]
+          }
+        }
+      }
+    },
+    "primary_supported": false,
+    "scope": "Post-tail-result robustness of established mean cross-distance conservation after removing Bombus from all carrier networks. Rebuild fixed local degrees and overlap conditioning. Cross-distance gain is the only directional primary. Tail asymmetry remains descriptive and cannot rescue the previously failed general-tail test. New support differs; not a paired causal removal effect, true absence, geographic replication, or pollination outcome."
+  }
+}
