@@ -56,6 +56,7 @@
     "docs/EXTERNAL_BEE_SIZE_MANUSCRIPT_RESULTS_20261129.md",
     "docs/EXTERNAL_EMLN_SPATIAL_AUDIT_20261128.md",
     "docs/EXTERNAL_EMLN_TRAIT_TURNOVER_20261128.md",
+    "docs/EXTERNAL_EUPOLLTRAIT_BEE_GENUS_COMPOSITION_20261129.md",
     "docs/EXTERNAL_EUPOLLTRAIT_DISJOINT_VALIDATION_20261128.md",
     "docs/EXTERNAL_EUPOLLTRAIT_ENERGY_20261128.md",
     "docs/EXTERNAL_EUPOLLTRAIT_FLORAL_SYMMETRY_20261129.md",
@@ -108,12 +109,14 @@
     "results/20261128_external_euppollnet/architecture_from_verified_job_log.json",
     "results/20261128_external_euppollnet/bee_loss_corrected_from_verified_job_log.json",
     "results/20261128_external_euppollnet/bee_size_floral_symmetry.svg",
+    "results/20261128_external_euppollnet/bee_size_genus_composition.svg",
     "results/20261128_external_euppollnet/bee_size_magnitude.svg",
     "results/20261128_external_euppollnet/bee_size_plant_identity.svg",
     "results/20261128_external_euppollnet/bee_size_study_recurrence.svg",
     "results/20261128_external_euppollnet/bee_size_validation.svg",
     "results/20261128_external_euppollnet/channel_retention_from_verified_job_log.json",
     "results/20261128_external_euppollnet/curveball_from_verified_job_log.json",
+    "results/20261128_external_euppollnet/eupolltrait_bee_genus_composition_verified.json",
     "results/20261128_external_euppollnet/eupolltrait_disjoint_validation_from_verified_job_log.json",
     "results/20261128_external_euppollnet/eupolltrait_energy_from_verified_job_log.json",
     "results/20261128_external_euppollnet/eupolltrait_floral_symmetry_verified.json",
@@ -173,6 +176,7 @@
     "scripts/external_gift_native_flora_roster.py",
     "scripts/external_wang_nhm_trait_bridge.py",
     "scripts/global_bird_source_audit.py",
+    "scripts/plot_eupolltrait_bee_genus_composition.py",
     "scripts/plot_eupolltrait_floral_symmetry.py",
     "scripts/plot_eupolltrait_magnitude.py",
     "scripts/plot_eupolltrait_plant_identity.py",
@@ -954,7 +958,11 @@
     "scope": "Decompose bilateral versus radial visitor-size differences in the pinned EuPPollNet, EuPollTrait and Wang sources by bee genus composition, with matched Bombus removal.",
     "paths": [
       "scripts/external_eupolltrait_bee_genus_composition.py",
-      ".github/workflows/external-eupolltrait-bee-genus-composition.yml"
+      ".github/workflows/external-eupolltrait-bee-genus-composition.yml",
+      "docs/EXTERNAL_EUPOLLTRAIT_BEE_GENUS_COMPOSITION_20261129.md",
+      "results/20261128_external_euppollnet/eupolltrait_bee_genus_composition_verified.json",
+      "scripts/plot_eupolltrait_bee_genus_composition.py",
+      "results/20261128_external_euppollnet/bee_size_genus_composition.svg"
     ]
   }
 }
