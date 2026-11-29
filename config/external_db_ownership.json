@@ -10,6 +10,7 @@
     ".github/workflows/external-floral-replication-intake.yml",
     ".github/workflows/external-gift-continuous-flower-space.yml",
     ".github/workflows/external-gift-floral-replication-coverage.yml",
+    ".github/workflows/external-gift-joint-profile-transport.yml",
     ".github/workflows/external-gift-length-holdout.yml",
     ".github/workflows/external-wang-nhm-trait-bridge.yml",
     ".github/workflows/global_bird_source_audit.yml",
@@ -27,6 +28,7 @@
     "README.md",
     "config/external_db_ownership.json",
     "docs/EXTERNAL_FLORAL_REPLICATION_INTAKE_20261126.md",
+    "docs/EXTERNAL_GIFT_JOINT_PROFILE_TRANSPORT_20261129.md",
     "docs/EXTERNAL_SOURCE_RESEARCH_INDEX.md",
     "docs/legacy_external_workflows/acquire-thousand-island-lake-source.yml",
     "docs/legacy_external_workflows/audit-emln-pollination-source.yml",
@@ -58,6 +60,7 @@
     "scripts/external_floral_replication_intake.py",
     "scripts/external_gift_continuous_flower_space.py",
     "scripts/external_gift_floral_replication_coverage.py",
+    "scripts/external_gift_joint_profile_transport.py",
     "scripts/external_gift_length_holdout.py",
     "scripts/external_gift_native_flora_roster.py",
     "scripts/external_wang_nhm_trait_bridge.py",
@@ -595,6 +598,14 @@
       "shared_db_research/results/20261125_fd_syndrome_architecture/source_aggregation_all_recorded.json",
       "shared_db_research/results/20261125_fd_syndrome_architecture/source_aggregation_original_native.json",
       "shared_db_research/results/20261125_fd_syndrome_architecture/source_aggregation_high_quality_only.json"
+    ]
+  },
+  "external_gift_joint_profile_transport_20261129": {
+    "scope": "Publisher GIFT native checklists, NHM flower colour/shape, Wang symmetry only; source-first external ownership; fixed blocked prediction, anonymous outputs; no protected biological inputs or aggregates.",
+    "paths": [
+      "scripts/external_gift_joint_profile_transport.py",
+      "docs/EXTERNAL_GIFT_JOINT_PROFILE_TRANSPORT_20261129.md",
+      ".github/workflows/external-gift-joint-profile-transport.yml"
     ]
   }
 }
