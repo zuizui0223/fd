@@ -9,6 +9,7 @@
     ".github/workflows/external-db-boundary.yml",
     ".github/workflows/external-emln-spatial-audit.yml",
     ".github/workflows/external-emln-trait-turnover.yml",
+    ".github/workflows/external-eupolltrait-bee-genus-composition.yml",
     ".github/workflows/external-eupolltrait-disjoint-validation.yml",
     ".github/workflows/external-eupolltrait-energy.yml",
     ".github/workflows/external-eupolltrait-floral-symmetry.yml",
@@ -142,6 +143,7 @@
     "scripts/export_mdd_bat_ranges.R",
     "scripts/external_emln_spatial_audit.py",
     "scripts/external_emln_trait_turnover.py",
+    "scripts/external_eupolltrait_bee_genus_composition.py",
     "scripts/external_eupolltrait_disjoint_validation.py",
     "scripts/external_eupolltrait_energy.py",
     "scripts/external_eupolltrait_floral_symmetry.py",
@@ -946,6 +948,13 @@
       "results/20261128_external_euppollnet/eupolltrait_floral_symmetry_verified.json",
       "scripts/plot_eupolltrait_floral_symmetry.py",
       "results/20261128_external_euppollnet/bee_size_floral_symmetry.svg"
+    ]
+  },
+  "external_eupolltrait_bee_genus_composition_20261129": {
+    "scope": "Decompose bilateral versus radial visitor-size differences in the pinned EuPPollNet, EuPollTrait and Wang sources by bee genus composition, with matched Bombus removal.",
+    "paths": [
+      "scripts/external_eupolltrait_bee_genus_composition.py",
+      ".github/workflows/external-eupolltrait-bee-genus-composition.yml"
     ]
   }
 }
