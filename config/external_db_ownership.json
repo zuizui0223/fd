@@ -60,6 +60,7 @@
     "docs/EXTERNAL_EMLN_TRAIT_TURNOVER_20261128.md",
     "docs/EXTERNAL_EUPOLLTRAIT_BEE_GENUS_COMPOSITION_20261129.md",
     "docs/EXTERNAL_EUPOLLTRAIT_BOMBUS_CONTEXT_20261129.md",
+    "docs/EXTERNAL_EUPOLLTRAIT_BOMBUS_REPLACEMENT_20261129.md",
     "docs/EXTERNAL_EUPOLLTRAIT_DISJOINT_VALIDATION_20261128.md",
     "docs/EXTERNAL_EUPOLLTRAIT_ENERGY_20261128.md",
     "docs/EXTERNAL_EUPOLLTRAIT_FLORAL_SYMMETRY_20261129.md",
@@ -111,6 +112,7 @@
     "results/20261128_external_emln/trait_turnover_from_verified_job_log.json",
     "results/20261128_external_euppollnet/architecture_from_verified_job_log.json",
     "results/20261128_external_euppollnet/bee_loss_corrected_from_verified_job_log.json",
+    "results/20261128_external_euppollnet/bee_size_bombus_replacement.svg",
     "results/20261128_external_euppollnet/bee_size_floral_symmetry.svg",
     "results/20261128_external_euppollnet/bee_size_genus_composition.svg",
     "results/20261128_external_euppollnet/bee_size_magnitude.svg",
@@ -121,6 +123,7 @@
     "results/20261128_external_euppollnet/curveball_from_verified_job_log.json",
     "results/20261128_external_euppollnet/eupolltrait_bee_genus_composition_verified.json",
     "results/20261128_external_euppollnet/eupolltrait_bombus_context_verified.json",
+    "results/20261128_external_euppollnet/eupolltrait_bombus_replacement_verified.json",
     "results/20261128_external_euppollnet/eupolltrait_disjoint_validation_from_verified_job_log.json",
     "results/20261128_external_euppollnet/eupolltrait_energy_from_verified_job_log.json",
     "results/20261128_external_euppollnet/eupolltrait_floral_symmetry_verified.json",
@@ -183,6 +186,7 @@
     "scripts/external_wang_nhm_trait_bridge.py",
     "scripts/global_bird_source_audit.py",
     "scripts/plot_eupolltrait_bee_genus_composition.py",
+    "scripts/plot_eupolltrait_bombus_replacement.py",
     "scripts/plot_eupolltrait_floral_symmetry.py",
     "scripts/plot_eupolltrait_magnitude.py",
     "scripts/plot_eupolltrait_plant_identity.py",
@@ -984,7 +988,11 @@
     "scope": "Compare the visitor-size difference on the same plant at sites with and without recorded Bombus, separating the contribution of Bombus at its recorded site from differences among the remaining bee species. Use pinned external visitor and trait sources.",
     "paths": [
       "scripts/external_eupolltrait_bombus_replacement.py",
-      ".github/workflows/external-eupolltrait-bombus-replacement.yml"
+      ".github/workflows/external-eupolltrait-bombus-replacement.yml",
+      "docs/EXTERNAL_EUPOLLTRAIT_BOMBUS_REPLACEMENT_20261129.md",
+      "results/20261128_external_euppollnet/eupolltrait_bombus_replacement_verified.json",
+      "scripts/plot_eupolltrait_bombus_replacement.py",
+      "results/20261128_external_euppollnet/bee_size_bombus_replacement.svg"
     ]
   }
 }
