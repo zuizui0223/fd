@@ -15,3 +15,17 @@ Use the original pair/plant/year/study hierarchical equal weights and 9,999 cros
 ## Execution
 
 New workflow registered on the stacked branch; empirical outcomes have not been inspected. Interpret only after successful parent replay and verification of output.
+
+## Completed empirical result
+
+Run [46274169143](https://github.com/zuizui0223/fd/actions/runs/46274169143), job 141381543333, head 484ca77971f72062f2bebecd31e52025decd7fdb: success. Boundary run 46274169050 and synthetic tests passed. Exact parent cross-distance and focal-name replays passed. Aggregate JSON recovered from completed job log; artifact 15315147941 reported digest sha256:4813fc5860d62b0892c1112d675a5636ddb2d58e5ab837fb8083d53a6e6cfe08, archive bytes not independently checked. [Ledger](../results/20261128_external_euppollnet/eupolltrait_size_tail_from_verified_job_log.json).
+
+| Cohort | Comparisons | Cross gain | Lower-end gain | Upper-end gain | Lower minus upper gain [crossed 95% interval] |
+|---|---:|---:|---:|---:|---:|
+| Validation, strict primary | 6220 | .096933 | .059614 | .004253 | .055361 [-.010802,.140118] |
+| Validation, strict, excluding discovery-linked groups | 5194 | .076398 | .049270 | -.006475 | .055745 [-.024476,.163796] |
+| Discovery, strict | 333 | .076043 | .026363 | .065716 | -.039353 [-.161018,.078152] |
+| Validation, all sizes | 19618 | .109531 | .092626 | .067499 | .025127 [-.003969,.055428] |
+| Discovery, all sizes | 1261 | .110649 | .128035 | .085797 | .042238 [-.042251,.171455] |
+
+Primary 245 plant species, 13 linked survey groups. Support gate passed, effect gate failed. Both deletion ranges positive for the primary contrast, but interval spans zero; strict discovery point estimate is negative. On identical primary support cross-distance gain remains supported [.024309,.160632]; lower and upper endpoint gains individually uncertain. Do not present general large-body tail vulnerability as supported, infer functional compensation, or claim upper absolute mismatch exceeds expectation. No threshold changes. The previous Bombus-specific comparison is a different estimand. A separate non-Bombus robustness test may address the generality of the established average similarity result, not rescue this failed tail contrast. Preserve all rows and original design.
