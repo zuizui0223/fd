@@ -85,3 +85,7 @@ All visitors had 35.7% smaller geometric mean ITD in 6,986 annual comparisons at
 ## Local records of other bumblebee-sized bees
 
 At equal candidate richness, the cross-site widening of the nearest size distance on the focal plant exceeded that on other flowers by 0.052 log₂ ITD (0.008 to 0.111) across 1,982 annual comparisons, with the same direction in monthly and separate-survey comparisons. A closer candidate occurred on other flowers in 77.5% of weighted annual comparisons at sites with no focal Bombus record. Uniform drawing from the observed local pool predicted 79.5% at observed focal richness. The paired annual excess over this expectation was uncertain. [Local-pool methods and results](EXTERNAL_EUPOLLTRAIT_BOMBUS_POOL_20261129.md)
+
+## Hoverflies on the same plant across focal bumblebee records
+
+In 6,311 annual comparisons from joint bee–hoverfly surveys, hoverflies contributed a similar fraction of visitor species after excluding bumblebees at each site (difference +1.5 percentage points, −4.1 to 7.1). The unstandardized hoverfly richness difference of −0.73 species became −0.02 (−0.07 to 0.04) at equal numbers of recorded interactions. Held-out focal observation days still yielded fewer hoverfly species per day in the two annual cohorts. Bumblebee detection on held-out days was common at the site originally classified by nondetection. [Source, design and sensitivity analyses](EXTERNAL_EUPPOLLNET_BOMBUS_HOVERFLY_20261129.md)
