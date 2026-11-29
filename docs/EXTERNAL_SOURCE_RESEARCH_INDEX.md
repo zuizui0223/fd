@@ -84,4 +84,4 @@ The [historical source-classification registry and validator in island PR #353](
 
 - [Independent global bee network and measured trait intake](EXTERNAL_GLOBAL_BEE_REPLICATION_INTAKE_20261129.md): new Figshare/Zenodo publisher-source audit, empirical replication pending.
 
-- [Geographic replication of local bee size dispersion](EXTERNAL_GLOBAL_BEE_LOCAL_DISPERSION_20261129.md): pinned global matrices and sex/method-specific ITD carriers, protocol frozen before effect estimation; pending results.
+- [Geographic replication of local bee size dispersion](EXTERNAL_GLOBAL_BEE_LOCAL_DISPERSION_20261129.md): 46 non-European matrices; primary direct-method carrier gate zero, exploratory North American 15 networks/7 groups gain .034397 [−.032428,.092869], not supported.
