@@ -11,6 +11,7 @@
     ".github/workflows/external-emln-trait-turnover.yml",
     ".github/workflows/external-eupolltrait-bee-genus-composition.yml",
     ".github/workflows/external-eupolltrait-bombus-context.yml",
+    ".github/workflows/external-eupolltrait-bombus-replacement.yml",
     ".github/workflows/external-eupolltrait-disjoint-validation.yml",
     ".github/workflows/external-eupolltrait-energy.yml",
     ".github/workflows/external-eupolltrait-floral-symmetry.yml",
@@ -151,6 +152,7 @@
     "scripts/external_emln_trait_turnover.py",
     "scripts/external_eupolltrait_bee_genus_composition.py",
     "scripts/external_eupolltrait_bombus_context.py",
+    "scripts/external_eupolltrait_bombus_replacement.py",
     "scripts/external_eupolltrait_disjoint_validation.py",
     "scripts/external_eupolltrait_energy.py",
     "scripts/external_eupolltrait_floral_symmetry.py",
@@ -976,6 +978,13 @@
       ".github/workflows/external-eupolltrait-bombus-context.yml",
       "docs/EXTERNAL_EUPOLLTRAIT_BOMBUS_CONTEXT_20261129.md",
       "results/20261128_external_euppollnet/eupolltrait_bombus_context_verified.json"
+    ]
+  },
+  "external_eupolltrait_bombus_replacement_20261129": {
+    "scope": "Compare the visitor-size difference on the same plant at sites with and without recorded Bombus, separating the contribution of Bombus at its recorded site from differences among the remaining bee species. Use pinned external visitor and trait sources.",
+    "paths": [
+      "scripts/external_eupolltrait_bombus_replacement.py",
+      ".github/workflows/external-eupolltrait-bombus-replacement.yml"
     ]
   }
 }
