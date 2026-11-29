@@ -10,3 +10,18 @@ The sole primary endpoint is the validation mean cross-distance gain (null minus
 
 ## Execution
 Workflow registered; no empirical outcome inspected yet.
+
+## Completed empirical result (2026-11-30 JST)
+
+Run [46274919183](https://github.com/zuizui0223/fd/actions/runs/46274919183), job 141383892017, head 81c18a8a4444d1783d175fc14302b9c4d0fdd384: success. Boundary run 46274919137 and synthetic tests passed. Original pre-removal carrier counts replayed exactly. Full aggregate recovered from completed job log; artifact 15315946031 reported digest sha256:1650b30ea68409a3e50a672dce957f158c51b96bd565fde67b2ddd05e853a677; ZIP bytes not independently checked. [Ledger](../results/20261128_external_euppollnet/eupolltrait_non_bombus_from_verified_job_log.json).
+
+| Cohort | Comparisons | Groups | Plants | Observed | Null | Mean cross gain [crossed 95% interval] |
+|---|---:|---:|---:|---:|---:|---:|
+| Validation, primary | 12593 | 12 | 316 | .584596 | .609910 | .025314 [-.047939,.104960] |
+| Validation, both exclusive >=2 | 3940 | 10 | 165 | .557585 | .610329 | .052744 [.011319,.098413] |
+| Validation, neither focal site has a Bombus record | 8159 | 11 | 253 | .586190 | .618997 | .032807 [-.047590,.093482] |
+| Validation, excluding discovery-linked components | 10205 | 10 | 272 | .588311 | .614164 | .025853 [-.067192,.124855] |
+| Discovery, all sizes | 1017 | 9 | 148 | .581792 | .644123 | .062331 [-.037728,.136952] |
+| Discovery, both exclusive >=2 | 285 | 8 | 60 | .606902 | .662551 | .055649 [-.043271,.157224] |
+
+Primary sample gate passed; effect gate failed despite positive point estimate and leave-group range. Validation removed 39 linked Bombus species and 29,007 linked visit records; retained 462 species and 447 eligible sites (parent 633). The stricter descriptive validation subset has a positive interval and deletion checks, but does not rescue the primary failure. All non-Bombus tail asymmetry intervals span zero. The reconstituted web is different in support, degree, overlap and null from the full-web parent. A difference of separately estimated gains is NOT a causal Bombus contribution, nor evidence that other bees cannot retain morphological similarity. Do not claim the broad conservation result generalizes to all bee genera; preserve full-web positive result and descriptive strict subset. Next: exact Bombus-pair composition versus within-pair-type accounting on the unchanged full network and original null, with common-support audit. No raw rows transferred.
