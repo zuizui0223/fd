@@ -43,6 +43,7 @@
     ".github/workflows/external-gift-continuous-flower-space.yml",
     ".github/workflows/external-gift-floral-replication-coverage.yml",
     ".github/workflows/external-gift-length-holdout.yml",
+    ".github/workflows/external-global-bee-replication-intake.yml",
     ".github/workflows/external-wang-nhm-trait-bridge.yml",
     ".github/workflows/global_bird_source_audit.yml",
     ".github/workflows/pollinator_guild_source_sensitivity.yml",
@@ -94,6 +95,7 @@
     "docs/EXTERNAL_EUPPOLLNET_SPATIAL_SCALING_20261128.md",
     "docs/EXTERNAL_EUPPOLLNET_SYMMETRY_GRADIENT_20261129.md",
     "docs/EXTERNAL_FLORAL_REPLICATION_INTAKE_20261126.md",
+    "docs/EXTERNAL_GLOBAL_BEE_REPLICATION_INTAKE_20261129.md",
     "docs/EXTERNAL_SOURCE_RESEARCH_INDEX.md",
     "docs/legacy_external_workflows/acquire-thousand-island-lake-source.yml",
     "docs/legacy_external_workflows/audit-emln-pollination-source.yml",
@@ -204,6 +206,7 @@
     "scripts/external_gift_floral_replication_coverage.py",
     "scripts/external_gift_length_holdout.py",
     "scripts/external_gift_native_flora_roster.py",
+    "scripts/external_global_bee_replication_intake.py",
     "scripts/external_wang_nhm_trait_bridge.py",
     "scripts/global_bird_source_audit.py",
     "scripts/plot_eupolltrait_bee_genus_composition.py",
@@ -1060,6 +1063,14 @@
       ".github/workflows/external-euppollnet-symmetry-gradient.yml",
       "docs/EXTERNAL_EUPPOLLNET_SYMMETRY_GRADIENT_20261129.md",
       "results/20261128_external_euppollnet/euppollnet_symmetry_gradient_verified.json"
+    ]
+  },
+  "external_global_bee_replication_intake_20261129": {
+    "scope": "Outcome-blind external publisher Figshare global bee network + Zenodo measured trait intake. No own data; no raw biological rows or empirical effects.",
+    "paths": [
+      "scripts/external_global_bee_replication_intake.py",
+      ".github/workflows/external-global-bee-replication-intake.yml",
+      "docs/EXTERNAL_GLOBAL_BEE_REPLICATION_INTAKE_20261129.md"
     ]
   }
 }

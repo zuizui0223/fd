@@ -1,0 +1,26 @@
+name: External global bee network and trait source intake
+on:
+  pull_request:
+    paths:
+      - scripts/external_global_bee_replication_intake.py
+      - .github/workflows/external-global-bee-replication-intake.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  intake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install pandas openpyxl xlrd
+      - run: python scripts/external_global_bee_replication_intake.py --self-test
+      - run: python -u scripts/external_global_bee_replication_intake.py --out /tmp/global_bee_intake.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: external-global-bee-intake
+          path: /tmp/global_bee_intake.json
+          if-no-files-found: error
