@@ -4,7 +4,7 @@ import argparse, csv, hashlib, io, json, pathlib, re, urllib.request, urllib.err
 import pandas as pd
 
 FIG="https://api.figshare.com/v2/articles/30629450"
-ZEN="https://zenodo.org/api/records/10139286"
+ZEN="https://zenodo.org/api/records/13366989"
 DOI="10.5281/zenodo.10139286"
 MAX=100_000_000
 def get(url,max_bytes=MAX):
@@ -75,14 +75,45 @@ def inventory(raw,name,depth=0):
 def figshare():
     raw,url=get(FIG,5_000_000);j=json.loads(raw)
     assert int(j["id"])==30629450
+    assert "network" in j["title"].casefold() and "bee" in j["title"].casefold()
     out={"metadata_sha256":hashlib.sha256(raw).hexdigest(),"id":j["id"],"version":j.get("version"),"doi":j.get("doi"),"title":j.get("title"),"files":[]}
     for f in j["files"]:
-        q={"name":f["name"],"file_id":f["id"],"expected_md5":f.get("computed_md5") or f.get("supplied_md5"),"size":f.get("size"),"download_url":f["downloadUrl"]}
+        q={"name":f["name"],"file_id":f["id"],"expected_md5":f.get("computed_md5") or f.get("supplied_md5"),"size":f.get("size"),"download_url":f.get("downloadUrl") or f.get("download_url") or "https://ndownloader.figshare.com/files/"+str(f["id"])}
         try:
             data,_=get(q["download_url"]);q["verified"]=checks(data,q["expected_md5"]);q["inventory"]=inventory(data,f["name"])
         except Exception as e:q["error"]=str(e)[:300]
         out["files"].append(q)
     return out
+def trait_audit(data):
+    d=pd.read_csv(io.BytesIO(data),dtype=str,keep_default_na=False)
+    assert len(d)==11967
+    assert hashlib.sha256(data).hexdigest()=="f5d216603e196fb1a3cd90cdbc493ff7b762246c42cff94866d89e2ee8661300"
+    it=d.loc[d.traitName.str.casefold().eq("body size")&d.measurementType.str.casefold().eq("itd")].copy()
+    assert len(it)==7399
+    def freq(c):
+        return {str(k):int(v) for k,v in it[c].value_counts().items()}
+    # Taxon name audit, not a synonym resolution. No guessing from ID.
+    n=it.verbatimAcceptedNameUsage.str.strip()
+    it["exact_name"]=n.where(n.str.fullmatch(r"[A-Z][a-z]+ [a-z][a-z-]+")).str.casefold()
+    it["val"]=pd.to_numeric(it.measurementValue,errors="coerce")
+    sx=it.sex.str.strip().str.casefold()
+    level=it.recordLevel.str.strip().str.casefold()
+    value=it.valueSummary.str.strip().str.casefold()
+    valid=it.measurementUnit.str.strip().str.casefold().eq("mm") & it.lifeStage.str.strip().str.casefold().eq("adult") & it.val.between(.3,15) & it.acceptedNameUsageID.ne("")
+    female=valid & sx.isin(["f","female","worker"])
+    exact=female & it.exact_name.notna()
+    ids=it.loc[exact].groupby("exact_name").acceptedNameUsageID.nunique()
+    names=it.loc[exact].groupby("acceptedNameUsageID").exact_name.nunique()
+    clean=it.loc[exact & ~it.exact_name.isin(ids[ids>1].index) & ~it.acceptedNameUsageID.isin(names[names>1].index)].copy()
+    explicit=clean.loc[~clean.exact_name.str.split().str[0].isin(["apis","bombus"])|clean.sex.str.casefold().eq("worker")]
+    return {"itd_rows":len(it),"sex_counts":freq("sex"),"record_level_counts":freq("recordLevel"),"value_summary_counts":freq("valueSummary"),
+        "measurement_unit_counts":freq("measurementUnit"),"measurement_method_counts":freq("measurementMethod"),
+        "explicit_female_worker_valid_rows":int(female.sum()),"exact_binomial_rows":int(exact.sum()),"ambiguous_name_to_id":int((ids>1).sum()),"ambiguous_id_to_name":int((names>1).sum()),
+        "exact_unambiguous_species":int(clean.exact_name.nunique()),"explicit_worker_for_apis_bombus_species":int(explicit.exact_name.nunique()),
+        "explicit_worker_for_apis_bombus_rows":len(explicit),"eligible_measurement_level_counts":{str(k):int(v) for k,v in explicit.recordLevel.value_counts().items()},
+        "eligible_value_summary_counts":{str(k):int(v) for k,v in explicit.valueSummary.value_counts().items()},
+        "eligible_source_count":int(explicit.associatedReferencesID.replace("",pd.NA).nunique()),
+        "note":"Readiness only. A range of 0.3–15 mm is a broad plausibility screen, not measurement certification. Explicit F/female/worker only, not assumed female. Exclude Apis and Bombus unless worker explicitly recorded. Other caste ambiguity still needs audit. Individual and summary levels not pooled. Strict raw binomials; no taxonomic resolution."}
 def zenodo():
     # Concept DOI may resolve to a version other than the numeric concept ID.
     try:raw,url=get(ZEN,5_000_000);j=json.loads(raw)
@@ -97,6 +128,7 @@ def zenodo():
         q={"name":f["key"],"expected_md5":f["checksum"],"size":f["size"],"download_url":f["links"]["self"]}
         try:
             data,_=get(q["download_url"]);q["verified"]=checks(data,q["expected_md5"]);q["inventory"]=inventory(data,f["key"])
+            if f["key"]=="Sup Table 4 Morphological Dataset Revised.csv":q["trait_audit"]=trait_audit(data)
         except Exception as e:q["error"]=str(e)[:300]
         out["files"].append(q)
     return out
