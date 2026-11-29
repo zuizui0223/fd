@@ -62,4 +62,6 @@ The [historical source-classification registry and validator in island PR #353](
 - [Validation cohort calendar-month audit](EXTERNAL_EUPOLLTRAIT_VALIDATION_MONTH_20261128.md): same-month +.149014 [.045913,.285947], study-ID gate passed; 8 components, component support gate failed.
 - [Bee size manuscript evidence freeze](EXTERNAL_BEE_SIZE_MANUSCRIPT_EVIDENCE_20261128.md): verified main estimates and completed provenance/temporal limits.
 
-- [Validation cohort size distribution](EXTERNAL_EUPOLLTRAIT_VALIDATION_ENERGY_20261128.md): frozen discovery half-energy estimand in larger study-disjoint cohort; pending.
+- [Validation cohort size distribution](EXTERNAL_EUPOLLTRAIT_VALIDATION_ENERGY_20261128.md): full validation half-energy +.074812 passes study/component gates; strict provenance and >=2-exclusive sensitivities fail.
+
+- [Direct local size dispersion](EXTERNAL_EUPOLLTRAIT_LOCAL_DISPERSION_20261129.md): new within-site distinct-pair endpoint independent of turnover selection, pending.

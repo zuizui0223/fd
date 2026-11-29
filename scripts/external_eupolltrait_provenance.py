@@ -52,7 +52,7 @@ def components(meta):
               "studies_without_valid_orcid":int(no_orcid),"studies_without_doi":int(no_doi),
               "studies_without_either":int(none),"invalid_orcid_study_token_count":invalid}
 
-def cluster_infer(rows,mp,equal_component=False):
+def cluster_infer(rows,mp,equal_component=False,site_columns=("study","year","site_a","site_b")):
     if rows.empty:return {"status":"no_rows","supported":False}
     r,audit=assign_genus(rows)
     if r.empty:return {"status":"no_exact_names","supported":False}
@@ -71,9 +71,9 @@ def cluster_infer(rows,mp,equal_component=False):
     obs=float(a.sum()/b.sum())
     ns,ng=a.shape
     size=q[["study","component"]].drop_duplicates().groupby("component").size()
-    pairs=int(r[["study","year","site_a","site_b"]].drop_duplicates().shape[0])
+    pairs=int(r[list(site_columns)].drop_duplicates().shape[0])
     gate=ns>=10 and ng>=20 and q.plant.nunique()>=50 and pairs>=30
-    out={"name_audit":audit,"comparisons":len(r),"site_pairs":pairs,"study_count":int(q.study.nunique()),
+    out={"name_audit":audit,"comparisons":len(r),("site_pairs" if tuple(site_columns)==("study","year","site_a","site_b") else "site_units"):pairs,"study_count":int(q.study.nunique()),
         "component_count":ns,"plant_species":int(q.plant.nunique()),"plant_genera":ng,
         "contributing_component_sizes":sorted(map(int,size),reverse=True),
         "largest_component_weight_fraction":float(b.sum(1).max()/b.sum()),

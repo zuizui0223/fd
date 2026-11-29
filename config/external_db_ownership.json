@@ -12,6 +12,7 @@
     ".github/workflows/external-eupolltrait-disjoint-validation.yml",
     ".github/workflows/external-eupolltrait-energy.yml",
     ".github/workflows/external-eupolltrait-intake.yml",
+    ".github/workflows/external-eupolltrait-local-dispersion.yml",
     ".github/workflows/external-eupolltrait-month-match.yml",
     ".github/workflows/external-eupolltrait-multivariate.yml",
     ".github/workflows/external-eupolltrait-provenance.yml",
@@ -52,6 +53,7 @@
     "docs/EXTERNAL_EUPOLLTRAIT_DISJOINT_VALIDATION_20261128.md",
     "docs/EXTERNAL_EUPOLLTRAIT_ENERGY_20261128.md",
     "docs/EXTERNAL_EUPOLLTRAIT_INTAKE_20261128.md",
+    "docs/EXTERNAL_EUPOLLTRAIT_LOCAL_DISPERSION_20261129.md",
     "docs/EXTERNAL_EUPOLLTRAIT_MONTH_MATCH_20261128.md",
     "docs/EXTERNAL_EUPOLLTRAIT_MULTIVARIATE_20261128.md",
     "docs/EXTERNAL_EUPOLLTRAIT_PROVENANCE_20261128.md",
@@ -106,6 +108,7 @@
     "results/20261128_external_euppollnet/eupolltrait_size_from_verified_job_log.json",
     "results/20261128_external_euppollnet/eupolltrait_size_qc_family_from_verified_job_log.json",
     "results/20261128_external_euppollnet/eupolltrait_transport_from_verified_job_log.json",
+    "results/20261128_external_euppollnet/eupolltrait_validation_energy_from_verified_job_log.json",
     "results/20261128_external_euppollnet/eupolltrait_validation_month_from_verified_job_log.json",
     "results/20261128_external_euppollnet/eupolltrait_visitor_genus_from_verified_job_log.json",
     "results/20261128_external_euppollnet/spatial_scaling_from_verified_job_log.json",
@@ -118,6 +121,7 @@
     "scripts/external_eupolltrait_disjoint_validation.py",
     "scripts/external_eupolltrait_energy.py",
     "scripts/external_eupolltrait_intake.py",
+    "scripts/external_eupolltrait_local_dispersion.py",
     "scripts/external_eupolltrait_month_match.py",
     "scripts/external_eupolltrait_multivariate.py",
     "scripts/external_eupolltrait_provenance.py",
@@ -848,7 +852,16 @@
     "paths": [
       "scripts/external_eupolltrait_validation_energy.py",
       ".github/workflows/external-eupolltrait-validation-energy.yml",
-      "docs/EXTERNAL_EUPOLLTRAIT_VALIDATION_ENERGY_20261128.md"
+      "docs/EXTERNAL_EUPOLLTRAIT_VALIDATION_ENERGY_20261128.md",
+      "results/20261128_external_euppollnet/eupolltrait_validation_energy_from_verified_job_log.json"
+    ]
+  },
+  "external_eupolltrait_local_dispersion_20261129": {
+    "scope": "Pinned external EuPollTrait/EuPPollNet only. Direct local distinct-species size dispersion on all eligible focal plants, fixed degrees and provenance-component crossed inference. Post-discovery, no own inputs.",
+    "paths": [
+      "scripts/external_eupolltrait_local_dispersion.py",
+      ".github/workflows/external-eupolltrait-local-dispersion.yml",
+      "docs/EXTERNAL_EUPOLLTRAIT_LOCAL_DISPERSION_20261129.md"
     ]
   }
 }
