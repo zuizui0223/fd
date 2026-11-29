@@ -58,6 +58,7 @@
     "docs/EXTERNAL_EMLN_SPATIAL_AUDIT_20261128.md",
     "docs/EXTERNAL_EMLN_TRAIT_TURNOVER_20261128.md",
     "docs/EXTERNAL_EUPOLLTRAIT_BEE_GENUS_COMPOSITION_20261129.md",
+    "docs/EXTERNAL_EUPOLLTRAIT_BOMBUS_CONTEXT_20261129.md",
     "docs/EXTERNAL_EUPOLLTRAIT_DISJOINT_VALIDATION_20261128.md",
     "docs/EXTERNAL_EUPOLLTRAIT_ENERGY_20261128.md",
     "docs/EXTERNAL_EUPOLLTRAIT_FLORAL_SYMMETRY_20261129.md",
@@ -118,6 +119,7 @@
     "results/20261128_external_euppollnet/channel_retention_from_verified_job_log.json",
     "results/20261128_external_euppollnet/curveball_from_verified_job_log.json",
     "results/20261128_external_euppollnet/eupolltrait_bee_genus_composition_verified.json",
+    "results/20261128_external_euppollnet/eupolltrait_bombus_context_verified.json",
     "results/20261128_external_euppollnet/eupolltrait_disjoint_validation_from_verified_job_log.json",
     "results/20261128_external_euppollnet/eupolltrait_energy_from_verified_job_log.json",
     "results/20261128_external_euppollnet/eupolltrait_floral_symmetry_verified.json",
@@ -971,7 +973,9 @@
     "scope": "Compare the size of bees recorded on the same opposite-symmetry plant pair at sites differing in Bombus representation on other plants, using pinned EuPPollNet, EuPollTrait and Wang sources.",
     "paths": [
       "scripts/external_eupolltrait_bombus_context.py",
-      ".github/workflows/external-eupolltrait-bombus-context.yml"
+      ".github/workflows/external-eupolltrait-bombus-context.yml",
+      "docs/EXTERNAL_EUPOLLTRAIT_BOMBUS_CONTEXT_20261129.md",
+      "results/20261128_external_euppollnet/eupolltrait_bombus_context_verified.json"
     ]
   }
 }
