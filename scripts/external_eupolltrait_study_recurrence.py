@@ -181,7 +181,8 @@ def check_replay(pooled, counts, means):
     np.testing.assert_allclose([pooled[k] for k in METRICS], means, rtol=0, atol=1e-10)
 
 
-def run():
+def validation_rows():
+    """Reconstruct both original endpoints on the complete validation cohort."""
     tax, measurements, _, pins = load_traits()
     traits, _ = corrected_traits(measurements, "bee")
     with TemporaryDirectory() as tmp:
@@ -199,9 +200,14 @@ def run():
     component_map, _ = components(metadata)
     # Each original function starts its own seed and processes the complete cohort in its original order.
     cross_rows, _ = network(validation, traits, "bee", tax)
+    local_rows, _ = local_network(validation, traits, tax)
+    return cross_rows, local_rows, studies, component_map, pins, network_pins
+
+
+def run():
+    cross_rows, local_rows, studies, component_map, pins, network_pins = validation_rows()
     cross, cross_pooled = summarize_endpoint(cross_rows, ["site_a", "site_b"])
     check_replay(cross_pooled, (19618, 8073, 405, 29), (0.5458305637068172, 0.6553615384540565, 0.10953097474723927))
-    local_rows, _ = local_network(validation, traits, tax)
     local, local_pooled = summarize_endpoint(local_rows, ["site"])
     check_replay(local_pooled, (4390, 630, 571, 33), (0.48664528505345983, 0.618983878340045, 0.1323385932865852))
     assert (set(cross) | set(local)) <= set(studies)

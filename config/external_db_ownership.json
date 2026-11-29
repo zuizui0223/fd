@@ -13,6 +13,7 @@
     ".github/workflows/external-eupolltrait-energy.yml",
     ".github/workflows/external-eupolltrait-intake.yml",
     ".github/workflows/external-eupolltrait-local-dispersion.yml",
+    ".github/workflows/external-eupolltrait-magnitude.yml",
     ".github/workflows/external-eupolltrait-month-match.yml",
     ".github/workflows/external-eupolltrait-multivariate.yml",
     ".github/workflows/external-eupolltrait-provenance.yml",
@@ -56,6 +57,7 @@
     "docs/EXTERNAL_EUPOLLTRAIT_ENERGY_20261128.md",
     "docs/EXTERNAL_EUPOLLTRAIT_INTAKE_20261128.md",
     "docs/EXTERNAL_EUPOLLTRAIT_LOCAL_DISPERSION_20261129.md",
+    "docs/EXTERNAL_EUPOLLTRAIT_MAGNITUDE_20261129.md",
     "docs/EXTERNAL_EUPOLLTRAIT_MONTH_MATCH_20261128.md",
     "docs/EXTERNAL_EUPOLLTRAIT_MULTIVARIATE_20261128.md",
     "docs/EXTERNAL_EUPOLLTRAIT_PROVENANCE_20261128.md",
@@ -122,6 +124,8 @@
     "scripts/audit_mdd_bat_diet_metadata.py",
     "scripts/bat_mdd_synonym_audit.py",
     "scripts/check_external_source_boundary.py",
+    "scripts/eupolltrait_disjoint_sites.py",
+    "scripts/eupolltrait_magnitude_inference.py",
     "scripts/export_mdd_bat_ranges.R",
     "scripts/external_emln_spatial_audit.py",
     "scripts/external_emln_trait_turnover.py",
@@ -129,6 +133,7 @@
     "scripts/external_eupolltrait_energy.py",
     "scripts/external_eupolltrait_intake.py",
     "scripts/external_eupolltrait_local_dispersion.py",
+    "scripts/external_eupolltrait_magnitude.py",
     "scripts/external_eupolltrait_month_match.py",
     "scripts/external_eupolltrait_multivariate.py",
     "scripts/external_eupolltrait_provenance.py",
@@ -885,6 +890,16 @@
       "results/20261128_external_euppollnet/eupolltrait_study_recurrence_verified.json",
       "results/20261128_external_euppollnet/bee_size_study_recurrence.svg",
       "scripts/plot_eupolltrait_study_recurrence.py"
+    ]
+  },
+  "external_eupolltrait_magnitude_20261129": {
+    "scope": "Exploratory association of validation survey estimates on absolute and proportional scales using pinned EuPPollNet and EuPollTrait, with disjoint-coordinate sensitivity and DOI/ORCID group bootstrap.",
+    "paths": [
+      "scripts/external_eupolltrait_magnitude.py",
+      "scripts/eupolltrait_disjoint_sites.py",
+      "scripts/eupolltrait_magnitude_inference.py",
+      ".github/workflows/external-eupolltrait-magnitude.yml",
+      "docs/EXTERNAL_EUPOLLTRAIT_MAGNITUDE_20261129.md"
     ]
   }
 }
