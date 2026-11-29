@@ -81,3 +81,7 @@ The same pair of flowering plants was compared at sites differing in bumblebee s
 ## Size coverage when Bombus went unrecorded on the same plant
 
 All visitors had 35.7% smaller geometric mean ITD in 6,986 annual comparisons at the site without a focal Bombus record. Restricting to the 5,283 comparisons with non-Bombus visitors on both sides, these other bees were 5.1% smaller on average (0.9 to 10.2% smaller). The focal shift after accounting for other flowers at the two sites was uncertain. At equal candidate richness, the closest non-Bombus visitor was farther in size from the focal bumblebee species. In samples with at least two candidates at both sites, the widening of the nearest log₂ ITD distance occurred in annual, same-month and discovery data. [Design, estimates and sensitivity analyses](EXTERNAL_EUPOLLTRAIT_BOMBUS_REPLACEMENT_20261129.md)
+
+## Local records of other bumblebee-sized bees
+
+At equal candidate richness, the cross-site widening of the nearest size distance on the focal plant exceeded that on other flowers by 0.052 log₂ ITD (0.008 to 0.111) across 1,982 annual comparisons, with the same direction in monthly and separate-survey comparisons. A closer candidate occurred on other flowers in 77.5% of weighted annual comparisons at sites with no focal Bombus record. Uniform drawing from the observed local pool predicted 79.5% at observed focal richness. The paired annual excess over this expectation was uncertain. [Local-pool methods and results](EXTERNAL_EUPOLLTRAIT_BOMBUS_POOL_20261129.md)
