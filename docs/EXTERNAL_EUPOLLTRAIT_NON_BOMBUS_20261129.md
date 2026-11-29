@@ -1,0 +1,12 @@
+# Is mean body-size conservation retained outside Bombus?
+
+## Post-tail-result robustness design (frozen before new outcomes)
+
+PR #87's strict general upper-versus-lower tail asymmetry failed (gain difference .055361, crossed interval [-.010802,.140118]; strict discovery -.039353). Preserve this failure. A separate question is whether the established mean ITD conservation depends on the widespread large-bodied Bombus genus.
+
+Remove every Bombus species from the trait carrier table before forming the local binary bee subwebs. Retain the identical source pins, exact species/family match, female/worker ITD QC, original metadata scopes and minimum five plants/five visitors per local subweb. Replay original pre-removal carrier visit/species counts (validation 438950/501; discovery 45164/484). Rebuild each site network, degrees, overlap and 399 fixed-degree draws with original code/seed; the accepted null draw criterion uses the observed shared count and original minimum acceptance. No reuse of full-web expected distances after changing the network. No taxonomic alias guessing.
+
+The sole primary endpoint is the validation mean cross-distance gain (null minus observed mean absolute log2 ITD between the two exclusive visitor sets, each nonempty). Use original pair/plant/year/study equal weights; DOI/ORCID-linked survey component x plant genus 9999 bootstrap, minimum 10 components/50 plants/20 genera/30 site pairs, lower interval and deletion minima positive. Report carrier loss, support, raw observed/null/gain. Separate discovery, strict both sides >=2, exclusion of discovery-linked components, and comparisons with neither focal site having a recognized Bombus record (whether trait linked or not) are descriptive. Tail endpoints from #87 are descriptive only; no new primary test of tail asymmetry or rescue. A supported non-Bombus gain demonstrates conditional morphological matching beyond inclusion of this genus, not that deleting Bombus causally preserves function. Because network eligibility, shared species and margins change, the new effect is not a paired causal difference from the full-web effect. Recorded absence is not actual absence. No pollen-transfer, multivariate functional-equivalence, island-specific or independent-replication claim. Archive aggregate outputs and all failures, no raw rows or personal identifiers. No thresholds changed after seeing outcomes.
+
+## Execution
+Workflow registered; no empirical outcome inspected yet.
