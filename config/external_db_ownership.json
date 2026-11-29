@@ -10,6 +10,7 @@
     ".github/workflows/external-emln-spatial-audit.yml",
     ".github/workflows/external-emln-trait-turnover.yml",
     ".github/workflows/external-eupolltrait-bee-genus-composition.yml",
+    ".github/workflows/external-eupolltrait-bombus-context.yml",
     ".github/workflows/external-eupolltrait-disjoint-validation.yml",
     ".github/workflows/external-eupolltrait-energy.yml",
     ".github/workflows/external-eupolltrait-floral-symmetry.yml",
@@ -147,6 +148,7 @@
     "scripts/external_emln_spatial_audit.py",
     "scripts/external_emln_trait_turnover.py",
     "scripts/external_eupolltrait_bee_genus_composition.py",
+    "scripts/external_eupolltrait_bombus_context.py",
     "scripts/external_eupolltrait_disjoint_validation.py",
     "scripts/external_eupolltrait_energy.py",
     "scripts/external_eupolltrait_floral_symmetry.py",
@@ -963,6 +965,13 @@
       "results/20261128_external_euppollnet/eupolltrait_bee_genus_composition_verified.json",
       "scripts/plot_eupolltrait_bee_genus_composition.py",
       "results/20261128_external_euppollnet/bee_size_genus_composition.svg"
+    ]
+  },
+  "external_eupolltrait_bombus_context_20261129": {
+    "scope": "Compare the size of bees recorded on the same opposite-symmetry plant pair at sites differing in Bombus representation on other plants, using pinned EuPPollNet, EuPollTrait and Wang sources.",
+    "paths": [
+      "scripts/external_eupolltrait_bombus_context.py",
+      ".github/workflows/external-eupolltrait-bombus-context.yml"
     ]
   }
 }
