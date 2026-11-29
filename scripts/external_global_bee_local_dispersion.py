@@ -128,7 +128,7 @@ def source_networks(data,studies,sites):
         ids=sorted({tid[s] for s in q.title})
         if ids:
             for i in ids[1:]:parent[root(i)]=root(ids[0])
-    nets=[];audit=collections.Counter()
+    nets=[];audit=collections.Counter();rejected=[]
     mm=m.set_index("net")
     with zipfile.ZipFile(io.BytesIO(data)) as z:
         names=[n for n in z.namelist() if n.lower().endswith(".csv") and not n.startswith("__MACOSX")]
@@ -155,7 +155,10 @@ def source_networks(data,studies,sites):
                 v=pd.DataFrame([x[1:] for x in rr[1:]]).apply(pd.to_numeric,errors="coerce").to_numpy(float)
                 if not np.isfinite(v).all() or (v<0).any() or not (v>0).any():continue
                 candidates.append((p,c,v))
-            if len(candidates)!=1:raise ValueError("Ambiguous/invalid positive matrix: "+net)
+            if len(candidates)!=1:
+                audit["invalid_or_ambiguous_matrix"]+=1
+                rejected.append({"network":net,"valid_numeric_rectangular_interpretations":len(candidates)})
+                continue
             p,c,v=candidates[0]
             assert v.shape==(len(p),len(c)) and v.shape[1]>=1 and (v>0).any()
             # Remove all duplicate normalized visitor IDs; no merger of morphotaxa.
@@ -167,7 +170,7 @@ def source_networks(data,studies,sites):
                 "plant":pkeys,"bee":bkeys,"matrix":v>0})
     assert nets and sum(int(n["matrix"].sum()) for n in nets)>0
     return nets,{"publisher_networks":80,"publisher_exact_titles":len(title),"region_networks":dict(collections.Counter(n["region"] for n in nets)),
-        "non_europe_networks":len(nets),"non_europe_titles":len({n["study"] for n in nets}),"non_europe_linked_groups":len({n["group"] for n in nets}),**dict(audit),
+        "rejected_matrices":rejected,"non_europe_networks":len(nets),"non_europe_titles":len({n["study"] for n in nets}),"non_europe_linked_groups":len({n["group"] for n in nets}),**dict(audit),
         "metadata_fields":list(si.columns[:27]),"no_date_or_doi_columns":not any(re.search(r"year|date|doi",c,re.I) for c in list(st.columns)+list(si.columns))}
 
 def run_panel(nets,tab,do_effect=True):

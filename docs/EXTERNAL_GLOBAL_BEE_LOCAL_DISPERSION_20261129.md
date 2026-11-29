@@ -19,3 +19,7 @@ Run 46268703097, job 141364464039, head e0283f8542e1d2c09204f91614eac576b70b7490
 ## Matrix delimiter repair
 
 Run 46268892586, job 141365056871, head 3db4adf5c0a57eddd4cd52bc1b9ee899a8ae07f8 completed but all non-European matrices had zero visitor columns, hence zero links. This is a parser defect, NOT failed trait coverage or an empirical null. Its effect fields were null; discard them. Metadata join succeeded: 47 non-European networks from 26 normalized titles/author-list groups, 33 excluded. Regions: North America 17, Neotropics 19, Africa 6, Oceania 4, Asia 1. Correct the delimiter with strict rectangular CSV parsing and require exactly one valid numeric positive matrix interpretation; fail closed on malformed matrices. The previously frozen trait screens and statistical gates are unchanged.
+
+## Per-network matrix quarantine
+
+Run 46269043553, job 141365539449, failed closed at EXO_023; boundary 46269043565 passed. An invalid/ambiguous matrix now fails closed **per network**, with its public network ID and number of valid interpretations recorded. No matrix is repaired, no delimiter is guessed, and no statistical or carrier gate is changed. Report the number of surviving networks explicitly; no prior zero-column output is valid.
