@@ -16,6 +16,7 @@
     ".github/workflows/external-eupolltrait-magnitude.yml",
     ".github/workflows/external-eupolltrait-month-match.yml",
     ".github/workflows/external-eupolltrait-multivariate.yml",
+    ".github/workflows/external-eupolltrait-plant-identity.yml",
     ".github/workflows/external-eupolltrait-provenance.yml",
     ".github/workflows/external-eupolltrait-size-qc-family.yml",
     ".github/workflows/external-eupolltrait-size-turnover.yml",
@@ -60,6 +61,7 @@
     "docs/EXTERNAL_EUPOLLTRAIT_MAGNITUDE_20261129.md",
     "docs/EXTERNAL_EUPOLLTRAIT_MONTH_MATCH_20261128.md",
     "docs/EXTERNAL_EUPOLLTRAIT_MULTIVARIATE_20261128.md",
+    "docs/EXTERNAL_EUPOLLTRAIT_PLANT_IDENTITY_20261129.md",
     "docs/EXTERNAL_EUPOLLTRAIT_PROVENANCE_20261128.md",
     "docs/EXTERNAL_EUPOLLTRAIT_SIZE_QC_FAMILY_20261128.md",
     "docs/EXTERNAL_EUPOLLTRAIT_SIZE_TURNOVER_20261128.md",
@@ -128,6 +130,8 @@
     "scripts/check_external_source_boundary.py",
     "scripts/eupolltrait_disjoint_sites.py",
     "scripts/eupolltrait_magnitude_inference.py",
+    "scripts/eupolltrait_plant_swap.py",
+    "scripts/eupolltrait_plant_swap_summary.py",
     "scripts/export_mdd_bat_ranges.R",
     "scripts/external_emln_spatial_audit.py",
     "scripts/external_emln_trait_turnover.py",
@@ -138,6 +142,7 @@
     "scripts/external_eupolltrait_magnitude.py",
     "scripts/external_eupolltrait_month_match.py",
     "scripts/external_eupolltrait_multivariate.py",
+    "scripts/external_eupolltrait_plant_identity.py",
     "scripts/external_eupolltrait_provenance.py",
     "scripts/external_eupolltrait_size_qc_family.py",
     "scripts/external_eupolltrait_size_turnover.py",
@@ -906,6 +911,16 @@
       "scripts/plot_eupolltrait_magnitude.py",
       "results/20261128_external_euppollnet/bee_size_magnitude.svg",
       "results/20261128_external_euppollnet/eupolltrait_magnitude_verified.json"
+    ]
+  },
+  "external_eupolltrait_plant_identity_20261129": {
+    "scope": "Reciprocal plant identity contrast within matched site and plant pairs in external publisher EuPPollNet and EuPollTrait; complete turnover on the two focal plants across sites.",
+    "paths": [
+      "scripts/external_eupolltrait_plant_identity.py",
+      "scripts/eupolltrait_plant_swap.py",
+      "scripts/eupolltrait_plant_swap_summary.py",
+      ".github/workflows/external-eupolltrait-plant-identity.yml",
+      "docs/EXTERNAL_EUPOLLTRAIT_PLANT_IDENTITY_20261129.md"
     ]
   }
 }
