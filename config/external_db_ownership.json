@@ -33,6 +33,7 @@
     ".github/workflows/external-euppollnet-architecture.yml",
     ".github/workflows/external-euppollnet-background-bombus.yml",
     ".github/workflows/external-euppollnet-bee-loss.yml",
+    ".github/workflows/external-euppollnet-bombus-gradient.yml",
     ".github/workflows/external-euppollnet-bombus-hoverfly.yml",
     ".github/workflows/external-euppollnet-channel-retention.yml",
     ".github/workflows/external-euppollnet-curveball.yml",
@@ -85,6 +86,7 @@
     "docs/EXTERNAL_EUPPOLLNET_ARCHITECTURE_20261128.md",
     "docs/EXTERNAL_EUPPOLLNET_BACKGROUND_BOMBUS_20261129.md",
     "docs/EXTERNAL_EUPPOLLNET_BEE_LOSS_20261128.md",
+    "docs/EXTERNAL_EUPPOLLNET_BOMBUS_GRADIENT_20261129.md",
     "docs/EXTERNAL_EUPPOLLNET_BOMBUS_HOVERFLY_20261129.md",
     "docs/EXTERNAL_EUPPOLLNET_CHANNEL_RETENTION_20261128.md",
     "docs/EXTERNAL_EUPPOLLNET_CURVEBALL_20261128.md",
@@ -187,6 +189,7 @@
     "scripts/external_euppollnet_architecture.py",
     "scripts/external_euppollnet_background_bombus.py",
     "scripts/external_euppollnet_bee_loss.py",
+    "scripts/external_euppollnet_bombus_gradient.py",
     "scripts/external_euppollnet_bombus_hoverfly.py",
     "scripts/external_euppollnet_channel_retention.py",
     "scripts/external_euppollnet_curveball.py",
@@ -1034,6 +1037,14 @@
       ".github/workflows/external-euppollnet-background-bombus.yml",
       "docs/EXTERNAL_EUPPOLLNET_BACKGROUND_BOMBUS_20261129.md",
       "results/20261128_external_euppollnet/euppollnet_background_bombus_from_verified_job_log.json"
+    ]
+  },
+  "external_euppollnet_bombus_gradient_20261129": {
+    "scope": "External-only pinned EuPPollNet/EuPollTrait; continuous background Bombus composition on matched non-focal shared plants; focal guild and size response, crossed linked-group/genus uncertainty. Distinct exploratory estimand from binary contrast.",
+    "paths": [
+      "scripts/external_euppollnet_bombus_gradient.py",
+      ".github/workflows/external-euppollnet-bombus-gradient.yml",
+      "docs/EXTERNAL_EUPPOLLNET_BOMBUS_GRADIENT_20261129.md"
     ]
   }
 }

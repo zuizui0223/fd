@@ -77,3 +77,5 @@ The [historical source-classification registry and validator in island PR #353](
 - In joint surveys of bees and hoverflies, a site without a focal bumblebee record showed little change in the hoverfly fraction among the other visitor species on that plant. Matching the number of interaction records greatly reduced the annual richness difference. [Cross-guild visitation and held-out focal dates](EXTERNAL_EUPPOLLNET_BOMBUS_HOVERFLY_20261129.md)
 
 - [Non-focal Bombus context](EXTERNAL_EUPPOLLNET_BACKGROUND_BOMBUS_20261129.md): binary matched other-flora exposure yielded 74 annual validation pairs/5 groups; frozen sample and effect gate failed, no geographic absence or substitution inference.
+
+- [Continuous non-focal Bombus gradient](EXTERNAL_EUPPOLLNET_BOMBUS_GRADIENT_20261129.md): design frozen, pending empirical output.
