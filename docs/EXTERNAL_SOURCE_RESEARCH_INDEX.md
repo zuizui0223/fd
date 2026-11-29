@@ -64,4 +64,5 @@ The [historical source-classification registry and validator in island PR #353](
 
 - [Validation cohort size distribution](EXTERNAL_EUPOLLTRAIT_VALIDATION_ENERGY_20261128.md): full validation half-energy +.074812 passes study/component gates; strict provenance and >=2-exclusive sensitivities fail.
 
-- [Direct local size dispersion](EXTERNAL_EUPOLLTRAIT_LOCAL_DISPERSION_20261129.md): new within-site distinct-pair endpoint independent of turnover selection, pending.
+- Direct local visitor size dispersion passed the primary validation criteria across 4,390 plant–site records. The gain was 0.132339 [0.061921, 0.203740] and the descriptive gain after excluding discovery-linked groups was 0.111533 [0.043915, 0.193118]. [Protocol and results](EXTERNAL_EUPOLLTRAIT_LOCAL_DISPERSION_20261129.md)
+- The manuscript results and figure report the within-site and cross-site species comparisons with their respective null models and sampling units. [Manuscript draft](EXTERNAL_BEE_SIZE_MANUSCRIPT_RESULTS_20261129.md)
