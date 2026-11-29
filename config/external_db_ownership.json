@@ -32,6 +32,7 @@
     ".github/workflows/external-eupolltrait-visitor-genus.yml",
     ".github/workflows/external-euppollnet-architecture.yml",
     ".github/workflows/external-euppollnet-bee-loss.yml",
+    ".github/workflows/external-euppollnet-bombus-hoverfly.yml",
     ".github/workflows/external-euppollnet-channel-retention.yml",
     ".github/workflows/external-euppollnet-curveball.yml",
     ".github/workflows/external-euppollnet-spatial-scaling.yml",
@@ -153,6 +154,7 @@
     "scripts/eupolltrait_matched_alternatives.py",
     "scripts/eupolltrait_plant_swap.py",
     "scripts/eupolltrait_plant_swap_summary.py",
+    "scripts/euppollnet_hoverfly_holdout.py",
     "scripts/export_mdd_bat_ranges.R",
     "scripts/external_emln_spatial_audit.py",
     "scripts/external_emln_trait_turnover.py",
@@ -179,6 +181,7 @@
     "scripts/external_eupolltrait_visitor_genus.py",
     "scripts/external_euppollnet_architecture.py",
     "scripts/external_euppollnet_bee_loss.py",
+    "scripts/external_euppollnet_bombus_hoverfly.py",
     "scripts/external_euppollnet_channel_retention.py",
     "scripts/external_euppollnet_curveball.py",
     "scripts/external_euppollnet_spatial_scaling.py",
@@ -1006,6 +1009,14 @@
       ".github/workflows/external-eupolltrait-bombus-pool.yml",
       "docs/EXTERNAL_EUPOLLTRAIT_BOMBUS_POOL_20261129.md",
       "results/20261128_external_euppollnet/eupolltrait_bombus_pool_verified.json"
+    ]
+  },
+  "external_euppollnet_bombus_hoverfly_20261129": {
+    "scope": "Compare hoverfly occurrence and species composition on the same plant across sites differing in recorded bumblebee visitation. Retain surveys documenting both bees and hoverflies, remove bumblebees from the focal richness denominator, and compare visitation on the same surrounding plants using publisher-pinned EuPPollNet records.",
+    "paths": [
+      "scripts/external_euppollnet_bombus_hoverfly.py",
+      "scripts/euppollnet_hoverfly_holdout.py",
+      ".github/workflows/external-euppollnet-bombus-hoverfly.yml"
     ]
   }
 }
