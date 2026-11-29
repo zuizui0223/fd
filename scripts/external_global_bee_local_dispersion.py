@@ -138,13 +138,26 @@ def source_networks(data,studies,sites):
             net=pathlib.PurePosixPath(name).stem;a=mm.loc[net]
             if pd.isna(a.region):audit["excluded_region_networks"]+=1;continue
             if not a.title or not a.authors:audit["excluded_source_metadata"]+=1;continue
-            raw=z.read(name);d,enc=read(raw)
-            header=next(csv.reader(io.StringIO(raw.decode("latin-1" if enc=="latin-1-byte-preserving" else enc,errors="strict"))))
-            if len(set(header))!=len(header):audit["duplicate_raw_headers"]+=1;continue
-            p=d.iloc[:,0].astype(str);c=list(d.columns[1:])
-            v=d.iloc[:,1:].apply(pd.to_numeric,errors="coerce").to_numpy(float)
-            if not np.isfinite(v).all() or (v<0).any() or p.duplicated().any():audit["invalid_matrix"]+=1;continue
-            if not len(v):audit["empty_matrix"]+=1;continue
+            raw=z.read(name)
+            for enc in ("utf-8-sig","cp1252","latin-1"):
+                try:txt=raw.decode(enc);break
+                except UnicodeDecodeError:continue
+            # Each matrix must be rectangular with >=1 numeric visitor column,
+            # distinct raw headers, a plant row label and positive links.
+            candidates=[]
+            for sep in (",",";","\t"):
+                rr=list(csv.reader(io.StringIO(txt),delimiter=sep))
+                if len(rr)<2 or len(rr[0])<2 or any(len(x)!=len(rr[0]) for x in rr):continue
+                header=rr[0]
+                if len(set(header))!=len(header):continue
+                p=pd.Series([x[0] for x in rr[1:]],dtype=str);c=header[1:]
+                if p.eq("").any() or p.duplicated().any():continue
+                v=pd.DataFrame([x[1:] for x in rr[1:]]).apply(pd.to_numeric,errors="coerce").to_numpy(float)
+                if not np.isfinite(v).all() or (v<0).any() or not (v>0).any():continue
+                candidates.append((p,c,v))
+            if len(candidates)!=1:raise ValueError("Ambiguous/invalid positive matrix: "+net)
+            p,c,v=candidates[0]
+            assert v.shape==(len(p),len(c)) and v.shape[1]>=1 and (v>0).any()
             # Remove all duplicate normalized visitor IDs; no merger of morphotaxa.
             names_b=[key(x) for x in c];counts=collections.Counter(x for x in names_b if x)
             bkeys=[x if x and counts[x]==1 else None for x in names_b]
@@ -152,6 +165,7 @@ def source_networks(data,studies,sites):
             pkeys=[x.capitalize() if x and pc[x]==1 else None for x in pkeys]
             nets.append({"id":net,"study":str(tid[a.title]),"group":str(root(tid[a.title])),"region":a.region,
                 "plant":pkeys,"bee":bkeys,"matrix":v>0})
+    assert nets and sum(int(n["matrix"].sum()) for n in nets)>0
     return nets,{"publisher_networks":80,"publisher_exact_titles":len(title),"region_networks":dict(collections.Counter(n["region"] for n in nets)),
         "non_europe_networks":len(nets),"non_europe_titles":len({n["study"] for n in nets}),"non_europe_linked_groups":len({n["group"] for n in nets}),**dict(audit),
         "metadata_fields":list(si.columns[:27]),"no_date_or_doi_columns":not any(re.search(r"year|date|doi",c,re.I) for c in list(st.columns)+list(si.columns))}
