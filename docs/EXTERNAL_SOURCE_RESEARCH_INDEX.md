@@ -80,4 +80,4 @@ The [historical source-classification registry and validator in island PR #353](
 
 - [Continuous non-focal Bombus gradient](EXTERNAL_EUPPOLLNET_BOMBUS_GRADIENT_20261129.md): 4839 annual comparisons/10 linked groups, primary crossed interval spans zero; no supported general cross-guild or size response.
 
-- [Matched floral symmetry moderation](EXTERNAL_EUPPOLLNET_SYMMETRY_GRADIENT_20261129.md): frozen direct opposite-symmetry response contrast; pending results.
+- [Matched floral symmetry moderation](EXTERNAL_EUPPOLLNET_SYMMETRY_GRADIENT_20261129.md): 980 annual quartets/8 linked groups; primary sample and effect gates not met; record fraction contrast exploratory, no demonstrated differential response.
