@@ -86,4 +86,4 @@ The [historical source-classification registry and validator in island PR #353](
 
 - [Geographic replication of local bee size dispersion](EXTERNAL_GLOBAL_BEE_LOCAL_DISPERSION_20261129.md): 46 non-European matrices; primary direct-method carrier gate zero, exploratory North American 15 networks/7 groups gain .034397 [−.032428,.092869], not supported.
 
-- [Primary measurement source audit](EXTERNAL_GLOBAL_BEE_PRIMARY_SOURCE_AUDIT_20261129.md): review original references and separately pinned Kendall measured ITD; pending results.
+- [Primary measurement source audit](EXTERNAL_GLOBAL_BEE_PRIMARY_SOURCE_AUDIT_20261129.md): Kendall 12 North American networks/4 groups, gain .050482 [−.015679,.123856], unsupported; four original references explicitly document direct ITD, row grain audit needed.
