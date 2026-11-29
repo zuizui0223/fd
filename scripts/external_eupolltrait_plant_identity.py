@@ -47,9 +47,12 @@ def one_panel(visits, traits, group_map, monthly=False, compare_genera=False):
     rows, flow = contrast_rows(source, traits, month=monthly)
     out = {"flow": flow, "all_plants": summarize(rows, group_map, monthly=monthly)}
     if compare_genera:
+        from eupolltrait_matched_alternatives import matched_alternatives
+
         same_genus = rows.plant_a.str.split().str[0].eq(rows.plant_b.str.split().str[0])
         out["congeneric_focal_plants"] = summarize(rows.loc[same_genus], group_map)
         out["different_focal_genera"] = summarize(rows.loc[~same_genus], group_map)
+        out["matched_alternatives"] = matched_alternatives(rows, group_map)
     return out
 
 
@@ -86,6 +89,7 @@ def analyze(raw, metadata, taxonomy, traits):
 def main():
     from eupolltrait_plant_swap import self_test as quartet_test
     from eupolltrait_plant_swap_summary import self_test as summary_test
+    from eupolltrait_matched_alternatives import self_test as alternatives_test
 
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out", type=Path)
@@ -93,6 +97,7 @@ def main():
     args = parser.parse_args()
     quartet_test()
     summary_test()
+    alternatives_test()
     if args.self_test:
         return
     if args.out is None:
