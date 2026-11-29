@@ -1,0 +1,1200 @@
+{
+  "receipt": {
+    "head_sha": "400dc78dcb807f174d13c29f63c99f8b2b022632",
+    "run_id": 46236703908,
+    "job_id": 141264223255,
+    "artifact_id": 15299942407,
+    "artifact_zip_sha256": "79f58d376d2b7299944460ebfcf3e95c455f708ccea0fb44b3f6ddc34daa1d69",
+    "artifact_member": "bee_genus_composition.json",
+    "artifact_member_sha256": "333c982a728ff18a5a137cab58883cad7f641a76b8e7e451d78c646473f7ffc8",
+    "artifact_matches_complete_job_result": true,
+    "comparison_tolerance": 1e-12,
+    "local_and_independent_max_absolute_difference": 2.220446049250313e-16,
+    "reproduction": "All three original directional contrasts were reproduced from the previous verified output; full empirical panels were independently rerun locally. A separate roster reconstruction verified the size partition and shares, paired Bombus exclusion, direct within-genus results and the annual non-Bombus genus contributions."
+  },
+  "result": {
+    "source_pins": {
+      "bee_traits": {
+        "archive_sha256": "b6e6b2c0b9f4c348e11185382d3f604610d1aad4181b0088b18a146f6180f782",
+        "dwc_taxon_core_bees_hoverflies.csv": {
+          "sha256": "17e487ecfe775858b786ca0e4e0e60529d5b7adfc670d18bde00d8f2ee193a2c",
+          "encoding": "utf-8-sig"
+        },
+        "dwc_mof_bees_hoverflies.csv": {
+          "sha256": "4c8f13913775483d458ed5e4f7946e6518873ed3b455a209b775bfa9c1cc310d",
+          "encoding": "cp1252"
+        },
+        "trait_metadata.csv": {
+          "sha256": "fae52c364472e36958e49864d509fb3e8c7828aee8b795ae6a4c7ce470292378",
+          "encoding": "utf-8-sig"
+        }
+      },
+      "flowers": {
+        "AngSplist_Symmetry20230625_Updated.rdata": {
+          "md5": "548c12e053d348696f4481d7d2c7104f",
+          "sha256": "c381206d3f99825fc766e66425a123cea055682432e448358727ecf831d5c45b"
+        },
+        "README.txt": {
+          "md5": "e3cea11344201ef4d385be0c6ecb8b75",
+          "sha256": "33f58031d1d6fab535e2e3cf13502d87fbe4d2c4d956ef8c27589307caad8baa"
+        }
+      },
+      "network": {
+        "Interaction_data.csv.gz": {
+          "sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+          "expected_sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+          "bytes": 2374060,
+          "git_blob": "6e639d4af81feee76eefa6804622f8b901c39feb"
+        },
+        "Metadata.csv": {
+          "sha256": "adb396f31e7e7e3257425872b92d56c1051ca05849c6228a39675a71364d4833",
+          "expected_sha256": null,
+          "bytes": 28483,
+          "git_blob": "f9708e2f2b142ab2437a8be9d16e33aaefdef0ed"
+        }
+      }
+    },
+    "source_reference": {
+      "bombus_mean": 2.1372191904962343,
+      "other_mean": 1.0362860640659153,
+      "species": 1754,
+      "genera": 74,
+      "bombus_species": 58
+    },
+    "group_bootstrap": {
+      "draws": 9999,
+      "seed": 20261129
+    },
+    "validation": {
+      "decomposition": {
+        "quartets": 2964,
+        "plant_pairs": 646,
+        "site_pairs_within_study_year": 1397,
+        "studies": 21,
+        "groups": 13,
+        "metrics": {
+          "full": {
+            "estimate": 0.4536135419576392,
+            "ci95": [
+              0.2679742476463644,
+              0.6018772522210639
+            ],
+            "delete_group_difference_range": [
+              0.3711969453983388,
+              0.4864873940756686
+            ],
+            "positive_studies": 18,
+            "negative_studies": 3
+          },
+          "genus": {
+            "estimate": 0.4590440084005535,
+            "ci95": [
+              0.2858718717590288,
+              0.5943112995803496
+            ],
+            "delete_group_difference_range": [
+              0.38644605585354025,
+              0.48416374963494124
+            ],
+            "positive_studies": 18,
+            "negative_studies": 2
+          },
+          "within": {
+            "estimate": -0.005430466442914351,
+            "ci95": [
+              -0.0462877357710351,
+              0.02945036524219339
+            ],
+            "delete_group_difference_range": [
+              -0.016098610562262618,
+              0.00569032487887524
+            ],
+            "positive_studies": 11,
+            "negative_studies": 10
+          },
+          "bombus_mix": {
+            "estimate": 0.27030289628592596,
+            "ci95": [
+              0.11584602666515606,
+              0.39016280329985437
+            ],
+            "delete_group_difference_range": [
+              0.1992363029918681,
+              0.2957423620725809
+            ],
+            "positive_studies": 18,
+            "negative_studies": 2
+          },
+          "other_genus_mix": {
+            "estimate": 0.18874111211462755,
+            "ci95": [
+              0.1435176922176931,
+              0.2320453599798391
+            ],
+            "delete_group_difference_range": [
+              0.17738524379122786,
+              0.1995016079738548
+            ],
+            "positive_studies": 18,
+            "negative_studies": 2
+          },
+          "bombus_bilateral": {
+            "estimate": 0.5246259745730077,
+            "ci95": [
+              0.40203939062959615,
+              0.6334973108026944
+            ],
+            "delete_group_difference_range": [
+              0.5008572733016581,
+              0.5529870787903977
+            ],
+            "positive_studies": 21,
+            "negative_studies": 0
+          },
+          "bombus_radial": {
+            "estimate": 0.2847883195750242,
+            "ci95": [
+              0.18209852921351408,
+              0.4338815115944868
+            ],
+            "delete_group_difference_range": [
+              0.2488973727076778,
+              0.33128162332376937
+            ],
+            "positive_studies": 21,
+            "negative_studies": 0
+          },
+          "bombus_share_gap": {
+            "estimate": 0.23983765499798343,
+            "ci95": [
+              0.10278927735504087,
+              0.34618841712998993
+            ],
+            "delete_group_difference_range": [
+              0.17678082017105406,
+              0.26240989489073974
+            ],
+            "positive_studies": 18,
+            "negative_studies": 2
+          },
+          "source_genus": {
+            "estimate": 0.46655338169462574,
+            "ci95": [
+              0.2931663223288352,
+              0.6019796566355599
+            ],
+            "delete_group_difference_range": [
+              0.39436249799038603,
+              0.4915706058080335
+            ],
+            "positive_studies": 18,
+            "negative_studies": 2
+          },
+          "source_within": {
+            "estimate": -0.012939839736986597,
+            "ci95": [
+              -0.05506391942027242,
+              0.022965639082151396
+            ],
+            "delete_group_difference_range": [
+              -0.023692718119948948,
+              -0.0013485779972620536
+            ],
+            "positive_studies": 9,
+            "negative_studies": 12
+          }
+        }
+      },
+      "without_bombus": {
+        "quartets": 1628,
+        "plant_pairs": 351,
+        "site_pairs_within_study_year": 892,
+        "studies": 16,
+        "groups": 10,
+        "metrics": {
+          "full": {
+            "estimate": 0.46511958091847244,
+            "ci95": [
+              0.38324066198151663,
+              0.5365739868089
+            ],
+            "delete_group_difference_range": [
+              0.4174203612939273,
+              0.48304347606961656
+            ],
+            "positive_studies": 16,
+            "negative_studies": 0
+          },
+          "no_bombus": {
+            "estimate": 0.3499421677188832,
+            "ci95": [
+              0.27545987481869716,
+              0.42079857975209134
+            ],
+            "delete_group_difference_range": [
+              0.3014057807838391,
+              0.3630753528789529
+            ],
+            "positive_studies": 16,
+            "negative_studies": 0
+          },
+          "loss": {
+            "estimate": 0.11517741319958923,
+            "ci95": [
+              0.07623559859842725,
+              0.15772001015223605
+            ],
+            "delete_group_difference_range": [
+              0.09893505091973046,
+              0.1219190619425223
+            ],
+            "positive_studies": 15,
+            "negative_studies": 1
+          },
+          "no_bombus_genus": {
+            "estimate": 0.3197868092772685,
+            "ci95": [
+              0.25627552986970875,
+              0.37768594128228167
+            ],
+            "delete_group_difference_range": [
+              0.30272134743309115,
+              0.3334706083490923
+            ],
+            "positive_studies": 16,
+            "negative_studies": 0
+          },
+          "no_bombus_within": {
+            "estimate": 0.03015535844161471,
+            "ci95": [
+              -0.046051064579475845,
+              0.089977607851752
+            ],
+            "delete_group_difference_range": [
+              -0.0013155666492519758,
+              0.04343282289143138
+            ],
+            "positive_studies": 10,
+            "negative_studies": 6
+          }
+        }
+      },
+      "shared_genera_at_both_sites": {
+        "quartets": 611,
+        "plant_pairs": 206,
+        "site_pairs_within_study_year": 462,
+        "studies": 18,
+        "groups": 12,
+        "metrics": {
+          "full": {
+            "estimate": 0.12285280737271023,
+            "ci95": [
+              0.03966843301031578,
+              0.1991182644702948
+            ],
+            "delete_group_difference_range": [
+              0.10100760150009715,
+              0.14121891950293947
+            ],
+            "positive_studies": 14,
+            "negative_studies": 4
+          },
+          "common": {
+            "estimate": 0.005201173195504696,
+            "ci95": [
+              -0.037090646411837104,
+              0.04800388475583717
+            ],
+            "delete_group_difference_range": [
+              -0.0077593727011974,
+              0.020950884504502283
+            ],
+            "positive_studies": 8,
+            "negative_studies": 10
+          }
+        }
+      },
+      "different_memberships_at_both_sites": {
+        "quartets": 297,
+        "plant_pairs": 136,
+        "site_pairs_within_study_year": 229,
+        "studies": 17,
+        "groups": 11,
+        "metrics": {
+          "full": {
+            "estimate": 0.15943206323117626,
+            "ci95": [
+              0.07798443814506952,
+              0.24674431757040657
+            ],
+            "delete_group_difference_range": [
+              0.1350355706927895,
+              0.18522592809928906
+            ],
+            "positive_studies": 13,
+            "negative_studies": 4
+          },
+          "different_membership": {
+            "estimate": 0.013128586305556633,
+            "ci95": [
+              -0.04414898970405091,
+              0.08481170750458888
+            ],
+            "delete_group_difference_range": [
+              -0.005642843627665018,
+              0.03362916293877322
+            ],
+            "positive_studies": 8,
+            "negative_studies": 9
+          }
+        }
+      },
+      "retention": {
+        "quartets_with_bombus": 2419,
+        "retained_with_bombus_originally": 1083,
+        "retained_without_bombus_originally": 545,
+        "excluded_empty_after_bombus_deletion": 1336
+      },
+      "shared_genus_site_counts": {
+        "genus_site_occurrences": 1427,
+        "changed_memberships": 955
+      },
+      "cohort_reference": {
+        "bombus_mean": 2.130129365363204,
+        "other_mean": 1.0031049359082098,
+        "species": 501,
+        "genera": 52,
+        "bombus_species": 39
+      },
+      "bombus_fraction_of_genus": {
+        "estimate": 0.5888387416878439,
+        "ci95": [
+          0.3871087586459679,
+          0.6783533055798278
+        ],
+        "positive_denominator_draws": 9999
+      },
+      "non_bombus_genus_attribution": {
+        "amegilla": {
+          "bilateral_fraction": 0.00010113268608414239,
+          "radial_fraction": 0.0,
+          "genus_contribution": 9.070397238212446e-05
+        },
+        "ammobates": {
+          "bilateral_fraction": 0.0004144404675450427,
+          "radial_fraction": 0.0,
+          "genus_contribution": -5.287735998151598e-05
+        },
+        "andrena": {
+          "bilateral_fraction": 0.11822348199208525,
+          "radial_fraction": 0.12109363877786507,
+          "genus_contribution": -0.00022033667721737507
+        },
+        "anthidiellum": {
+          "bilateral_fraction": 0.020219223120390314,
+          "radial_fraction": 0.0017916475292022596,
+          "genus_contribution": 0.0038885845954336916
+        },
+        "anthidium": {
+          "bilateral_fraction": 0.017158300275451892,
+          "radial_fraction": 0.002464479646661635,
+          "genus_contribution": 0.010365160867206024
+        },
+        "anthophora": {
+          "bilateral_fraction": 0.017777222696869762,
+          "radial_fraction": 0.004249555380758271,
+          "genus_contribution": 0.011715410818171054
+        },
+        "apis": {
+          "bilateral_fraction": 0.13735885327582456,
+          "radial_fraction": 0.04763184065219678,
+          "genus_contribution": 0.0526391192182243
+        },
+        "ceratina": {
+          "bilateral_fraction": 0.021695371868346917,
+          "radial_fraction": 0.010392867928106408,
+          "genus_contribution": -0.004537453018318328
+        },
+        "chelostoma": {
+          "bilateral_fraction": 0.003086074273459384,
+          "radial_fraction": 0.07250614946768577,
+          "genus_contribution": 0.04535379586103235
+        },
+        "coelioxys": {
+          "bilateral_fraction": 0.0025155578770440913,
+          "radial_fraction": 0.0008928571428571428,
+          "genus_contribution": 0.0006039518197229586
+        },
+        "colletes": {
+          "bilateral_fraction": 0.001763501213592233,
+          "radial_fraction": 0.005646379886831275,
+          "genus_contribution": -0.0016702054993269653
+        },
+        "dasypoda": {
+          "bilateral_fraction": 0.0044811216828552405,
+          "radial_fraction": 0.0030623053948536485,
+          "genus_contribution": 0.0009220000313548535
+        },
+        "dufourea": {
+          "bilateral_fraction": 0.0,
+          "radial_fraction": 0.001274956597222222,
+          "genus_contribution": 0.0007983195946977613
+        },
+        "epeolus": {
+          "bilateral_fraction": 0.00043866302588996763,
+          "radial_fraction": 0.0019162735849056604,
+          "genus_contribution": 0.00016503578597995382
+        },
+        "eucera": {
+          "bilateral_fraction": 0.034702951194554445,
+          "radial_fraction": 0.005137159160598829,
+          "genus_contribution": 0.023135963991488057
+        },
+        "flavipanurgus": {
+          "bilateral_fraction": 0.0,
+          "radial_fraction": 0.0010560641686177838,
+          "genus_contribution": 2.630582577099607e-05
+        },
+        "halictus": {
+          "bilateral_fraction": 0.040088709102365505,
+          "radial_fraction": 0.07763685461252634,
+          "genus_contribution": -0.004392078253308082
+        },
+        "heriades": {
+          "bilateral_fraction": 0.002239506058458938,
+          "radial_fraction": 0.0009394103514491467,
+          "genus_contribution": -0.0006070132449549526
+        },
+        "hoplitis": {
+          "bilateral_fraction": 0.026922871557568166,
+          "radial_fraction": 0.009047946916178759,
+          "genus_contribution": 0.0029187466686161657
+        },
+        "hylaeus": {
+          "bilateral_fraction": 0.032863207154680246,
+          "radial_fraction": 0.03212576374803626,
+          "genus_contribution": -0.0005176616607375061
+        },
+        "lasioglossum": {
+          "bilateral_fraction": 0.23761041317740042,
+          "radial_fraction": 0.46492027326615615,
+          "genus_contribution": 0.11379236476450552
+        },
+        "macropis": {
+          "bilateral_fraction": 0.0,
+          "radial_fraction": 0.0005296610169491525,
+          "genus_contribution": -6.550738870670109e-05
+        },
+        "megachile": {
+          "bilateral_fraction": 0.07331970299270758,
+          "radial_fraction": 0.010751114569747484,
+          "genus_contribution": 0.042165309671164414
+        },
+        "melecta": {
+          "bilateral_fraction": 0.0015046296296296296,
+          "radial_fraction": 0.0,
+          "genus_contribution": 0.001265211320118231
+        },
+        "melitta": {
+          "bilateral_fraction": 0.009568843984962406,
+          "radial_fraction": 0.013096246412197565,
+          "genus_contribution": -0.0015479888876984702
+        },
+        "nomada": {
+          "bilateral_fraction": 0.0016513001223290365,
+          "radial_fraction": 0.007645577630140023,
+          "genus_contribution": 0.0015987907228888303
+        },
+        "nomiapis": {
+          "bilateral_fraction": 0.0023564243699039883,
+          "radial_fraction": 0.003454552665555137,
+          "genus_contribution": -7.825758639374336e-05
+        },
+        "osmia": {
+          "bilateral_fraction": 0.08824298528802736,
+          "radial_fraction": 0.02792477505946738,
+          "genus_contribution": 0.01834092926119076
+        },
+        "panurginus": {
+          "bilateral_fraction": 0.001736111111111111,
+          "radial_fraction": 0.006528936806203963,
+          "genus_contribution": 0.0032103186406195186
+        },
+        "panurgus": {
+          "bilateral_fraction": 0.0,
+          "radial_fraction": 0.002787214047317477,
+          "genus_contribution": 0.00013472243291897296
+        },
+        "pasites": {
+          "bilateral_fraction": 0.00021129656285037149,
+          "radial_fraction": 0.0,
+          "genus_contribution": -0.00010292039819504337
+        },
+        "protosmia": {
+          "bilateral_fraction": 0.0013020833333333333,
+          "radial_fraction": 0.0005281654038930387,
+          "genus_contribution": -0.0003014977485370976
+        },
+        "pseudoanthidium": {
+          "bilateral_fraction": 0.0010836114112345485,
+          "radial_fraction": 0.0,
+          "genus_contribution": 0.0002564547294178502
+        },
+        "rhodanthidium": {
+          "bilateral_fraction": 0.007211934595732395,
+          "radial_fraction": 0.0030849045917469113,
+          "genus_contribution": 0.002884116312251153
+        },
+        "rhophitoides": {
+          "bilateral_fraction": 0.0,
+          "radial_fraction": 0.000349702380952381,
+          "genus_contribution": 3.230280415363817e-05
+        },
+        "rophites": {
+          "bilateral_fraction": 0.003295062595809913,
+          "radial_fraction": 0.0,
+          "genus_contribution": 0.0005169208897726864
+        },
+        "seladonia": {
+          "bilateral_fraction": 0.07120762201567399,
+          "radial_fraction": 0.05425161889580922,
+          "genus_contribution": -0.008750123339996353
+        },
+        "sphecodes": {
+          "bilateral_fraction": 0.006049972460351686,
+          "radial_fraction": 0.0043350833984959,
+          "genus_contribution": -0.0008331160871902304
+        },
+        "stelis": {
+          "bilateral_fraction": 0.002878726540045102,
+          "radial_fraction": 0.0,
+          "genus_contribution": -0.0005650684279287164
+        },
+        "tetralonia": {
+          "bilateral_fraction": 0.0,
+          "radial_fraction": 0.0007556809264966045,
+          "genus_contribution": -0.0003718490424970876
+        },
+        "thyreus": {
+          "bilateral_fraction": 0.0008514085932727,
+          "radial_fraction": 0.0,
+          "genus_contribution": 0.0005014420724065966
+        },
+        "trachusa": {
+          "bilateral_fraction": 0.006272248365980438,
+          "radial_fraction": 0.000168554476806904,
+          "genus_contribution": 0.004659651849489228
+        },
+        "xylocopa": {
+          "bilateral_fraction": 0.0015954333265778644,
+          "radial_fraction": 2.178750551146384e-05,
+          "genus_contribution": 0.0024191293772789705
+        }
+      }
+    },
+    "validation_same_month": {
+      "decomposition": {
+        "quartets": 510,
+        "plant_pairs": 142,
+        "site_pairs_within_study_year": 287,
+        "studies": 10,
+        "groups": 8,
+        "metrics": {
+          "full": {
+            "estimate": 0.4594336041771282,
+            "ci95": [
+              0.23704430244463448,
+              0.6835649558181197
+            ],
+            "delete_group_difference_range": [
+              0.3647415099164223,
+              0.5220390351776012
+            ],
+            "positive_studies": 9,
+            "negative_studies": 1
+          },
+          "genus": {
+            "estimate": 0.4760046896600235,
+            "ci95": [
+              0.28016235900541336,
+              0.6730301936233215
+            ],
+            "delete_group_difference_range": [
+              0.41306777353172175,
+              0.5523411140522914
+            ],
+            "positive_studies": 9,
+            "negative_studies": 0
+          },
+          "within": {
+            "estimate": -0.016571085482895383,
+            "ci95": [
+              -0.10475595077697149,
+              0.04511512844861396
+            ],
+            "delete_group_difference_range": [
+              -0.048326263615299514,
+              -0.0003659783029410517
+            ],
+            "positive_studies": 5,
+            "negative_studies": 5
+          },
+          "bombus_mix": {
+            "estimate": 0.22618116604576172,
+            "ci95": [
+              0.10132793623363087,
+              0.36571751807519637
+            ],
+            "delete_group_difference_range": [
+              0.18344379872971656,
+              0.26504339528138743
+            ],
+            "positive_studies": 8,
+            "negative_studies": 0
+          },
+          "other_genus_mix": {
+            "estimate": 0.24982352361426186,
+            "ci95": [
+              0.1440946783924416,
+              0.36527008384215975
+            ],
+            "delete_group_difference_range": [
+              0.21480764667332305,
+              0.28729771877090404
+            ],
+            "positive_studies": 9,
+            "negative_studies": 0
+          },
+          "bombus_bilateral": {
+            "estimate": 0.4143930521539767,
+            "ci95": [
+              0.2449802544003653,
+              0.6262062942482864
+            ],
+            "delete_group_difference_range": [
+              0.34932561350441854,
+              0.46043672461552965
+            ],
+            "positive_studies": 9,
+            "negative_studies": 0
+          },
+          "bombus_radial": {
+            "estimate": 0.2137042648176292,
+            "ci95": [
+              0.05995426481762918,
+              0.44523204259540694
+            ],
+            "delete_group_difference_range": [
+              0.126338072019588,
+              0.25801574768870317
+            ],
+            "positive_studies": 7,
+            "negative_studies": 0
+          },
+          "bombus_share_gap": {
+            "estimate": 0.20068878733634757,
+            "ci95": [
+              0.08990748876901541,
+              0.324498305908107
+            ],
+            "delete_group_difference_range": [
+              0.16276825411710572,
+              0.2351709407129329
+            ],
+            "positive_studies": 8,
+            "negative_studies": 0
+          },
+          "source_genus": {
+            "estimate": 0.4786995737078795,
+            "ci95": [
+              0.2838284290855465,
+              0.6744449310782809
+            ],
+            "delete_group_difference_range": [
+              0.4187111220655917,
+              0.5533438185099157
+            ],
+            "positive_studies": 9,
+            "negative_studies": 0
+          },
+          "source_within": {
+            "estimate": -0.019265969530751305,
+            "ci95": [
+              -0.10626004867457511,
+              0.04518751346951047
+            ],
+            "delete_group_difference_range": [
+              -0.053969612149169434,
+              -0.004430711733800501
+            ],
+            "positive_studies": 5,
+            "negative_studies": 5
+          }
+        }
+      },
+      "without_bombus": {
+        "quartets": 299,
+        "plant_pairs": 71,
+        "site_pairs_within_study_year": 211,
+        "studies": 8,
+        "groups": 7,
+        "metrics": {
+          "full": {
+            "estimate": 0.34845817915869,
+            "ci95": [
+              0.2686465780121777,
+              0.427027786538951
+            ],
+            "delete_group_difference_range": [
+              0.33034095510084466,
+              0.37547263793116414
+            ],
+            "positive_studies": 8,
+            "negative_studies": 0
+          },
+          "no_bombus": {
+            "estimate": 0.25574236649750653,
+            "ci95": [
+              0.12034194511633992,
+              0.36655246412751247
+            ],
+            "delete_group_difference_range": [
+              0.22588753708273449,
+              0.3062958902909921
+            ],
+            "positive_studies": 7,
+            "negative_studies": 1
+          },
+          "loss": {
+            "estimate": 0.09271581266118345,
+            "ci95": [
+              0.04049459635481575,
+              0.1582719386839079
+            ],
+            "delete_group_difference_range": [
+              0.06917674764017205,
+              0.10596092875563823
+            ],
+            "positive_studies": 6,
+            "negative_studies": 0
+          },
+          "no_bombus_genus": {
+            "estimate": 0.2766335012641111,
+            "ci95": [
+              0.18934319721735737,
+              0.3942014009914888
+            ],
+            "delete_group_difference_range": [
+              0.23544308486145402,
+              0.3107825706585285
+            ],
+            "positive_studies": 8,
+            "negative_studies": 0
+          },
+          "no_bombus_within": {
+            "estimate": -0.020891134766604643,
+            "ci95": [
+              -0.12183443644812138,
+              0.062083808661261654
+            ],
+            "delete_group_difference_range": [
+              -0.06248266880698309,
+              0.004265740076598725
+            ],
+            "positive_studies": 3,
+            "negative_studies": 5
+          }
+        }
+      },
+      "shared_genera_at_both_sites": {
+        "quartets": 99,
+        "plant_pairs": 47,
+        "site_pairs_within_study_year": 82,
+        "studies": 9,
+        "groups": 8,
+        "metrics": {
+          "full": {
+            "estimate": 0.2173692189811944,
+            "ci95": [
+              0.07624492792944901,
+              0.3527879361899908
+            ],
+            "delete_group_difference_range": [
+              0.1715714988523623,
+              0.2575422807072346
+            ],
+            "positive_studies": 7,
+            "negative_studies": 2
+          },
+          "common": {
+            "estimate": -0.012757116781798012,
+            "ci95": [
+              -0.07561656198446659,
+              0.04161897432305938
+            ],
+            "delete_group_difference_range": [
+              -0.04002443273279642,
+              -3.8791914255408184e-05
+            ],
+            "positive_studies": 4,
+            "negative_studies": 5
+          }
+        }
+      },
+      "different_memberships_at_both_sites": {
+        "quartets": 46,
+        "plant_pairs": 32,
+        "site_pairs_within_study_year": 39,
+        "studies": 9,
+        "groups": 8,
+        "metrics": {
+          "full": {
+            "estimate": 0.20092652809100575,
+            "ci95": [
+              0.052280993513565265,
+              0.34189443718975737
+            ],
+            "delete_group_difference_range": [
+              0.15307347160090007,
+              0.23949853711432048
+            ],
+            "positive_studies": 6,
+            "negative_studies": 3
+          },
+          "different_membership": {
+            "estimate": -0.03522534953761368,
+            "ci95": [
+              -0.16087083138539732,
+              0.07537811415001269
+            ],
+            "delete_group_difference_range": [
+              -0.09869422336068934,
+              0.0033872150693188864
+            ],
+            "positive_studies": 4,
+            "negative_studies": 5
+          }
+        }
+      },
+      "retention": {
+        "quartets_with_bombus": 369,
+        "retained_with_bombus_originally": 158,
+        "retained_without_bombus_originally": 141,
+        "excluded_empty_after_bombus_deletion": 211
+      },
+      "shared_genus_site_counts": {
+        "genus_site_occurrences": 214,
+        "changed_memberships": 142
+      },
+      "cohort_reference": {
+        "bombus_mean": 2.130129365363204,
+        "other_mean": 1.0031049359082098,
+        "species": 501,
+        "genera": 52,
+        "bombus_species": 39
+      }
+    },
+    "discovery": {
+      "decomposition": {
+        "quartets": 218,
+        "plant_pairs": 67,
+        "site_pairs_within_study_year": 147,
+        "studies": 12,
+        "groups": 9,
+        "metrics": {
+          "full": {
+            "estimate": 0.20732790798623657,
+            "ci95": [
+              -0.11429984458647187,
+              0.5167567279119181
+            ],
+            "delete_group_difference_range": [
+              0.1423615515366665,
+              0.3229972850950275
+            ],
+            "positive_studies": 8,
+            "negative_studies": 4
+          },
+          "genus": {
+            "estimate": 0.23108006783490775,
+            "ci95": [
+              -0.03647069729141777,
+              0.5308291018010238
+            ],
+            "delete_group_difference_range": [
+              0.15631429658846427,
+              0.3269973874370453
+            ],
+            "positive_studies": 8,
+            "negative_studies": 3
+          },
+          "within": {
+            "estimate": -0.023752159848671222,
+            "ci95": [
+              -0.11679282416362446,
+              0.047931088258571126
+            ],
+            "delete_group_difference_range": [
+              -0.051863149143963616,
+              -0.004000102342017914
+            ],
+            "positive_studies": 6,
+            "negative_studies": 6
+          },
+          "bombus_mix": {
+            "estimate": 0.12222780649752037,
+            "ci95": [
+              -0.0012542863185325112,
+              0.31393396242811095
+            ],
+            "delete_group_difference_range": [
+              0.08200785601917716,
+              0.19436159323507818
+            ],
+            "positive_studies": 7,
+            "negative_studies": 2
+          },
+          "other_genus_mix": {
+            "estimate": 0.10885226133738735,
+            "ci95": [
+              -0.13084581529220563,
+              0.26663288955990033
+            ],
+            "delete_group_difference_range": [
+              0.07430644056928713,
+              0.1936579621670231
+            ],
+            "positive_studies": 8,
+            "negative_studies": 3
+          },
+          "bombus_bilateral": {
+            "estimate": 0.3059327877804285,
+            "ci95": [
+              0.13541568288361908,
+              0.5585661956880229
+            ],
+            "delete_group_difference_range": [
+              0.2428357684877402,
+              0.37335791457143563
+            ],
+            "positive_studies": 9,
+            "negative_studies": 0
+          },
+          "bombus_radial": {
+            "estimate": 0.18900165860615079,
+            "ci95": [
+              0.057230825272817455,
+              0.38150830289502163
+            ],
+            "delete_group_difference_range": [
+              0.11527453666125541,
+              0.22680199032738094
+            ],
+            "positive_studies": 9,
+            "negative_studies": 0
+          },
+          "bombus_share_gap": {
+            "estimate": 0.11693112917427773,
+            "ci95": [
+              -0.0011999324845678996,
+              0.3003298002702764
+            ],
+            "delete_group_difference_range": [
+              0.07845408896934193,
+              0.18593903642990117
+            ],
+            "positive_studies": 7,
+            "negative_studies": 2
+          },
+          "source_genus": {
+            "estimate": 0.22556841704278274,
+            "ci95": [
+              -0.032570275765578145,
+              0.5138620766829021
+            ],
+            "delete_group_difference_range": [
+              0.14882262762812665,
+              0.3154275208782766
+            ],
+            "positive_studies": 9,
+            "negative_studies": 2
+          },
+          "source_within": {
+            "estimate": -0.01824050905654627,
+            "ci95": [
+              -0.12254784608010737,
+              0.06330047946116443
+            ],
+            "delete_group_difference_range": [
+              -0.04485410167087298,
+              0.007569764216750833
+            ],
+            "positive_studies": 6,
+            "negative_studies": 6
+          }
+        }
+      },
+      "without_bombus": {
+        "quartets": 146,
+        "plant_pairs": 42,
+        "site_pairs_within_study_year": 106,
+        "studies": 8,
+        "groups": 6,
+        "metrics": {
+          "full": {
+            "estimate": 0.2363793474674292,
+            "ci95": [
+              -0.22742681256470657,
+              0.6251987196465434
+            ],
+            "delete_group_difference_range": [
+              0.11156942060629664,
+              0.42229571713569963
+            ],
+            "positive_studies": 7,
+            "negative_studies": 1
+          },
+          "no_bombus": {
+            "estimate": 0.17439233689299627,
+            "ci95": [
+              -0.2626815455046185,
+              0.4787327057395841
+            ],
+            "delete_group_difference_range": [
+              0.08508689695417973,
+              0.35145341933634766
+            ],
+            "positive_studies": 7,
+            "negative_studies": 1
+          },
+          "loss": {
+            "estimate": 0.06198701057443294,
+            "ci95": [
+              0.00377739037992689,
+              0.1597608983263139
+            ],
+            "delete_group_difference_range": [
+              0.026482523652116913,
+              0.0828815750371512
+            ],
+            "positive_studies": 5,
+            "negative_studies": 1
+          },
+          "no_bombus_genus": {
+            "estimate": 0.16316199696501996,
+            "ci95": [
+              -0.18444634553257994,
+              0.3857111117137495
+            ],
+            "delete_group_difference_range": [
+              0.10754827110080323,
+              0.30418663192982365
+            ],
+            "positive_studies": 6,
+            "negative_studies": 2
+          },
+          "no_bombus_within": {
+            "estimate": 0.011230339927976313,
+            "ci95": [
+              -0.11647080831584374,
+              0.14532028745182418
+            ],
+            "delete_group_difference_range": [
+              -0.03445762270932456,
+              0.04726678740652401
+            ],
+            "positive_studies": 4,
+            "negative_studies": 4
+          }
+        }
+      },
+      "shared_genera_at_both_sites": {
+        "quartets": 19,
+        "plant_pairs": 14,
+        "site_pairs_within_study_year": 17,
+        "studies": 6,
+        "groups": 5,
+        "metrics": {
+          "full": {
+            "estimate": 0.22631801538193397,
+            "ci95": [
+              -0.09932496292001915,
+              0.4929132230350108
+            ],
+            "delete_group_difference_range": [
+              0.11475564555725329,
+              0.29551529604255966
+            ],
+            "positive_studies": 3,
+            "negative_studies": 3
+          },
+          "common": {
+            "estimate": -0.006128296052673304,
+            "ci95": [
+              -0.06457152305160974,
+              0.07510201544781435
+            ],
+            "delete_group_difference_range": [
+              -0.038357217604455075,
+              0.015113204665605465
+            ],
+            "positive_studies": 2,
+            "negative_studies": 4
+          }
+        }
+      },
+      "different_memberships_at_both_sites": {
+        "quartets": 7,
+        "plant_pairs": 6,
+        "site_pairs_within_study_year": 6,
+        "studies": 4,
+        "groups": 4,
+        "metrics": {
+          "full": {
+            "estimate": 0.24831920284932887,
+            "ci95": [
+              -0.07897589968146967,
+              0.5756143053801274
+            ],
+            "delete_group_difference_range": [
+              0.08987786737782279,
+              0.3685375370137942
+            ],
+            "positive_studies": 2,
+            "negative_studies": 2
+          },
+          "different_membership": {
+            "estimate": -0.03606158462465128,
+            "ci95": [
+              -0.14747406653445722,
+              0.08817828386865986
+            ],
+            "delete_group_difference_range": [
+              -0.09975421673494689,
+              0.012788664975414052
+            ],
+            "positive_studies": 1,
+            "negative_studies": 3
+          }
+        }
+      },
+      "retention": {
+        "quartets_with_bombus": 126,
+        "retained_with_bombus_originally": 54,
+        "retained_without_bombus_originally": 92,
+        "excluded_empty_after_bombus_deletion": 72
+      },
+      "shared_genus_site_counts": {
+        "genus_site_occurrences": 44,
+        "changed_memberships": 26
+      },
+      "cohort_reference": {
+        "bombus_mean": 2.1348400118117223,
+        "other_mean": 1.0895426016126957,
+        "species": 484,
+        "genera": 47,
+        "bombus_species": 28
+      }
+    }
+  }
+}

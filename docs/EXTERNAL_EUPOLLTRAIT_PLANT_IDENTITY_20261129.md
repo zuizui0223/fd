@@ -1,0 +1,39 @@
+# Do co-occurring plant species retain distinct visitor sizes across sites?
+
+## Reciprocal comparisons
+
+Select two plant species A and B with recorded bee visits at the same two sites in a survey and year. At each site retain the sets of bee species observed on A and B. To focus on different bee species across sites, exclude from all four sets any bee species recorded on either focal plant at both sites. This exclusion includes a bee changing from A to B between sites. Retain the quartet only if all four sets contain at least one species after this operation. A bee can visit both plants at the same site. Overlapping plant visitor sets and zero contrasts remain in the analysis.
+
+For bee sets X and Y, D(X,Y) is the mean absolute difference in published log₂ female/worker intertegular distance over all cross-set species pairs. Give equal weight to each of the two plant comparisons. Calculate the same-plant distance as [D(A₁,A₂) + D(B₁,B₂)] / 2 and the exchanged-plant distance as [D(A₁,B₂) + D(B₁,A₂)] / 2. The reduction is the exchanged distance minus the same-plant distance. A positive value means that retaining the plant identities yields closer sizes across sites. A negative value means that the exchanged pairing yields closer sizes. Both distances use exactly the same four visitor sets. The exchanged pairing is a descriptive alternative for each quartet. The comparison does not require a new network randomization.
+
+## Inclusion and weighting
+
+Use the same EuPPollNet v1.3.0 data and EuPollTrait female/worker species traits as the main annual analyses. Restrict bee names to exact matches with family agreement and focal plant names to unambiguous binomials. Require at least five retained plant and five retained bee species at each site for the time window being compared. Collapse repeated visits to a single link. Weight site pairs equally within each unordered plant pair and study-year, plant pairs equally within study-years, years equally within study IDs, and study IDs equally overall. For the recorded-month sensitivity, require two distinct recorded days in each site-month after name and trait filtering. Calculate the distances using the same calendar year and month at both sites and weight months equally within each plant-pair/study-year before proceeding as above. The published dates do not establish same-day or same-flowering-stage observations.
+
+## Inference and scope
+
+The annual validation cohort is the main comparison. Use all eligible quartets, report both distances and the reduction as a percentage of the exchanged mean, and resample entire DOI/ORCID-linked survey groups 9,999 times with study weights retained (seed 20261129). Percentages are ratios of weighted means. Inspect each group deletion and omit each focal plant genus in turn, removing pairs in either position and recomputing the weights. Positive support requires a positive lower bound and positive deletion minima, with at least ten survey groups, 50 plant species, 20 plant genera and 30 study-year site pairs. The group-bootstrap intervals condition on the observed plants, and overlapping quartets reuse plant, bee and site records.
+
+Report the annual split by congeneric versus different-genus plant pairs, the same-month validation comparison and the original discovery cohort as descriptive checks. They reuse publisher data. The plant labels summarize observed associations with species-level morphology. Floral traits, rewards, bee activity periods, habitat and detection can affect those associations. The analysis contains no measurement of flower choice by individual bees, pollen transport or reproductive success. [Manuscript results](EXTERNAL_BEE_SIZE_MANUSCRIPT_RESULTS_20261129.md)
+
+## Exploratory comparison of alternative plants in the same locations
+
+After examining the two genus strata, we restricted the annual validation data to cases where the comparison plants could be chosen at the same locations for the same focal plant species. Each retained quartet can be viewed from either of its plant species. Hold the focal species, both sites, survey and year fixed. Within this context require at least one eligible alternative in the focal plant’s genus and one in another genus. Average the reciprocal quartet gains across alternatives of each type, then average across site pairs within focal plant and year, plants within year, years within study and studies. Calculate the different-genus gain minus the congeneric gain on these matched contexts. Resample whole survey groups 9,999 times for the interval of the paired difference. Each gain involves both plants, and the retained bee species can depend on the alternative. The group interval conditions on the sampled taxa. [Original comparison run](https://github.com/zuizui0223/fd/actions/runs/46233869811)
+
+## Results
+
+| Comparison | Plant-pair/site-pair records | Study IDs | Survey groups | Same plant | Exchanged plants | Reduction (%) | 95% interval (%) |
+|---|---:|---:|---:|---:|---:|---:|---|
+| Validation, all annual | 23,633 | 28 | 14 | 0.558 | 0.694 | 19.6 | 13.8 to 25.6 |
+| Validation, different plant genera | 23,063 | 28 | 14 | 0.558 | 0.698 | 20.1 | 14.1 to 26.5 |
+| Validation, same plant genus | 570 | 20 | 13 | 0.612 | 0.613 | 0.2 | -5.0 to 6.1 |
+| Validation, recorded month | 4,172 | 13 | 8 | 0.600 | 0.790 | 24.1 | 12.7 to 31.5 |
+| Discovery, annual | 1,210 | 13 | 10 | 0.644 | 0.763 | 15.7 | 8.5 to 23.1 |
+
+In the annual validation comparison, 632 eligible study–year site networks supplied 61,945 candidate plant-pair/site-pair records. Removing bee species shared across the sites on either focal plant left one or more empty visitor sets in 38,312 cases. The retained 23,633 comparisons included 4,949 distinct plant pairs, 397 plant species in 211 genera, and 4,695 distinct site pairs within study-years. Keeping plant identities matched reduced the mean absolute log₂ ITD difference by 0.136 (95% interval 0.087 to 0.189). Omitting any single survey group gave reductions from 0.121 to 0.157, and omitting any single focal plant genus gave 0.123 to 0.144. Thirteen survey groups had positive estimates and one was tied. The annual sample and deletion criteria were met. The recorded-month comparison contributed eight survey groups. Its interval is descriptive under the ten-group criterion.
+
+The congeneric and different-genus subsets comprised 42 and 4,907 distinct plant pairs, respectively. For the direct comparison, 909 of 16,201 eligible focal plant/site-pair contexts had both kinds of comparison plant. They spanned 54 focal plant species, 21 focal genera, 438 study-year site pairs and 18 surveys in 12 groups. When the alternative belonged to a different genus the mean reciprocal matching advantage was 0.106930 log₂ ITD units, compared with 0.008459 for a congeneric alternative. The paired difference was 0.098471 (0.033728 to 0.159766). Thirteen of 18 study estimates were positive. Omitting any one survey group gave a difference from 0.066749 to 0.110509. The observed pattern supports a larger matching advantage across plant genera in the sampled contexts. The congeneric interval leaves both small increases and small decreases plausible.
+
+[Verified estimates](../results/20261128_external_euppollnet/eupolltrait_plant_identity_verified.json) · [Figure](../results/20261128_external_euppollnet/bee_size_plant_identity.svg) · [Manuscript results](EXTERNAL_BEE_SIZE_MANUSCRIPT_RESULTS_20261129.md#matching-plant-identities-across-sites-reduced-visitor-size-differences)
+
+The published archive digest and the complete job output agreed. A second implementation based on empirical cumulative distributions reproduced the plant-pair and matched-alternative results. The final run retained the outcomes of the first reciprocal pairing analysis to numerical precision. [Verified extended run](https://github.com/zuizui0223/fd/actions/runs/46234075342/job/141256073912)

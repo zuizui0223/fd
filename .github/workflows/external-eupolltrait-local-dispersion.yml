@@ -1,0 +1,27 @@
+name: External EuPollTrait direct local size dispersion
+on:
+  pull_request:
+    paths:
+      - scripts/external_eupolltrait_local_dispersion.py
+      - .github/workflows/external-eupolltrait-local-dispersion.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  external:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install numpy pandas
+      - run: python scripts/external_eupolltrait_provenance.py --self-test
+      - run: python scripts/external_eupolltrait_local_dispersion.py --self-test
+      - run: python -u scripts/external_eupolltrait_local_dispersion.py --out /tmp/local_dispersion.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: external-eupolltrait-local-dispersion
+          path: /tmp/local_dispersion.json
+          if-no-files-found: error

@@ -1,0 +1,608 @@
+{
+  "receipt": {
+    "run_id": 46264872013,
+    "job_id": 141352500999,
+    "head_sha": "3145f7a0e5e9777b05567c6ebad5852d4b6a6247",
+    "artifact_zip_verified": false
+  },
+  "result": {
+    "global_networks": {
+      "error": "'downloadUrl'"
+    },
+    "global_traits": {
+      "metadata_sha256": "7f09c573e71bcb00959e913c3d9b174c95511093e9110d72dda567742f7a555d",
+      "id": 13366989,
+      "conceptrecid": "10139286",
+      "doi": "10.5281/zenodo.13366989",
+      "version": null,
+      "title": "mostwald/Functional-trait-review: v.1.3.0",
+      "files": [
+        {
+          "name": "Sup Table 3 Trait Term Definitions Revised.csv",
+          "expected_md5": "md5:953c67851466e8648405ec7050256669",
+          "size": 85148,
+          "download_url": "https://zenodo.org/api/records/13366989/files/Sup%20Table%203%20Trait%20Term%20Definitions%20Revised.csv/content",
+          "verified": {
+            "bytes": 85148,
+            "md5": "953c67851466e8648405ec7050256669",
+            "sha256": "5988a14b5a3559c8e6096fe521665d5167da5574700ca6eecd6d5f6d46a3a971",
+            "publisher_md5": "md5:953c67851466e8648405ec7050256669"
+          },
+          "inventory": {
+            "bytes": 85148,
+            "md5": "953c67851466e8648405ec7050256669",
+            "sha256": "5988a14b5a3559c8e6096fe521665d5167da5574700ca6eecd6d5f6d46a3a971",
+            "publisher_md5": null,
+            "tables": {
+              "table": {
+                "rows": 785,
+                "columns_count": 9,
+                "columns": [
+                  "Trait",
+                  "Authors",
+                  "Year",
+                  "Term",
+                  "Simplified Term",
+                  "Text Definition",
+                  "Term Definition Citation",
+                  "Data Source Citations",
+                  "Unnamed: 8"
+                ],
+                "column_names_truncated": false,
+                "named_column_coverage": {
+                  "Year": {
+                    "nonempty": 785,
+                    "distinct": 21
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "Sup Table 1 Summarized functional trait info.csv",
+          "expected_md5": "md5:672c6efc57a9c9b639b46244f23c27d6",
+          "size": 4071,
+          "download_url": "https://zenodo.org/api/records/13366989/files/Sup%20Table%201%20Summarized%20functional%20trait%20info.csv/content",
+          "verified": {
+            "bytes": 4071,
+            "md5": "672c6efc57a9c9b639b46244f23c27d6",
+            "sha256": "f635aec57183c8bdfb55ee9dace21d231143f82701e9767629163ca269f2777b",
+            "publisher_md5": "md5:672c6efc57a9c9b639b46244f23c27d6"
+          },
+          "inventory": {
+            "bytes": 4071,
+            "md5": "672c6efc57a9c9b639b46244f23c27d6",
+            "sha256": "f635aec57183c8bdfb55ee9dace21d231143f82701e9767629163ca269f2777b",
+            "publisher_md5": null,
+            "tables": {
+              "table": {
+                "rows": 11,
+                "columns_count": 4,
+                "columns": [
+                  "Trait Category",
+                  "Functional Trait",
+                  "Common Metrics and States",
+                  "Significance"
+                ],
+                "column_names_truncated": false,
+                "named_column_coverage": {}
+              }
+            }
+          }
+        },
+        {
+          "name": "Sup Table 2 Metadata Revised.csv",
+          "expected_md5": "md5:97da79a9411a4750442d7f06bc4adc83",
+          "size": 71249,
+          "download_url": "https://zenodo.org/api/records/13366989/files/Sup%20Table%202%20Metadata%20Revised.csv/content",
+          "verified": {
+            "bytes": 71249,
+            "md5": "97da79a9411a4750442d7f06bc4adc83",
+            "sha256": "00ab06089d9970653ec2bb374118413a1895e8a42fc23293ddfc50e5746285e8",
+            "publisher_md5": "md5:97da79a9411a4750442d7f06bc4adc83"
+          },
+          "inventory": {
+            "bytes": 71249,
+            "md5": "97da79a9411a4750442d7f06bc4adc83",
+            "sha256": "00ab06089d9970653ec2bb374118413a1895e8a42fc23293ddfc50e5746285e8",
+            "publisher_md5": null,
+            "tables": {
+              "table": {
+                "rows": 153,
+                "columns_count": 26,
+                "columns": [
+                  "Reference",
+                  "DOI",
+                  "Year",
+                  "Country",
+                  "State or Province",
+                  "Landscape",
+                  "Topic",
+                  "Sociality: Data Type",
+                  "Nesting (location): Data Type",
+                  "Nesting (ability): Data Type",
+                  "Reproductive Strategy: Data Type",
+                  "Body size: Data Type",
+                  "Diet Breadth: Data Type",
+                  "Voltinism: Data Type",
+                  "Seasonality: Data Type",
+                  "Tongue Length: Data Type",
+                  "Other Functional Traits",
+                  "Other traits: Data type",
+                  "Total Functional Traits Measured",
+                  "Source of traits: literature?",
+                  "Source of traits: own measurement/observations?",
+                  "Source of traits: calculation from proxy?",
+                  "Number of bee species analyzed",
+                  "Trait data available?",
+                  "NOTES",
+                  "EFFECT?"
+                ],
+                "column_names_truncated": false,
+                "named_column_coverage": {
+                  "Year": {
+                    "nonempty": 152,
+                    "distinct": 20
+                  },
+                  "Country": {
+                    "nonempty": 152,
+                    "distinct": 43,
+                    "categories": {
+                      "USA": 44,
+                      "Germany": 11,
+                      "Meta-analysis: multiple countries": 10,
+                      "Brazil": 9,
+                      "Canada": 7,
+                      "Switzerland": 6,
+                      "France": 5,
+                      "Colombia": 5,
+                      "Argentina": 4,
+                      "United Kingdom": 4,
+                      "Austria": 4,
+                      "Poland": 3,
+                      "China": 3,
+                      "Unspecified": 3,
+                      "Norway": 3,
+                      "Sweden": 2,
+                      "Belgium": 2,
+                      "India": 2,
+                      "Finland, Germany, Sweden": 1,
+                      "Italy": 1,
+                      "Australia": 1,
+                      "Greece": 1,
+                      "Uganda": 1,
+                      "Ethiopia": 1,
+                      "Multiple": 1,
+                      "United States": 1,
+                      "France; Belgium; Switzerland": 1,
+                      "Netherlands": 1,
+                      "France, Australia": 1,
+                      "Ghana": 1,
+                      "Philippines": 1,
+                      "Spain": 1,
+                      "Austria, South Africa": 1,
+                      "Spain, France, Austria, Romania": 1,
+                      "Costa Rica": 1,
+                      "Israel, Switzerland": 1,
+                      "Israel": 1,
+                      "New Zealand": 1,
+                      "Chile": 1,
+                      "Sweden, Germany, Spain": 1,
+                      "Mexico": 1,
+                      "Hungary": 1,
+                      "Panama": 1
+                    }
+                  },
+                  "Source of traits: own measurement/observations?": {
+                    "nonempty": 152,
+                    "distinct": 3
+                  },
+                  "Number of bee species analyzed": {
+                    "nonempty": 153,
+                    "distinct": 113
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "Sup Table 4 Morphological Dataset Revised.csv",
+          "expected_md5": "md5:269dd1691695068817b218e395807c9d",
+          "size": 7746124,
+          "download_url": "https://zenodo.org/api/records/13366989/files/Sup%20Table%204%20Morphological%20Dataset%20Revised.csv/content",
+          "verified": {
+            "bytes": 7746124,
+            "md5": "269dd1691695068817b218e395807c9d",
+            "sha256": "f5d216603e196fb1a3cd90cdbc493ff7b762246c42cff94866d89e2ee8661300",
+            "publisher_md5": "md5:269dd1691695068817b218e395807c9d"
+          },
+          "inventory": {
+            "bytes": 7746124,
+            "md5": "269dd1691695068817b218e395807c9d",
+            "sha256": "f5d216603e196fb1a3cd90cdbc493ff7b762246c42cff94866d89e2ee8661300",
+            "publisher_md5": null,
+            "tables": {
+              "table": {
+                "rows": 11967,
+                "columns_count": 32,
+                "columns": [
+                  "associatedReferences",
+                  "associatedReferencesID",
+                  "verbatimAcceptedNameUsage",
+                  "acceptedNameUsageID",
+                  "traitName",
+                  "measurementType",
+                  "measurementTypeID",
+                  "measurementMethod",
+                  "measurementRemarks",
+                  "recordLevel",
+                  "measurementValue",
+                  "valueSummary",
+                  "measurementUnit",
+                  "sampleSizeValue",
+                  "variance",
+                  "varianceMeasure",
+                  "recordNumber",
+                  "catalogNumber",
+                  "verbatimEventDate",
+                  "eventDate",
+                  "sex",
+                  "lifeStage",
+                  "locality",
+                  "verbatimLatitude",
+                  "verbatimLongitude",
+                  "decimalLatitude",
+                  "decimalLongitude",
+                  "coordinateUncertaintyInMeters",
+                  "country",
+                  "stateProvince",
+                  "county",
+                  "habitat"
+                ],
+                "column_names_truncated": false,
+                "named_column_coverage": {
+                  "verbatimAcceptedNameUsage": {
+                    "nonempty": 11967,
+                    "distinct": 2514
+                  },
+                  "acceptedNameUsageID": {
+                    "nonempty": 11954,
+                    "distinct": 1621
+                  },
+                  "traitName": {
+                    "nonempty": 11967,
+                    "distinct": 3,
+                    "categories": {
+                      "body size": 10124,
+                      "tongue size": 1632,
+                      "pilosity": 211
+                    }
+                  },
+                  "measurementType": {
+                    "nonempty": 11967,
+                    "distinct": 14,
+                    "categories": {
+                      "ITD": 7399,
+                      "forewing length": 2083,
+                      "tongue length": 1608,
+                      "body length": 302,
+                      "hair coverage": 127,
+                      "undefined": 103,
+                      "front wing length": 100,
+                      "thorax length": 91,
+                      "hair length": 84,
+                      "tongue width": 24,
+                      "foreleg length": 20,
+                      "midleg length": 20,
+                      "body size": 5,
+                      "corbicula length": 1
+                    }
+                  },
+                  "measurementTypeID": {
+                    "nonempty": 9584,
+                    "distinct": 8
+                  },
+                  "measurementMethod": {
+                    "nonempty": 8400,
+                    "distinct": 22
+                  },
+                  "measurementRemarks": {
+                    "nonempty": 97,
+                    "distinct": 2
+                  },
+                  "recordLevel": {
+                    "nonempty": 11942,
+                    "distinct": 4,
+                    "categories": {
+                      "single observation": 7959,
+                      "species": 3498,
+                      "individual": 439,
+                      "mean": 46
+                    }
+                  },
+                  "measurementValue": {
+                    "nonempty": 11967,
+                    "distinct": 1755
+                  },
+                  "measurementUnit": {
+                    "nonempty": 11940,
+                    "distinct": 2,
+                    "categories": {
+                      "mm": 11840,
+                      "percentage": 100
+                    }
+                  },
+                  "sex": {
+                    "nonempty": 9863,
+                    "distinct": 8,
+                    "categories": {
+                      "female (assumed)": 4168,
+                      "F": 3890,
+                      "female": 1675,
+                      "male": 45,
+                      "M": 45,
+                      "F/M": 28,
+                      "queen": 6,
+                      "worker": 6
+                    }
+                  },
+                  "lifeStage": {
+                    "nonempty": 11967,
+                    "distinct": 1,
+                    "categories": {
+                      "adult": 11967
+                    }
+                  },
+                  "verbatimLatitude": {
+                    "nonempty": 6653,
+                    "distinct": 30
+                  },
+                  "verbatimLongitude": {
+                    "nonempty": 6653,
+                    "distinct": 30
+                  },
+                  "decimalLatitude": {
+                    "nonempty": 0,
+                    "distinct": 0
+                  },
+                  "decimalLongitude": {
+                    "nonempty": 0,
+                    "distinct": 0
+                  },
+                  "country": {
+                    "nonempty": 11967,
+                    "distinct": 28,
+                    "categories": {
+                      "USA": 5143,
+                      "Switzerland": 4168,
+                      "Germany": 506,
+                      "Brazil": 445,
+                      "France": 385,
+                      "Austria": 383,
+                      "Canada": 196,
+                      "Norway": 135,
+                      "India": 98,
+                      "Italy": 96,
+                      "Mexico": 68,
+                      "Philippines": 58,
+                      "England": 54,
+                      "South Africa": 52,
+                      "USA; UK; Ireland; Sweden; China": 43,
+                      "China": 34,
+                      "Ghana": 24,
+                      "Argentina": 16,
+                      "Spain": 15,
+                      "Romania": 15,
+                      "Austria; Romania": 10,
+                      "Austria; France; Romania": 8,
+                      "Austria; France": 7,
+                      "France; Romania": 3,
+                      "Spain; France": 2,
+                      "Austria; Spain; France; Romania": 1,
+                      "Spain; Romania": 1,
+                      "Austria; Spain; France": 1
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "Sup Table 5 Trait Data Template.csv",
+          "expected_md5": "md5:3233f0c5e5f215c3bfe40e70d4484ccf",
+          "size": 2137921,
+          "download_url": "https://zenodo.org/api/records/13366989/files/Sup%20Table%205%20Trait%20Data%20Template.csv/content",
+          "verified": {
+            "bytes": 2137921,
+            "md5": "3233f0c5e5f215c3bfe40e70d4484ccf",
+            "sha256": "e53c3bdd62d5d6a17eb89e5c5c2c35cbb9076e97ac63220eca2faf2cbb0959de",
+            "publisher_md5": "md5:3233f0c5e5f215c3bfe40e70d4484ccf"
+          },
+          "inventory": {
+            "bytes": 2137921,
+            "md5": "3233f0c5e5f215c3bfe40e70d4484ccf",
+            "sha256": "e53c3bdd62d5d6a17eb89e5c5c2c35cbb9076e97ac63220eca2faf2cbb0959de",
+            "publisher_md5": null,
+            "tables": {
+              "table": {
+                "rows": 3368,
+                "columns_count": 32,
+                "columns": [
+                  "associatedReferences",
+                  "associatedReferencesID",
+                  "acceptedNameUsage",
+                  "acceptedNameUsageID",
+                  "traitName",
+                  "measurementType",
+                  "measurementTypeID",
+                  "measurementMethod",
+                  "measurementRemarks",
+                  "recordLevel",
+                  "measurementValue",
+                  "valueSummary",
+                  "measurementUnit",
+                  "sampleSizeValue",
+                  "variance",
+                  "varianceMeasure",
+                  "recordNumber",
+                  "catalogNumber",
+                  "verbatimEventDate",
+                  "eventDate",
+                  "sex",
+                  "lifeStage",
+                  "locality",
+                  "verbatimLatitude",
+                  "verbatimLongitude",
+                  "decimalLatitude",
+                  "decimalLongitude",
+                  "coordinateUncertaintyInMeters",
+                  "country",
+                  "stateProvince",
+                  "county",
+                  "habitat"
+                ],
+                "column_names_truncated": false,
+                "named_column_coverage": {
+                  "acceptedNameUsage": {
+                    "nonempty": 3368,
+                    "distinct": 1848
+                  },
+                  "acceptedNameUsageID": {
+                    "nonempty": 3368,
+                    "distinct": 1208
+                  },
+                  "traitName": {
+                    "nonempty": 3368,
+                    "distinct": 3,
+                    "categories": {
+                      "body size": 2667,
+                      "tongue size": 490,
+                      "pilosity": 211
+                    }
+                  },
+                  "measurementType": {
+                    "nonempty": 3368,
+                    "distinct": 12,
+                    "categories": {
+                      "ITD": 2038,
+                      "tongue length": 466,
+                      "body length": 290,
+                      "hair coverage": 127,
+                      "undefined": 103,
+                      "front wing length": 100,
+                      "thorax length": 91,
+                      "hair length": 84,
+                      "tongue width": 24,
+                      "foreleg length": 20,
+                      "midleg length": 20,
+                      "body size": 5
+                    }
+                  },
+                  "measurementTypeID": {
+                    "nonempty": 3069,
+                    "distinct": 8
+                  },
+                  "measurementMethod": {
+                    "nonempty": 1314,
+                    "distinct": 19
+                  },
+                  "measurementRemarks": {
+                    "nonempty": 97,
+                    "distinct": 2
+                  },
+                  "recordLevel": {
+                    "nonempty": 3343,
+                    "distinct": 2,
+                    "categories": {
+                      "species": 2904,
+                      "individual": 439
+                    }
+                  },
+                  "measurementValue": {
+                    "nonempty": 3368,
+                    "distinct": 707
+                  },
+                  "measurementUnit": {
+                    "nonempty": 3341,
+                    "distinct": 2,
+                    "categories": {
+                      "mm": 3241,
+                      "percentage": 100
+                    }
+                  },
+                  "sex": {
+                    "nonempty": 1428,
+                    "distinct": 4,
+                    "categories": {
+                      "female": 1371,
+                      "male": 45,
+                      "queen": 6,
+                      "worker": 6
+                    }
+                  },
+                  "lifeStage": {
+                    "nonempty": 3368,
+                    "distinct": 1,
+                    "categories": {
+                      "adult": 3368
+                    }
+                  },
+                  "verbatimLatitude": {
+                    "nonempty": 2317,
+                    "distinct": 21
+                  },
+                  "verbatimLongitude": {
+                    "nonempty": 2317,
+                    "distinct": 21
+                  },
+                  "decimalLatitude": {
+                    "nonempty": 0,
+                    "distinct": 0
+                  },
+                  "decimalLongitude": {
+                    "nonempty": 0,
+                    "distinct": 0
+                  },
+                  "country": {
+                    "nonempty": 3368,
+                    "distinct": 25,
+                    "categories": {
+                      "USA": 1076,
+                      "Germany": 506,
+                      "France": 385,
+                      "Austria": 299,
+                      "Brazil": 245,
+                      "Canada": 196,
+                      "Norway": 135,
+                      "India": 98,
+                      "Italy": 96,
+                      "Philippines": 58,
+                      "England": 54,
+                      "South Africa": 52,
+                      "USA; UK; Ireland; Sweden; China": 47,
+                      "China": 34,
+                      "Ghana": 24,
+                      "Romania": 15,
+                      "Spain": 15,
+                      "Austria; Romania": 10,
+                      "Austria; France; Romania": 8,
+                      "Austria; France": 7,
+                      "France; Romania": 3,
+                      "Spain; France": 2,
+                      "Austria; Spain; France": 1,
+                      "Spain; Romania": 1,
+                      "Austria; Spain; France; Romania": 1
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
