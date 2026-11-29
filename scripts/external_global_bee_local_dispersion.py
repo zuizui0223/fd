@@ -94,7 +94,20 @@ def traits(data):
     return {"direct_mean":primary,"reported_mean_sensitivity":sens,"individual_direct_sensitivity":indiv},audit
 
 def source_networks(data,studies,sites):
-    st,_=read(studies);si,_=read(sites)
+    # Publisher inventory showed exactly ID/Authors/Article Title. Resolve delimiter
+    # using the same sniffing approach, with strict schema and one-to-one ID gates.
+    def metadata_table(data,required):
+        for enc in ("utf-8-sig","cp1252","latin-1"):
+            try:txt=data.decode(enc);break
+            except UnicodeDecodeError:continue
+        for sep in (None,";",",","\t"):
+            try:
+                z=pd.read_csv(io.StringIO(txt),sep=sep,engine="python",dtype=str,keep_default_na=False)
+                if len(z)==80 and required.issubset(z.columns):return z
+            except (pd.errors.ParserError,UnicodeError,ValueError):continue
+        raise ValueError("Publisher metadata delimiter/schema unresolved")
+    st=metadata_table(studies,{"ID","Authors","Article Title"})
+    si=metadata_table(sites,{"ID_Net","country","latitude","longitude"})
     assert len(st)==len(si)==80
     assert not st.ID.duplicated().any() and not si.ID_Net.duplicated().any()
     def nid(s):return str(s).strip().removesuffix(".csv")
