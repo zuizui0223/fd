@@ -1,0 +1,756 @@
+{
+  "run": 46250061975,
+  "job": 141306061105,
+  "head": "679778ebfdff0f0d8baf43f098c0b9616113a242",
+  "retrieval": "Successful runner stdout; reported artifact digest metadata checked, actual ZIP bytes not independently checked.",
+  "artifacts": [
+    {
+      "id": 15305666758,
+      "digest": "sha256:dfdd59051c8979a859acf8d3746217b51dcdcf90e9e8f9e65231c98f02c9b4f2",
+      "name": "external-gift-joint-transport-aggregate"
+    }
+  ],
+  "metadata": [
+    {
+      "previous_targets": 0,
+      "previous_manifest_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "selected_targets": 288,
+      "selected_manifest_sha256": "8945ce01bd1b5a9294fe18ee570ec6ed9d207e93363c70ec3732ffe013f3c935",
+      "selected_regions": {
+        "north": 155,
+        "south": 35,
+        "tropical": 98
+      },
+      "shared_donors_with_previous": 0,
+      "selected_donors": 75,
+      "shared_blocks_with_previous": 0,
+      "selected_blocks": 103
+    },
+    {
+      "attempted": 363,
+      "successful": 363,
+      "errors": 0,
+      "error_types": {},
+      "taxonomy_audit": {
+        "distinct_work_ids": 110757,
+        "conflicting_work_ids": 0,
+        "ambiguous_binomials": 0,
+        "clean_distinct_binomials": 110757
+      }
+    }
+  ],
+  "summary": {
+    "primary": {
+      "fit": 1,
+      "planned": 6,
+      "positive_both_proper_score_gains": 1,
+      "positive_both_fixed_fold_lower_ranges": 1
+    },
+    "n5": {
+      "fit": 2,
+      "planned": 6,
+      "positive_both_proper_score_gains": 2,
+      "positive_both_fixed_fold_lower_ranges": 2
+    },
+    "unannotated": {
+      "fit": 1,
+      "planned": 6,
+      "positive_both_proper_score_gains": 1,
+      "positive_both_fixed_fold_lower_ranges": 1
+    },
+    "publisher_binary": {
+      "fit": 1,
+      "planned": 6,
+      "positive_both_proper_score_gains": 1,
+      "positive_both_fixed_fold_lower_ranges": 1
+    },
+    "strict_native": {
+      "fit": 0,
+      "planned": 6,
+      "positive_both_proper_score_gains": 0,
+      "positive_both_fixed_fold_lower_ranges": 0
+    }
+  },
+  "panels": [
+    {
+      "scope": "primary",
+      "symmetry_scope": "unannotated_without_four_families",
+      "native_scope": "native_no_positive_question_flags",
+      "minimum_carriers": 10,
+      "pair": "flower_colour_symmetry",
+      "global_pair_carriers": 3335,
+      "region": "north",
+      "eligible_targets": 71,
+      "blocks": 35,
+      "scored_targets": 71,
+      "status": "fit",
+      "block_equal_gain": [
+        0.006632868395545347,
+        0.0191036473719443,
+        0.0017951255516570992
+      ],
+      "target_equal_gain": [
+        0.007435144852447655,
+        0.021930657786291996,
+        0.0020762370659285208
+      ],
+      "fixed_fold_range_025_975": [
+        [
+          0.004488627882940826,
+          0.008948722219695887
+        ],
+        [
+          0.013320142139692619,
+          0.024798725834247654
+        ],
+        [
+          0.0012468636832369112,
+          0.002354697111755782
+        ]
+      ],
+      "block_positive_fraction": [
+        0.8571428571428571,
+        0.8571428571428571,
+        0.8571428571428571
+      ],
+      "model_means": [
+        [
+          0.027273168173801213,
+          1.2774500594807148,
+          0.0035087120514708924
+        ],
+        [
+          0.01983802332135356,
+          1.255519401694423,
+          0.0014324749855423717
+        ]
+      ],
+      "species_equal_gain": [
+        0.001381554319158286,
+        0.00799395873572624
+      ],
+      "genus_equal_gain": [
+        -0.0015392562912191503,
+        0.0032575073869736057
+      ],
+      "distinct_scored_species": 591,
+      "distinct_scored_genera": 351,
+      "unknown_genus_mass_mean": 0.33837707035677683,
+      "donor_species_min_median_max": [
+        1021,
+        1149,
+        1193
+      ],
+      "donor_blocks_min": 92
+    },
+    {
+      "scope": "primary",
+      "symmetry_scope": "unannotated_without_four_families",
+      "native_scope": "native_no_positive_question_flags",
+      "minimum_carriers": 10,
+      "pair": "flower_colour_symmetry",
+      "global_pair_carriers": 3335,
+      "region": "tropical",
+      "eligible_targets": 39,
+      "blocks": 25,
+      "scored_targets": 39,
+      "status": "insufficient_target_support"
+    },
+    {
+      "scope": "primary",
+      "symmetry_scope": "unannotated_without_four_families",
+      "native_scope": "native_no_positive_question_flags",
+      "minimum_carriers": 10,
+      "pair": "flower_colour_symmetry",
+      "global_pair_carriers": 3335,
+      "region": "south",
+      "eligible_targets": 3,
+      "blocks": 3,
+      "scored_targets": 3,
+      "status": "insufficient_target_support"
+    },
+    {
+      "scope": "primary",
+      "symmetry_scope": "unannotated_without_four_families",
+      "native_scope": "native_no_positive_question_flags",
+      "minimum_carriers": 10,
+      "pair": "flower_shape_symmetry",
+      "global_pair_carriers": 655,
+      "region": "north",
+      "eligible_targets": 15,
+      "blocks": 11,
+      "scored_targets": 15,
+      "status": "insufficient_target_support"
+    },
+    {
+      "scope": "primary",
+      "symmetry_scope": "unannotated_without_four_families",
+      "native_scope": "native_no_positive_question_flags",
+      "minimum_carriers": 10,
+      "pair": "flower_shape_symmetry",
+      "global_pair_carriers": 655,
+      "region": "tropical",
+      "eligible_targets": 10,
+      "blocks": 9,
+      "scored_targets": 10,
+      "status": "insufficient_target_support"
+    },
+    {
+      "scope": "primary",
+      "symmetry_scope": "unannotated_without_four_families",
+      "native_scope": "native_no_positive_question_flags",
+      "minimum_carriers": 10,
+      "pair": "flower_shape_symmetry",
+      "global_pair_carriers": 655,
+      "region": "south",
+      "eligible_targets": 0,
+      "blocks": 0,
+      "scored_targets": 0,
+      "status": "insufficient_target_support"
+    },
+    {
+      "scope": "n5",
+      "symmetry_scope": "unannotated_without_four_families",
+      "native_scope": "native_no_positive_question_flags",
+      "minimum_carriers": 5,
+      "pair": "flower_colour_symmetry",
+      "global_pair_carriers": 3335,
+      "region": "north",
+      "eligible_targets": 106,
+      "blocks": 42,
+      "scored_targets": 106,
+      "status": "fit",
+      "block_equal_gain": [
+        0.006205204952481513,
+        0.02061133685192408,
+        0.0018786464256492742
+      ],
+      "target_equal_gain": [
+        0.0055928141079635,
+        0.01851088570179244,
+        0.0017318295775328898
+      ],
+      "fixed_fold_range_025_975": [
+        [
+          0.0031100360959970728,
+          0.010135300554951968
+        ],
+        [
+          0.012262543052981299,
+          0.030233665465414887
+        ],
+        [
+          0.0010771396493566645,
+          0.0028369328720450927
+        ]
+      ],
+      "block_positive_fraction": [
+        0.7142857142857143,
+        0.7619047619047619,
+        0.7857142857142857
+      ],
+      "model_means": [
+        [
+          0.04019462629515175,
+          1.2630394412363475,
+          0.004041422228386135
+        ],
+        [
+          0.03460181218718823,
+          1.2445285555345549,
+          0.002309592650853243
+        ]
+      ],
+      "species_equal_gain": [
+        0.0020694787224564675,
+        0.009394268748093845
+      ],
+      "genus_equal_gain": [
+        -0.0008240496471874178,
+        0.004909137484251207
+      ],
+      "distinct_scored_species": 604,
+      "distinct_scored_genera": 358,
+      "unknown_genus_mass_mean": 0.3296923683297189,
+      "donor_species_min_median_max": [
+        1021,
+        1166,
+        1197
+      ],
+      "donor_blocks_min": 92
+    },
+    {
+      "scope": "n5",
+      "symmetry_scope": "unannotated_without_four_families",
+      "native_scope": "native_no_positive_question_flags",
+      "minimum_carriers": 5,
+      "pair": "flower_colour_symmetry",
+      "global_pair_carriers": 3335,
+      "region": "tropical",
+      "eligible_targets": 56,
+      "blocks": 31,
+      "scored_targets": 56,
+      "status": "fit",
+      "block_equal_gain": [
+        0.009372755004646653,
+        0.023643526116310303,
+        0.0021073677399866893
+      ],
+      "target_equal_gain": [
+        0.010305359506621805,
+        0.02581039678789503,
+        0.0023242217165790743
+      ],
+      "fixed_fold_range_025_975": [
+        [
+          0.0037327184732328608,
+          0.015856164630250212
+        ],
+        [
+          0.010641588645592174,
+          0.03570043677911221
+        ],
+        [
+          0.0008459954894379789,
+          0.003396475536045066
+        ]
+      ],
+      "block_positive_fraction": [
+        0.7741935483870968,
+        0.7419354838709677,
+        0.6774193548387096
+      ],
+      "model_means": [
+        [
+          0.07675154548215171,
+          1.2952099828815684,
+          0.006840955357009346
+        ],
+        [
+          0.06644618597552991,
+          1.2693995860936735,
+          0.004516733640430272
+        ]
+      ],
+      "species_equal_gain": [
+        0.00224235126995763,
+        0.0019669306789576162
+      ],
+      "genus_equal_gain": [
+        0.001615062156042296,
+        0.0017541484760045488
+      ],
+      "distinct_scored_species": 740,
+      "distinct_scored_genera": 476,
+      "unknown_genus_mass_mean": 0.5831422816291336,
+      "donor_species_min_median_max": [
+        916,
+        1165,
+        1198
+      ],
+      "donor_blocks_min": 90
+    },
+    {
+      "scope": "n5",
+      "symmetry_scope": "unannotated_without_four_families",
+      "native_scope": "native_no_positive_question_flags",
+      "minimum_carriers": 5,
+      "pair": "flower_colour_symmetry",
+      "global_pair_carriers": 3335,
+      "region": "south",
+      "eligible_targets": 5,
+      "blocks": 5,
+      "scored_targets": 5,
+      "status": "insufficient_target_support"
+    },
+    {
+      "scope": "n5",
+      "symmetry_scope": "unannotated_without_four_families",
+      "native_scope": "native_no_positive_question_flags",
+      "minimum_carriers": 5,
+      "pair": "flower_shape_symmetry",
+      "global_pair_carriers": 655,
+      "region": "north",
+      "eligible_targets": 37,
+      "blocks": 21,
+      "scored_targets": 37,
+      "status": "insufficient_target_support"
+    },
+    {
+      "scope": "n5",
+      "symmetry_scope": "unannotated_without_four_families",
+      "native_scope": "native_no_positive_question_flags",
+      "minimum_carriers": 5,
+      "pair": "flower_shape_symmetry",
+      "global_pair_carriers": 655,
+      "region": "tropical",
+      "eligible_targets": 17,
+      "blocks": 13,
+      "scored_targets": 17,
+      "status": "insufficient_target_support"
+    },
+    {
+      "scope": "n5",
+      "symmetry_scope": "unannotated_without_four_families",
+      "native_scope": "native_no_positive_question_flags",
+      "minimum_carriers": 5,
+      "pair": "flower_shape_symmetry",
+      "global_pair_carriers": 655,
+      "region": "south",
+      "eligible_targets": 0,
+      "blocks": 0,
+      "scored_targets": 0,
+      "status": "insufficient_target_support"
+    },
+    {
+      "scope": "unannotated",
+      "symmetry_scope": "unannotated",
+      "native_scope": "native_no_positive_question_flags",
+      "minimum_carriers": 10,
+      "pair": "flower_colour_symmetry",
+      "global_pair_carriers": 3648,
+      "region": "north",
+      "eligible_targets": 74,
+      "blocks": 35,
+      "scored_targets": 74,
+      "status": "fit",
+      "block_equal_gain": [
+        0.004571547540782448,
+        0.01284788162454245,
+        0.0011963110377999388
+      ],
+      "target_equal_gain": [
+        0.004955565359329683,
+        0.014345059725006996,
+        0.0013685827924306815
+      ],
+      "fixed_fold_range_025_975": [
+        [
+          0.003034665995124792,
+          0.006182266188573421
+        ],
+        [
+          0.008685426900271836,
+          0.01666810191678077
+        ],
+        [
+          0.0007817686614633759,
+          0.0015775260680513227
+        ]
+      ],
+      "block_positive_fraction": [
+        0.8285714285714286,
+        0.8,
+        0.8
+      ],
+      "model_means": [
+        [
+          0.020957217735796074,
+          1.2588161566682177,
+          0.002442257384508737
+        ],
+        [
+          0.0160016523764664,
+          1.244471096943211,
+          0.0010736745920780558
+        ]
+      ],
+      "species_equal_gain": [
+        0.0008246988917393901,
+        0.005646081754346988
+      ],
+      "genus_equal_gain": [
+        -0.0011680284850413313,
+        0.0018884360239226476
+      ],
+      "distinct_scored_species": 669,
+      "distinct_scored_genera": 397,
+      "unknown_genus_mass_mean": 0.3377685848531422,
+      "donor_species_min_median_max": [
+        1101,
+        1238,
+        1288
+      ],
+      "donor_blocks_min": 94
+    },
+    {
+      "scope": "unannotated",
+      "symmetry_scope": "unannotated",
+      "native_scope": "native_no_positive_question_flags",
+      "minimum_carriers": 10,
+      "pair": "flower_colour_symmetry",
+      "global_pair_carriers": 3648,
+      "region": "tropical",
+      "eligible_targets": 40,
+      "blocks": 25,
+      "scored_targets": 40,
+      "status": "insufficient_target_support"
+    },
+    {
+      "scope": "unannotated",
+      "symmetry_scope": "unannotated",
+      "native_scope": "native_no_positive_question_flags",
+      "minimum_carriers": 10,
+      "pair": "flower_colour_symmetry",
+      "global_pair_carriers": 3648,
+      "region": "south",
+      "eligible_targets": 3,
+      "blocks": 3,
+      "scored_targets": 3,
+      "status": "insufficient_target_support"
+    },
+    {
+      "scope": "unannotated",
+      "symmetry_scope": "unannotated",
+      "native_scope": "native_no_positive_question_flags",
+      "minimum_carriers": 10,
+      "pair": "flower_shape_symmetry",
+      "global_pair_carriers": 685,
+      "region": "north",
+      "eligible_targets": 15,
+      "blocks": 11,
+      "scored_targets": 15,
+      "status": "insufficient_target_support"
+    },
+    {
+      "scope": "unannotated",
+      "symmetry_scope": "unannotated",
+      "native_scope": "native_no_positive_question_flags",
+      "minimum_carriers": 10,
+      "pair": "flower_shape_symmetry",
+      "global_pair_carriers": 685,
+      "region": "tropical",
+      "eligible_targets": 10,
+      "blocks": 9,
+      "scored_targets": 10,
+      "status": "insufficient_target_support"
+    },
+    {
+      "scope": "unannotated",
+      "symmetry_scope": "unannotated",
+      "native_scope": "native_no_positive_question_flags",
+      "minimum_carriers": 10,
+      "pair": "flower_shape_symmetry",
+      "global_pair_carriers": 685,
+      "region": "south",
+      "eligible_targets": 0,
+      "blocks": 0,
+      "scored_targets": 0,
+      "status": "insufficient_target_support"
+    },
+    {
+      "scope": "publisher_binary",
+      "symmetry_scope": "all_publisher_binary",
+      "native_scope": "native_no_positive_question_flags",
+      "minimum_carriers": 10,
+      "pair": "flower_colour_symmetry",
+      "global_pair_carriers": 4405,
+      "region": "north",
+      "eligible_targets": 84,
+      "blocks": 38,
+      "scored_targets": 84,
+      "status": "fit",
+      "block_equal_gain": [
+        0.006263019642932588,
+        0.019200253637949458,
+        0.001858217609890641
+      ],
+      "target_equal_gain": [
+        0.006016032128308278,
+        0.018524240733422664,
+        0.001812520502838513
+      ],
+      "fixed_fold_range_025_975": [
+        [
+          0.0036948367760902415,
+          0.008671697435482394
+        ],
+        [
+          0.013708546583353727,
+          0.024867681250842228
+        ],
+        [
+          0.0013053789396790282,
+          0.002466406815336843
+        ]
+      ],
+      "block_positive_fraction": [
+        0.8421052631578947,
+        0.9210526315789473,
+        0.9210526315789473
+      ],
+      "model_means": [
+        [
+          0.0248650893717349,
+          1.2773695224585093,
+          0.003083335692378107
+        ],
+        [
+          0.01884905724342661,
+          1.2588452817250864,
+          0.0012708151895395939
+        ]
+      ],
+      "species_equal_gain": [
+        0.0012676693366442896,
+        0.00770555292940474
+      ],
+      "genus_equal_gain": [
+        -0.001539103423635434,
+        0.0012674714238229282
+      ],
+      "distinct_scored_species": 808,
+      "distinct_scored_genera": 476,
+      "unknown_genus_mass_mean": 0.3425806206186416,
+      "donor_species_min_median_max": [
+        1234,
+        1399,
+        1450
+      ],
+      "donor_blocks_min": 94
+    },
+    {
+      "scope": "publisher_binary",
+      "symmetry_scope": "all_publisher_binary",
+      "native_scope": "native_no_positive_question_flags",
+      "minimum_carriers": 10,
+      "pair": "flower_colour_symmetry",
+      "global_pair_carriers": 4405,
+      "region": "tropical",
+      "eligible_targets": 40,
+      "blocks": 25,
+      "scored_targets": 40,
+      "status": "insufficient_target_support"
+    },
+    {
+      "scope": "publisher_binary",
+      "symmetry_scope": "all_publisher_binary",
+      "native_scope": "native_no_positive_question_flags",
+      "minimum_carriers": 10,
+      "pair": "flower_colour_symmetry",
+      "global_pair_carriers": 4405,
+      "region": "south",
+      "eligible_targets": 5,
+      "blocks": 5,
+      "scored_targets": 5,
+      "status": "insufficient_target_support"
+    },
+    {
+      "scope": "publisher_binary",
+      "symmetry_scope": "all_publisher_binary",
+      "native_scope": "native_no_positive_question_flags",
+      "minimum_carriers": 10,
+      "pair": "flower_shape_symmetry",
+      "global_pair_carriers": 724,
+      "region": "north",
+      "eligible_targets": 20,
+      "blocks": 14,
+      "scored_targets": 20,
+      "status": "insufficient_target_support"
+    },
+    {
+      "scope": "publisher_binary",
+      "symmetry_scope": "all_publisher_binary",
+      "native_scope": "native_no_positive_question_flags",
+      "minimum_carriers": 10,
+      "pair": "flower_shape_symmetry",
+      "global_pair_carriers": 724,
+      "region": "tropical",
+      "eligible_targets": 10,
+      "blocks": 9,
+      "scored_targets": 10,
+      "status": "insufficient_target_support"
+    },
+    {
+      "scope": "publisher_binary",
+      "symmetry_scope": "all_publisher_binary",
+      "native_scope": "native_no_positive_question_flags",
+      "minimum_carriers": 10,
+      "pair": "flower_shape_symmetry",
+      "global_pair_carriers": 724,
+      "region": "south",
+      "eligible_targets": 0,
+      "blocks": 0,
+      "scored_targets": 0,
+      "status": "insufficient_target_support"
+    },
+    {
+      "scope": "strict_native",
+      "symmetry_scope": "unannotated_without_four_families",
+      "native_scope": "strict_native",
+      "minimum_carriers": 10,
+      "pair": "flower_colour_symmetry",
+      "global_pair_carriers": 3335,
+      "region": "north",
+      "eligible_targets": 18,
+      "blocks": 13,
+      "scored_targets": 18,
+      "status": "insufficient_target_support"
+    },
+    {
+      "scope": "strict_native",
+      "symmetry_scope": "unannotated_without_four_families",
+      "native_scope": "strict_native",
+      "minimum_carriers": 10,
+      "pair": "flower_colour_symmetry",
+      "global_pair_carriers": 3335,
+      "region": "tropical",
+      "eligible_targets": 11,
+      "blocks": 6,
+      "scored_targets": 11,
+      "status": "insufficient_target_support"
+    },
+    {
+      "scope": "strict_native",
+      "symmetry_scope": "unannotated_without_four_families",
+      "native_scope": "strict_native",
+      "minimum_carriers": 10,
+      "pair": "flower_colour_symmetry",
+      "global_pair_carriers": 3335,
+      "region": "south",
+      "eligible_targets": 0,
+      "blocks": 0,
+      "scored_targets": 0,
+      "status": "insufficient_target_support"
+    },
+    {
+      "scope": "strict_native",
+      "symmetry_scope": "unannotated_without_four_families",
+      "native_scope": "strict_native",
+      "minimum_carriers": 10,
+      "pair": "flower_shape_symmetry",
+      "global_pair_carriers": 655,
+      "region": "north",
+      "eligible_targets": 7,
+      "blocks": 6,
+      "scored_targets": 0,
+      "status": "insufficient_target_support"
+    },
+    {
+      "scope": "strict_native",
+      "symmetry_scope": "unannotated_without_four_families",
+      "native_scope": "strict_native",
+      "minimum_carriers": 10,
+      "pair": "flower_shape_symmetry",
+      "global_pair_carriers": 655,
+      "region": "tropical",
+      "eligible_targets": 2,
+      "blocks": 2,
+      "scored_targets": 0,
+      "status": "insufficient_target_support"
+    },
+    {
+      "scope": "strict_native",
+      "symmetry_scope": "unannotated_without_four_families",
+      "native_scope": "strict_native",
+      "minimum_carriers": 10,
+      "pair": "flower_shape_symmetry",
+      "global_pair_carriers": 655,
+      "region": "south",
+      "eligible_targets": 0,
+      "blocks": 0,
+      "scored_targets": 0,
+      "status": "insufficient_target_support"
+    }
+  ]
+}
