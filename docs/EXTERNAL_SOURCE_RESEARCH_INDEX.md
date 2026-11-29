@@ -66,3 +66,4 @@ The [historical source-classification registry and validator in island PR #353](
 
 - Direct local visitor size dispersion passed the primary validation criteria across 4,390 plant–site records. The gain was 0.132339 [0.061921, 0.203740] and the descriptive gain after excluding discovery-linked groups was 0.111533 [0.043915, 0.193118]. [Protocol and results](EXTERNAL_EUPOLLTRAIT_LOCAL_DISPERSION_20261129.md)
 - The manuscript results and figure report the within-site and cross-site species comparisons with their respective null models and sampling units. [Manuscript draft](EXTERNAL_BEE_SIZE_MANUSCRIPT_RESULTS_20261129.md)
+- Size similarity recurred within sites in 29 of 33 validation study IDs and across sites in 24 of 29. Of 29 matched study IDs, 21 had both estimates positive. [Study-level recurrence](EXTERNAL_EUPOLLTRAIT_STUDY_RECURRENCE_20261129.md)

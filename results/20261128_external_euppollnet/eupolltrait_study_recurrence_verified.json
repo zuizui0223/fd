@@ -1,0 +1,1034 @@
+{
+  "receipt": {
+    "head_sha": "241986cbd56082510b4dcfef4cda6298fbc6a446",
+    "run_id": 46232096238,
+    "job_id": 141249941073,
+    "artifact_id": 15298770854,
+    "artifact_zip_sha256": "80c26b181c83da6f82a5871f73c42a3aa018a6f5f93305286a21b7accc445ad3",
+    "artifact_zip_verified": true,
+    "artifact_member": "study_recurrence.json",
+    "artifact_member_sha256": "adaaf3fe078a35cea233074984a51e2e071fb3f9b84d56ce5581dfe8536de797",
+    "artifact_matches_full_job_log_result": true,
+    "independent_regrouping": {
+      "verified_study_endpoint_estimates": 62,
+      "absolute_tolerance": 1e-12,
+      "description": "Reconstructed the original validation plant–study–year cells from the pinned publisher inputs and averaged plants within years and years within study. All nonmissing per-study gains and missing values agreed with this archive."
+    }
+  },
+  "result": {
+    "source_pins": {
+      "archive_sha256": "b6e6b2c0b9f4c348e11185382d3f604610d1aad4181b0088b18a146f6180f782",
+      "dwc_taxon_core_bees_hoverflies.csv": {
+        "sha256": "17e487ecfe775858b786ca0e4e0e60529d5b7adfc670d18bde00d8f2ee193a2c",
+        "encoding": "utf-8-sig"
+      },
+      "dwc_mof_bees_hoverflies.csv": {
+        "sha256": "4c8f13913775483d458ed5e4f7946e6518873ed3b455a209b775bfa9c1cc310d",
+        "encoding": "cp1252"
+      },
+      "trait_metadata.csv": {
+        "sha256": "fae52c364472e36958e49864d509fb3e8c7828aee8b795ae6a4c7ce470292378",
+        "encoding": "utf-8-sig"
+      }
+    },
+    "network_source_pins": {
+      "Interaction_data.csv.gz": {
+        "sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+        "expected_sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+        "bytes": 2374060,
+        "git_blob": "6e639d4af81feee76eefa6804622f8b901c39feb"
+      },
+      "Metadata.csv": {
+        "sha256": "adb396f31e7e7e3257425872b92d56c1051ca05849c6228a39675a71364d4833",
+        "expected_sha256": null,
+        "bytes": 28483,
+        "git_blob": "f9708e2f2b142ab2437a8be9d16e33aaefdef0ed"
+      }
+    },
+    "pooled_replay": {
+      "between_sites": {
+        "name_audit": {
+          "input_pairs": 19621,
+          "exact_name_pairs": 19618,
+          "colliding_exact_names": 0
+        },
+        "studies": 29,
+        "records": 19618,
+        "site_units": 8073,
+        "plant_species": 405,
+        "size_obs": 0.5458305637068175,
+        "size_null": 0.6553615384540572,
+        "size_gain": 0.1095309747472393
+      },
+      "within_site": {
+        "name_audit": {
+          "input_pairs": 4392,
+          "exact_name_pairs": 4390,
+          "colliding_exact_names": 0
+        },
+        "studies": 33,
+        "records": 4390,
+        "site_units": 630,
+        "plant_species": 571,
+        "size_obs": 0.48664528505345905,
+        "size_null": 0.6189838783400453,
+        "size_gain": 0.13233859328658534
+      }
+    },
+    "candidate_studies": 34,
+    "study_records": [
+      {
+        "study_id": "12_Ockinger",
+        "component": "C03",
+        "between_sites": {
+          "size_obs": 0.42306600871224437,
+          "size_null": 0.7071762037356748,
+          "size_gain": 0.28411019502343043,
+          "records": 41,
+          "study_years": 1,
+          "plant_species": 11,
+          "plant_study_year_cells": 11,
+          "site_units": 32
+        },
+        "within_site": {
+          "size_obs": 0.36996927449181505,
+          "size_null": 0.6715437325769315,
+          "size_gain": 0.3015744580851166,
+          "records": 21,
+          "study_years": 1,
+          "plant_species": 15,
+          "plant_study_year_cells": 15,
+          "site_units": 9
+        }
+      },
+      {
+        "study_id": "16_Manincor",
+        "component": "C07",
+        "between_sites": {
+          "size_obs": 0.663428430046905,
+          "size_null": 0.7547447559873818,
+          "size_gain": 0.09131632594047673,
+          "records": 162,
+          "study_years": 1,
+          "plant_species": 72,
+          "plant_study_year_cells": 72,
+          "site_units": 15
+        },
+        "within_site": {
+          "size_obs": 0.6611460101204346,
+          "size_null": 0.7638129100741031,
+          "size_gain": 0.10266689995366872,
+          "records": 212,
+          "study_years": 1,
+          "plant_species": 114,
+          "plant_study_year_cells": 114,
+          "site_units": 6
+        }
+      },
+      {
+        "study_id": "17_Fisogni",
+        "component": "C08",
+        "between_sites": null,
+        "within_site": {
+          "size_obs": 0.6736669389485119,
+          "size_null": 1.0055266831642635,
+          "size_gain": 0.33185974421575176,
+          "records": 37,
+          "study_years": 4,
+          "plant_species": 23,
+          "plant_study_year_cells": 37,
+          "site_units": 4
+        }
+      },
+      {
+        "study_id": "19_Jauker",
+        "component": "C09",
+        "between_sites": {
+          "size_obs": 0.6872240915892867,
+          "size_null": 1.0017007642237175,
+          "size_gain": 0.31447667263443085,
+          "records": 1711,
+          "study_years": 1,
+          "plant_species": 52,
+          "plant_study_year_cells": 52,
+          "site_units": 424
+        },
+        "within_site": {
+          "size_obs": 0.5946617710774739,
+          "size_null": 0.9538514883389868,
+          "size_gain": 0.3591897172615125,
+          "records": 220,
+          "study_years": 1,
+          "plant_species": 51,
+          "plant_study_year_cells": 51,
+          "site_units": 30
+        }
+      },
+      {
+        "study_id": "21_Hopfenmuller",
+        "component": "C09",
+        "between_sites": {
+          "size_obs": 0.5154469491190078,
+          "size_null": 0.8121450183082517,
+          "size_gain": 0.2966980691892438,
+          "records": 893,
+          "study_years": 1,
+          "plant_species": 50,
+          "plant_study_year_cells": 50,
+          "site_units": 247
+        },
+        "within_site": {
+          "size_obs": 0.4472235767474087,
+          "size_null": 0.7809083644373535,
+          "size_gain": 0.3336847876899448,
+          "records": 152,
+          "study_years": 1,
+          "plant_species": 53,
+          "plant_study_year_cells": 53,
+          "site_units": 23
+        }
+      },
+      {
+        "study_id": "23_Holzschuh",
+        "component": "C09",
+        "between_sites": {
+          "size_obs": 0.8031658891315174,
+          "size_null": 0.9282851863065249,
+          "size_gain": 0.12511929717500736,
+          "records": 175,
+          "study_years": 2,
+          "plant_species": 35,
+          "plant_study_year_cells": 43,
+          "site_units": 95
+        },
+        "within_site": {
+          "size_obs": 0.7168947030420232,
+          "size_null": 0.8737830266807018,
+          "size_gain": 0.1568883236386785,
+          "records": 102,
+          "study_years": 2,
+          "plant_species": 46,
+          "plant_study_year_cells": 57,
+          "site_units": 22
+        }
+      },
+      {
+        "study_id": "24_Holzschuh",
+        "component": "C09",
+        "between_sites": null,
+        "within_site": null
+      },
+      {
+        "study_id": "25_Holzschuh",
+        "component": "C09",
+        "between_sites": {
+          "size_obs": 0.7504576248638599,
+          "size_null": 0.8896551473475586,
+          "size_gain": 0.1391975224836983,
+          "records": 670,
+          "study_years": 2,
+          "plant_species": 48,
+          "plant_study_year_cells": 72,
+          "site_units": 212
+        },
+        "within_site": {
+          "size_obs": 0.5818088965197148,
+          "size_null": 0.8444186564088811,
+          "size_gain": 0.2626097598891666,
+          "records": 195,
+          "study_years": 2,
+          "plant_species": 56,
+          "plant_study_year_cells": 78,
+          "site_units": 31
+        }
+      },
+      {
+        "study_id": "28_Sutter",
+        "component": "C11",
+        "between_sites": {
+          "size_obs": 0.6007545916303172,
+          "size_null": 0.6674717686691984,
+          "size_gain": 0.06671717703888108,
+          "records": 451,
+          "study_years": 2,
+          "plant_species": 44,
+          "plant_study_year_cells": 47,
+          "site_units": 130
+        },
+        "within_site": {
+          "size_obs": 0.453567496818292,
+          "size_null": 0.6289020860766853,
+          "size_gain": 0.17533458925839313,
+          "records": 161,
+          "study_years": 2,
+          "plant_species": 58,
+          "plant_study_year_cells": 63,
+          "site_units": 23
+        }
+      },
+      {
+        "study_id": "29_Magrach",
+        "component": "C06",
+        "between_sites": {
+          "size_obs": 0.5902900292022729,
+          "size_null": 0.5710309699909482,
+          "size_gain": -0.019259059211324876,
+          "records": 687,
+          "study_years": 2,
+          "plant_species": 27,
+          "plant_study_year_cells": 41,
+          "site_units": 211
+        },
+        "within_site": {
+          "size_obs": 0.48349776846004805,
+          "size_null": 0.5386514443664372,
+          "size_gain": 0.0551536759063892,
+          "records": 195,
+          "study_years": 2,
+          "plant_species": 32,
+          "plant_study_year_cells": 47,
+          "site_units": 30
+        }
+      },
+      {
+        "study_id": "30_Smith",
+        "component": "C09",
+        "between_sites": {
+          "size_obs": 0.4695834643899675,
+          "size_null": 0.5524209951778638,
+          "size_gain": 0.08283753078789616,
+          "records": 30,
+          "study_years": 2,
+          "plant_species": 13,
+          "plant_study_year_cells": 16,
+          "site_units": 18
+        },
+        "within_site": {
+          "size_obs": 0.32868458850741356,
+          "size_null": 0.5240112579500558,
+          "size_gain": 0.1953266694426421,
+          "records": 33,
+          "study_years": 2,
+          "plant_species": 15,
+          "plant_study_year_cells": 21,
+          "site_units": 11
+        }
+      },
+      {
+        "study_id": "31_Roberts",
+        "component": "C09",
+        "between_sites": {
+          "size_obs": 0.4408900437693929,
+          "size_null": 0.5969927024558758,
+          "size_gain": 0.1561026586864828,
+          "records": 123,
+          "study_years": 2,
+          "plant_species": 23,
+          "plant_study_year_cells": 32,
+          "site_units": 77
+        },
+        "within_site": {
+          "size_obs": 0.4139794072737019,
+          "size_null": 0.5184391398559014,
+          "size_gain": 0.10445973258219941,
+          "records": 88,
+          "study_years": 2,
+          "plant_species": 32,
+          "plant_study_year_cells": 41,
+          "site_units": 22
+        }
+      },
+      {
+        "study_id": "32_ORourke",
+        "component": "C13",
+        "between_sites": {
+          "size_obs": 0.31154025836619376,
+          "size_null": 0.5764732075293164,
+          "size_gain": 0.2649329491631226,
+          "records": 44,
+          "study_years": 1,
+          "plant_species": 9,
+          "plant_study_year_cells": 9,
+          "site_units": 21
+        },
+        "within_site": {
+          "size_obs": 0.3414305964162587,
+          "size_null": 0.5157852965834357,
+          "size_gain": 0.174354700167177,
+          "records": 28,
+          "study_years": 1,
+          "plant_species": 10,
+          "plant_study_year_cells": 10,
+          "site_units": 7
+        }
+      },
+      {
+        "study_id": "33_Power",
+        "component": "C13",
+        "between_sites": null,
+        "within_site": {
+          "size_obs": 0.28470700129623483,
+          "size_null": 0.3725506835255612,
+          "size_gain": 0.0878436822293264,
+          "records": 3,
+          "study_years": 1,
+          "plant_species": 3,
+          "plant_study_year_cells": 3,
+          "site_units": 1
+        }
+      },
+      {
+        "study_id": "34_Stanley",
+        "component": "C13",
+        "between_sites": {
+          "size_obs": 0.2107693592680969,
+          "size_null": 0.19367291638217815,
+          "size_gain": -0.01709644288591871,
+          "records": 14,
+          "study_years": 1,
+          "plant_species": 4,
+          "plant_study_year_cells": 4,
+          "site_units": 14
+        },
+        "within_site": {
+          "size_obs": 0.18096506930479664,
+          "size_null": 0.18205838985905062,
+          "size_gain": 0.0010933205542539716,
+          "records": 23,
+          "study_years": 1,
+          "plant_species": 14,
+          "plant_study_year_cells": 14,
+          "site_units": 7
+        }
+      },
+      {
+        "study_id": "35_Mullen",
+        "component": "C14",
+        "between_sites": {
+          "size_obs": 0.41921670406342804,
+          "size_null": 0.6393895260525062,
+          "size_gain": 0.2201728219890782,
+          "records": 112,
+          "study_years": 2,
+          "plant_species": 13,
+          "plant_study_year_cells": 21,
+          "site_units": 59
+        },
+        "within_site": {
+          "size_obs": 0.32589335270998504,
+          "size_null": 0.5508716547472045,
+          "size_gain": 0.22497830203721964,
+          "records": 56,
+          "study_years": 2,
+          "plant_species": 15,
+          "plant_study_year_cells": 24,
+          "site_units": 18
+        }
+      },
+      {
+        "study_id": "36_Larkin",
+        "component": "C13",
+        "between_sites": {
+          "size_obs": 0.11049657164085921,
+          "size_null": 0.18281817543185283,
+          "size_gain": 0.07232160379099363,
+          "records": 16,
+          "study_years": 1,
+          "plant_species": 8,
+          "plant_study_year_cells": 8,
+          "site_units": 8
+        },
+        "within_site": {
+          "size_obs": 0.22079555946209511,
+          "size_null": 0.20372795515989212,
+          "size_gain": -0.01706760430220301,
+          "records": 18,
+          "study_years": 1,
+          "plant_species": 13,
+          "plant_study_year_cells": 13,
+          "site_units": 5
+        }
+      },
+      {
+        "study_id": "37_White",
+        "component": "C13",
+        "between_sites": {
+          "size_obs": 0.3530372493371349,
+          "size_null": 0.36469396588812397,
+          "size_gain": 0.01165671655098893,
+          "records": 363,
+          "study_years": 1,
+          "plant_species": 46,
+          "plant_study_year_cells": 46,
+          "site_units": 136
+        },
+        "within_site": {
+          "size_obs": 0.2824360773750842,
+          "size_null": 0.3131486382827273,
+          "size_gain": 0.030712560907643183,
+          "records": 176,
+          "study_years": 1,
+          "plant_species": 65,
+          "plant_study_year_cells": 65,
+          "site_units": 18
+        }
+      },
+      {
+        "study_id": "38_Maurer",
+        "component": "C11",
+        "between_sites": {
+          "size_obs": 0.723024555818718,
+          "size_null": 0.914586039868477,
+          "size_gain": 0.19156148404975895,
+          "records": 553,
+          "study_years": 1,
+          "plant_species": 61,
+          "plant_study_year_cells": 61,
+          "site_units": 66
+        },
+        "within_site": {
+          "size_obs": 0.6592166508909695,
+          "size_null": 0.8644424719631986,
+          "size_gain": 0.20522582107222895,
+          "records": 229,
+          "study_years": 1,
+          "plant_species": 87,
+          "plant_study_year_cells": 87,
+          "site_units": 12
+        }
+      },
+      {
+        "study_id": "39_Schweiger",
+        "component": "C15",
+        "between_sites": {
+          "size_obs": 0.679547776031219,
+          "size_null": 0.8691193505581909,
+          "size_gain": 0.18957157452697185,
+          "records": 3453,
+          "study_years": 1,
+          "plant_species": 119,
+          "plant_study_year_cells": 119,
+          "site_units": 1971
+        },
+        "within_site": {
+          "size_obs": 0.6258352598240172,
+          "size_null": 0.836859858826848,
+          "size_gain": 0.2110245990028305,
+          "records": 484,
+          "study_years": 1,
+          "plant_species": 155,
+          "plant_study_year_cells": 155,
+          "site_units": 79
+        }
+      },
+      {
+        "study_id": "3_Michez",
+        "component": "C16",
+        "between_sites": {
+          "size_obs": 0.7498427763422582,
+          "size_null": 0.8220340670644427,
+          "size_gain": 0.07219129072218414,
+          "records": 1723,
+          "study_years": 1,
+          "plant_species": 71,
+          "plant_study_year_cells": 71,
+          "site_units": 1001
+        },
+        "within_site": {
+          "size_obs": 0.542473994598063,
+          "size_null": 0.7925812021354205,
+          "size_gain": 0.25010720753735755,
+          "records": 347,
+          "study_years": 1,
+          "plant_species": 106,
+          "plant_study_year_cells": 106,
+          "site_units": 58
+        }
+      },
+      {
+        "study_id": "40_Knight",
+        "component": "C17",
+        "between_sites": null,
+        "within_site": {
+          "size_obs": 0.6810474520761847,
+          "size_null": 0.7977115940828233,
+          "size_gain": 0.11666414200663891,
+          "records": 24,
+          "study_years": 1,
+          "plant_species": 24,
+          "plant_study_year_cells": 24,
+          "site_units": 1
+        }
+      },
+      {
+        "study_id": "41_Knight",
+        "component": "C17",
+        "between_sites": {
+          "size_obs": 0.564017587222616,
+          "size_null": 0.6099530082387217,
+          "size_gain": 0.045935421016105656,
+          "records": 27,
+          "study_years": 1,
+          "plant_species": 14,
+          "plant_study_year_cells": 14,
+          "site_units": 14
+        },
+        "within_site": {
+          "size_obs": 0.4144628454441302,
+          "size_null": 0.530053460159493,
+          "size_gain": 0.11559061471536285,
+          "records": 31,
+          "study_years": 1,
+          "plant_species": 21,
+          "plant_study_year_cells": 21,
+          "site_units": 6
+        }
+      },
+      {
+        "study_id": "42_Knight",
+        "component": "C17",
+        "between_sites": {
+          "size_obs": 0.5714384134979433,
+          "size_null": 0.5867343678269293,
+          "size_gain": 0.015295954328985978,
+          "records": 5,
+          "study_years": 1,
+          "plant_species": 4,
+          "plant_study_year_cells": 4,
+          "site_units": 2
+        },
+        "within_site": {
+          "size_obs": 0.5991839771813755,
+          "size_null": 0.525787864949302,
+          "size_gain": -0.07339611223207351,
+          "records": 9,
+          "study_years": 1,
+          "plant_species": 8,
+          "plant_study_year_cells": 8,
+          "site_units": 3
+        }
+      },
+      {
+        "study_id": "43_Knight",
+        "component": "C17",
+        "between_sites": {
+          "size_obs": 0.33415113789782824,
+          "size_null": 0.2623075065613914,
+          "size_gain": -0.07184363133643681,
+          "records": 38,
+          "study_years": 1,
+          "plant_species": 11,
+          "plant_study_year_cells": 11,
+          "site_units": 21
+        },
+        "within_site": {
+          "size_obs": 0.2086995302068305,
+          "size_null": 0.2671079435444064,
+          "size_gain": 0.05840841333757589,
+          "records": 29,
+          "study_years": 1,
+          "plant_species": 17,
+          "plant_study_year_cells": 17,
+          "site_units": 9
+        }
+      },
+      {
+        "study_id": "44_Knight",
+        "component": "C17",
+        "between_sites": {
+          "size_obs": 0.6131142305301442,
+          "size_null": 0.7480280425737319,
+          "size_gain": 0.1349138120435877,
+          "records": 490,
+          "study_years": 1,
+          "plant_species": 50,
+          "plant_study_year_cells": 50,
+          "site_units": 127
+        },
+        "within_site": {
+          "size_obs": 0.6102291655499816,
+          "size_null": 0.7121517442024389,
+          "size_gain": 0.10192257865245742,
+          "records": 170,
+          "study_years": 1,
+          "plant_species": 72,
+          "plant_study_year_cells": 72,
+          "site_units": 17
+        }
+      },
+      {
+        "study_id": "45_Knight",
+        "component": "C17",
+        "between_sites": {
+          "size_obs": 0.4066989875902372,
+          "size_null": 0.5833182372803154,
+          "size_gain": 0.17661924969007822,
+          "records": 7,
+          "study_years": 1,
+          "plant_species": 4,
+          "plant_study_year_cells": 4,
+          "site_units": 3
+        },
+        "within_site": {
+          "size_obs": 0.5179951216145521,
+          "size_null": 0.5144781401770377,
+          "size_gain": -0.0035169814375142494,
+          "records": 13,
+          "study_years": 1,
+          "plant_species": 9,
+          "plant_study_year_cells": 9,
+          "site_units": 3
+        }
+      },
+      {
+        "study_id": "46_Knight",
+        "component": "C17",
+        "between_sites": null,
+        "within_site": {
+          "size_obs": 0.31839854744943835,
+          "size_null": 0.409179479064853,
+          "size_gain": 0.09078093161541466,
+          "records": 5,
+          "study_years": 1,
+          "plant_species": 5,
+          "plant_study_year_cells": 5,
+          "site_units": 1
+        }
+      },
+      {
+        "study_id": "47_Benadi",
+        "component": "C18",
+        "between_sites": {
+          "size_obs": 0.4717759165886041,
+          "size_null": 0.6547771690683085,
+          "size_gain": 0.1830012524797046,
+          "records": 76,
+          "study_years": 1,
+          "plant_species": 29,
+          "plant_study_year_cells": 29,
+          "site_units": 15
+        },
+        "within_site": {
+          "size_obs": 0.5272927660857119,
+          "size_null": 0.594451616537104,
+          "size_gain": 0.06715885045139232,
+          "records": 73,
+          "study_years": 1,
+          "plant_species": 40,
+          "plant_study_year_cells": 40,
+          "site_units": 6
+        }
+      },
+      {
+        "study_id": "4_Marini",
+        "component": "C21",
+        "between_sites": {
+          "size_obs": 0.7901443233829495,
+          "size_null": 0.8851542711342048,
+          "size_gain": 0.09500994775125503,
+          "records": 764,
+          "study_years": 1,
+          "plant_species": 71,
+          "plant_study_year_cells": 71,
+          "site_units": 144
+        },
+        "within_site": {
+          "size_obs": 0.6811533712309706,
+          "size_null": 0.8272243488444667,
+          "size_gain": 0.14607097761349647,
+          "records": 256,
+          "study_years": 1,
+          "plant_species": 89,
+          "plant_study_year_cells": 89,
+          "site_units": 18
+        }
+      },
+      {
+        "study_id": "53_Libran-embid",
+        "component": "C23",
+        "between_sites": {
+          "size_obs": 0.5714384134979433,
+          "size_null": 0.562120711906473,
+          "size_gain": -0.009317701591470356,
+          "records": 5,
+          "study_years": 1,
+          "plant_species": 4,
+          "plant_study_year_cells": 4,
+          "site_units": 2
+        },
+        "within_site": {
+          "size_obs": 0.5991839771813755,
+          "size_null": 0.520937057393073,
+          "size_gain": -0.0782469197883025,
+          "records": 9,
+          "study_years": 1,
+          "plant_species": 8,
+          "plant_study_year_cells": 8,
+          "site_units": 3
+        }
+      },
+      {
+        "study_id": "5_Marini",
+        "component": "C21",
+        "between_sites": {
+          "size_obs": 0.6487729835422076,
+          "size_null": 0.6708181923898582,
+          "size_gain": 0.022045208847650235,
+          "records": 1114,
+          "study_years": 1,
+          "plant_species": 70,
+          "plant_study_year_cells": 70,
+          "site_units": 638
+        },
+        "within_site": {
+          "size_obs": 0.5031046763737382,
+          "size_null": 0.6001597499802314,
+          "size_gain": 0.09705507360649301,
+          "records": 260,
+          "study_years": 1,
+          "plant_species": 112,
+          "plant_study_year_cells": 112,
+          "site_units": 45
+        }
+      },
+      {
+        "study_id": "6_Marini",
+        "component": "C21",
+        "between_sites": {
+          "size_obs": 0.7179393399590258,
+          "size_null": 0.7606662140658157,
+          "size_gain": 0.042726874106789735,
+          "records": 4684,
+          "study_years": 1,
+          "plant_species": 57,
+          "plant_study_year_cells": 57,
+          "site_units": 1817
+        },
+        "within_site": {
+          "size_obs": 0.6723320058403406,
+          "size_null": 0.7652546153245412,
+          "size_gain": 0.09292260948420039,
+          "records": 517,
+          "study_years": 1,
+          "plant_species": 69,
+          "plant_study_year_cells": 69,
+          "site_units": 65
+        }
+      },
+      {
+        "study_id": "7_Scheper",
+        "component": "C25",
+        "between_sites": {
+          "size_obs": 0.6378126404655194,
+          "size_null": 0.6371961331438057,
+          "size_gain": -0.0006165073217135131,
+          "records": 1187,
+          "study_years": 1,
+          "plant_species": 39,
+          "plant_study_year_cells": 39,
+          "site_units": 553
+        },
+        "within_site": {
+          "size_obs": 0.5373569766452029,
+          "size_null": 0.6260954299480754,
+          "size_gain": 0.08873845330287264,
+          "records": 214,
+          "study_years": 1,
+          "plant_species": 43,
+          "plant_study_year_cells": 43,
+          "site_units": 37
+        }
+      }
+    ],
+    "study_endpoint_availability": {
+      "both": 29,
+      "between_only": 0,
+      "within_only": 4,
+      "neither": 1
+    },
+    "study_marginals": {
+      "between_sites": {
+        "contributing_studies": 29,
+        "missing_studies": 5,
+        "positive": 24,
+        "negative": 5,
+        "tie": 0,
+        "gain_distribution": {
+          "mean": 0.10953097474723926,
+          "median": 0.09131632594047673,
+          "min": -0.07184363133643681,
+          "max": 0.31447667263443085
+        }
+      },
+      "within_site": {
+        "contributing_studies": 33,
+        "missing_studies": 1,
+        "positive": 29,
+        "negative": 4,
+        "tie": 0,
+        "gain_distribution": {
+          "mean": 0.13233859328658523,
+          "median": 0.10445973258219941,
+          "min": -0.0782469197883025,
+          "max": 0.3591897172615125
+        }
+      }
+    },
+    "matched_studies": {
+      "paired_units": 29,
+      "between_sign_by_within_sign": {
+        "positive": {
+          "positive": 21,
+          "negative": 3,
+          "tie": 0
+        },
+        "negative": {
+          "positive": 4,
+          "negative": 1,
+          "tie": 0
+        },
+        "tie": {
+          "positive": 0,
+          "negative": 0,
+          "tie": 0
+        }
+      },
+      "gain_distribution": {
+        "between_sites": {
+          "mean": 0.10953097474723926,
+          "median": 0.09131632594047673,
+          "min": -0.07184363133643681,
+          "max": 0.31447667263443085
+        },
+        "within_site": {
+          "mean": 0.12896638201345448,
+          "median": 0.10445973258219941,
+          "min": -0.0782469197883025,
+          "max": 0.3591897172615125
+        }
+      }
+    },
+    "matched_component_records": [
+      {
+        "component": "C03",
+        "matched_studies": 1,
+        "between_sites_gain": 0.28411019502343043,
+        "within_site_gain": 0.3015744580851166
+      },
+      {
+        "component": "C06",
+        "matched_studies": 1,
+        "between_sites_gain": -0.019259059211324876,
+        "within_site_gain": 0.0551536759063892
+      },
+      {
+        "component": "C07",
+        "matched_studies": 1,
+        "between_sites_gain": 0.09131632594047673,
+        "within_site_gain": 0.10266689995366872
+      },
+      {
+        "component": "C09",
+        "matched_studies": 6,
+        "between_sites_gain": 0.18573862515945985,
+        "within_site_gain": 0.23535983175069064
+      },
+      {
+        "component": "C11",
+        "matched_studies": 2,
+        "between_sites_gain": 0.12913933054432003,
+        "within_site_gain": 0.19028020516531102
+      },
+      {
+        "component": "C13",
+        "matched_studies": 4,
+        "between_sites_gain": 0.08295370665479661,
+        "within_site_gain": 0.04727324433171779
+      },
+      {
+        "component": "C14",
+        "matched_studies": 1,
+        "between_sites_gain": 0.2201728219890782,
+        "within_site_gain": 0.22497830203721964
+      },
+      {
+        "component": "C15",
+        "matched_studies": 1,
+        "between_sites_gain": 0.18957157452697185,
+        "within_site_gain": 0.2110245990028305
+      },
+      {
+        "component": "C16",
+        "matched_studies": 1,
+        "between_sites_gain": 0.07219129072218414,
+        "within_site_gain": 0.25010720753735755
+      },
+      {
+        "component": "C17",
+        "matched_studies": 5,
+        "between_sites_gain": 0.060184161148464144,
+        "within_site_gain": 0.039801702607161676
+      },
+      {
+        "component": "C18",
+        "matched_studies": 1,
+        "between_sites_gain": 0.1830012524797046,
+        "within_site_gain": 0.06715885045139232
+      },
+      {
+        "component": "C21",
+        "matched_studies": 3,
+        "between_sites_gain": 0.053260676901898334,
+        "within_site_gain": 0.11201622023472996
+      },
+      {
+        "component": "C23",
+        "matched_studies": 1,
+        "between_sites_gain": -0.009317701591470356,
+        "within_site_gain": -0.0782469197883025
+      },
+      {
+        "component": "C25",
+        "matched_studies": 1,
+        "between_sites_gain": -0.0006165073217135131,
+        "within_site_gain": 0.08873845330287264
+      }
+    ],
+    "matched_components": {
+      "paired_units": 14,
+      "between_sign_by_within_sign": {
+        "positive": {
+          "positive": 11,
+          "negative": 0,
+          "tie": 0
+        },
+        "negative": {
+          "positive": 2,
+          "negative": 1,
+          "tie": 0
+        },
+        "tie": {
+          "positive": 0,
+          "negative": 0,
+          "tie": 0
+        }
+      },
+      "gain_distribution": {
+        "between_sites": {
+          "mean": 0.10874619235473404,
+          "median": 0.08713501629763667,
+          "min": -0.019259059211324876,
+          "max": 0.28411019502343043
+        },
+        "within_site": {
+          "mean": 0.13199190932701113,
+          "median": 0.10734156009419935,
+          "min": -0.0782469197883025,
+          "max": 0.3015744580851166
+        }
+      }
+    },
+    "tie_absolute_tolerance": 1e-12,
+    "scope": "Descriptive recurrence of two existing annual endpoints on the same validation data. Direction refers to null minus observed mean absolute log2 ITD difference per study. Study and component sign counts describe point estimates, with no tests of individual studies or independent replication. Component means equally weight matched study IDs."
+  }
+}
