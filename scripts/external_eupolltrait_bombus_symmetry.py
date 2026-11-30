@@ -31,8 +31,18 @@ def crossed_annual(roles, groups):
         return {"status":"no_matched_contexts","supported":False}
     frame = matched.rename(columns={"focal":"plant",
         "same_symmetry":"size_obs","opposite_symmetry":"size_null"})
+    # focal_visits already verified and normalized exact binomials to lowercase.
+    # cluster_infer revalidates names using a capitalized genus, so restore ONLY
+    # that presentation convention and assert round-trip identity. No new names
+    # are accepted, dropped or synonymized here.
+    from external_floral_replication_intake import name as exact_name
+    original = frame.plant.copy()
+    assert original.map(lambda s: isinstance(s,str) and s==s.casefold()).all()
+    frame["plant"] = original.str[0].str.upper() + original.str[1:]
+    assert frame.plant.map(exact_name).equals(original)
     frame["size_gain"] = frame.size_null-frame.size_obs
     result = cluster_infer(frame,groups)
+    assert result.get("comparisons")==len(frame), "unexpected loss of exact focal names"
     # The inherited names 'observed' and 'null' refer here to gains with
     # same- and opposite-symmetry alternatives, NOT a network null.
     if "observed" in result:

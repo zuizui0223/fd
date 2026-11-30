@@ -11,3 +11,7 @@ Primary: annual validation mean paired contrast >0 using existing hierarchical w
 ## Execution
 
 Stacked workflow registered before empirical outcome inspection.
+
+## Pre-outcome execution repair
+
+Run [46442723835](https://github.com/zuizui0223/fd/actions/runs/46442723835), job 141931796614, head 58df50959ae6546f6847b53bfdc2e50d2ba179ef, stopped at the synthetic test before data acquisition or effect estimation. The inherited cluster_infer calls assign_genus, whose exact-name parser expects a capitalized genus; focal_visits had already emitted verified lowercase binomials. The mismatch removed every synthetic focal name and caused KeyError 'estimate'. Fix by restoring only the first-letter capitalization at the adapter boundary, with an exact round-trip identity assertion and full row-count assertion. Do not loosen the parser or accept new names. No alteration to cohort, estimand, weights, bootstrap, support gates or source pins. The original failed run remains recorded; no empirical outcomes from it.
