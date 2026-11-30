@@ -11,3 +11,17 @@ Single directional primary: composition component positive in validation on comm
 ## Execution
 
 New stacked workflow registered before outcomes.
+
+## Completed result (2026-11-30 JST)
+
+Run [46280507633](https://github.com/zuizui0223/fd/actions/runs/46280507633), job 141401368230, head 0b0cea1dc4f624402fdb6d55ed1d421480d48bf9: success. Source guard run 46280507514 and synthetic tests passed; exact full-web parent gains and counts replayed. [Aggregate](../results/20261128_external_euppollnet/eupolltrait_bombus_composition_from_verified_job_log.json) recovered from completed job log; artifact 15317961901 digest sha256:77811580c70f0c7ff571f0d4127a0bafaa68a7b5b2ec05017039c44889ddc16a reported by GitHub; ZIP bytes not independently checked.
+
+| Cohort | Common pairs | Total gain | Composition [crossed 95% interval] | Within-class [crossed 95% interval] |
+|---|---:|---:|---:|---:|
+| Validation primary | 19257 | .109119 | .066223 [.024415,.108522] | .042896 [-.005249,.086868] |
+| Validation both exclusive >=2 | 6147 | .096757 | .052151 [.009128,.095324] | .044607 [.003800,.084862] |
+| Validation excluding discovery-linked groups | 15027 | .092886 | .053501 [.017421,.099273] | .039385 [-.015047,.093501] |
+| Discovery | 1243 | .107930 | .025349 [-.014710,.073193] | .082581 [.012277,.149047] |
+| Discovery both exclusive >=2 | 332 | .069028 | .034310 [-.002492,.109332] | .034718 [-.046604,.106419] |
+
+The validation composition endpoint passes all frozen gates, 404 plants/211 genera/14 linked groups/8025 site pairs. Of the original 19618 comparisons, 361 fail common support. Composition is 60.69% of the signed matched total, an arithmetic share, not a causal effect nor a tested dominance contrast. The discovery decomposition has a different relative balance and its composition interval crosses zero. On primary matched support, observed versus expected pair mass is neither .395302/.352975, mixed .293204/.378947, both Bombus .311494/.268078. Mixed-class composition contribution +.098994, neither -.026116, both -.006655; within-class contributions +.033336, +.008258, +.001302 respectively. These individual contributions are descriptive; no separate inference on their differences. The overall positive component accords with fewer mixed pairs and more like-type pairs than conditional expectation. It does not prove replacement in time, causation by Bombus, plant preference, or effective pollination. The general upper-tail and rebuilt non-Bombus primary failures remain unchanged. Next: test whether the same two plants at the same two sites retain their relative Bombus representation when plant labels are swapped, independent of the previous curveball expectation; reuse the original plant-identity quartet support. No new data, no island claim.
