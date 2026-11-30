@@ -1,0 +1,222 @@
+{
+  "receipt": {
+    "run_id": 46453823045,
+    "job_id": 141971240772,
+    "head_sha": "cc658d019983c02d7d6f66d94a62c2c709dc635b",
+    "artifact_id": 15394479093,
+    "reported_archive_digest": "sha256:dd69fc469cec56e044fd79ce5fff159d444c4061c4a2bd5c98e09700f3ea1832",
+    "archive_bytes_independently_checked": false
+  },
+  "result": {
+    "source_doi": "10.5281/zenodo.7618753",
+    "related_dryad": "10.5061/dryad.5qfttdz9q",
+    "source_receipts": {
+      "Data_S1.csv": {
+        "bytes": 69845,
+        "md5": "ae6df5d3d1a5d6cac12aa509752c74a5",
+        "sha256": "733b1f151e9f1dfef90669f97cdacfd4a8b45f2619d19cdf26393e725ac7c087",
+        "url": "https://zenodo.org/records/7618753/files/Data_S1.csv?download=1"
+      },
+      "Data_S2.csv": {
+        "bytes": 54871,
+        "md5": "7a5c3020cbd084470ed4fe5e6de45cd3",
+        "sha256": "3e0832a52d935cc0ce8021950f2c5e657051164266271017e38feb259fdb5658",
+        "url": "https://zenodo.org/records/7618753/files/Data_S2.csv?download=1"
+      },
+      "README.md": {
+        "bytes": 1419,
+        "md5": "220ace78aa6a694909d07fa78b20cfc2",
+        "sha256": "af1cea6144c51d576e1e9cc2fd75fb63394f900d5b77c0c5a4563e2edf8562df",
+        "url": "https://zenodo.org/records/7618753/files/README.md?download=1"
+      }
+    },
+    "input_receipts": {
+      "interactions": {
+        "rows": 1470,
+        "sha256": "733b1f151e9f1dfef90669f97cdacfd4a8b45f2619d19cdf26393e725ac7c087",
+        "column_mapping": {
+          "patch": "Patch",
+          "plant": "Plant",
+          "family": "Family",
+          "genus": "Genus",
+          "species": "Species",
+          "itd": "ITD"
+        }
+      },
+      "seeds": {
+        "rows": 3430,
+        "sha256": "3e0832a52d935cc0ce8021950f2c5e657051164266271017e38feb259fdb5658",
+        "column_mapping": {
+          "patch": "patch",
+          "plant": "plant",
+          "individual": "plant.number",
+          "seeds": "seeds"
+        }
+      }
+    },
+    "intake": {
+      "interaction_input": 1470,
+      "identified": 1470,
+      "valid_itd": 1470,
+      "seed_input": 3430,
+      "valid_seed_rows": 3430,
+      "visit_patches": 14,
+      "visit_plants": 10,
+      "visitor_taxa": 75,
+      "seed_patches": 14,
+      "seed_plants": 7
+    },
+    "support_census": {
+      "visit_cells": 106,
+      "seed_cells": 98,
+      "exact_join_cells": 55,
+      "seed_plant_labels_present_in_visits": 5,
+      "seed_patch_labels_present_in_visits": 14,
+      "visit_cells_passing_local_support": 64,
+      "local_support_attrition": {
+        "fewer_than_five_itd": 42,
+        "fewer_than_two_taxa": 0,
+        "coverage_below_80pct": 0
+      },
+      "cells_passing_other_patch_reference": 59,
+      "matched_cells": 26,
+      "matched_plants": 2,
+      "matched_patches": 14,
+      "seed_individuals": 686,
+      "flower_records_per_individual_histogram": {
+        "5": 686
+      },
+      "seed_zero_records": 837,
+      "composite_visitor_labels": 75,
+      "valid_itd_range_mm": [
+        0.28,
+        7.75
+      ],
+      "reference_patches_range": [
+        11,
+        13
+      ]
+    },
+    "primary_descriptive": {
+      "cells": 26,
+      "patches": 14,
+      "plants": 2,
+      "status": "below_support"
+    },
+    "deletions": {
+      "patch": {
+        "attempted": 14,
+        "estimable": 0,
+        "negative": 0,
+        "coefficient_range": null,
+        "outcomes": [
+          {
+            "cells": 24,
+            "patches": 13,
+            "plants": 2,
+            "status": "below_support"
+          },
+          {
+            "cells": 25,
+            "patches": 13,
+            "plants": 2,
+            "status": "below_support"
+          },
+          {
+            "cells": 25,
+            "patches": 13,
+            "plants": 2,
+            "status": "below_support"
+          },
+          {
+            "cells": 24,
+            "patches": 13,
+            "plants": 2,
+            "status": "below_support"
+          },
+          {
+            "cells": 24,
+            "patches": 13,
+            "plants": 2,
+            "status": "below_support"
+          },
+          {
+            "cells": 24,
+            "patches": 13,
+            "plants": 2,
+            "status": "below_support"
+          },
+          {
+            "cells": 24,
+            "patches": 13,
+            "plants": 2,
+            "status": "below_support"
+          },
+          {
+            "cells": 24,
+            "patches": 13,
+            "plants": 2,
+            "status": "below_support"
+          },
+          {
+            "cells": 24,
+            "patches": 13,
+            "plants": 2,
+            "status": "below_support"
+          },
+          {
+            "cells": 24,
+            "patches": 13,
+            "plants": 2,
+            "status": "below_support"
+          },
+          {
+            "cells": 24,
+            "patches": 13,
+            "plants": 2,
+            "status": "below_support"
+          },
+          {
+            "cells": 24,
+            "patches": 13,
+            "plants": 2,
+            "status": "below_support"
+          },
+          {
+            "cells": 24,
+            "patches": 13,
+            "plants": 2,
+            "status": "below_support"
+          },
+          {
+            "cells": 24,
+            "patches": 13,
+            "plants": 2,
+            "status": "below_support"
+          }
+        ]
+      },
+      "plant": {
+        "attempted": 2,
+        "estimable": 0,
+        "negative": 0,
+        "coefficient_range": null,
+        "outcomes": [
+          {
+            "cells": 12,
+            "patches": 12,
+            "plants": 1,
+            "status": "below_support"
+          },
+          {
+            "cells": 14,
+            "patches": 14,
+            "plants": 1,
+            "status": "below_support"
+          }
+        ]
+      }
+    },
+    "scope": "One landscape; measured visitor ITD distribution, not species turnover equivalence. Conditional association with seed production; no causal or population inference. No p-values."
+  }
+}
