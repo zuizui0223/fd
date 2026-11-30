@@ -1,0 +1,3309 @@
+{
+  "receipt": {
+    "run_id": 46525593769,
+    "job_id": 142225625857,
+    "head_sha": "f62c93f33229343d77b956b7b95c94c39a3a73ce",
+    "artifact_id": 15430060838,
+    "reported_archive_digest": "sha256:b9098b2aa3e24b61147ffb745c60ba8dc6caf5926b77b55a6375af5cf5051036",
+    "archive_bytes_independently_checked": false
+  },
+  "result": {
+    "archive": {
+      "source_doi": "10.16904/envidat.676",
+      "package_id": "d8e61f31-c2e5-4052-8784-b1624dfbfc40",
+      "resource_id": "cef4a88c-0ef6-4327-a4a0-fc7d33b468e5",
+      "publisher_url": "https://www.envidat.ch/dataset/d8e61f31-c2e5-4052-8784-b1624dfbfc40/resource/cef4a88c-0ef6-4327-a4a0-fc7d33b468e5/download/rejichacko_etal_2025_envidat.zip",
+      "bytes": 4995435,
+      "sha256": "b1ea0dc54d0c6e33bfacb44d7285377ec3e113807cc945fc2dfbfcc3e534bcc9",
+      "md5": "c6c27f702f016001da830e01baf2ce0a",
+      "publisher_hash_check": "no_recognized_published_hash",
+      "metadata": {
+        "status": "verified_resource_id",
+        "api_sha256": "8d3cc7caf81d354e02838208ecba28c31da7e4b5d125a928f86340cf7a113dae",
+        "package_id": "d8e61f31-c2e5-4052-8784-b1624dfbfc40",
+        "resource_id": "cef4a88c-0ef6-4327-a4a0-fc7d33b468e5",
+        "resource_name": "RejiChacko_etal_2025_EnviDat.zip",
+        "published_hash": "",
+        "published_size": 4995435,
+        "metadata_modified": "2026-08-21T13:40:36.615873"
+      }
+    },
+    "selected_members": {
+      "taxa_checklist.csv": {
+        "member": "04_taxonomic_data/taxa_checklist.csv",
+        "bytes": 14735,
+        "sha256": "6809072bc1affdcc33fd51a2580fac3322ea51076e1a3fdf566adff873f09077",
+        "schema": {
+          "rows": 167,
+          "original_header": [
+            "taxon",
+            "pollinator_group",
+            "order",
+            "family",
+            "genus",
+            "species",
+            "taxon_rank",
+            "pollinator_group_sociality"
+          ],
+          "parsed_columns": [
+            "taxon",
+            "pollinator_group",
+            "order",
+            "family",
+            "genus",
+            "species",
+            "taxon_rank",
+            "pollinator_group_sociality"
+          ],
+          "encoding": "utf-8-sig",
+          "delimiter": ",",
+          "columns": {
+            "taxon": {
+              "nonmissing": 167,
+              "distinct_nonmissing": 167,
+              "numeric_parseable": 0
+            },
+            "pollinator_group": {
+              "nonmissing": 167,
+              "distinct_nonmissing": 4,
+              "numeric_parseable": 0
+            },
+            "order": {
+              "nonmissing": 167,
+              "distinct_nonmissing": 3,
+              "numeric_parseable": 0
+            },
+            "family": {
+              "nonmissing": 165,
+              "distinct_nonmissing": 22,
+              "numeric_parseable": 0
+            },
+            "genus": {
+              "nonmissing": 163,
+              "distinct_nonmissing": 75,
+              "numeric_parseable": 0
+            },
+            "species": {
+              "nonmissing": 163,
+              "distinct_nonmissing": 146,
+              "numeric_parseable": 0
+            },
+            "taxon_rank": {
+              "nonmissing": 167,
+              "distinct_nonmissing": 5,
+              "numeric_parseable": 0
+            },
+            "pollinator_group_sociality": {
+              "nonmissing": 167,
+              "distinct_nonmissing": 7,
+              "numeric_parseable": 0
+            }
+          }
+        }
+      },
+      "individual_traits.csv": {
+        "member": "06_trait_data/individual_traits.csv",
+        "bytes": 533919,
+        "sha256": "3d98001803b115c94a98230fada9d3d089e3f0367c935c8bd540669909cc55ef",
+        "schema": {
+          "rows": 5794,
+          "original_header": [
+            "Id",
+            "capture_date",
+            "capture_window",
+            "phytometer_plant",
+            "taxon",
+            "nectar_robber",
+            "male",
+            "female",
+            "adult",
+            "intertegular_distance",
+            "fulcrum_length",
+            "prementum_length",
+            "labellum_lenght",
+            "forewing_length",
+            "proboscis_length",
+            "labellum_prementum_ratio",
+            "comment"
+          ],
+          "parsed_columns": [
+            "Id",
+            "capture_date",
+            "capture_window",
+            "phytometer_plant",
+            "taxon",
+            "nectar_robber",
+            "male",
+            "female",
+            "adult",
+            "intertegular_distance",
+            "fulcrum_length",
+            "prementum_length",
+            "labellum_lenght",
+            "forewing_length",
+            "proboscis_length",
+            "labellum_prementum_ratio",
+            "comment"
+          ],
+          "encoding": "utf-8-sig",
+          "delimiter": ",",
+          "columns": {
+            "Id": {
+              "nonmissing": 5794,
+              "distinct_nonmissing": 24,
+              "numeric_parseable": 5794
+            },
+            "capture_date": {
+              "nonmissing": 5794,
+              "distinct_nonmissing": 22,
+              "numeric_parseable": 0
+            },
+            "capture_window": {
+              "nonmissing": 5794,
+              "distinct_nonmissing": 10,
+              "numeric_parseable": 5794
+            },
+            "phytometer_plant": {
+              "nonmissing": 5794,
+              "distinct_nonmissing": 4,
+              "numeric_parseable": 0
+            },
+            "taxon": {
+              "nonmissing": 5794,
+              "distinct_nonmissing": 167,
+              "numeric_parseable": 0
+            },
+            "nectar_robber": {
+              "nonmissing": 5794,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 5794
+            },
+            "male": {
+              "nonmissing": 5762,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 5762
+            },
+            "female": {
+              "nonmissing": 5762,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 5762
+            },
+            "adult": {
+              "nonmissing": 5764,
+              "distinct_nonmissing": 1,
+              "numeric_parseable": 5764
+            },
+            "intertegular_distance": {
+              "nonmissing": 5546,
+              "distinct_nonmissing": 4302,
+              "numeric_parseable": 5546
+            },
+            "fulcrum_length": {
+              "nonmissing": 5400,
+              "distinct_nonmissing": 599,
+              "numeric_parseable": 5400
+            },
+            "prementum_length": {
+              "nonmissing": 5402,
+              "distinct_nonmissing": 3494,
+              "numeric_parseable": 5402
+            },
+            "labellum_lenght": {
+              "nonmissing": 5162,
+              "distinct_nonmissing": 3409,
+              "numeric_parseable": 5162
+            },
+            "forewing_length": {
+              "nonmissing": 5552,
+              "distinct_nonmissing": 5090,
+              "numeric_parseable": 5552
+            },
+            "proboscis_length": {
+              "nonmissing": 5100,
+              "distinct_nonmissing": 2575,
+              "numeric_parseable": 5100
+            },
+            "labellum_prementum_ratio": {
+              "nonmissing": 4949,
+              "distinct_nonmissing": 1622,
+              "numeric_parseable": 4949
+            },
+            "comment": {
+              "nonmissing": 241,
+              "distinct_nonmissing": 34,
+              "numeric_parseable": 0
+            }
+          }
+        }
+      },
+      "species_temporal_flower_visitation_matrix.csv": {
+        "member": "06_trait_data/species_temporal_flower_visitation_matrix.csv",
+        "bytes": 7579476,
+        "sha256": "063da6e17d1a85cd78e7204f4e0c7af56441d7071c4e8e42ff14375bba009da4",
+        "schema": {
+          "rows": 21120,
+          "original_header": [
+            "Id",
+            "phytometer_plant",
+            "capture_date",
+            "capture_window",
+            "Ancistrocerus_claripennis",
+            "Ancistrocerus_gazella",
+            "Andrena_agilissima",
+            "Andrena_bicolor",
+            "Andrena_chrysosceles",
+            "Andrena_dorsata",
+            "Andrena_minutula",
+            "Andrena_minutuloides",
+            "Andrena_ovatula",
+            "Andrena_subopaca",
+            "Anogcodes_rufiventris",
+            "Anoplius_nigerrimus",
+            "Anthaxia_nitidula",
+            "Anthidium_manicatum",
+            "Anthidium_oblongatum",
+            "Anthidium_punctatum",
+            "Anthidium_strigatum",
+            "Apis_mellifera",
+            "Arachnospila_spissa",
+            "Bombus_hortorum",
+            "Bombus_humilis",
+            "Bombus_hypnorum",
+            "Bombus_lapidarius",
+            "Bombus_pascuorum",
+            "Bombus_pratorum",
+            "Bombus_sp.",
+            "Bombus_terrestris-complex",
+            "Bombus_vestalis",
+            "Bombus_wurflenii",
+            "Ceratina_cyanea",
+            "Cerceris_quinquefasciata",
+            "Cerceris_rybyensis",
+            "Cheilosia_sp.",
+            "Chelostoma_campanularum",
+            "Chelostoma_rapunculi",
+            "Chrysididae",
+            "Chrysis_gracillima",
+            "Chrysis_viridula",
+            "Chrysogaster_solstitialis",
+            "Chrysotoxum_intermedium",
+            "Chrysotoxum_vernale",
+            "Clytra_laeviuscula",
+            "Clytus_arietis",
+            "Coleoptera",
+            "Colletes_daviesanus",
+            "Colletes_similis",
+            "Dasytes_plumbeus",
+            "Diptera",
+            "Dolichovespula_saxonica",
+            "Ectemnius_dives",
+            "Ectemnius_lituratus",
+            "Ectemnius_rubicola",
+            "Epistrophe_melanostoma",
+            "Episyrphus_balteatus",
+            "Eristalis_arbustorum",
+            "Eristalis_interrupta",
+            "Eristalis_pertinax",
+            "Eristalis_tenax",
+            "Eucera_nigrescens",
+            "Eupeodes_corollae",
+            "Eupeodes_latilunulatus",
+            "Eupeodes_luniger",
+            "Gorytes_quinquecinctus",
+            "Halictus_simplex-complex",
+            "Halictus_tumulorum",
+            "Hedychrum_gerstaeckeri",
+            "Helophilus_pendulus",
+            "Holopyga_generosa",
+            "Hoplia_philanthus",
+            "Hylaeus_brevicornis",
+            "Hylaeus_clypearis",
+            "Hylaeus_communis",
+            "Hylaeus_confusus",
+            "Hylaeus_cornutus",
+            "Hylaeus_difformis",
+            "Hylaeus_gibbus",
+            "Hylaeus_gredleri",
+            "Hylaeus_hyalinatus",
+            "Hylaeus_leptocephalus",
+            "Hylaeus_pictipes",
+            "Hylaeus_punctatus",
+            "Hylaeus_sinuatus",
+            "Hylaeus_sp.",
+            "Hylaeus_styriacus",
+            "Hylaeus_taeniolatus",
+            "Isodontia_mexicana",
+            "Lasioglossum_calceatum",
+            "Lasioglossum_fulvicorne",
+            "Lasioglossum_glabriusculum",
+            "Lasioglossum_laticeps",
+            "Lasioglossum_lativentre",
+            "Lasioglossum_leucozonium",
+            "Lasioglossum_malachurum",
+            "Lasioglossum_morio",
+            "Lasioglossum_nitidulum",
+            "Lasioglossum_pauxillum",
+            "Lasioglossum_politum",
+            "Lasioglossum_villosulum",
+            "Lasioglossum_zonulum",
+            "Lestica_clypeata",
+            "Malachius_bipustulatus",
+            "Megachile_centuncularis",
+            "Megachile_ericetorum",
+            "Megachile_willughbiella",
+            "Melangyna_auricollis",
+            "Melangyna_umbellatarum",
+            "Melanostoma_mellinum",
+            "Melanostoma_scalare",
+            "Meliscaeva_auricollis",
+            "Mimumesa_sp.",
+            "Mordella_sp.",
+            "Myathropa_florea",
+            "Oedemera_femorata",
+            "Oedemera_lurida",
+            "Oedemera_nobilis",
+            "Omalus_biaccinctus",
+            "Orthonevra_nobilis",
+            "Osmia_adunca",
+            "Osmia_bicornis",
+            "Osmia_brevicornis",
+            "Osmia_caerulescens",
+            "Osmia_leucomelana",
+            "Oxybelus_bipunctatus",
+            "Oxybelus_sp.",
+            "Oxybelus_trispinosus",
+            "Oxythyrea_funesta",
+            "Paragus_albifrons",
+            "Paragus_haemorrhous",
+            "Paragus_sp.",
+            "Passaloceus_sp.",
+            "Passaloecus_borealis",
+            "Pipiza_sp.",
+            "Pipizella_sp.",
+            "Pipizella_viduata",
+            "Pipizella_virens",
+            "Platycheirus_albimanus",
+            "Platycheirus_scutatus",
+            "Platycheirus_sp.",
+            "Polistes_dominulus",
+            "Psenulus_pallipes",
+            "Pseudomalus_auratus",
+            "Pseudomalus_pusillus",
+            "Rutpela_maculata",
+            "Sapygina_decemguttata",
+            "Scaeva_pyrastri",
+            "Scaeva_selenitica",
+            "Sphaerophoria_interrupta",
+            "Sphaerophoria_scripta",
+            "Sphaerophoria_sp.",
+            "Sphaerophoria_taeniata",
+            "Sphecodes_niger",
+            "Sphecodes_sp.",
+            "Spilomena_sp.",
+            "Stenurella_melanura",
+            "Stictoleptura_rubra",
+            "Syritta_pipiens",
+            "Syrphidae",
+            "Syrphus_ribesii",
+            "Syrphus_torvus",
+            "Syrphus_vitripennis",
+            "Trichius_fasciatus",
+            "Trichodes_alvearius",
+            "Trichodes_apiarius",
+            "Trypoxylon_minus",
+            "Variimorda_sp.",
+            "Vespula_vulgaris",
+            "Volucella_zonaria"
+          ],
+          "parsed_columns": [
+            "Id",
+            "phytometer_plant",
+            "capture_date",
+            "capture_window",
+            "Ancistrocerus_claripennis",
+            "Ancistrocerus_gazella",
+            "Andrena_agilissima",
+            "Andrena_bicolor",
+            "Andrena_chrysosceles",
+            "Andrena_dorsata",
+            "Andrena_minutula",
+            "Andrena_minutuloides",
+            "Andrena_ovatula",
+            "Andrena_subopaca",
+            "Anogcodes_rufiventris",
+            "Anoplius_nigerrimus",
+            "Anthaxia_nitidula",
+            "Anthidium_manicatum",
+            "Anthidium_oblongatum",
+            "Anthidium_punctatum",
+            "Anthidium_strigatum",
+            "Apis_mellifera",
+            "Arachnospila_spissa",
+            "Bombus_hortorum",
+            "Bombus_humilis",
+            "Bombus_hypnorum",
+            "Bombus_lapidarius",
+            "Bombus_pascuorum",
+            "Bombus_pratorum",
+            "Bombus_sp.",
+            "Bombus_terrestris-complex",
+            "Bombus_vestalis",
+            "Bombus_wurflenii",
+            "Ceratina_cyanea",
+            "Cerceris_quinquefasciata",
+            "Cerceris_rybyensis",
+            "Cheilosia_sp.",
+            "Chelostoma_campanularum",
+            "Chelostoma_rapunculi",
+            "Chrysididae",
+            "Chrysis_gracillima",
+            "Chrysis_viridula",
+            "Chrysogaster_solstitialis",
+            "Chrysotoxum_intermedium",
+            "Chrysotoxum_vernale",
+            "Clytra_laeviuscula",
+            "Clytus_arietis",
+            "Coleoptera",
+            "Colletes_daviesanus",
+            "Colletes_similis",
+            "Dasytes_plumbeus",
+            "Diptera",
+            "Dolichovespula_saxonica",
+            "Ectemnius_dives",
+            "Ectemnius_lituratus",
+            "Ectemnius_rubicola",
+            "Epistrophe_melanostoma",
+            "Episyrphus_balteatus",
+            "Eristalis_arbustorum",
+            "Eristalis_interrupta",
+            "Eristalis_pertinax",
+            "Eristalis_tenax",
+            "Eucera_nigrescens",
+            "Eupeodes_corollae",
+            "Eupeodes_latilunulatus",
+            "Eupeodes_luniger",
+            "Gorytes_quinquecinctus",
+            "Halictus_simplex-complex",
+            "Halictus_tumulorum",
+            "Hedychrum_gerstaeckeri",
+            "Helophilus_pendulus",
+            "Holopyga_generosa",
+            "Hoplia_philanthus",
+            "Hylaeus_brevicornis",
+            "Hylaeus_clypearis",
+            "Hylaeus_communis",
+            "Hylaeus_confusus",
+            "Hylaeus_cornutus",
+            "Hylaeus_difformis",
+            "Hylaeus_gibbus",
+            "Hylaeus_gredleri",
+            "Hylaeus_hyalinatus",
+            "Hylaeus_leptocephalus",
+            "Hylaeus_pictipes",
+            "Hylaeus_punctatus",
+            "Hylaeus_sinuatus",
+            "Hylaeus_sp.",
+            "Hylaeus_styriacus",
+            "Hylaeus_taeniolatus",
+            "Isodontia_mexicana",
+            "Lasioglossum_calceatum",
+            "Lasioglossum_fulvicorne",
+            "Lasioglossum_glabriusculum",
+            "Lasioglossum_laticeps",
+            "Lasioglossum_lativentre",
+            "Lasioglossum_leucozonium",
+            "Lasioglossum_malachurum",
+            "Lasioglossum_morio",
+            "Lasioglossum_nitidulum",
+            "Lasioglossum_pauxillum",
+            "Lasioglossum_politum",
+            "Lasioglossum_villosulum",
+            "Lasioglossum_zonulum",
+            "Lestica_clypeata",
+            "Malachius_bipustulatus",
+            "Megachile_centuncularis",
+            "Megachile_ericetorum",
+            "Megachile_willughbiella",
+            "Melangyna_auricollis",
+            "Melangyna_umbellatarum",
+            "Melanostoma_mellinum",
+            "Melanostoma_scalare",
+            "Meliscaeva_auricollis",
+            "Mimumesa_sp.",
+            "Mordella_sp.",
+            "Myathropa_florea",
+            "Oedemera_femorata",
+            "Oedemera_lurida",
+            "Oedemera_nobilis",
+            "Omalus_biaccinctus",
+            "Orthonevra_nobilis",
+            "Osmia_adunca",
+            "Osmia_bicornis",
+            "Osmia_brevicornis",
+            "Osmia_caerulescens",
+            "Osmia_leucomelana",
+            "Oxybelus_bipunctatus",
+            "Oxybelus_sp.",
+            "Oxybelus_trispinosus",
+            "Oxythyrea_funesta",
+            "Paragus_albifrons",
+            "Paragus_haemorrhous",
+            "Paragus_sp.",
+            "Passaloceus_sp.",
+            "Passaloecus_borealis",
+            "Pipiza_sp.",
+            "Pipizella_sp.",
+            "Pipizella_viduata",
+            "Pipizella_virens",
+            "Platycheirus_albimanus",
+            "Platycheirus_scutatus",
+            "Platycheirus_sp.",
+            "Polistes_dominulus",
+            "Psenulus_pallipes",
+            "Pseudomalus_auratus",
+            "Pseudomalus_pusillus",
+            "Rutpela_maculata",
+            "Sapygina_decemguttata",
+            "Scaeva_pyrastri",
+            "Scaeva_selenitica",
+            "Sphaerophoria_interrupta",
+            "Sphaerophoria_scripta",
+            "Sphaerophoria_sp.",
+            "Sphaerophoria_taeniata",
+            "Sphecodes_niger",
+            "Sphecodes_sp.",
+            "Spilomena_sp.",
+            "Stenurella_melanura",
+            "Stictoleptura_rubra",
+            "Syritta_pipiens",
+            "Syrphidae",
+            "Syrphus_ribesii",
+            "Syrphus_torvus",
+            "Syrphus_vitripennis",
+            "Trichius_fasciatus",
+            "Trichodes_alvearius",
+            "Trichodes_apiarius",
+            "Trypoxylon_minus",
+            "Variimorda_sp.",
+            "Vespula_vulgaris",
+            "Volucella_zonaria"
+          ],
+          "encoding": "utf-8-sig",
+          "delimiter": ",",
+          "columns": {
+            "Id": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 24,
+              "numeric_parseable": 21120
+            },
+            "phytometer_plant": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 4,
+              "numeric_parseable": 0
+            },
+            "capture_date": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 22,
+              "numeric_parseable": 0
+            },
+            "capture_window": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 10,
+              "numeric_parseable": 21120
+            },
+            "Ancistrocerus_claripennis": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Ancistrocerus_gazella": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Andrena_agilissima": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Andrena_bicolor": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 3,
+              "numeric_parseable": 21120
+            },
+            "Andrena_chrysosceles": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Andrena_dorsata": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Andrena_minutula": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 4,
+              "numeric_parseable": 21120
+            },
+            "Andrena_minutuloides": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Andrena_ovatula": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Andrena_subopaca": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 3,
+              "numeric_parseable": 21120
+            },
+            "Anogcodes_rufiventris": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 3,
+              "numeric_parseable": 21120
+            },
+            "Anoplius_nigerrimus": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Anthaxia_nitidula": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Anthidium_manicatum": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Anthidium_oblongatum": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 3,
+              "numeric_parseable": 21120
+            },
+            "Anthidium_punctatum": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Anthidium_strigatum": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Apis_mellifera": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 9,
+              "numeric_parseable": 21120
+            },
+            "Arachnospila_spissa": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Bombus_hortorum": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 4,
+              "numeric_parseable": 21120
+            },
+            "Bombus_humilis": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Bombus_hypnorum": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Bombus_lapidarius": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Bombus_pascuorum": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 5,
+              "numeric_parseable": 21120
+            },
+            "Bombus_pratorum": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Bombus_sp.": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Bombus_terrestris-complex": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 3,
+              "numeric_parseable": 21120
+            },
+            "Bombus_vestalis": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Bombus_wurflenii": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Ceratina_cyanea": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Cerceris_quinquefasciata": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 3,
+              "numeric_parseable": 21120
+            },
+            "Cerceris_rybyensis": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 3,
+              "numeric_parseable": 21120
+            },
+            "Cheilosia_sp.": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 6,
+              "numeric_parseable": 21120
+            },
+            "Chelostoma_campanularum": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Chelostoma_rapunculi": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Chrysididae": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Chrysis_gracillima": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Chrysis_viridula": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Chrysogaster_solstitialis": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Chrysotoxum_intermedium": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Chrysotoxum_vernale": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Clytra_laeviuscula": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Clytus_arietis": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Coleoptera": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 3,
+              "numeric_parseable": 21120
+            },
+            "Colletes_daviesanus": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Colletes_similis": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Dasytes_plumbeus": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Diptera": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 3,
+              "numeric_parseable": 21120
+            },
+            "Dolichovespula_saxonica": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Ectemnius_dives": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Ectemnius_lituratus": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Ectemnius_rubicola": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Epistrophe_melanostoma": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Episyrphus_balteatus": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 16,
+              "numeric_parseable": 21120
+            },
+            "Eristalis_arbustorum": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 9,
+              "numeric_parseable": 21120
+            },
+            "Eristalis_interrupta": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Eristalis_pertinax": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Eristalis_tenax": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 3,
+              "numeric_parseable": 21120
+            },
+            "Eucera_nigrescens": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Eupeodes_corollae": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 5,
+              "numeric_parseable": 21120
+            },
+            "Eupeodes_latilunulatus": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Eupeodes_luniger": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Gorytes_quinquecinctus": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 3,
+              "numeric_parseable": 21120
+            },
+            "Halictus_simplex-complex": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 3,
+              "numeric_parseable": 21120
+            },
+            "Halictus_tumulorum": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 4,
+              "numeric_parseable": 21120
+            },
+            "Hedychrum_gerstaeckeri": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Helophilus_pendulus": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Holopyga_generosa": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Hoplia_philanthus": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 3,
+              "numeric_parseable": 21120
+            },
+            "Hylaeus_brevicornis": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 3,
+              "numeric_parseable": 21120
+            },
+            "Hylaeus_clypearis": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Hylaeus_communis": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 6,
+              "numeric_parseable": 21120
+            },
+            "Hylaeus_confusus": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 3,
+              "numeric_parseable": 21120
+            },
+            "Hylaeus_cornutus": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Hylaeus_difformis": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Hylaeus_gibbus": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Hylaeus_gredleri": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 6,
+              "numeric_parseable": 21120
+            },
+            "Hylaeus_hyalinatus": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 4,
+              "numeric_parseable": 21120
+            },
+            "Hylaeus_leptocephalus": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 3,
+              "numeric_parseable": 21120
+            },
+            "Hylaeus_pictipes": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 6,
+              "numeric_parseable": 21120
+            },
+            "Hylaeus_punctatus": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 6,
+              "numeric_parseable": 21120
+            },
+            "Hylaeus_sinuatus": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 9,
+              "numeric_parseable": 21120
+            },
+            "Hylaeus_sp.": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Hylaeus_styriacus": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Hylaeus_taeniolatus": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 4,
+              "numeric_parseable": 21120
+            },
+            "Isodontia_mexicana": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Lasioglossum_calceatum": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Lasioglossum_fulvicorne": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Lasioglossum_glabriusculum": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Lasioglossum_laticeps": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 11,
+              "numeric_parseable": 21120
+            },
+            "Lasioglossum_lativentre": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Lasioglossum_leucozonium": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Lasioglossum_malachurum": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 4,
+              "numeric_parseable": 21120
+            },
+            "Lasioglossum_morio": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 7,
+              "numeric_parseable": 21120
+            },
+            "Lasioglossum_nitidulum": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 8,
+              "numeric_parseable": 21120
+            },
+            "Lasioglossum_pauxillum": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 12,
+              "numeric_parseable": 21120
+            },
+            "Lasioglossum_politum": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Lasioglossum_villosulum": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Lasioglossum_zonulum": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Lestica_clypeata": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Malachius_bipustulatus": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Megachile_centuncularis": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Megachile_ericetorum": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Megachile_willughbiella": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Melangyna_auricollis": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Melangyna_umbellatarum": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Melanostoma_mellinum": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 3,
+              "numeric_parseable": 21120
+            },
+            "Melanostoma_scalare": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Meliscaeva_auricollis": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Mimumesa_sp.": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Mordella_sp.": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Myathropa_florea": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Oedemera_femorata": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Oedemera_lurida": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Oedemera_nobilis": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 4,
+              "numeric_parseable": 21120
+            },
+            "Omalus_biaccinctus": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 3,
+              "numeric_parseable": 21120
+            },
+            "Orthonevra_nobilis": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Osmia_adunca": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Osmia_bicornis": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Osmia_brevicornis": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Osmia_caerulescens": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Osmia_leucomelana": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Oxybelus_bipunctatus": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Oxybelus_sp.": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Oxybelus_trispinosus": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Oxythyrea_funesta": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Paragus_albifrons": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Paragus_haemorrhous": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Paragus_sp.": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Passaloceus_sp.": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Passaloecus_borealis": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Pipiza_sp.": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Pipizella_sp.": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 4,
+              "numeric_parseable": 21120
+            },
+            "Pipizella_viduata": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 5,
+              "numeric_parseable": 21120
+            },
+            "Pipizella_virens": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Platycheirus_albimanus": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 4,
+              "numeric_parseable": 21120
+            },
+            "Platycheirus_scutatus": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Platycheirus_sp.": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Polistes_dominulus": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Psenulus_pallipes": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Pseudomalus_auratus": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Pseudomalus_pusillus": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Rutpela_maculata": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Sapygina_decemguttata": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Scaeva_pyrastri": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Scaeva_selenitica": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Sphaerophoria_interrupta": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Sphaerophoria_scripta": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 6,
+              "numeric_parseable": 21120
+            },
+            "Sphaerophoria_sp.": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 5,
+              "numeric_parseable": 21120
+            },
+            "Sphaerophoria_taeniata": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Sphecodes_niger": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Sphecodes_sp.": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Spilomena_sp.": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Stenurella_melanura": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Stictoleptura_rubra": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 3,
+              "numeric_parseable": 21120
+            },
+            "Syritta_pipiens": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 3,
+              "numeric_parseable": 21120
+            },
+            "Syrphidae": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Syrphus_ribesii": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Syrphus_torvus": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Syrphus_vitripennis": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Trichius_fasciatus": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Trichodes_alvearius": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Trichodes_apiarius": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Trypoxylon_minus": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Variimorda_sp.": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 3,
+              "numeric_parseable": 21120
+            },
+            "Vespula_vulgaris": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            },
+            "Volucella_zonaria": {
+              "nonmissing": 21120,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 21120
+            }
+          }
+        }
+      },
+      "daucus_carota_seed_set.csv": {
+        "member": "07_pollination_success/daucus_carota_seed_set.csv",
+        "bytes": 8791,
+        "sha256": "cee11f1d80e386a478643381876491a03cb3ed9d1d828e3bf03f79425a3cc731",
+        "schema": {
+          "rows": 284,
+          "original_header": [
+            "Id",
+            "plant_nr",
+            "plant_id",
+            "umbel_id",
+            "umbel_nr",
+            "n_umbels_assessed",
+            "n_seeds",
+            "exclude",
+            "comment"
+          ],
+          "parsed_columns": [
+            "Id",
+            "plant_nr",
+            "plant_id",
+            "umbel_id",
+            "umbel_nr",
+            "n_umbels_assessed",
+            "n_seeds",
+            "exclude",
+            "comment"
+          ],
+          "encoding": "utf-8-sig",
+          "delimiter": ",",
+          "columns": {
+            "Id": {
+              "nonmissing": 284,
+              "distinct_nonmissing": 24,
+              "numeric_parseable": 284
+            },
+            "plant_nr": {
+              "nonmissing": 284,
+              "distinct_nonmissing": 5,
+              "numeric_parseable": 284
+            },
+            "plant_id": {
+              "nonmissing": 284,
+              "distinct_nonmissing": 108,
+              "numeric_parseable": 0
+            },
+            "umbel_id": {
+              "nonmissing": 284,
+              "distinct_nonmissing": 284,
+              "numeric_parseable": 0
+            },
+            "umbel_nr": {
+              "nonmissing": 284,
+              "distinct_nonmissing": 6,
+              "numeric_parseable": 284
+            },
+            "n_umbels_assessed": {
+              "nonmissing": 284,
+              "distinct_nonmissing": 7,
+              "numeric_parseable": 284
+            },
+            "n_seeds": {
+              "nonmissing": 284,
+              "distinct_nonmissing": 175,
+              "numeric_parseable": 284
+            },
+            "exclude": {
+              "nonmissing": 284,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 284
+            },
+            "comment": {
+              "nonmissing": 18,
+              "distinct_nonmissing": 7,
+              "numeric_parseable": 0
+            }
+          }
+        }
+      },
+      "onobrychis_viciifolia_fruit_set.csv": {
+        "member": "07_pollination_success/onobrychis_viciifolia_fruit_set.csv",
+        "bytes": 1785,
+        "sha256": "d1507dc746f04fbbbe660feee1a096c4dfeb6f79d447bfe54fd188a57656197d",
+        "schema": {
+          "rows": 72,
+          "original_header": [
+            "Id",
+            "plant_nr",
+            "plant_id",
+            "n_inflorescences_assessed",
+            "n_inflorescences_excluded",
+            "n_flowers_with_fruits",
+            "n_flowers_without_fruits",
+            "comment"
+          ],
+          "parsed_columns": [
+            "Id",
+            "plant_nr",
+            "plant_id",
+            "n_inflorescences_assessed",
+            "n_inflorescences_excluded",
+            "n_flowers_with_fruits",
+            "n_flowers_without_fruits",
+            "comment"
+          ],
+          "encoding": "utf-8-sig",
+          "delimiter": ",",
+          "columns": {
+            "Id": {
+              "nonmissing": 72,
+              "distinct_nonmissing": 24,
+              "numeric_parseable": 72
+            },
+            "plant_nr": {
+              "nonmissing": 72,
+              "distinct_nonmissing": 5,
+              "numeric_parseable": 72
+            },
+            "plant_id": {
+              "nonmissing": 72,
+              "distinct_nonmissing": 72,
+              "numeric_parseable": 0
+            },
+            "n_inflorescences_assessed": {
+              "nonmissing": 72,
+              "distinct_nonmissing": 15,
+              "numeric_parseable": 72
+            },
+            "n_inflorescences_excluded": {
+              "nonmissing": 72,
+              "distinct_nonmissing": 7,
+              "numeric_parseable": 72
+            },
+            "n_flowers_with_fruits": {
+              "nonmissing": 72,
+              "distinct_nonmissing": 40,
+              "numeric_parseable": 72
+            },
+            "n_flowers_without_fruits": {
+              "nonmissing": 72,
+              "distinct_nonmissing": 67,
+              "numeric_parseable": 72
+            },
+            "comment": {
+              "nonmissing": 2,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 0
+            }
+          }
+        }
+      },
+      "raphanus_sativus_fruit_set.csv": {
+        "member": "07_pollination_success/raphanus_sativus_fruit_set.csv",
+        "bytes": 22873,
+        "sha256": "603f710ad60f76bb0130d7ccdeea8bb69953c3dd6ab3ac1ea62d6f82c13810ef",
+        "schema": {
+          "rows": 786,
+          "original_header": [
+            "Id",
+            "plant_nr",
+            "plant_id",
+            "branch_nr",
+            "branch_id",
+            "n_flowers_with_fruits",
+            "n_flowers_without_fruits",
+            "comment"
+          ],
+          "parsed_columns": [
+            "Id",
+            "plant_nr",
+            "plant_id",
+            "branch_nr",
+            "branch_id",
+            "n_flowers_with_fruits",
+            "n_flowers_without_fruits",
+            "comment"
+          ],
+          "encoding": "utf-8-sig",
+          "delimiter": ",",
+          "columns": {
+            "Id": {
+              "nonmissing": 786,
+              "distinct_nonmissing": 24,
+              "numeric_parseable": 786
+            },
+            "plant_nr": {
+              "nonmissing": 786,
+              "distinct_nonmissing": 6,
+              "numeric_parseable": 786
+            },
+            "plant_id": {
+              "nonmissing": 786,
+              "distinct_nonmissing": 144,
+              "numeric_parseable": 0
+            },
+            "branch_nr": {
+              "nonmissing": 786,
+              "distinct_nonmissing": 8,
+              "numeric_parseable": 786
+            },
+            "branch_id": {
+              "nonmissing": 786,
+              "distinct_nonmissing": 786,
+              "numeric_parseable": 0
+            },
+            "n_flowers_with_fruits": {
+              "nonmissing": 786,
+              "distinct_nonmissing": 54,
+              "numeric_parseable": 786
+            },
+            "n_flowers_without_fruits": {
+              "nonmissing": 786,
+              "distinct_nonmissing": 121,
+              "numeric_parseable": 786
+            },
+            "comment": {
+              "nonmissing": 112,
+              "distinct_nonmissing": 5,
+              "numeric_parseable": 0
+            }
+          }
+        }
+      },
+      "raphanus_sativus_seed_set.csv": {
+        "member": "07_pollination_success/raphanus_sativus_seed_set.csv",
+        "bytes": 184244,
+        "sha256": "49af7c68bbf5fb403f098440b1c675c71ebf0cee1a9591e96d25a54d570b5de6",
+        "schema": {
+          "rows": 7016,
+          "original_header": [
+            "Id",
+            "plant_nr",
+            "plant_id",
+            "fruit_nr",
+            "fruit_id",
+            "n_seeds",
+            "excluded",
+            "comment"
+          ],
+          "parsed_columns": [
+            "Id",
+            "plant_nr",
+            "plant_id",
+            "fruit_nr",
+            "fruit_id",
+            "n_seeds",
+            "excluded",
+            "comment"
+          ],
+          "encoding": "utf-8-sig",
+          "delimiter": ",",
+          "columns": {
+            "Id": {
+              "nonmissing": 7016,
+              "distinct_nonmissing": 24,
+              "numeric_parseable": 7016
+            },
+            "plant_nr": {
+              "nonmissing": 7016,
+              "distinct_nonmissing": 6,
+              "numeric_parseable": 7016
+            },
+            "plant_id": {
+              "nonmissing": 7016,
+              "distinct_nonmissing": 142,
+              "numeric_parseable": 0
+            },
+            "fruit_nr": {
+              "nonmissing": 7016,
+              "distinct_nonmissing": 50,
+              "numeric_parseable": 7016
+            },
+            "fruit_id": {
+              "nonmissing": 7016,
+              "distinct_nonmissing": 7016,
+              "numeric_parseable": 0
+            },
+            "n_seeds": {
+              "nonmissing": 7016,
+              "distinct_nonmissing": 10,
+              "numeric_parseable": 7016
+            },
+            "excluded": {
+              "nonmissing": 7016,
+              "distinct_nonmissing": 1,
+              "numeric_parseable": 7016
+            },
+            "comment": {
+              "nonmissing": 0,
+              "distinct_nonmissing": 0,
+              "numeric_parseable": 0
+            }
+          }
+        }
+      },
+      "symphytum_officinale_fruit_set.csv": {
+        "member": "07_pollination_success/symphytum_officinale_fruit_set.csv",
+        "bytes": 4893,
+        "sha256": "a0130ec9e20675d24962c4c20e177346c02b8e93e797cf9adf1262880cd2c451",
+        "schema": {
+          "rows": 163,
+          "original_header": [
+            "Id",
+            "plant_nr",
+            "plant_id",
+            "branch_n",
+            "branch_id",
+            "n_flowers_with_seeds",
+            "n_flowers_without_seeds",
+            "excluded",
+            "comment"
+          ],
+          "parsed_columns": [
+            "Id",
+            "plant_nr",
+            "plant_id",
+            "branch_n",
+            "branch_id",
+            "n_flowers_with_seeds",
+            "n_flowers_without_seeds",
+            "excluded",
+            "comment"
+          ],
+          "encoding": "utf-8-sig",
+          "delimiter": ",",
+          "columns": {
+            "Id": {
+              "nonmissing": 163,
+              "distinct_nonmissing": 24,
+              "numeric_parseable": 163
+            },
+            "plant_nr": {
+              "nonmissing": 163,
+              "distinct_nonmissing": 4,
+              "numeric_parseable": 163
+            },
+            "plant_id": {
+              "nonmissing": 163,
+              "distinct_nonmissing": 73,
+              "numeric_parseable": 0
+            },
+            "branch_n": {
+              "nonmissing": 163,
+              "distinct_nonmissing": 4,
+              "numeric_parseable": 163
+            },
+            "branch_id": {
+              "nonmissing": 163,
+              "distinct_nonmissing": 163,
+              "numeric_parseable": 0
+            },
+            "n_flowers_with_seeds": {
+              "nonmissing": 163,
+              "distinct_nonmissing": 80,
+              "numeric_parseable": 163
+            },
+            "n_flowers_without_seeds": {
+              "nonmissing": 163,
+              "distinct_nonmissing": 95,
+              "numeric_parseable": 163
+            },
+            "excluded": {
+              "nonmissing": 163,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 163
+            },
+            "comment": {
+              "nonmissing": 4,
+              "distinct_nonmissing": 3,
+              "numeric_parseable": 0
+            }
+          }
+        }
+      },
+      "symphytum_officinale_seed_set.csv": {
+        "member": "07_pollination_success/symphytum_officinale_seed_set.csv",
+        "bytes": 229951,
+        "sha256": "35f8ed2aa016f0b371d14785f0a130ac41d81d984add1127ab2fe8fd649c98c5",
+        "schema": {
+          "rows": 6181,
+          "original_header": [
+            "Id",
+            "plant_nr",
+            "plant_id",
+            "branch_nr",
+            "branch_id",
+            "flower_nr",
+            "flower_id",
+            "n_seeds",
+            "n_unfertilized_ovules",
+            "comment"
+          ],
+          "parsed_columns": [
+            "Id",
+            "plant_nr",
+            "plant_id",
+            "branch_nr",
+            "branch_id",
+            "flower_nr",
+            "flower_id",
+            "n_seeds",
+            "n_unfertilized_ovules",
+            "comment"
+          ],
+          "encoding": "utf-8-sig",
+          "delimiter": ",",
+          "columns": {
+            "Id": {
+              "nonmissing": 6181,
+              "distinct_nonmissing": 24,
+              "numeric_parseable": 6181
+            },
+            "plant_nr": {
+              "nonmissing": 6181,
+              "distinct_nonmissing": 4,
+              "numeric_parseable": 6181
+            },
+            "plant_id": {
+              "nonmissing": 6181,
+              "distinct_nonmissing": 73,
+              "numeric_parseable": 0
+            },
+            "branch_nr": {
+              "nonmissing": 6181,
+              "distinct_nonmissing": 4,
+              "numeric_parseable": 6181
+            },
+            "branch_id": {
+              "nonmissing": 6181,
+              "distinct_nonmissing": 158,
+              "numeric_parseable": 0
+            },
+            "flower_nr": {
+              "nonmissing": 6181,
+              "distinct_nonmissing": 141,
+              "numeric_parseable": 6181
+            },
+            "flower_id": {
+              "nonmissing": 6181,
+              "distinct_nonmissing": 6181,
+              "numeric_parseable": 0
+            },
+            "n_seeds": {
+              "nonmissing": 6181,
+              "distinct_nonmissing": 4,
+              "numeric_parseable": 6181
+            },
+            "n_unfertilized_ovules": {
+              "nonmissing": 6181,
+              "distinct_nonmissing": 4,
+              "numeric_parseable": 6181
+            },
+            "comment": {
+              "nonmissing": 3,
+              "distinct_nonmissing": 2,
+              "numeric_parseable": 0
+            }
+          }
+        }
+      },
+      "data_description.xlsx": {
+        "member": "01_metadata/data_description.xlsx",
+        "bytes": 33228,
+        "sha256": "82108d30ec7ee7a2632b800fb569d12facd067f393254c65df9661b389c61e10",
+        "dictionary": {
+          "README": {
+            "rows": 1,
+            "columns": 1,
+            "dictionary_rows": [],
+            "truncated": false
+          },
+          "03_garden_site_coordinates": {
+            "rows": 4,
+            "columns": 3,
+            "dictionary_rows": [
+              [
+                "Column name",
+                "Type",
+                "Description"
+              ],
+              [
+                "Id",
+                "Categorical",
+                "The identity of the garden. Please note that these numbers match the garden IDs used in all other datasets from the BetterGardens project, such as: D. Frey, M. Moretti, A comprehensive dataset on cultivated and spontaneously growing vascular plants in urban gardens, Data in Brief 25 (2019) 103982. https://doi.org/10.1016/j.dib.2019.103982."
+              ],
+              [
+                "latitude",
+                "Decimal coordinates",
+                "Latitude coordinates"
+              ],
+              [
+                "longitude",
+                "Decimal coordinates",
+                "Longitude coordiates"
+              ]
+            ],
+            "truncated": false
+          },
+          "04_taxa_checklist": {
+            "rows": 9,
+            "columns": 3,
+            "dictionary_rows": [
+              [
+                "Column name",
+                "Type",
+                "Description"
+              ],
+              [
+                "taxon",
+                "Categorical",
+                "The taxonomic name according to the highest taxonomic resolution available. For example, Ancistrocerus claripennis, Bombus sp."
+              ],
+              [
+                "pollinator_group",
+                "Categorical",
+                "The broad taxonomic group, one of four: Anthophila, Wasps, Beetles, or Hoverflies"
+              ],
+              [
+                "order",
+                "Categorical",
+                "The taxonomic order: e.g. Diptera"
+              ],
+              [
+                "family",
+                "Categorical",
+                "The taxonomic family: e.g. Colletidae"
+              ],
+              [
+                "genus",
+                "Categorical",
+                "The taxonomic genus: Bombus"
+              ],
+              [
+                "species",
+                "Categorical",
+                "The species epithet: e.g. mellifera"
+              ],
+              [
+                "taxon_rank",
+                "Categorical",
+                "The taxonomic rank: e.g. Species, Genus, Family, etc."
+              ],
+              [
+                "pollinator_group_sociality",
+                "Categorical",
+                "Broad categorisation of the bees into solitary or social bees based on information from Stuart Roberts ([email redacted]). Non-bee taxa are marked by the broad taxonomic group names (e.g. Wasps). Polymorphic or other groups of bees have been marked as \"no\". Please note that a more detailed dataset is available directly from Stuart Roberts. We only include this information here to enable the reproducibility of figure 3 in the data descriptor paper."
+              ]
+            ],
+            "truncated": false
+          },
+          "05_raw_sampling_data": {
+            "rows": 22,
+            "columns": 3,
+            "dictionary_rows": [
+              [
+                "Column name",
+                "Type",
+                "Description"
+              ],
+              [
+                "Id",
+                "Categorical",
+                "The identity of the garden. Please note that these numbers match the garden IDs used in all other datasets from the BetterGardens project, such as: D. Frey, M. Moretti, A comprehensive dataset on cultivated and spontaneously growing vascular plants in urban gardens, Data in Brief 25 (2019) 103982. https://doi.org/10.1016/j.dib.2019.103982."
+              ],
+              [
+                "capture_period",
+                "Date",
+                "The date of the capture period, formatted as DD/MM/YYYY"
+              ],
+              [
+                "observer1",
+                "Categorical",
+                "The anonymised identity of the observer, the numbers are standardised across the columns observer1, observer2 and observer 3, i.e. observer #1 is the same person across all three columns."
+              ],
+              [
+                "observer2",
+                "Categorical",
+                "The anonymised identity of the observer, the numbers are standardised across the columns observer1, observer2 and observer 3, i.e. observer #1 is the same person across all three columns."
+              ],
+              [
+                "observer3",
+                "Categorical",
+                "The anonymised identity of the observer, the numbers are standardised across the columns observer1, observer2 and observer 3, i.e. observer #1 is the same person across all three columns."
+              ],
+              [
+                "n_observers",
+                "Integer",
+                "The number of observers in this capture window"
+              ],
+              [
+                "total_sampling_effort_min",
+                "Integer",
+                "The total sampling effort in min for the capture window, the sum of all observers"
+              ],
+              [
+                "capture_window",
+                "Categorical",
+                "The capture window of the sampling period. Note that the values range from 1-10, where 1 represents the 9:00am-10:00am slot, 2 represents the 10:00am-11:00am slot, etc."
+              ],
+              [
+                "duration_timewindow_min",
+                "Integer",
+                "The duration of the sampling within the capture window, in minutes, e.g. 60 is the entire hour was sampled. If sampled was discontinued for any reason, the reduced total duration is recorded, e.g. 45."
+              ],
+              [
+                "wind_speed",
+                "Categorical",
+                "The wind speed, as recorded on the Beaufort scale, e.g. 1"
+              ],
+              [
+                "cloudiness",
+                "Categorical",
+                "The cloud cover, as measured on the okta scale, e.g. 0"
+              ],
+              [
+                "escaped_carrot",
+                "Character",
+                "The number and identity of potentially escaped pollinators, e.g. 1 sphecoid wasp"
+              ],
+              [
+                "escaped_radish",
+                "Character",
+                "The number and identity of potentially escaped pollinators, e.g. 1 sphecoid wasp"
+              ],
+              [
+                "escaped_sainfoin",
+                "Character",
+                "The number and identity of potentially escaped pollinators, e.g. 1 sphecoid wasp"
+              ],
+              [
+                "escaped_comfrey",
+                "Character",
+                "The number and identity of potentially escaped pollinators, e.g. 1 sphecoid wasp"
+              ],
+              [
+                "escaped_unclear",
+                "Character",
+                "The number and identity of potentially escaped pollinators, e.g. 1 sphecoid wasp"
+              ],
+              [
+                "n_flowers_carrot",
+                "Integer",
+                "The number of flowers per observed plant"
+              ],
+              [
+                "n_flowers_radish",
+                "Integer",
+                "The number of flowers per observed plant"
+              ],
+              [
+                "n_flowers_sainfoin",
+                "Integer",
+                "The number of flowers per observed plant"
+              ],
+              [
+                "n_flower_comfrey",
+                "Integer",
+                "The number of flowers per observed plant"
+              ],
+              [
+                "comment",
+                "Character",
+                "Additional comments from observors, such as reasons for discontinuing sampling, or other pertinent information"
+              ]
+            ],
+            "truncated": false
+          },
+          "06_individual_traits": {
+            "rows": 18,
+            "columns": 3,
+            "dictionary_rows": [
+              [
+                "Column name",
+                "Type",
+                "Description"
+              ],
+              [
+                "Id",
+                "Categorical",
+                "The identity of the garden. Please note that these numbers match the garden IDs used in all other datasets from the BetterGardens project, such as: D. Frey, M. Moretti, A comprehensive dataset on cultivated and spontaneously growing vascular plants in urban gardens, Data in Brief 25 (2019) 103982. https://doi.org/10.1016/j.dib.2019.103982."
+              ],
+              [
+                "capture_date",
+                "Date",
+                "The date of the capture period, formatted as DD.MM.YYYY"
+              ],
+              [
+                "capture_window",
+                "Categorical",
+                "The capture window of the sampling period. Note that the values range from 1-10, where 1 represents the 9:00am-10:00am slot, 2 represents the 10:00am-11:00am slot, etc."
+              ],
+              [
+                "phytometer_plant",
+                "Categorical",
+                "The identity of the plant species, in english, e.g. Carrot"
+              ],
+              [
+                "taxon",
+                "Categorical",
+                "The taxonomic name according to the highest taxonomic resolution available. For example, Ancistrocerus claripennis, Bombus sp."
+              ],
+              [
+                "nectar_robber",
+                "Binary",
+                "If the individual was observed to be robbing nectar or otherwise illegitimate visitors: 1, else 0"
+              ],
+              [
+                "male",
+                "Binary",
+                "If taxa were abled to be sexed, 1 for male, else 0"
+              ],
+              [
+                "female",
+                "Binary",
+                "If taxa were abled to be sexed, 1 for female, else 0"
+              ],
+              [
+                "adult",
+                "Binary",
+                "If taxa were abled to be sexed, 1 for adult, else 0"
+              ],
+              [
+                "intertegular_distance",
+                "Decimal",
+                "Intertegular distance (mm)"
+              ],
+              [
+                "fulcrum_length",
+                "Decimal",
+                "Fulcrum length (mm)"
+              ],
+              [
+                "prementum_length",
+                "Decimal",
+                "Prementum length (mm)"
+              ],
+              [
+                "labellum_lenght",
+                "Decimal",
+                "Labellum lenght (mm)"
+              ],
+              [
+                "forewing_length",
+                "Decimal",
+                "Forewing length (mm)"
+              ],
+              [
+                "proboscis_length",
+                "Decimal",
+                "Proboscis length (mm)"
+              ],
+              [
+                "labellum_prementum_ratio",
+                "Decimal",
+                "Labellum-Prementum ratio"
+              ],
+              [
+                "comment",
+                "Character",
+                "Any additional comments about the quality of the measurement, e.g. \"wing damaged\""
+              ]
+            ],
+            "truncated": false
+          },
+          "06_species_temporal_flower_visi": {
+            "rows": 172,
+            "columns": 3,
+            "dictionary_rows": [
+              [
+                "Column name",
+                "Type",
+                "Description"
+              ],
+              [
+                "Id",
+                "Categorical",
+                "The identity of the garden. Please note that these numbers match the garden IDs used in all other datasets from the BetterGardens project, such as: D. Frey, M. Moretti, A comprehensive dataset on cultivated and spontaneously growing vascular plants in urban gardens, Data in Brief 25 (2019) 103982. https://doi.org/10.1016/j.dib.2019.103982."
+              ],
+              [
+                "phytometer_plant",
+                "Categorical",
+                "The identity of the plant species, in english, e.g. Carrot"
+              ],
+              [
+                "capture_date",
+                "Date",
+                "The date of the capture period, formatted as DD.MM.YYYY"
+              ],
+              [
+                "capture_window",
+                "Categorical",
+                "The capture window of the sampling period. Note that the values range from 1-10, where 1 represents the 9:00am-10:00am slot, 2 represents the 10:00am-11:00am slot, etc."
+              ],
+              [
+                "Ancistrocerus_claripennis",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Ancistrocerus_gazella",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Andrena_agilissima",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Andrena_bicolor",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Andrena_chrysosceles",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Andrena_dorsata",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Andrena_minutula",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Andrena_minutuloides",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Andrena_ovatula",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Andrena_subopaca",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Anogcodes_rufiventris",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Anoplius_nigerrimus",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Anthaxia_nitidula",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Anthidium_manicatum",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Anthidium_oblongatum",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Anthidium_punctatum",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Anthidium_strigatum",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Apis_mellifera",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Arachnospila_spissa",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Bombus_hortorum",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Bombus_humilis",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Bombus_hypnorum",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Bombus_lapidarius",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Bombus_pascuorum",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Bombus_pratorum",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Bombus_sp.",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Bombus_terrestris-complex",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Bombus_vestalis",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Bombus_wurflenii",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Ceratina_cyanea",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Cerceris_quinquefasciata",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Cerceris_rybyensis",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Cheilosia_sp.",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Chelostoma_campanularum",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Chelostoma_rapunculi",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Chrysididae",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Chrysis_gracillima",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Chrysis_viridula",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Chrysogaster_solstitialis",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Chrysotoxum_intermedium",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Chrysotoxum_vernale",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Clytra_laeviuscula",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Clytus_arietis",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Coleoptera",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Colletes_daviesanus",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Colletes_similis",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Dasytes_plumbeus",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Diptera",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Dolichovespula_saxonica",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Ectemnius_dives",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Ectemnius_lituratus",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Ectemnius_rubicola",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Epistrophe_melanostoma",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Episyrphus_balteatus",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Eristalis_arbustorum",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Eristalis_interrupta",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Eristalis_pertinax",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Eristalis_tenax",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Eucera_nigrescens",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Eupeodes_corollae",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Eupeodes_latilunulatus",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Eupeodes_luniger",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Gorytes_quinquecinctus",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Halictus_simplex-complex",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Halictus_tumulorum",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Hedychrum_gerstaeckeri",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Helophilus_pendulus",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Holopyga_generosa",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Hoplia_philanthus",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Hylaeus_brevicornis",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Hylaeus_clypearis",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Hylaeus_communis",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Hylaeus_confusus",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Hylaeus_cornutus",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Hylaeus_difformis",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Hylaeus_gibbus",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Hylaeus_gredleri",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Hylaeus_hyalinatus",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Hylaeus_leptocephalus",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Hylaeus_pictipes",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Hylaeus_punctatus",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Hylaeus_sinuatus",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Hylaeus_sp.",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Hylaeus_styriacus",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Hylaeus_taeniolatus",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Isodontia_mexicana",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Lasioglossum_calceatum",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Lasioglossum_fulvicorne",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Lasioglossum_glabriusculum",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Lasioglossum_laticeps",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Lasioglossum_lativentre",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Lasioglossum_leucozonium",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Lasioglossum_malachurum",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Lasioglossum_morio",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Lasioglossum_nitidulum",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Lasioglossum_pauxillum",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Lasioglossum_politum",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Lasioglossum_villosulum",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Lasioglossum_zonulum",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Lestica_clypeata",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Malachius_bipustulatus",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Megachile_centuncularis",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Megachile_ericetorum",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Megachile_willughbiella",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Melangyna_auricollis",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Melangyna_umbellatarum",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Melanostoma_mellinum",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Melanostoma_scalare",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Meliscaeva_auricollis",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Mimumesa_sp.",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Mordella_sp.",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Myathropa_florea",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Oedemera_femorata",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Oedemera_lurida",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Oedemera_nobilis",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Omalus_biaccinctus",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Orthonevra_nobilis",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Osmia_adunca",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Osmia_bicornis",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Osmia_brevicornis",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Osmia_caerulescens",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Osmia_leucomelana",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Oxybelus_bipunctatus",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Oxybelus_sp.",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Oxybelus_trispinosus",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Oxythyrea_funesta",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Paragus_albifrons",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Paragus_haemorrhous",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Paragus_sp.",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Passaloceus_sp.",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Passaloecus_borealis",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Pipiza_sp.",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Pipizella_sp.",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Pipizella_viduata",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Pipizella_virens",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Platycheirus_albimanus",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Platycheirus_scutatus",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Platycheirus_sp.",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Polistes_dominulus",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Psenulus_pallipes",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Pseudomalus_auratus",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Pseudomalus_pusillus",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Rutpela_maculata",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Sapygina_decemguttata",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ],
+              [
+                "Scaeva_pyrastri",
+                "Character",
+                "Taxon name, separate by an underscore"
+              ]
+            ],
+            "truncated": true
+          },
+          "07_daucus_carota_seed_set": {
+            "rows": 10,
+            "columns": 3,
+            "dictionary_rows": [
+              [
+                "Column name",
+                "Type",
+                "Description"
+              ],
+              [
+                "Id",
+                "Categorical",
+                "The identity of the garden. Please note that these numbers match the garden IDs used in all other datasets from the BetterGardens project, such as: D. Frey, M. Moretti, A comprehensive dataset on cultivated and spontaneously growing vascular plants in urban gardens, Data in Brief 25 (2019) 103982. https://doi.org/10.1016/j.dib.2019.103982."
+              ],
+              [
+                "plant_nr",
+                "Categorical",
+                "The number of the plant in the garden, e.g. 1"
+              ],
+              [
+                "plant_id",
+                "Categorical",
+                "The id of the plant in the garden, which is the garden number and plant number, combined by an underscore. E.g. garden 2's plant_nr 1 = 2_1"
+              ],
+              [
+                "umbel_id",
+                "Categorical",
+                "The id of the umbel on the plant, e.g. umbel_nr 1 is plant_id combined with the umbel_id by an underscore, e.g. 2_1_1"
+              ],
+              [
+                "umbel_nr",
+                "Categorical",
+                "The number of the umbel on the plant, e.g. 1"
+              ],
+              [
+                "n_umbels_assessed",
+                "Integer",
+                "The number of assessed umbels"
+              ],
+              [
+                "n_seeds",
+                "Integer",
+                "The number of seeds measured"
+              ],
+              [
+                "exclude",
+                "Binary",
+                "1 if the measure should be potentially excluded"
+              ],
+              [
+                "comment",
+                "Character",
+                "Additional, relevant comments, such as explanations of why a measurement should potentiall be excluded."
+              ]
+            ],
+            "truncated": false
+          },
+          "07_raphanus_sativus_fruit_set": {
+            "rows": 9,
+            "columns": 3,
+            "dictionary_rows": [
+              [
+                "Column name",
+                "Type",
+                "Description"
+              ],
+              [
+                "Id",
+                "Categorical",
+                "The identity of the garden. Please note that these numbers match the garden IDs used in all other datasets from the BetterGardens project, such as: D. Frey, M. Moretti, A comprehensive dataset on cultivated and spontaneously growing vascular plants in urban gardens, Data in Brief 25 (2019) 103982. https://doi.org/10.1016/j.dib.2019.103982."
+              ],
+              [
+                "plant_nr",
+                "Categorical",
+                "The number of the plant in the garden, e.g. 1"
+              ],
+              [
+                "plant_id",
+                "Categorical",
+                "The id of the plant in the garden, which is the garden number and plant number, combined by an underscore. E.g. garden 2's plant_nr 1 = 2_1"
+              ],
+              [
+                "branch_nr",
+                "Categorical",
+                "The number of the branch assessed on the plant, e.g. 1"
+              ],
+              [
+                "branch_id",
+                "Categorical",
+                "The id of the branch assessed on the plant, e.g. 2_1_2"
+              ],
+              [
+                "n_flowers_with_fruits",
+                "Integer",
+                "The number of flowers with fruits, e.g. 9"
+              ],
+              [
+                "n_flowers_without_fruits",
+                "Integer",
+                "The number of flowers without fruits, e.g. 80"
+              ],
+              [
+                "comment",
+                "Character",
+                "Additional, relevant comments"
+              ]
+            ],
+            "truncated": false
+          },
+          "07_raphanus_sativus_seed_set": {
+            "rows": 9,
+            "columns": 3,
+            "dictionary_rows": [
+              [
+                "Column name",
+                "Type",
+                "Description"
+              ],
+              [
+                "Id",
+                "Categorical",
+                "The identity of the garden. Please note that these numbers match the garden IDs used in all other datasets from the BetterGardens project, such as: D. Frey, M. Moretti, A comprehensive dataset on cultivated and spontaneously growing vascular plants in urban gardens, Data in Brief 25 (2019) 103982. https://doi.org/10.1016/j.dib.2019.103982."
+              ],
+              [
+                "plant_nr",
+                "Categorical",
+                "The number of the plant in the garden, e.g. 1"
+              ],
+              [
+                "plant_id",
+                "Categorical",
+                "The id of the plant in the garden, which is the garden number and plant number, combined by an underscore. E.g. garden 2's plant_nr 1 = 2_1"
+              ],
+              [
+                "fruit_nr",
+                "Categorical",
+                "The number of the assessed fruit, e.g. 1"
+              ],
+              [
+                "fruit_id",
+                "Categorical",
+                "The id of the assessed fruit, e.g. 2_1_1"
+              ],
+              [
+                "n_seeds",
+                "Integer",
+                "The number of counted seeds, e.g. 3"
+              ],
+              [
+                "excluded",
+                "Binary",
+                "1 if the measure should be potentially excluded"
+              ],
+              [
+                "comment",
+                "Character",
+                "Additional, relevant comments, such as explanations of why a measurement should potentiall be excluded."
+              ]
+            ],
+            "truncated": false
+          },
+          "07_onobrychis_viciifolia_fru": {
+            "rows": 9,
+            "columns": 3,
+            "dictionary_rows": [
+              [
+                "Column name",
+                "Type",
+                "Description"
+              ],
+              [
+                "Id",
+                "Categorical",
+                "The identity of the garden. Please note that these numbers match the garden IDs used in all other datasets from the BetterGardens project, such as: D. Frey, M. Moretti, A comprehensive dataset on cultivated and spontaneously growing vascular plants in urban gardens, Data in Brief 25 (2019) 103982. https://doi.org/10.1016/j.dib.2019.103982."
+              ],
+              [
+                "plant_nr",
+                "Categorical",
+                "The number of the plant in the garden, e.g. 1"
+              ],
+              [
+                "plant_id",
+                "Categorical",
+                "The id of the plant in the garden, which is the garden number and plant number, combined by an underscore. E.g. garden 2's plant_nr 1 = 2_1"
+              ],
+              [
+                "n_inflorescences_assessed",
+                "Integer",
+                "The number of inflorescences assessed, e.g. 14"
+              ],
+              [
+                "n_inflorescences_excluded",
+                "Integer",
+                "The number of inflorescences excluded,  e.g. 0"
+              ],
+              [
+                "n_flowers_with_fruits",
+                "Integer",
+                "The number of flowers with fruits,  e.g. 45"
+              ],
+              [
+                "n_flowers_without_fruits",
+                "Integer",
+                "The number of flowers without fruits, e.g. 340"
+              ],
+              [
+                "comment",
+                "Character",
+                "Other potentially relevant information, e.g. \"many inflorescences are rotten\""
+              ]
+            ],
+            "truncated": false
+          },
+          "07_symphytum_officinale_fruit_s": {
+            "rows": 10,
+            "columns": 3,
+            "dictionary_rows": [
+              [
+                "Column name",
+                "Type",
+                "Description"
+              ],
+              [
+                "Id",
+                "Categorical",
+                "The identity of the garden. Please note that these numbers match the garden IDs used in all other datasets from the BetterGardens project, such as: D. Frey, M. Moretti, A comprehensive dataset on cultivated and spontaneously growing vascular plants in urban gardens, Data in Brief 25 (2019) 103982. https://doi.org/10.1016/j.dib.2019.103982."
+              ],
+              [
+                "plant_nr",
+                "Categorical",
+                "The number of the plant in the garden, e.g. 1"
+              ],
+              [
+                "plant_id",
+                "Categorical",
+                "The id of the plant in the garden, which is the garden number and plant number, combined by an underscore. E.g. garden 2's plant_nr 1 = 2_1"
+              ],
+              [
+                "branch_n",
+                "Categorical",
+                "The number of the branch assessed on the plant, e.g. 1"
+              ],
+              [
+                "branch_id",
+                "Categorical",
+                "The id of the branch assessed on the plant, e.g. 2_1_2"
+              ],
+              [
+                "n_flowers_with_seeds",
+                "Integer",
+                "The number of flowers with seeds, e.g. 65"
+              ],
+              [
+                "n_flowers_without_seeds",
+                "Integer",
+                "The number of flowers without seeds, e.g. 26"
+              ],
+              [
+                "excluded",
+                "Binary",
+                "1 if the measure should be potentially excluded"
+              ],
+              [
+                "comment",
+                "Character",
+                "Additional, relevant comments, such as explanations of why a measurement should potentiall be excluded."
+              ]
+            ],
+            "truncated": false
+          },
+          "07_symphytum_officinale_seed_se": {
+            "rows": 11,
+            "columns": 3,
+            "dictionary_rows": [
+              [
+                "Column name",
+                "Type",
+                "Description"
+              ],
+              [
+                "Id",
+                "Categorical",
+                "The identity of the garden. Please note that these numbers match the garden IDs used in all other datasets from the BetterGardens project, such as: D. Frey, M. Moretti, A comprehensive dataset on cultivated and spontaneously growing vascular plants in urban gardens, Data in Brief 25 (2019) 103982. https://doi.org/10.1016/j.dib.2019.103982."
+              ],
+              [
+                "plant_nr",
+                "Categorical",
+                "The number of the plant in the garden, e.g. 1"
+              ],
+              [
+                "plant_id",
+                "Categorical",
+                "The id of the plant in the garden, which is the garden number and plant number, combined by an underscore. E.g. garden 2's plant_nr 1 = 2_1"
+              ],
+              [
+                "branch_nr",
+                "Categorical",
+                "The number of the branch assessed on the plant, e.g. 1"
+              ],
+              [
+                "branch_id",
+                "Categorical",
+                "The id of the branch assessed on the plant, e.g. 2_1_2"
+              ],
+              [
+                "flower_nr",
+                "Categorical",
+                "The number of the flower assessed on the branch of a plant, e.g. 1"
+              ],
+              [
+                "flower_id",
+                "Categorical",
+                "The id of the flower assessed on the branch of a plant, e.g. 2_1_1_1"
+              ],
+              [
+                "n_seeds",
+                "Integer",
+                "The number of seeds counted"
+              ],
+              [
+                "n_unfertilized_ovules",
+                "Integer",
+                "The number of unfertilized ovules"
+              ],
+              [
+                "comment",
+                "Character",
+                "Additional, relevant comments, such as explanations of why a measurement should potentiall be excluded."
+              ]
+            ],
+            "truncated": false
+          }
+        }
+      }
+    }
+  }
+}
