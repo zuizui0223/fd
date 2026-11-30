@@ -29,3 +29,16 @@ Use raw field workbook (exact schema including Id, capture_period, capture_windo
 ## Execution
 
 Register empirical runner with the source pins and schema lock above. No new trait/outcome association was inspected before this design.
+
+## Completed reproductive association: no predictive benefit
+
+Run [46527583239](https://github.com/zuizui0223/fd/actions/runs/46527583239), job 142232634056, head 8d24103bd6be26be4f1bc524ff7ff6e4a6c5230a: success; source guard 46527582908, synthetic checks and empirical execution passed. [Aggregate ledger](../results/20261201_external_zurich/joint_reproduction_from_verified_job_log.json) from completed job log; artifact 15429688178 reported SHA256 8da0396c45aefb81cea77de7ee0b55254bfccad3a7c4f2c1d5ebbd84b905de9d; ZIP bytes not independently checked. Captures dated 2016. 3825 bees, 3615 adult legitimate recorded bees, 3340 joint positive finite measured ITD and proboscis carriers; field workbook 670 sampling records, 24 gardens, 74630 observer-minutes.
+
+| Plant | Gardens | Native-unit joint mismatch coefficient | Partial R2 | Leave-garden-out relative MSE gain |
+|---|---:|---:|---:|---:|
+| Carrot | 23 | -178.2869 | .007551 | -.029558 |
+| Radish | 23 | +.161988 | .042214 | -.051824 |
+| Sainfoin | 7 | Nonestimable | NA | NA |
+| Comfrey | 20 | -.863400 | .030675 | -.198972 |
+
+Carrot and comfrey directions agree with prediction, but their deletion ranges include positive estimates; radish has opposite direction in every deletion. All three estimable joint models worsen held-out prediction, and no formal population/causal inference was planned. Marginal endpoints and original support gates retained. Do not switch to secondary reproductive outcomes or claim general trait alignment predicts seed or fruit success. This is an observational single-city assessment, not proof of no reproductive relationship. No effect from NZ. Next separate question: reciprocal plant-identity matching of measured individual morphology across gardens, without using reproductive outcomes, to assess transfer of the European observed species-mean ITD pattern to measured morphology and a second axis. Source independence from every underlying EuPPollNet observation is not certified.
