@@ -1,0 +1,240 @@
+{
+  "receipt": {
+    "run_id": 46454185273,
+    "job_id": 141972516871,
+    "head_sha": "d3873f1f9e1bb7150a89b2926fba2515b17c3d5c",
+    "artifact_id": 15395421690,
+    "reported_archive_digest": "sha256:af1af107a4496e5eeb645be1a55b5ad58358df53e5b8c5c30a18256fbc04656b",
+    "archive_bytes_independently_checked": false
+  },
+  "result": {
+    "source_receipts": {
+      "Data_S1.csv": {
+        "bytes": 69845,
+        "md5": "ae6df5d3d1a5d6cac12aa509752c74a5",
+        "sha256": "733b1f151e9f1dfef90669f97cdacfd4a8b45f2619d19cdf26393e725ac7c087",
+        "url": "https://zenodo.org/records/7618753/files/Data_S1.csv?download=1"
+      },
+      "Data_S2.csv": {
+        "bytes": 54871,
+        "md5": "7a5c3020cbd084470ed4fe5e6de45cd3",
+        "sha256": "3e0832a52d935cc0ce8021950f2c5e657051164266271017e38feb259fdb5658",
+        "url": "https://zenodo.org/records/7618753/files/Data_S2.csv?download=1"
+      },
+      "README.md": {
+        "bytes": 1419,
+        "md5": "220ace78aa6a694909d07fa78b20cfc2",
+        "sha256": "af1cea6144c51d576e1e9cc2fd75fb63394f900d5b77c0c5a4563e2edf8562df",
+        "url": "https://zenodo.org/records/7618753/files/README.md?download=1"
+      }
+    },
+    "intake": {
+      "interaction_input": 1470,
+      "identified": 1470,
+      "valid_itd": 1470,
+      "seed_input": 3430,
+      "valid_seed_rows": 3430,
+      "visit_patches": 14,
+      "visit_plants": 10,
+      "visitor_taxa": 75,
+      "seed_patches": 14,
+      "seed_plants": 7
+    },
+    "original_support": {
+      "visit_cells": 106,
+      "seed_cells": 98,
+      "exact_join_cells": 55,
+      "seed_plant_labels_present_in_visits": 5,
+      "seed_patch_labels_present_in_visits": 14,
+      "visit_cells_passing_local_support": 64,
+      "local_support_attrition": {
+        "fewer_than_five_itd": 42,
+        "fewer_than_two_taxa": 0,
+        "coverage_below_80pct": 0
+      },
+      "cells_passing_other_patch_reference": 59,
+      "matched_cells": 26,
+      "matched_plants": 2,
+      "matched_patches": 14,
+      "seed_individuals": 686,
+      "flower_records_per_individual_histogram": {
+        "5": 686
+      },
+      "seed_zero_records": 837,
+      "composite_visitor_labels": 75,
+      "valid_itd_range_mm": [
+        0.28,
+        7.75
+      ],
+      "reference_patches_range": [
+        11,
+        13
+      ]
+    },
+    "visit_plant_labels": {
+      "Alyssum": {
+        "rows": 356,
+        "patches": 14,
+        "normalized_label": "alyssum"
+      },
+      "Anise.Hyssop": {
+        "rows": 65,
+        "patches": 12,
+        "normalized_label": "anise.hyssop"
+      },
+      "Buckwheat": {
+        "rows": 599,
+        "patches": 14,
+        "normalized_label": "buckwheat"
+      },
+      "Canola": {
+        "rows": 211,
+        "patches": 14,
+        "normalized_label": "canola"
+      },
+      "Clover": {
+        "rows": 25,
+        "patches": 9,
+        "normalized_label": "clover"
+      },
+      "Coreopsis": {
+        "rows": 13,
+        "patches": 6,
+        "normalized_label": "coreopsis"
+      },
+      "Echium": {
+        "rows": 5,
+        "patches": 4,
+        "normalized_label": "echium"
+      },
+      "Lucerne": {
+        "rows": 54,
+        "patches": 12,
+        "normalized_label": "lucerne"
+      },
+      "Nepeta": {
+        "rows": 96,
+        "patches": 12,
+        "normalized_label": "nepeta"
+      },
+      "Yarrow": {
+        "rows": 46,
+        "patches": 9,
+        "normalized_label": "yarrow"
+      }
+    },
+    "seed_plant_labels": {
+      "Anise Hyssop": {
+        "rows": 210,
+        "patches": 14,
+        "normalized_label": "anise hyssop"
+      },
+      "Buckwheat": {
+        "rows": 840,
+        "patches": 14,
+        "normalized_label": "buckwheat"
+      },
+      "Canola": {
+        "rows": 840,
+        "patches": 14,
+        "normalized_label": "canola"
+      },
+      "Clover": {
+        "rows": 630,
+        "patches": 14,
+        "normalized_label": "clover"
+      },
+      "Coreopsis": {
+        "rows": 210,
+        "patches": 14,
+        "normalized_label": "coreopsis"
+      },
+      "Lucerne": {
+        "rows": 210,
+        "patches": 14,
+        "normalized_label": "lucerne"
+      },
+      "Napeta": {
+        "rows": 490,
+        "patches": 14,
+        "normalized_label": "napeta"
+      }
+    },
+    "exact_overlap": [
+      "Buckwheat",
+      "Canola",
+      "Clover",
+      "Coreopsis",
+      "Lucerne"
+    ],
+    "unmatched_seed_labels": [
+      "Anise Hyssop",
+      "Napeta"
+    ],
+    "unmatched_visit_labels": [
+      "Alyssum",
+      "Anise.Hyssop",
+      "Echium",
+      "Nepeta",
+      "Yarrow"
+    ],
+    "one_to_one_whitespace_case_candidates": [],
+    "normalization_collisions": {
+      "visits": {},
+      "seeds": {}
+    },
+    "support_by_visit_plant_label": {
+      "Alyssum": {
+        "local_eligible_patches": 14,
+        "reference_eligible_patches": 14,
+        "exact_seed_matched_eligible_patches": 0
+      },
+      "Anise.Hyssop": {
+        "local_eligible_patches": 8,
+        "reference_eligible_patches": 8,
+        "exact_seed_matched_eligible_patches": 0
+      },
+      "Buckwheat": {
+        "local_eligible_patches": 14,
+        "reference_eligible_patches": 14,
+        "exact_seed_matched_eligible_patches": 14
+      },
+      "Canola": {
+        "local_eligible_patches": 12,
+        "reference_eligible_patches": 12,
+        "exact_seed_matched_eligible_patches": 12
+      },
+      "Clover": {
+        "local_eligible_patches": 2,
+        "reference_eligible_patches": 0,
+        "exact_seed_matched_eligible_patches": 0
+      },
+      "Coreopsis": {
+        "local_eligible_patches": 0,
+        "reference_eligible_patches": 0,
+        "exact_seed_matched_eligible_patches": 0
+      },
+      "Echium": {
+        "local_eligible_patches": 0,
+        "reference_eligible_patches": 0,
+        "exact_seed_matched_eligible_patches": 0
+      },
+      "Lucerne": {
+        "local_eligible_patches": 3,
+        "reference_eligible_patches": 0,
+        "exact_seed_matched_eligible_patches": 0
+      },
+      "Nepeta": {
+        "local_eligible_patches": 7,
+        "reference_eligible_patches": 7,
+        "exact_seed_matched_eligible_patches": 0
+      },
+      "Yarrow": {
+        "local_eligible_patches": 4,
+        "reference_eligible_patches": 4,
+        "exact_seed_matched_eligible_patches": 0
+      }
+    },
+    "scope": "Outcome-blind label and sample support audit only. No seed value comparisons, inferred synonym matching or biological model."
+  }
+}

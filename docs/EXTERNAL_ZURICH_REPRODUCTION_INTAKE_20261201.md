@@ -1,0 +1,17 @@
+# Zurich phytometer reproductive-outcome source intake — 2026-12-01
+
+Reji Chacko, Moretti and Frey (2025), Data in Brief 62:112013, [paper DOI](https://doi.org/10.1016/j.dib.2025.112013), [data DOI](https://doi.org/10.16904/envidat.676). The original publication describes 24 gardens, four standardised phytometer species, 5,794 captured insects and 167 observed taxon labels. These are published design/target counts, not verified intake. Individual bee ITD and proboscis length are measured; non-bees have different trait definitions, including forewing length. Do not equate measurements across guilds. The project aims to determine whether measured morphology/size alignment covaries with direct reproductive success, not to reproduce the original study's urban diversity result.
+
+Official metadata: https://envidat.ch/metadata/comprehensive-dataset-of-pollinator-diversity-and-visitation-rates-with-individu . Resource listed as RejiChacko_etal_2025_EnviDat.zip; package d8e61f31-c2e5-4052-8784-b1624dfbfc40, resource cef4a88c-0ef6-4327-a4a0-fc7d33b468e5. Standard download link published on the metadata page:
+https://www.envidat.ch/dataset/d8e61f31-c2e5-4052-8784-b1624dfbfc40/resource/cef4a88c-0ef6-4327-a4a0-fc7d33b468e5/download/rejichacko_etal_2025_envidat.zip
+The chat web reader could not handle the storage redirect (HTTP 500 wrapper); no archive bytes were retrieved there. Use only the advertised public resource through ordinary HTTP and its normal redirects, not copied temporary signed URLs, credentials or alternative access routes. Stop on denial or invalid archive. Check the public CKAN package metadata if available for identity/hash information, but do not invent a published digest. Record actual SHA256 and every relevant member SHA256; any subsequent run must pin the exact acquired bytes. No raw records committed.
+
+## Schema-only intake
+
+Inventory the metadata workbook and CSV schemas for taxon checklist, individual traits, hourly visitation and six reproductive outcome files. Inspect whether observed/captured individuals carry explicit garden and focal-plant keys; whether trait and visitation tables share IDs or only taxon averages; whether seed/fruit measurements are individual/flower/inflorescence or aggregated and what denominators exist. No garden coordinates or individual rows exported. No inferred field joins or biological fits. Check actual source project/year against the European source metadata before claiming an independent survey.
+
+This study has four plants BY DESIGN: the five-plant NZ gate must not be repurposed or relaxed to promote a result from the failed NZ data. For Zurich the prospective analysis will be species-specific, with garden-level replication, endpoints kept in native units and multiplicity/uncertainty addressed across fixed endpoints. Do not pool seed counts with fruit set. The first choice is measured bee ITD and measured proboscis length within the same actual garden-plant community, then morphology mismatch relative to the same plant in other gardens and its association with reproductive output. If individual captures and plant-specific visits cannot be matched, this estimand is not identifiable; document the limitation. Freeze exact sample requirements and model only after reviewing original metadata and support, before comparing reproductive outcomes with traits. No effect estimates yet.
+
+## Execution
+
+Public source/schema audit registered. Actual availability and support unverified at registration.
