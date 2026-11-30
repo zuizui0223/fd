@@ -11,3 +11,18 @@ Single directional primary: positive annual validation gain with original equal 
 ## Execution
 
 Workflow registered before new outcome inspection.
+
+## Completed result
+
+Run [46441037334](https://github.com/zuizui0223/fd/actions/runs/46441037334), job 141925795603, head e7b7f4e0f02eaf4898381172699247a7b5fb6389: success. Boundary 46441036921 and synthetic checks passed. [Aggregate ledger](../results/20261128_external_euppollnet/eupolltrait_bombus_plant_identity_from_verified_job_log.json) recovered from completed job log; artifact 15389388081 reported SHA256 3e6c311e9a908bbc467494f4e15d834f89b2deee968dfb40e8ca0d44f410b7dd; ZIP bytes not independently checked. Exact original quartet count and ITD result replayed.
+
+| Panel | Quartets | Groups | Same-plant mixed probability | Swapped | Gain [group 95% interval] |
+|---|---:|---:|---:|---:|---:|
+| Annual validation primary | 23633 | 14 | .258620 | .360980 | .102360 [.069558,.135684] |
+| Different plant genera | 23063 | 14 | .257375 | .362595 | .105220 [.070596,.141487] |
+| Same plant genus | 570 | 13 | .338280 | .341169 | .002889 [-.037642,.035778] |
+| Excluding discovery-linked groups | 17606 | 12 | .260899 | .355153 | .094253 [.065944,.136207] |
+| Same month | 4172 | 8 | .249299 | .343086 | .093787 [.036858,.135178] |
+| Discovery annual | 1210 | 10 | .210351 | .238206 | .027855 [0,.068610] |
+
+Primary 397 plant species, 211 genera, 4695 site pairs, 28 study IDs. All primary gates passed, leave-group range [.089969,.108655], leave-genus [.091028,.112193]. 12 of 14 linked groups positive and 2 tied. Mixed probability reduction 28.36% [22.12,34.19] relative to swapped probability, not a change in the abundance of Bombus. Same-month support below 10-group gate; discovery interval includes zero. Strata are different samples, so the congeneric/heterogeneric contrast itself is not tested. All follow-ups use the same European data and original trait-linked carriers, not independent replications. Relative representation aligns across sites; causal preference, actual replacement, pollen transfer and island-specific effects are not established. Preserve #87 and #88 negative outcomes. Next: directly contrast binary matching gains between opposite- and same-symmetry alternatives at fixed focal plant/site-pair contexts, using existing external Wang labels and original symmetry analysis support. Keep exploratory status.
