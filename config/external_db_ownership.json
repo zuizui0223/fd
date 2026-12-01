@@ -6,6 +6,7 @@
   "source_migration": "https://github.com/zuizui0223/island/pull/347",
   "source_pins": "https://github.com/zuizui0223/island/blob/64a58cd4817ccf1c54c179aa7fd1c5585f57dd43/config/fd_data_ownership_20261125.json",
   "allowed_paths": [
+    ".github/workflows/external-absolute-alignment-geometry.yml",
     ".github/workflows/external-bee-manuscript-bundle.yml",
     ".github/workflows/external-bee-reciprocal-identity.yml",
     ".github/workflows/external-db-boundary.yml",
@@ -88,6 +89,7 @@
     "README.md",
     "config/external_db_ownership.json",
     "config/external_emln_spatial_source_manifest_20261128.json",
+    "docs/EXTERNAL_ABSOLUTE_ALIGNMENT_GEOMETRY_20261201.md",
     "docs/EXTERNAL_BEE_EVIDENCE_SYNTHESIS_20261130.md",
     "docs/EXTERNAL_BEE_INTEGRATED_MANUSCRIPT_20261201.md",
     "docs/EXTERNAL_BEE_LITERATURE_POSITIONING_20261201.md",
@@ -273,6 +275,7 @@
     "scripts/eupolltrait_plant_swap_summary.py",
     "scripts/euppollnet_hoverfly_holdout.py",
     "scripts/export_mdd_bat_ranges.R",
+    "scripts/external_absolute_alignment_geometry.py",
     "scripts/external_emln_spatial_audit.py",
     "scripts/external_emln_trait_turnover.py",
     "scripts/external_eupolltrait_bee_genus_composition.py",
@@ -1246,6 +1249,14 @@
       ".github/workflows/external-zurich-normalized-allometry.yml",
       "docs/EXTERNAL_ZURICH_NORMALIZED_ALLOMETRY_20261201.md",
       "results/20261201_external_zurich/normalized_allometry_from_verified_job_log.json"
+    ]
+  },
+  "external_absolute_alignment_geometry_20261201": {
+    "scope": "Pinned external European and measured Zurich quartet replays; exact absolute versus relative half-energy geometry, single European primary, Zurich descriptive; no own inputs or causal inference.",
+    "paths": [
+      "scripts/external_absolute_alignment_geometry.py",
+      ".github/workflows/external-absolute-alignment-geometry.yml",
+      "docs/EXTERNAL_ABSOLUTE_ALIGNMENT_GEOMETRY_20261201.md"
     ]
   }
 }
