@@ -86,10 +86,10 @@ def self_test():
     print("FD_ZURICH_NORMALIZED_ALIGNMENT_SELF_TEST_PASS",flush=True)
 
 def main():
-    p=argparse.ArgumentParser();p.add_argument("--out",type=Path);p.add_argument("--self-test",action="store_true");a=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument("--out",type=Path);p.add_argument("--self-test",action="store_true");args=p.parse_args()
     self_test()
-    if a.self_test:return
-    if a.out is None:p.error("--out required")
+    if args.self_test:return
+    if args.out is None:p.error("--out required")
     old=json.loads((ROOT/"results/20261201_external_zurich/measured_plant_identity_from_verified_job_log.json").read_text())["result"]
     raw=fetch(URL,MAX_ARCHIVE);assert sha(raw)==ARCHIVE_SHA
     with zipfile.ZipFile(io.BytesIO(raw)) as z:
@@ -125,7 +125,7 @@ def main():
     out={"archive_sha256":ARCHIVE_SHA,"parent_replay":parent["primary"],"fixed_pair_types":[list(x) for x in sorted(pairs)],
          "panels":panels,"primary_supported_descriptive":panels["joint"]["conditional"]["supported_descriptive"],
          "scope":"Post-result joint normalized energy contrast, three fixed plant-pair types, single-city measured case; marginals and strict roster descriptive. No independent regional, causal or reproductive inference."}
-    a.out.parent.mkdir(parents=True,exist_ok=True);a.out.write_text(json.dumps(out,indent=2,allow_nan=False)+"\n")
+    args.out.parent.mkdir(parents=True,exist_ok=True);args.out.write_text(json.dumps(out,indent=2,allow_nan=False)+"\n")
     print("FD_ZURICH_NORMALIZED_ALIGNMENT_RESULT",json.dumps(out,allow_nan=False),flush=True)
 
 if __name__=="__main__":main()
