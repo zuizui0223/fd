@@ -5,7 +5,7 @@
     "head_sha": "cdcc4fdf09519434aec88ddaad48af9a024d7994",
     "artifact_id": 15470868574,
     "reported_archive_digest": "sha256:00d9e08e17fa9ea70c22c09bd9abb33f7826a8ba41a78d2574858948c78ab6c4",
-    "archive_bytes_independently_checked": false
+    "archive_bytes_independently_checked": true
   },
   "result": {
     "references": [
@@ -3021,5 +3021,111 @@
         "reason": "Publisher How to cite and Crossref list no authors; cite correction by title, not inferred article author group."
       }
     ]
+  },
+  "followup_audit": {
+    "head_sha": "33b9c3956dd68a55b2884123c649f842d163a417",
+    "run_id": 46619698729,
+    "job_id": 142545881429,
+    "artifact_id": 15472591091,
+    "reported_archive_digest": "sha256:fd3a17c41ea4e8b4504869bc285723341f2f1c2e7eebec415310f1a37d80915a",
+    "followup_archive_bytes_independently_checked": false,
+    "byte_results": [
+      {
+        "ledger": "results/20261201_external_hummingbird/local_bill_from_verified_job_log.json",
+        "artifact_id": 15463944978,
+        "run_id": 46604631707,
+        "expected_digest": "sha256:5d6de9a35760b51e6623f8eae17b211747fdb9819617d4af2ca57b6d3b2533fb",
+        "bytes": 2894,
+        "actual_digest": "sha256:5d6de9a35760b51e6623f8eae17b211747fdb9819617d4af2ca57b6d3b2533fb",
+        "match": true,
+        "members": 1,
+        "status": "verified_zip_bytes"
+      },
+      {
+        "ledger": "results/20261201_external_hummingbird/finite_pool_capacity_from_verified_job_log.json",
+        "artifact_id": 15468602599,
+        "run_id": 46613176405,
+        "expected_digest": "sha256:af2e03c8f75c95a60c8ff58ac0ddace2a4847c447d2fae0a37c69262b6a4bd18",
+        "bytes": 10154,
+        "actual_digest": "sha256:af2e03c8f75c95a60c8ff58ac0ddace2a4847c447d2fae0a37c69262b6a4bd18",
+        "match": true,
+        "members": 1,
+        "status": "verified_zip_bytes"
+      },
+      {
+        "ledger": "results/20261201_external_hummingbird/two_bird_orientation_from_verified_job_log.json",
+        "artifact_id": 15468864542,
+        "run_id": 46615576066,
+        "expected_digest": "sha256:4e3d9d30a1e34a50ab05239ee8ddc8c10370bfc5352474f148117795c2de71ce",
+        "bytes": 1827,
+        "actual_digest": "sha256:4e3d9d30a1e34a50ab05239ee8ddc8c10370bfc5352474f148117795c2de71ce",
+        "match": true,
+        "members": 1,
+        "status": "verified_zip_bytes"
+      },
+      {
+        "ledger": "results/20261201_external_zurich/measured_plant_identity_from_verified_job_log.json",
+        "artifact_id": 15436616819,
+        "run_id": 46541338941,
+        "expected_digest": "sha256:fca07bd3696e3ed6a9819aa91e06ca379185952f4c51fe02fb77ec68c7af6923",
+        "bytes": 2737,
+        "actual_digest": "sha256:fca07bd3696e3ed6a9819aa91e06ca379185952f4c51fe02fb77ec68c7af6923",
+        "match": true,
+        "members": 1,
+        "status": "verified_zip_bytes"
+      },
+      {
+        "ledger": "results/20261201_external_zurich/proboscis_allometry_from_verified_job_log.json",
+        "artifact_id": 15437470157,
+        "run_id": 46542047476,
+        "expected_digest": "sha256:683a21d9de2cc630db84d2a263a0f4d8faa977872a38d0502462794e62366f9c",
+        "bytes": 1508,
+        "actual_digest": "sha256:683a21d9de2cc630db84d2a263a0f4d8faa977872a38d0502462794e62366f9c",
+        "match": true,
+        "members": 1,
+        "status": "verified_zip_bytes"
+      },
+      {
+        "ledger": "results/20261201_external_zurich/joint_reproduction_from_verified_job_log.json",
+        "artifact_id": 15429688178,
+        "run_id": 46527583239,
+        "expected_digest": "sha256:8da0396c45aefb81cea77de7ee0b55254bfccad3a7c4f2c1d5ebbd84b905de9d",
+        "bytes": 2066,
+        "actual_digest": "sha256:8da0396c45aefb81cea77de7ee0b55254bfccad3a7c4f2c1d5ebbd84b905de9d",
+        "match": true,
+        "members": 1,
+        "status": "verified_zip_bytes"
+      },
+      {
+        "ledger": "results/20261201_external_bee_manuscript/editorial_reference_audit.json",
+        "artifact_id": 15470868574,
+        "run_id": 46618992863,
+        "expected_digest": "sha256:00d9e08e17fa9ea70c22c09bd9abb33f7826a8ba41a78d2574858948c78ab6c4",
+        "bytes": 751911,
+        "actual_digest": "sha256:00d9e08e17fa9ea70c22c09bd9abb33f7826a8ba41a78d2574858948c78ab6c4",
+        "match": true,
+        "members": 7,
+        "status": "verified_zip_bytes"
+      }
+    ],
+    "summary": {
+      "attempted": 7,
+      "verified": 7
+    },
+    "figure_bundle_run": 46619698612,
+    "ownership_boundary_run": 46619698826,
+    "visual_review": {
+      "method": "Assistant visually inspected the five review-size JPEG previews of the actual rasterized SVGs emitted in the completed job log, with unchanged numeric figure manifest.",
+      "reviewed_figures": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "finding": "No obvious clipped text, overlapping panels, missing marks or illegible main labels in these previews. Fig 4 uses separate scales and distinguishes negative prediction gains. Fig 5 B/C are descriptive; repeat this in the caption. Footer type will need checking at final journal print width.",
+      "human_author_visual_approval": false,
+      "limitations": "Not publisher proof or pixel-perfect validation. The preview images are downsampled JPEGs; authors still need to inspect the full-resolution PNG/vector files at target print size."
+    }
   }
 }

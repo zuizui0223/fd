@@ -21,3 +21,7 @@ The author requested the five-figure version be tightened rather than additional
 ## Bibliographic and render audit result
 
 22/22 literature and 5/5 dataset DOI metadata retrieved. Literature titles all match after normalisation; two manual citation decisions recorded (Cantwell-Jones issue year; authorless EuPPollNet correction). Full untruncated BibTeX, registry receipt and complete working bibliography are added. All five SVGs rendered successfully into the editorial artifact. [Metadata and render audit](FD_REFERENCE_AND_RENDER_AUDIT_20261201.md). Human visual review, citation-context approval and independent archive verification remain separate gates.
+
+## Follow-up checks passed
+
+The three editorial branch workflows at head 33b9c3956dd68a55b2884123c649f842d163a417 completed successfully: figures 46619698612, ownership 46619698826, editorial metadata/render/byte audit 46619698729. Seven prior output ZIPs were independently downloaded and matched their recorded SHA256 digests; all five rendered figure previews were inspected, with no obvious clipping or overlap. Remaining author-side tasks include full citation-context verification, final font/figure proof, rights and attribution confirmation, anonymous release/repository packaging, signed disclosures and author approval. See [the editorial audit](FD_REFERENCE_AND_RENDER_AUDIT_20261201.md); no new ecological models or result changes.
