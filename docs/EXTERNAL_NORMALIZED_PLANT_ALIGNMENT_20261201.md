@@ -9,3 +9,24 @@ Single directional primary: positive study-equal mean C on informative annual va
 Data: pinned external EuPPollNet v1.3.0, EuPollTrait female/worker ITD, unchanged original scope and trait carriers. No own-flora inputs, raw roster exports or protected data. No source-independent replication or causal sorting claim. Even a positive normalized orientation is conditional on recorded visitor species, measured trait proxy, local contrast support and the original data; neither equal pollination nor actual replacement follows. If unsupported, retain the parent signed-gain result but limit interpretation of direction independent of magnitude.
 
 Synthetic checks include exact row identity, aligned/reversed/orthogonal/degenerate and shifted cases, label and site invariance, affine trait rescaling, and aggregate weighting. Empirical output pending at registration. The original manuscript and island projects are unchanged.
+
+## Executed result — 1 December 2026
+
+Successful [run 46665138453](https://github.com/zuizui0223/fd/actions/runs/46665138453), job 142704913013, head `ad15d8115dd05da9cd9336ae99782f829abe9ed3`. Source guard and synthetic checks passed. The parent replay matched the original annual 23,633 quartets, monthly 4,172 and discovery 1,210, with exact row-wise CDF-product identity and original aggregate gains within 1e−10. The [complete aggregate ledger](../results/20261201_external_normalized_alignment/normalized_alignment_from_verified_job_log.json) preserves all panels, source pins and artifact receipt. Artifact 15496253159 reports sha256:b8558ea568fce22d5920202df1df3a02c9d0bc4cadb8269c7a927c2ea5dbd68d; ZIP bytes not independently downloaded or checked.
+
+| Prespecified panel | Quartets / linked groups | Mean normalized CDF alignment | Group 95% interval | Crossed-weight sensitivity 95% range |
+|---|---:|---:|---:|---:|
+| Primary annual, informative | 22,523 / 13 | +0.195885 | [0.170424, 0.241001] | [0.093708, 0.308529] |
+| Annual, zero-separation neutral convention | 23,633 / 14 | +0.158927 | [0.124287, 0.207010] | [0.078072, 0.259666] |
+| Exclude discovery-linked components | 16,833 / 11 | +0.208450 | [0.174659, 0.262949] | [0.079583, 0.341250] |
+| All four rosters at least two species | 2,357 / 11 | +0.233084 | [0.159532, 0.295104] | [−0.038127, 0.425613] |
+| Same recorded month, informative | 3,983 / 8 | +0.213142 | [0.091765, 0.298974] | [0.025695, 0.426451] |
+| Discovery, informative | 1,150 / 10 | +0.193064 | [0.130419, 0.267854] | [0.037484, 0.370707] |
+
+Primary passed all registered criteria: 392 plants, 211 genera, 4,553 study-year site pairs, 26 studies in 13 linked groups. Leave-group range [0.184416, 0.204125]; leave-genus range [0.172745, 0.214414]. The primary study-equal mean of positive, negative and tied orientations is 55.99%, 31.62% and 12.39%; raw counts are 13,330, 7,211 and 1,982. These percentages are hierarchically averaged, not raw pooled proportions. 1,110 of 23,633 quartets have an undefined normalized orientation because at least one contrast has numerical-zero separation; they are excluded from the primary and explicitly assigned zero only for the separate full-parent bookkeeping sensitivity. The parent signed gain remains 0.13622394366395196 (archive) and is not replaced by normalized C.
+
+Interpretation: positive conditional morphological alignment persists when each informative contrast is scaled by its local differentiation magnitude, consistent with plant-associated allocation rather than solely the magnitude weighting of the original gain. The strict all-four-rosters subset fails the crossed-weight sensitivity, and the recorded-month subset fails the 10-group support threshold despite a positive interval. Discovery and other sensitivities reuse the source database and do not constitute independent replication. C is a normalized inner product of CDF differences, not a probability, correlation of mean body sizes, or percentage gain. No absolute stability, actual visitor replacement, reproductive equivalence, causal selection or island effect follows. Multi-membership sensitivity is not a calibrated population CI.
+
+## Proposed article placement
+
+Include the substantive positive orientation result next to the original reciprocal plant matching in the main Results, with a short definition in Methods and explicit strict-roster/month limitations. Full numerical panels, weighting derivation, zero convention and tests belong in SI. The manuscript and figures are not modified by this evidence-archive commit; do not represent this as an approved revised submission. No additional outcome screening.
