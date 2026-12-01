@@ -26,6 +26,7 @@ REGIONS={
     "lowland south america":"Lowland South America",
     "andes":"Andes",
     "north & central america":"North & Central America",
+    "central & north america":"North & Central America",
     "north and central america":"North & Central America",
     "caribbean islands":"Caribbean islands",
     "caribbean":"Caribbean islands",
@@ -179,6 +180,7 @@ def analyze(nets,m):
 def self_test():
     f=pd.DataFrame({"species":["Bird one","Bird two","Bird sp"],"billLength":["2","4","1"]})
     assert valid_binomial("bird one")=="Bird one" and valid_binomial("bird sp") is None
+    assert REGIONS[norm("Central & North America")]=="North & Central America"
     # Source-length log ratio invariant to common units.
     T=np.log2([1.,2.,4.]);D=np.abs(T[:,None]-T[None,:])
     assert distinct_dispersion({0,1,2},D)==4/3
