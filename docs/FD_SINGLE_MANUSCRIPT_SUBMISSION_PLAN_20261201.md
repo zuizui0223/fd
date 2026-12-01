@@ -31,3 +31,7 @@ Use the existing four figures and integrated manuscript, not a new omnibus paper
 - [ ] Final author-approved submission package, no submission without authorization.
 
 No new biological analysis is required to progress these editorial gates. Additional work only if it addresses a specific identified scientific or reproducibility problem, not to enlarge the scope or recover significance. Do not merge stacked draft PRs into main until their ancestry, audits and author approval have been checked. No actual journal submission in this commit.
+
+## Author clarification: connect the single paper to island ecology
+
+The author subsequently requested an island connection within the ONE fd paper. Permit one bounded external-only Izu case-study readiness audit, not the deferred global island-network paper. The primary European and Zurich claims, negative reproductive results, source-first boundary and Chapter 1 S12 are unchanged. No manuscript dependency on success: add an empirical island panel only if the source and matched plant/season/site/morphology support permit an interpretable new estimand; otherwise discuss the island hypothesis using published evidence, clearly distinguishing it from our findings. [Izu bridge protocol](EXTERNAL_IZU_MORPHOLOGY_BRIDGE_20261201.md). No broad new source search or positive-outcome fishing.
