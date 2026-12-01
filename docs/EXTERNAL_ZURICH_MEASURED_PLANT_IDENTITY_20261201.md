@@ -1,0 +1,32 @@
+# Plant-specific alignment of measured bee morphology across gardens
+
+## Frozen new case-study estimand
+
+The 2016 Zurich reproductive case study was completed on pinned EnviDat data. The three estimable species-specific models did not improve held-out prediction; sainfoin lacked support. Preserve all results and do not switch to another reproductive endpoint to seek a positive association. This is a separate morphology-only test addressing a limitation of the European species-mean analysis: does a plant's observed visitor trait distribution align across locations when traits are measured on the actual individual visitors and include both ITD and proboscis length? No reproduction table is read, no independent biological replication claimed until underlying study overlap is audited.
+
+Use the same official pinned archive and taxon checklist, individual trait, and field-effort workbook schemas as completed reproduction run. Verify archive and selected member hashes and field workbook hash. Replay 3825 recorded bees, 3615 adult legitimate bees and 3340 joint carriers, and local eligibility of carrot 23, radish 23, sainfoin 7 and comfrey 20 gardens. Keep publisher taxon labels, all sexes, no imputation. Eligible original garden-plant cell >=5 jointly measured positive finite ITD/proboscis individuals, >=2 jointly measured taxa, >=80% joint coverage among adult legitimate bee captures. Only these fixed cells are used. For a pair of gardens and a pair of plants represented in both gardens, exclude any taxon recorded among joint carriers on either focal plant in both gardens from all four rosters (shared union across sites). Require all four remaining rosters nonempty; retain source taxon categories rather than pretend every label is a species. Weight remaining taxa equally within each roster and individuals equally within each taxon. No biological identity inferred from partial labels.
+
+Use Euclidean distances on joint log2 ITD/proboscis. Half-energy distance between two weighted empirical distributions is cross distance minus half each within-set distance. Same-plant pairing is half the sum of distances for A-A and B-B; exchanged-plant pairing for A-B and B-A. Exchanged minus same is the single primary directional gain; within-set terms cancel exactly, so the gain is also the mean cross-distance reduction on the identical four rosters. Positive gain is plant-specific alignment, not general small functional distance, causal preference, functional equivalence, pollination or reproductive success. Report marginal ITD and proboscis on identical support as descriptive, not co-primary endpoints. Strict post-exclusion >=2 taxa and >=5 individuals per roster descriptive only.
+
+Fix inclusion of a plant pair by >=10 distinct gardens and >=20 garden pairs with eligible quartets (outcome blind); weight all eligible garden pairs equally within plant pair, then plant pairs equally. Main sample gate: >=2 such plant pairs, >=3 distinct plant species, >=15 gardens, >=30 distinct garden pairs. Report every pair including excluded ones. Crossed garden product bootstrap: 9999 garden resamples with replacement, each unordered distinct garden pair weight multiplicity product; keep fixed eligible plant pair types, require >=95% draws have positive weights for each. Report conditional percentile interval, all garden deletions on fixed plant pair types, and plant deletions as descriptive changes of estimand. The garden-only resampling does not address spatial autocorrelation, four fixed experimental plants or multiple underlying landscapes. No calibrated p-value or population-level confirmation from one city. A robust descriptive pattern requires positive mean, positive conditional lower bound and all valid garden deletion gains positive, support gate met; no rescue by strict or marginal panels. Preserve failures. Use only published external data, no raw observations exported, no island-specific claim.
+
+## Execution
+
+Analysis registered before measured quartet outcomes are inspected. The previous reproduction result is archived separately; nothing in it is changed.
+
+## Completed measured-morphology result
+
+Run [46541338941](https://github.com/zuizui0223/fd/actions/runs/46541338941), job 142280516151, head 4cbd0cbda38f0ebb2c2de8640439b0ae71603bea: success; source guard 46541338756 and synthetic tests passed. [Aggregate ledger](../results/20261201_external_zurich/measured_plant_identity_from_verified_job_log.json) recovered from completed job log. Artifact 15436616819 reported digest sha256:fca07bd3696e3ed6a9819aa91e06ca379185952f4c51fe02fb77ec68c7af6923; ZIP bytes not independently checked. All parent carrier/support assertions passed.
+
+| Pair | Quartets | Joint gain | Primary eligible? |
+|---|---:|---:|---|
+| Carrot–comfrey | 74 | 2.210706 | yes |
+| Carrot–radish | 186 | .159294 | yes |
+| Comfrey–radish | 69 | 1.437188 | yes |
+| Carrot–sainfoin | 17 | 1.265814 | no |
+| Comfrey–sainfoin | 1 | .095475 | no |
+| Radish–sainfoin | 13 | .998903 | no |
+
+Primary 329 quartets, 209 distinct garden pairs, 22 gardens, three fixed plants and three pair types, equally weighted by pair type. Same joint half-energy .498816, swapped 1.767879, difference 1.269062 [1.125265,1.410992], 71.8% smaller relative to exchanged pairing. All 9999 conditional garden-bootstrap draws valid; all 22 garden deletions positive [1.230540,1.304300]. Frozen robust-descriptive gate passed. Marginal ITD gain .679009 [.582319,.769566], proboscis 1.086961 [.969386,1.209237]; not co-primary tests or a tested between-axis contrast. The strict post-exclusion multi-taxon/multi-individual subset has 28 quartets, gain 1.389148 but insufficient garden pairs, descriptive only. Excluding comfrey leaves only carrot–radish (gain .159294), hence marked dependence of magnitude on sampled plant pair types; not a general effect of floral architecture. One-city fixed-plant case evidence, not an independent population-level or geographic replication, not the same distance scale as European cross-species mean absolute ITD. No causal or reproductive effect. Reproductive model negative results remain unchanged.
+
+Next bounded diagnostic: on the unchanged 329 quartets, test plant-specific proboscis residual alignment after fitting an equal-taxon mean log–log allometric relationship in other gardens (excluding both test gardens). Do not infer an independent functional mechanism from the raw marginal gains or use this follow-up to replace the primary measured result.

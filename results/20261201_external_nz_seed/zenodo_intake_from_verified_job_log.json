@@ -1,0 +1,141 @@
+{
+  "receipt": {
+    "run_id": 46452440882,
+    "job_id": 141966285504,
+    "head_sha": "041a7bc885b2160de72abdbbeea241ac61725eaa",
+    "artifact_id": 15393908738,
+    "reported_archive_digest": "sha256:ac786fcf26135c435b8f4538144e5ebbe53a667c66868a11ec7c4c9574958c90",
+    "archive_bytes_independently_checked": false,
+    "boundary_run": 46452440516
+  },
+  "result": {
+    "record": "https://doi.org/10.5281/zenodo.7618753",
+    "record_version": "v1, 2023-02-07",
+    "related_dryad": "10.5061/dryad.5qfttdz9q",
+    "files": {
+      "Data_S1.csv": {
+        "receipt": {
+          "bytes": 69845,
+          "md5": "ae6df5d3d1a5d6cac12aa509752c74a5",
+          "sha256": "733b1f151e9f1dfef90669f97cdacfd4a8b45f2619d19cdf26393e725ac7c087",
+          "url": "https://zenodo.org/records/7618753/files/Data_S1.csv?download=1"
+        },
+        "schema": {
+          "rows": 1470,
+          "columns": [
+            "Patch",
+            "Plant",
+            "ITD",
+            "Family",
+            "Genus",
+            "Species"
+          ],
+          "column_audit": {
+            "Patch": {
+              "missing_like": 0,
+              "nonmissing": 1470,
+              "distinct_nonmissing": 14,
+              "numeric_parseable": 1470
+            },
+            "Plant": {
+              "missing_like": 0,
+              "nonmissing": 1470,
+              "distinct_nonmissing": 10,
+              "numeric_parseable": 0
+            },
+            "ITD": {
+              "missing_like": 0,
+              "nonmissing": 1470,
+              "distinct_nonmissing": 414,
+              "numeric_parseable": 1470
+            },
+            "Family": {
+              "missing_like": 0,
+              "nonmissing": 1470,
+              "distinct_nonmissing": 31,
+              "numeric_parseable": 0
+            },
+            "Genus": {
+              "missing_like": 0,
+              "nonmissing": 1470,
+              "distinct_nonmissing": 45,
+              "numeric_parseable": 0
+            },
+            "Species": {
+              "missing_like": 0,
+              "nonmissing": 1470,
+              "distinct_nonmissing": 45,
+              "numeric_parseable": 0
+            }
+          },
+          "note": "Counts only; no inferred field identities or data rows."
+        }
+      },
+      "Data_S2.csv": {
+        "receipt": {
+          "bytes": 54871,
+          "md5": "7a5c3020cbd084470ed4fe5e6de45cd3",
+          "sha256": "3e0832a52d935cc0ce8021950f2c5e657051164266271017e38feb259fdb5658",
+          "url": "https://zenodo.org/records/7618753/files/Data_S2.csv?download=1"
+        },
+        "schema": {
+          "rows": 3430,
+          "columns": [
+            "patch",
+            "plant",
+            "plant.number",
+            "seeds"
+          ],
+          "column_audit": {
+            "patch": {
+              "missing_like": 0,
+              "nonmissing": 3430,
+              "distinct_nonmissing": 14,
+              "numeric_parseable": 3430
+            },
+            "plant": {
+              "missing_like": 0,
+              "nonmissing": 3430,
+              "distinct_nonmissing": 7,
+              "numeric_parseable": 0
+            },
+            "plant.number": {
+              "missing_like": 0,
+              "nonmissing": 3430,
+              "distinct_nonmissing": 12,
+              "numeric_parseable": 3430
+            },
+            "seeds": {
+              "missing_like": 0,
+              "nonmissing": 3430,
+              "distinct_nonmissing": 65,
+              "numeric_parseable": 3430
+            }
+          },
+          "note": "Counts only; no inferred field identities or data rows."
+        }
+      },
+      "README.md": {
+        "receipt": {
+          "bytes": 1419,
+          "md5": "220ace78aa6a694909d07fa78b20cfc2",
+          "sha256": "af1cea6144c51d576e1e9cc2fd75fb63394f900d5b77c0c5a4563e2edf8562df",
+          "url": "https://zenodo.org/records/7618753/files/README.md?download=1"
+        },
+        "data_dictionary": [
+          "## Title of Dataset:",
+          "\"Data From: Scale-dependent effects of landscape structure on pollinator traits, species interactions and pollination success\"",
+          "Data was collected by Christie J. Webber. Data collected includes: Plant-pollinator interactions, pollinator body size (inter-tegular distance, ITD) and plant reproductive success (number of seeds produced). Data collected in 14 experimental flowering plant patches during December 2012 – February 2013. Patches were located in a 105 hectare sheep farm pasture in Oxford, North Canterbury, ",
+          "New Zealand (43°19’21”S 172°12’25”E).",
+          "## Description of the Data and file structure",
+          "Files:",
+          "Data_S1.csv: contains plant-pollinator interactions sampled and pollinator inter-tegular distance (ITD). Data_S1 columns: patch ID where the interaction was recorded, plant species, pollinator ITD (mm), and pollinator family, genus and species.",
+          "Data_S2.csv: contains the number of seeds produced by each of the five flowers of each plant individual from each plant species on each patch. Data_S2 columns: patch ID where the measurement was taken, plant species, plant number (individual sampled), number of seeds.",
+          "## Sharing/access Information",
+          "Dataset used in \"Scale-dependent effects of landscape structure on pollinator traits, species interactions and pollination success\" by G. Peralta, C.J. Webber, G.L.W. Perry, D.B. Stouffer, D.P. Vázquez and J.M. Tylianakis."
+        ]
+      }
+    },
+    "scope": "Publisher checksum verified, schema and data dictionary only. No biological model, no original observations exported."
+  }
+}

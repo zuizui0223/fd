@@ -1,0 +1,522 @@
+{
+  "receipt": {
+    "run_id": 46615576066,
+    "job_id": 142531659928,
+    "head_sha": "83896754b3e626bb3d1ea38b6830c17eb0f2d49d",
+    "artifact_id": 15468864542,
+    "reported_archive_digest": "sha256:4e3d9d30a1e34a50ab05239ee8ddc8c10370bfc5352474f148117795c2de71ce",
+    "archive_bytes_independently_checked": false,
+    "boundary_run": 46615575939
+  },
+  "result": {
+    "source_doi": "10.5281/zenodo.16760450",
+    "receipts": {
+      "1_networks.zip": {
+        "url": "https://zenodo.org/records/16760450/files/1_networks.zip?download=1",
+        "bytes": 101750,
+        "md5": "800e55de91b56938a9184af0a766e7b3",
+        "sha256": "18a7a5e42d0dfe0a32858bdd4569d7bb3b66b0567249f8ec51aa565584a55622"
+      },
+      "hummingbirdTraits.csv": {
+        "url": "https://zenodo.org/records/16760450/files/hummingbirdTraits.csv?download=1",
+        "bytes": 12974,
+        "md5": "a7f485c593447d69d2d334e0e5e1abe1",
+        "sha256": "f9137be677f9496ca68c27b625ad310eda02da1ccb43aadba7107e674378ebdc"
+      },
+      "networkMetadata.csv": {
+        "url": "https://zenodo.org/records/16760450/files/networkMetadata.csv?download=1",
+        "bytes": 10314,
+        "md5": "f89b94f202a5e2f3fbd1236998466b05",
+        "sha256": "80e4c572de8ddb6110dbb3789e956fe69d991f07d8d3142b9bef6dc4b3617359"
+      },
+      "plantTraitsIntroduced.csv": {
+        "url": "https://zenodo.org/records/16760450/files/plantTraitsIntroduced.csv?download=1",
+        "bytes": 108910,
+        "md5": "d701edcb13956e51002efc3bc4e5706c",
+        "sha256": "593c59de8e6a5bb365935fb3bb7fe0cf35fb8364e7a4b375fc91e4188d181991"
+      }
+    },
+    "bird_traits": {
+      "source_species": 181,
+      "positive_finite_lengths": 180,
+      "exact_species_carriers": 180,
+      "nonexact_positive_lengths": 0,
+      "length_range_source_units": [
+        7.2,
+        97.5
+      ]
+    },
+    "plant_traits": {
+      "source_rows": 1031,
+      "positive_finite": 838,
+      "ambiguous_duplicate_rows": 2,
+      "exact_unique_positive_carriers": 836
+    },
+    "panels": {
+      "primary": {
+        "all": {
+          "webs": 17,
+          "reference_labels": 6,
+          "statuses": {
+            "insufficient_two_each": 16,
+            "descriptive": 1
+          },
+          "eligible_reference_labels": 1,
+          "eligible": 1,
+          "median_auc": 1,
+          "above_half": 1,
+          "below_half": 0,
+          "equal_half": 0,
+          "median_matched_singletons": 3
+        },
+        "regions": {
+          "Caribbean islands": {
+            "webs": 13,
+            "reference_labels": 2,
+            "statuses": {
+              "insufficient_two_each": 12,
+              "descriptive": 1
+            },
+            "eligible_reference_labels": 1,
+            "eligible": 1,
+            "median_auc": 1,
+            "above_half": 1,
+            "below_half": 0,
+            "equal_half": 0,
+            "median_matched_singletons": 3
+          },
+          "Lowland South America": {
+            "webs": 1,
+            "reference_labels": 1,
+            "statuses": {
+              "insufficient_two_each": 1
+            },
+            "eligible_reference_labels": 0,
+            "eligible": 0,
+            "median_auc": null,
+            "above_half": 0,
+            "below_half": 0,
+            "equal_half": 0,
+            "median_matched_singletons": 7
+          },
+          "North & Central America": {
+            "webs": 3,
+            "reference_labels": 3,
+            "statuses": {
+              "insufficient_two_each": 3
+            },
+            "eligible_reference_labels": 0,
+            "eligible": 0,
+            "median_auc": null,
+            "above_half": 0,
+            "below_half": 0,
+            "equal_half": 0,
+            "median_matched_singletons": 1
+          }
+        }
+      },
+      "strict": {
+        "all": {
+          "webs": 17,
+          "reference_labels": 6,
+          "statuses": {
+            "insufficient_two_each": 16,
+            "descriptive": 1
+          },
+          "eligible_reference_labels": 1,
+          "eligible": 1,
+          "median_auc": 1,
+          "above_half": 1,
+          "below_half": 0,
+          "equal_half": 0,
+          "median_matched_singletons": 3
+        },
+        "regions": {
+          "Caribbean islands": {
+            "webs": 13,
+            "reference_labels": 2,
+            "statuses": {
+              "insufficient_two_each": 12,
+              "descriptive": 1
+            },
+            "eligible_reference_labels": 1,
+            "eligible": 1,
+            "median_auc": 1,
+            "above_half": 1,
+            "below_half": 0,
+            "equal_half": 0,
+            "median_matched_singletons": 3
+          },
+          "Lowland South America": {
+            "webs": 1,
+            "reference_labels": 1,
+            "statuses": {
+              "insufficient_two_each": 1
+            },
+            "eligible_reference_labels": 0,
+            "eligible": 0,
+            "median_auc": null,
+            "above_half": 0,
+            "below_half": 0,
+            "equal_half": 0,
+            "median_matched_singletons": 7
+          },
+          "North & Central America": {
+            "webs": 3,
+            "reference_labels": 3,
+            "statuses": {
+              "insufficient_two_each": 3
+            },
+            "eligible_reference_labels": 0,
+            "eligible": 0,
+            "median_auc": null,
+            "above_half": 0,
+            "below_half": 0,
+            "equal_half": 0,
+            "median_matched_singletons": 1
+          }
+        }
+      }
+    },
+    "networks": [
+      {
+        "network_id": 100,
+        "region": "Caribbean islands",
+        "carrier_singletons": 2,
+        "matched_singletons": 2,
+        "matched_with_additional_original_visitors": 0,
+        "primary": {
+          "measured_singletons": 2,
+          "long_bird_plants": 1,
+          "short_bird_plants": 1,
+          "status": "insufficient_two_each"
+        },
+        "strict": {
+          "measured_singletons": 2,
+          "long_bird_plants": 1,
+          "short_bird_plants": 1,
+          "status": "insufficient_two_each"
+        }
+      },
+      {
+        "network_id": 101,
+        "region": "Caribbean islands",
+        "carrier_singletons": 3,
+        "matched_singletons": 2,
+        "matched_with_additional_original_visitors": 0,
+        "primary": {
+          "measured_singletons": 2,
+          "long_bird_plants": 1,
+          "short_bird_plants": 1,
+          "status": "insufficient_two_each"
+        },
+        "strict": {
+          "measured_singletons": 2,
+          "long_bird_plants": 1,
+          "short_bird_plants": 1,
+          "status": "insufficient_two_each"
+        }
+      },
+      {
+        "network_id": 102,
+        "region": "Caribbean islands",
+        "carrier_singletons": 2,
+        "matched_singletons": 2,
+        "matched_with_additional_original_visitors": 0,
+        "primary": {
+          "measured_singletons": 2,
+          "long_bird_plants": 1,
+          "short_bird_plants": 1,
+          "status": "insufficient_two_each"
+        },
+        "strict": {
+          "measured_singletons": 2,
+          "long_bird_plants": 1,
+          "short_bird_plants": 1,
+          "status": "insufficient_two_each"
+        }
+      },
+      {
+        "network_id": 104,
+        "region": "Caribbean islands",
+        "carrier_singletons": 3,
+        "matched_singletons": 3,
+        "matched_with_additional_original_visitors": 0,
+        "primary": {
+          "measured_singletons": 3,
+          "long_bird_plants": 1,
+          "short_bird_plants": 2,
+          "status": "insufficient_two_each"
+        },
+        "strict": {
+          "measured_singletons": 3,
+          "long_bird_plants": 1,
+          "short_bird_plants": 2,
+          "status": "insufficient_two_each"
+        }
+      },
+      {
+        "network_id": 13,
+        "region": "Caribbean islands",
+        "carrier_singletons": 4,
+        "matched_singletons": 1,
+        "matched_with_additional_original_visitors": 0,
+        "primary": {
+          "measured_singletons": 1,
+          "long_bird_plants": 1,
+          "short_bird_plants": 0,
+          "status": "insufficient_two_each"
+        },
+        "strict": {
+          "measured_singletons": 1,
+          "long_bird_plants": 1,
+          "short_bird_plants": 0,
+          "status": "insufficient_two_each"
+        }
+      },
+      {
+        "network_id": 14,
+        "region": "Caribbean islands",
+        "carrier_singletons": 9,
+        "matched_singletons": 8,
+        "matched_with_additional_original_visitors": 0,
+        "primary": {
+          "measured_singletons": 8,
+          "long_bird_plants": 1,
+          "short_bird_plants": 7,
+          "status": "insufficient_two_each"
+        },
+        "strict": {
+          "measured_singletons": 8,
+          "long_bird_plants": 1,
+          "short_bird_plants": 7,
+          "status": "insufficient_two_each"
+        }
+      },
+      {
+        "network_id": 15,
+        "region": "Caribbean islands",
+        "carrier_singletons": 4,
+        "matched_singletons": 4,
+        "matched_with_additional_original_visitors": 0,
+        "primary": {
+          "measured_singletons": 4,
+          "long_bird_plants": 4,
+          "short_bird_plants": 0,
+          "status": "insufficient_two_each"
+        },
+        "strict": {
+          "measured_singletons": 4,
+          "long_bird_plants": 4,
+          "short_bird_plants": 0,
+          "status": "insufficient_two_each"
+        }
+      },
+      {
+        "network_id": 17,
+        "region": "Caribbean islands",
+        "carrier_singletons": 8,
+        "matched_singletons": 8,
+        "matched_with_additional_original_visitors": 0,
+        "primary": {
+          "measured_singletons": 8,
+          "long_bird_plants": 2,
+          "short_bird_plants": 6,
+          "status": "descriptive",
+          "auc": 1,
+          "expected": 0.49999999999999994,
+          "attainable_min": 0,
+          "attainable_max": 1,
+          "assignments": "28",
+          "inclusive_upper_tail": 0.03571428571428571,
+          "inclusive_lower_tail": 1
+        },
+        "strict": {
+          "measured_singletons": 8,
+          "long_bird_plants": 2,
+          "short_bird_plants": 6,
+          "status": "descriptive",
+          "auc": 1,
+          "expected": 0.49999999999999994,
+          "attainable_min": 0,
+          "attainable_max": 1,
+          "assignments": "28",
+          "inclusive_upper_tail": 0.03571428571428571,
+          "inclusive_lower_tail": 1
+        }
+      },
+      {
+        "network_id": 18,
+        "region": "Caribbean islands",
+        "carrier_singletons": 4,
+        "matched_singletons": 4,
+        "matched_with_additional_original_visitors": 0,
+        "primary": {
+          "measured_singletons": 4,
+          "long_bird_plants": 0,
+          "short_bird_plants": 4,
+          "status": "insufficient_two_each"
+        },
+        "strict": {
+          "measured_singletons": 4,
+          "long_bird_plants": 0,
+          "short_bird_plants": 4,
+          "status": "insufficient_two_each"
+        }
+      },
+      {
+        "network_id": 1,
+        "region": "North & Central America",
+        "carrier_singletons": 0,
+        "matched_singletons": 0,
+        "matched_with_additional_original_visitors": 0,
+        "primary": {
+          "measured_singletons": 0,
+          "long_bird_plants": 0,
+          "short_bird_plants": 0,
+          "status": "insufficient_two_each"
+        },
+        "strict": {
+          "measured_singletons": 0,
+          "long_bird_plants": 0,
+          "short_bird_plants": 0,
+          "status": "insufficient_two_each"
+        }
+      },
+      {
+        "network_id": 2,
+        "region": "North & Central America",
+        "carrier_singletons": 2,
+        "matched_singletons": 1,
+        "matched_with_additional_original_visitors": 0,
+        "primary": {
+          "measured_singletons": 1,
+          "long_bird_plants": 1,
+          "short_bird_plants": 0,
+          "status": "insufficient_two_each"
+        },
+        "strict": {
+          "measured_singletons": 1,
+          "long_bird_plants": 1,
+          "short_bird_plants": 0,
+          "status": "insufficient_two_each"
+        }
+      },
+      {
+        "network_id": 3,
+        "region": "Caribbean islands",
+        "carrier_singletons": 4,
+        "matched_singletons": 4,
+        "matched_with_additional_original_visitors": 0,
+        "primary": {
+          "measured_singletons": 4,
+          "long_bird_plants": 4,
+          "short_bird_plants": 0,
+          "status": "insufficient_two_each"
+        },
+        "strict": {
+          "measured_singletons": 4,
+          "long_bird_plants": 4,
+          "short_bird_plants": 0,
+          "status": "insufficient_two_each"
+        }
+      },
+      {
+        "network_id": 4,
+        "region": "North & Central America",
+        "carrier_singletons": 8,
+        "matched_singletons": 3,
+        "matched_with_additional_original_visitors": 0,
+        "primary": {
+          "measured_singletons": 3,
+          "long_bird_plants": 2,
+          "short_bird_plants": 1,
+          "status": "insufficient_two_each"
+        },
+        "strict": {
+          "measured_singletons": 3,
+          "long_bird_plants": 2,
+          "short_bird_plants": 1,
+          "status": "insufficient_two_each"
+        }
+      },
+      {
+        "network_id": 59,
+        "region": "Lowland South America",
+        "carrier_singletons": 7,
+        "matched_singletons": 7,
+        "matched_with_additional_original_visitors": 0,
+        "primary": {
+          "measured_singletons": 7,
+          "long_bird_plants": 0,
+          "short_bird_plants": 7,
+          "status": "insufficient_two_each"
+        },
+        "strict": {
+          "measured_singletons": 7,
+          "long_bird_plants": 0,
+          "short_bird_plants": 7,
+          "status": "insufficient_two_each"
+        }
+      },
+      {
+        "network_id": 93,
+        "region": "Caribbean islands",
+        "carrier_singletons": 3,
+        "matched_singletons": 3,
+        "matched_with_additional_original_visitors": 0,
+        "primary": {
+          "measured_singletons": 3,
+          "long_bird_plants": 2,
+          "short_bird_plants": 1,
+          "status": "insufficient_two_each"
+        },
+        "strict": {
+          "measured_singletons": 3,
+          "long_bird_plants": 2,
+          "short_bird_plants": 1,
+          "status": "insufficient_two_each"
+        }
+      },
+      {
+        "network_id": 97,
+        "region": "Caribbean islands",
+        "carrier_singletons": 4,
+        "matched_singletons": 4,
+        "matched_with_additional_original_visitors": 1,
+        "primary": {
+          "measured_singletons": 4,
+          "long_bird_plants": 1,
+          "short_bird_plants": 3,
+          "status": "insufficient_two_each"
+        },
+        "strict": {
+          "measured_singletons": 3,
+          "long_bird_plants": 0,
+          "short_bird_plants": 3,
+          "status": "insufficient_two_each"
+        }
+      },
+      {
+        "network_id": 98,
+        "region": "Caribbean islands",
+        "carrier_singletons": 3,
+        "matched_singletons": 2,
+        "matched_with_additional_original_visitors": 1,
+        "primary": {
+          "measured_singletons": 2,
+          "long_bird_plants": 1,
+          "short_bird_plants": 1,
+          "status": "insufficient_two_each"
+        },
+        "strict": {
+          "measured_singletons": 1,
+          "long_bird_plants": 0,
+          "short_bird_plants": 1,
+          "status": "insufficient_two_each"
+        }
+      }
+    ],
+    "scope": "Post-result two-bird exact conditional rank orientation. Descriptive only; no ecological p-values, no island effect or independent replication. Source corolla species means and recorded carrier singleton assignments."
+  }
+}

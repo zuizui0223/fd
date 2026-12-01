@@ -1,0 +1,27 @@
+name: External Zurich measured traits and reproduction source audit
+on:
+  pull_request:
+    paths:
+      - scripts/external_zurich_envidat_intake.py
+      - .github/workflows/external-zurich-envidat-intake.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  external:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install numpy pandas openpyxl
+      - run: python scripts/check_external_source_boundary.py
+      - run: python scripts/external_zurich_envidat_intake.py --self-test
+      - run: python -u scripts/external_zurich_envidat_intake.py --out /tmp/zurich_intake.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: external-zurich-envidat-intake
+          path: /tmp/zurich_intake.json
+          if-no-files-found: error

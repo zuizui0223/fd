@@ -1,0 +1,756 @@
+{
+  "source_commit": "305e99e05fd6ab8a44c8f167e6546419e806287a",
+  "figures": [
+    {
+      "id": "fig1",
+      "title": "Morphological similarity within and across European sites",
+      "panels": [
+        {
+          "label": "A",
+          "title": "Mean reduction in absolute log2 ITD distance",
+          "axis": "Null minus observed (log2 ITD)",
+          "min": -0.04,
+          "max": 0.24,
+          "ticks": [
+            0,
+            0.05,
+            0.1,
+            0.15,
+            0.2
+          ],
+          "rows": [
+            {
+              "label": "Cross-site, validation",
+              "value": 0.10953097474723927,
+              "interval": [
+                0.04123982150888786,
+                0.17494890169502467
+              ],
+              "note": "19,618 comparisons",
+              "source": {
+                "file": "results/20261128_external_euppollnet/eupolltrait_provenance_from_verified_job_log.json",
+                "value_path": "result.primary.estimate",
+                "interval_path": "result.primary.crossed_component_plant_genus_ci",
+                "multiplier": 1
+              }
+            },
+            {
+              "label": "Cross-site, linked groups excluded",
+              "value": 0.09460116254202293,
+              "interval": [
+                0.026665559561158472,
+                0.1656197984100596
+              ],
+              "note": "15,329 comparisons",
+              "source": {
+                "file": "results/20261128_external_euppollnet/eupolltrait_provenance_from_verified_job_log.json",
+                "value_path": "result.discovery_component_disjoint.estimate",
+                "interval_path": "result.discovery_component_disjoint.crossed_component_plant_genus_ci",
+                "multiplier": 1
+              }
+            },
+            {
+              "label": "Within-site, validation",
+              "value": 0.1323385932865852,
+              "interval": [
+                0.06192087478166893,
+                0.20374014570565774
+              ],
+              "note": "4,390 records",
+              "source": {
+                "file": "results/20261128_external_euppollnet/eupolltrait_local_dispersion_verified.json",
+                "value_path": "result.primary_validation.component_plant_genus_inference.estimate",
+                "interval_path": "result.primary_validation.component_plant_genus_inference.crossed_component_plant_genus_ci",
+                "multiplier": 1
+              }
+            },
+            {
+              "label": "Within-site, linked groups excluded",
+              "value": 0.11153311200179919,
+              "interval": [
+                0.04391503187654766,
+                0.19311838598481873
+              ],
+              "note": "3,405 records",
+              "source": {
+                "file": "results/20261128_external_euppollnet/eupolltrait_local_dispersion_verified.json",
+                "value_path": "result.descriptive_discovery_component_disjoint.component_plant_genus_inference.estimate",
+                "interval_path": "result.descriptive_discovery_component_disjoint.component_plant_genus_inference.crossed_component_plant_genus_ci",
+                "multiplier": 1
+              }
+            }
+          ]
+        },
+        {
+          "label": "B",
+          "title": "Covariation of gains across surveys",
+          "axis": "Spearman correlation",
+          "min": -0.1,
+          "max": 1,
+          "ticks": [
+            0,
+            0.25,
+            0.5,
+            0.75,
+            1
+          ],
+          "rows": [
+            {
+              "label": "Absolute gain, all sites",
+              "value": 0.7029556650246306,
+              "interval": [
+                0.4580250055828271,
+                0.8641133934699481
+              ],
+              "note": "",
+              "source": {
+                "file": "results/20261128_external_euppollnet/eupolltrait_magnitude_verified.json",
+                "value_path": "result.statistics.full.rho",
+                "interval_path": "result.statistics.full.bootstrap.ci95",
+                "multiplier": 1
+              }
+            },
+            {
+              "label": "Absolute gain, separate sites",
+              "value": 0.5156762809986948,
+              "interval": [
+                0.32509322070291974,
+                0.6344848545148645
+              ],
+              "note": "",
+              "source": {
+                "file": "results/20261128_external_euppollnet/eupolltrait_magnitude_verified.json",
+                "value_path": "result.statistics.disjoint.mean_rho",
+                "interval_path": "result.statistics.disjoint.bootstrap.ci95",
+                "multiplier": 1
+              }
+            },
+            {
+              "label": "Proportional gain, all sites",
+              "value": 0.5,
+              "interval": [
+                0.14863725638144643,
+                0.8039291225571131
+              ],
+              "note": "",
+              "source": {
+                "file": "results/20261128_external_euppollnet/eupolltrait_magnitude_verified.json",
+                "value_path": "result.proportional_scale_sensitivity.statistics.full.rho",
+                "interval_path": "result.proportional_scale_sensitivity.statistics.full.bootstrap.ci95",
+                "multiplier": 1
+              }
+            },
+            {
+              "label": "Proportional gain, separate sites",
+              "value": 0.30230505662919455,
+              "interval": [
+                0.018183922272053767,
+                0.533102970253523
+              ],
+              "note": "",
+              "source": {
+                "file": "results/20261128_external_euppollnet/eupolltrait_magnitude_verified.json",
+                "value_path": "result.proportional_scale_sensitivity.statistics.disjoint.mean_rho",
+                "interval_path": "result.proportional_scale_sensitivity.statistics.disjoint.bootstrap.ci95",
+                "multiplier": 1
+              }
+            }
+          ]
+        }
+      ],
+      "foot": "A: crossed survey-component × focal-genus intervals. B: survey-group intervals; site-split assignments held fixed. Different sampling units."
+    },
+    {
+      "id": "fig2",
+      "title": "Plant identity distinguishes visitor morphology and composition",
+      "panels": [
+        {
+          "label": "A",
+          "title": "ITD matching advantage",
+          "axis": "Reduction relative to exchanged plants (%)",
+          "min": -12,
+          "max": 40,
+          "ticks": [
+            -10,
+            0,
+            10,
+            20,
+            30,
+            40
+          ],
+          "digits": 1,
+          "rows": [
+            {
+              "label": "All plants",
+              "value": 19.622079713993287,
+              "interval": [
+                13.842164929652533,
+                25.57391210227635
+              ],
+              "note": "23,633 quartets",
+              "source": {
+                "file": "results/20261128_external_euppollnet/eupolltrait_plant_identity_verified.json",
+                "value_path": "result.validation_annual.all_plants.estimate.percent",
+                "interval_path": "result.validation_annual.all_plants.component_bootstrap.percent_ci95",
+                "multiplier": 1
+              }
+            },
+            {
+              "label": "Different genera",
+              "value": 20.10317840042884,
+              "interval": [
+                14.081831048629539,
+                26.541444133389945
+              ],
+              "note": "23,063 quartets",
+              "source": {
+                "file": "results/20261128_external_euppollnet/eupolltrait_plant_identity_verified.json",
+                "value_path": "result.validation_annual.different_focal_genera.estimate.percent",
+                "interval_path": "result.validation_annual.different_focal_genera.component_bootstrap.percent_ci95",
+                "multiplier": 1
+              }
+            },
+            {
+              "label": "Same genus",
+              "value": 0.2052486610032572,
+              "interval": [
+                -5.03349716745338,
+                6.05735992786501
+              ],
+              "note": "570 quartets",
+              "source": {
+                "file": "results/20261128_external_euppollnet/eupolltrait_plant_identity_verified.json",
+                "value_path": "result.validation_annual.congeneric_focal_plants.estimate.percent",
+                "interval_path": "result.validation_annual.congeneric_focal_plants.component_bootstrap.percent_ci95",
+                "multiplier": 1
+              }
+            }
+          ]
+        },
+        {
+          "label": "B",
+          "title": "Bombus-status matching advantage",
+          "axis": "Reduction in mixed-pair probability (%)",
+          "min": -15,
+          "max": 45,
+          "ticks": [
+            -10,
+            0,
+            10,
+            20,
+            30,
+            40
+          ],
+          "digits": 1,
+          "rows": [
+            {
+              "label": "All plants",
+              "value": 28.356224378579018,
+              "interval": [
+                22.122685488056238,
+                34.186702617113696
+              ],
+              "note": "23,633 quartets",
+              "source": {
+                "file": "results/20261128_external_euppollnet/eupolltrait_bombus_plant_identity_from_verified_job_log.json",
+                "value_path": "result.primary_validation_annual.all_plants.estimate.percent",
+                "interval_path": "result.primary_validation_annual.all_plants.component_bootstrap.percent_ci95",
+                "multiplier": 1
+              }
+            },
+            {
+              "label": "Different genera",
+              "value": 29.01854595444199,
+              "interval": [
+                22.417640694166145,
+                35.449592360635386
+              ],
+              "note": "23,063 quartets",
+              "source": {
+                "file": "results/20261128_external_euppollnet/eupolltrait_bombus_plant_identity_from_verified_job_log.json",
+                "value_path": "result.primary_validation_annual.different_genera_descriptive.estimate.percent",
+                "interval_path": "result.primary_validation_annual.different_genera_descriptive.component_bootstrap.percent_ci95",
+                "multiplier": 1
+              }
+            },
+            {
+              "label": "Same genus",
+              "value": 0.8467927896782322,
+              "interval": [
+                -11.728472884537428,
+                10.17403085623615
+              ],
+              "note": "570 quartets",
+              "source": {
+                "file": "results/20261128_external_euppollnet/eupolltrait_bombus_plant_identity_from_verified_job_log.json",
+                "value_path": "result.primary_validation_annual.congeneric_descriptive.estimate.percent",
+                "interval_path": "result.primary_validation_annual.congeneric_descriptive.component_bootstrap.percent_ci95",
+                "multiplier": 1
+              }
+            }
+          ]
+        }
+      ],
+      "foot": "Both comparisons use identical four taxon-exclusive rosters. Percentile intervals resample survey groups, conditional on sampled plants. Strata descriptive."
+    },
+    {
+      "id": "fig3",
+      "title": "Taxonomic structure and limits of morphological conservation",
+      "panels": [
+        {
+          "label": "A",
+          "title": "Accounting on unchanged carrier webs",
+          "axis": "Mean gain in log2 ITD distance",
+          "min": -0.08,
+          "max": 0.16,
+          "ticks": [
+            -0.05,
+            0,
+            0.05,
+            0.1,
+            0.15
+          ],
+          "rows": [
+            {
+              "label": "Bombus-status composition",
+              "value": 0.06622285342891251,
+              "interval": [
+                0.024414610611033814,
+                0.10852199146739507
+              ],
+              "note": "19,257 comparisons",
+              "source": {
+                "file": "results/20261128_external_euppollnet/eupolltrait_bombus_composition_from_verified_job_log.json",
+                "value_path": "result.panels.validation.primary_panel.composition.estimate",
+                "interval_path": "result.panels.validation.primary_panel.composition.crossed_component_plant_genus_ci",
+                "multiplier": 1
+              }
+            },
+            {
+              "label": "Within-status remainder",
+              "value": 0.04289566260612736,
+              "interval": [
+                -0.005249425331371801,
+                0.08686786085116771
+              ],
+              "note": "Same common support",
+              "source": {
+                "file": "results/20261128_external_euppollnet/eupolltrait_bombus_composition_from_verified_job_log.json",
+                "value_path": "result.panels.validation.primary_panel.within_pair_type.estimate",
+                "interval_path": "result.panels.validation.primary_panel.within_pair_type.crossed_component_plant_genus_ci",
+                "multiplier": 1
+              }
+            },
+            {
+              "label": "Rebuilt non-Bombus webs",
+              "value": 0.025314210931855128,
+              "interval": [
+                -0.04793905855040092,
+                0.10495956623412231
+              ],
+              "note": "12,593; different support",
+              "source": {
+                "file": "results/20261128_external_euppollnet/eupolltrait_non_bombus_from_verified_job_log.json",
+                "value_path": "result.panels.validation.all_exclusive_sizes.cross.estimate",
+                "interval_path": "result.panels.validation.all_exclusive_sizes.cross.crossed_component_plant_genus_ci",
+                "multiplier": 1
+              }
+            }
+          ]
+        },
+        {
+          "label": "B",
+          "title": "Morphological coverage and general tail test",
+          "axis": "Signed distance contrast (log2 ITD)",
+          "min": -0.06,
+          "max": 0.17,
+          "ticks": [
+            -0.05,
+            0,
+            0.05,
+            0.1,
+            0.15
+          ],
+          "rows": [
+            {
+              "label": "Nearest-size widening",
+              "value": 0.06512258001149493,
+              "interval": [
+                0.0329666611513258,
+                0.1072648299459906
+              ],
+              "note": "2,072; focal Bombus unrecorded",
+              "source": {
+                "file": "results/20261128_external_euppollnet/eupolltrait_bombus_replacement_verified.json",
+                "value_path": "result.validation.two_other_bees_each.metrics.distance_gain.estimate",
+                "interval_path": "result.validation.two_other_bees_each.metrics.distance_gain.ci95",
+                "multiplier": -1
+              }
+            },
+            {
+              "label": "Upper-tail asymmetry",
+              "value": 0.055360928814907985,
+              "interval": [
+                -0.010802291899078284,
+                0.14011753336589394
+              ],
+              "note": "6,220; not supported",
+              "source": {
+                "file": "results/20261128_external_euppollnet/eupolltrait_size_tail_from_verified_job_log.json",
+                "value_path": "result.panels.validation.strict_both_exclusive_ge2.lower_minus_upper.estimate",
+                "interval_path": "result.panels.validation.strict_both_exclusive_ge2.lower_minus_upper.crossed_component_plant_genus_ci",
+                "multiplier": 1
+              }
+            }
+          ]
+        }
+      ],
+      "foot": "A: crossed intervals. B: nearest-size group-only interval and crossed tail interval. Distinct estimands; no causal removal or actual extinction."
+    },
+    {
+      "id": "fig4",
+      "title": "Measured morphology in Zurich and the reproductive boundary",
+      "panels": [
+        {
+          "label": "A",
+          "title": "Joint measured morphology",
+          "axis": "Exchanged minus same half-energy distance",
+          "min": 0,
+          "max": 2.5,
+          "ticks": [
+            0,
+            0.5,
+            1,
+            1.5,
+            2,
+            2.5
+          ],
+          "rows": [
+            {
+              "label": "All retained plant pairs",
+              "value": 1.2690623788129909,
+              "interval": [
+                1.125264783494524,
+                1.4109923009400474
+              ],
+              "note": "329 quartets",
+              "source": {
+                "file": "results/20261201_external_zurich/measured_plant_identity_from_verified_job_log.json",
+                "value_path": "result.primary.estimate.gain_joint",
+                "interval_path": "result.primary.conditional_ci.joint",
+                "multiplier": 1
+              }
+            },
+            {
+              "label": "Carrot–comfrey",
+              "value": 2.210705649352916,
+              "interval": null,
+              "note": "74 quartets",
+              "source": {
+                "file": "results/20261201_external_zurich/measured_plant_identity_from_verified_job_log.json",
+                "value_path": "result.plant_pair_support.0.estimate.gain_joint",
+                "interval_path": null,
+                "multiplier": 1
+              }
+            },
+            {
+              "label": "Carrot–radish",
+              "value": 0.15929392500514236,
+              "interval": null,
+              "note": "186 quartets",
+              "source": {
+                "file": "results/20261201_external_zurich/measured_plant_identity_from_verified_job_log.json",
+                "value_path": "result.plant_pair_support.1.estimate.gain_joint",
+                "interval_path": null,
+                "multiplier": 1
+              }
+            },
+            {
+              "label": "Comfrey–radish",
+              "value": 1.4371875620809147,
+              "interval": null,
+              "note": "69 quartets",
+              "source": {
+                "file": "results/20261201_external_zurich/measured_plant_identity_from_verified_job_log.json",
+                "value_path": "result.plant_pair_support.3.estimate.gain_joint",
+                "interval_path": null,
+                "multiplier": 1
+              }
+            }
+          ]
+        },
+        {
+          "label": "B",
+          "title": "Proboscis residual after cross-fitted allometry",
+          "axis": "Residual half-energy gain",
+          "min": -0.04,
+          "max": 0.09,
+          "ticks": [
+            -0.03,
+            0,
+            0.03,
+            0.06,
+            0.09
+          ],
+          "rows": [
+            {
+              "label": "All retained plant pairs",
+              "value": 0.036594314028035764,
+              "interval": [
+                0.003404109065209052,
+                0.07229494824314592
+              ],
+              "note": "329 quartets",
+              "source": {
+                "file": "results/20261201_external_zurich/proboscis_allometry_from_verified_job_log.json",
+                "value_path": "result.estimate.gain",
+                "interval_path": "result.bootstrap.conditional_ci95",
+                "multiplier": 1
+              }
+            },
+            {
+              "label": "Carrot–comfrey",
+              "value": 0.06120997037991413,
+              "interval": null,
+              "note": "",
+              "source": {
+                "file": "results/20261201_external_zurich/proboscis_allometry_from_verified_job_log.json",
+                "value_path": "result.plant_pair_estimates.0.gain",
+                "interval_path": null,
+                "multiplier": 1
+              }
+            },
+            {
+              "label": "Carrot–radish",
+              "value": 0.05977679280167832,
+              "interval": null,
+              "note": "",
+              "source": {
+                "file": "results/20261201_external_zurich/proboscis_allometry_from_verified_job_log.json",
+                "value_path": "result.plant_pair_estimates.1.gain",
+                "interval_path": null,
+                "multiplier": 1
+              }
+            },
+            {
+              "label": "Comfrey–radish",
+              "value": -0.011203821097485156,
+              "interval": null,
+              "note": "",
+              "source": {
+                "file": "results/20261201_external_zurich/proboscis_allometry_from_verified_job_log.json",
+                "value_path": "result.plant_pair_estimates.2.gain",
+                "interval_path": null,
+                "multiplier": 1
+              }
+            }
+          ]
+        },
+        {
+          "label": "C",
+          "title": "Reproductive prediction",
+          "axis": "Held-garden-out relative MSE gain (%)",
+          "min": -25,
+          "max": 5,
+          "ticks": [
+            -25,
+            -20,
+            -15,
+            -10,
+            -5,
+            0,
+            5
+          ],
+          "digits": 1,
+          "rows": [
+            {
+              "label": "Carrot",
+              "value": -2.9557706632371117,
+              "interval": null,
+              "note": "23 gardens",
+              "source": {
+                "file": "results/20261201_external_zurich/joint_reproduction_from_verified_job_log.json",
+                "value_path": "result.panels.carrot.leave_one_garden.relative_mse_gain",
+                "interval_path": null,
+                "multiplier": 100
+              }
+            },
+            {
+              "label": "Radish",
+              "value": -5.182391692396671,
+              "interval": null,
+              "note": "23 gardens",
+              "source": {
+                "file": "results/20261201_external_zurich/joint_reproduction_from_verified_job_log.json",
+                "value_path": "result.panels.radish.leave_one_garden.relative_mse_gain",
+                "interval_path": null,
+                "multiplier": 100
+              }
+            },
+            {
+              "label": "Comfrey",
+              "value": -19.897231559409413,
+              "interval": null,
+              "note": "20 gardens",
+              "source": {
+                "file": "results/20261201_external_zurich/joint_reproduction_from_verified_job_log.json",
+                "value_path": "result.panels.comfrey.leave_one_garden.relative_mse_gain",
+                "interval_path": null,
+                "multiplier": 100
+              }
+            }
+          ]
+        }
+      ],
+      "foot": "A/B: conditional garden bootstrap on fixed plant pairs; individual pair means lack intervals. C: negative values = worse prediction. Sainfoin below support."
+    },
+    {
+      "id": "fig5",
+      "title": "Hummingbird morphology and the finite-web boundary",
+      "panels": [
+        {
+          "label": "A",
+          "title": "Local bill-length similarity",
+          "axis": "Null minus observed (absolute log2 bill length)",
+          "min": -0.03,
+          "max": 0.13,
+          "ticks": [
+            0,
+            0.025,
+            0.05,
+            0.075,
+            0.1,
+            0.125
+          ],
+          "rows": [
+            {
+              "label": "Hummingbird primary",
+              "value": 0.06307628429994723,
+              "interval": [
+                0.02362367151830586,
+                0.10652878495902393
+              ],
+              "note": "946 records; 70 networks; 36 reference components",
+              "source": {
+                "file": "results/20261201_external_hummingbird/local_bill_from_verified_job_log.json",
+                "value_path": "result.primary.estimate",
+                "interval_path": "result.primary.crossed_component_plant_genus_ci",
+                "multiplier": 1
+              }
+            }
+          ]
+        },
+        {
+          "label": "B",
+          "title": "Observed between-plant share of total distance",
+          "axis": "Median B/T among networks with T > 0 (%)",
+          "min": 0,
+          "max": 65,
+          "ticks": [
+            0,
+            10,
+            20,
+            30,
+            40,
+            50,
+            60
+          ],
+          "digits": 1,
+          "rows": [
+            {
+              "label": "Caribbean",
+              "value": 46.666666666666664,
+              "interval": null,
+              "note": "17 / 19 defined",
+              "source": {
+                "file": "results/20261201_external_hummingbird/finite_pool_capacity_from_verified_job_log.json",
+                "value_path": "result.region_descriptive.Caribbean islands.median_between_share",
+                "interval_path": null,
+                "multiplier": 100
+              }
+            },
+            {
+              "label": "Andes",
+              "value": 36.995533839801794,
+              "interval": null,
+              "note": "21 networks",
+              "source": {
+                "file": "results/20261201_external_hummingbird/finite_pool_capacity_from_verified_job_log.json",
+                "value_path": "result.region_descriptive.Andes.median_between_share",
+                "interval_path": null,
+                "multiplier": 100
+              }
+            },
+            {
+              "label": "Lowland South America",
+              "value": 35.40043535685135,
+              "interval": null,
+              "note": "41 networks",
+              "source": {
+                "file": "results/20261201_external_hummingbird/finite_pool_capacity_from_verified_job_log.json",
+                "value_path": "result.region_descriptive.Lowland South America.median_between_share",
+                "interval_path": null,
+                "multiplier": 100
+              }
+            },
+            {
+              "label": "North & Central America",
+              "value": 32.122926625603164,
+              "interval": null,
+              "note": "22 networks",
+              "source": {
+                "file": "results/20261201_external_hummingbird/finite_pool_capacity_from_verified_job_log.json",
+                "value_path": "result.region_descriptive.North & Central America.median_between_share",
+                "interval_path": null,
+                "multiplier": 100
+              }
+            }
+          ]
+        },
+        {
+          "label": "C",
+          "title": "Exact fixed-margin capacity in Caribbean webs",
+          "axis": "Number of networks (n = 19)",
+          "min": 0,
+          "max": 19,
+          "ticks": [
+            0,
+            5,
+            10,
+            15,
+            19
+          ],
+          "digits": 0,
+          "rows": [
+            {
+              "label": "Invariant differentiation magnitude",
+              "value": 15,
+              "interval": null,
+              "note": "13 with positive B",
+              "source": {
+                "file": "results/20261201_external_hummingbird/finite_pool_capacity_from_verified_job_log.json",
+                "value_path": "result.region_descriptive.Caribbean islands.invariant_small_webs",
+                "interval_path": null,
+                "multiplier": 1
+              }
+            },
+            {
+              "label": "Variable differentiation magnitude",
+              "value": 4,
+              "interval": null,
+              "note": "Mixed signs of observed-minus-expected B",
+              "source": {
+                "file": "results/20261201_external_hummingbird/finite_pool_capacity_from_verified_job_log.json",
+                "value_path": "result.region_descriptive.Caribbean islands.variable_small_webs",
+                "interval_path": null,
+                "multiplier": 1
+              }
+            }
+          ]
+        }
+      ],
+      "foot": "A: crossed reference-component × plant-genus interval. B/C: descriptive network summaries, no regional inference. B/T differs from the primary distinct-pair metric."
+    }
+  ],
+  "scope": "Exact archived aggregate values, signed orientation and scale documented. No pooled inference; includes separately sourced hummingbird local and descriptive finite-web results."
+}

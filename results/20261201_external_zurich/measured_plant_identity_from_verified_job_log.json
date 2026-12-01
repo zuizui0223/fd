@@ -1,0 +1,435 @@
+{
+  "receipt": {
+    "run_id": 46541338941,
+    "job_id": 142280516151,
+    "head_sha": "4cbd0cbda38f0ebb2c2de8640439b0ae71603bea",
+    "artifact_id": 15436616819,
+    "reported_archive_digest": "sha256:fca07bd3696e3ed6a9819aa91e06ca379185952f4c51fe02fb77ec68c7af6923",
+    "archive_bytes_independently_checked": false,
+    "boundary_run": 46541338756
+  },
+  "result": {
+    "archive_sha256": "b1ea0dc54d0c6e33bfacb44d7285377ec3e113807cc945fc2dfbfcc3e534bcc9",
+    "effort": {
+      "member": "05_field_data/raw_sampling_data.xlsx",
+      "sha256": "e6498d739d255a39a0d2c9d4a6ab6ef3783bd406c16ff58ed54c185e83868370",
+      "sheet": "raw_sampling_data",
+      "rows": 670,
+      "gardens": 24,
+      "total_observer_minutes": 74630,
+      "garden_effort_range": [
+        510,
+        4320
+      ]
+    },
+    "captures": {
+      "all_captures": 5794,
+      "capture_years": [
+        2016
+      ],
+      "group_counts": {
+        "Anthophila": 3825,
+        "Hoverflies": 1674,
+        "Beetles": 157,
+        "Wasps": 138
+      },
+      "bee_captures": 3825,
+      "adult_legitimate_bees": 3615,
+      "joint_valid_bees": 3340,
+      "plants": {
+        "radish": 1626,
+        "carrot": 1620,
+        "comfrey": 280,
+        "sainfoin": 89
+      }
+    },
+    "local_support": {
+      "carrot": {
+        "gardens_with_captures": 24,
+        "eligible_gardens": 23,
+        "local_attrition": {
+          "fewer_than_five_joint": 0,
+          "fewer_than_two_carrier_taxa": 0,
+          "joint_coverage_below_80pct": 1
+        },
+        "captures": 1620,
+        "complete_joint": 1475
+      },
+      "radish": {
+        "gardens_with_captures": 24,
+        "eligible_gardens": 23,
+        "local_attrition": {
+          "fewer_than_five_joint": 0,
+          "fewer_than_two_carrier_taxa": 0,
+          "joint_coverage_below_80pct": 1
+        },
+        "captures": 1626,
+        "complete_joint": 1507
+      },
+      "sainfoin": {
+        "gardens_with_captures": 22,
+        "eligible_gardens": 7,
+        "local_attrition": {
+          "fewer_than_five_joint": 15,
+          "fewer_than_two_carrier_taxa": 0,
+          "joint_coverage_below_80pct": 0
+        },
+        "captures": 89,
+        "complete_joint": 81
+      },
+      "comfrey": {
+        "gardens_with_captures": 24,
+        "eligible_gardens": 20,
+        "local_attrition": {
+          "fewer_than_five_joint": 2,
+          "fewer_than_two_carrier_taxa": 2,
+          "joint_coverage_below_80pct": 0
+        },
+        "captures": 280,
+        "complete_joint": 277
+      }
+    },
+    "flow": {
+      "carrot|comfrey": {
+        "original_cell_eligible_quartets": 190,
+        "empty_after_turnover_exclusion": 116,
+        "retained_quartets": 74
+      },
+      "carrot|radish": {
+        "original_cell_eligible_quartets": 231,
+        "empty_after_turnover_exclusion": 45,
+        "retained_quartets": 186
+      },
+      "carrot|sainfoin": {
+        "original_cell_eligible_quartets": 21,
+        "empty_after_turnover_exclusion": 4,
+        "retained_quartets": 17
+      },
+      "comfrey|radish": {
+        "original_cell_eligible_quartets": 190,
+        "empty_after_turnover_exclusion": 121,
+        "retained_quartets": 69
+      },
+      "comfrey|sainfoin": {
+        "original_cell_eligible_quartets": 15,
+        "empty_after_turnover_exclusion": 14,
+        "retained_quartets": 1
+      },
+      "radish|sainfoin": {
+        "original_cell_eligible_quartets": 15,
+        "empty_after_turnover_exclusion": 2,
+        "retained_quartets": 13
+      }
+    },
+    "plant_pair_support": [
+      {
+        "plant_pair": [
+          "carrot",
+          "comfrey"
+        ],
+        "included": true,
+        "gardens": 20,
+        "plants": 2,
+        "garden_pairs": 74,
+        "plant_pairs": 1,
+        "quartets": 74,
+        "sample_gate": false,
+        "estimate": {
+          "same_joint": 0.3428477478466212,
+          "same_itd": 0.12597131364763292,
+          "same_proboscis": 0.30572631073349343,
+          "swapped_joint": 2.5535533971995372,
+          "swapped_itd": 1.3087838280695572,
+          "swapped_proboscis": 2.19937128194387,
+          "gain_joint": 2.210705649352916,
+          "gain_itd": 1.1828125144219244,
+          "gain_proboscis": 1.8936449712103773
+        }
+      },
+      {
+        "plant_pair": [
+          "carrot",
+          "radish"
+        ],
+        "included": true,
+        "gardens": 22,
+        "plants": 2,
+        "garden_pairs": 186,
+        "plant_pairs": 1,
+        "quartets": 186,
+        "sample_gate": false,
+        "estimate": {
+          "same_joint": 0.564780121063123,
+          "same_itd": 0.3106138698725125,
+          "same_proboscis": 0.45493592872574334,
+          "swapped_joint": 0.7240740460682654,
+          "swapped_itd": 0.3461748583144059,
+          "swapped_proboscis": 0.6201160875563106,
+          "gain_joint": 0.15929392500514236,
+          "gain_itd": 0.0355609884418934,
+          "gain_proboscis": 0.16518015883056716
+        }
+      },
+      {
+        "plant_pair": [
+          "carrot",
+          "sainfoin"
+        ],
+        "included": false,
+        "gardens": 7,
+        "plants": 2,
+        "garden_pairs": 17,
+        "plant_pairs": 1,
+        "quartets": 17,
+        "sample_gate": false,
+        "estimate": {
+          "same_joint": 0.41588437092784736,
+          "same_itd": 0.2933289751411705,
+          "same_proboscis": 0.2706457559830125,
+          "swapped_joint": 1.6816978892342986,
+          "swapped_itd": 0.7564028410831397,
+          "swapped_proboscis": 1.501993445388613,
+          "gain_joint": 1.2658135183064512,
+          "gain_itd": 0.4630738659419693,
+          "gain_proboscis": 1.2313476894056006
+        }
+      },
+      {
+        "plant_pair": [
+          "comfrey",
+          "radish"
+        ],
+        "included": true,
+        "gardens": 20,
+        "plants": 2,
+        "garden_pairs": 69,
+        "plant_pairs": 1,
+        "quartets": 69,
+        "sample_gate": false,
+        "estimate": {
+          "same_joint": 0.5888214573550805,
+          "same_itd": 0.28195993191668983,
+          "same_proboscis": 0.500717104454155,
+          "swapped_joint": 2.0260090194359948,
+          "swapped_itd": 1.100612738595835,
+          "swapped_proboscis": 1.7027761660569936,
+          "gain_joint": 1.4371875620809147,
+          "gain_itd": 0.8186528066791451,
+          "gain_proboscis": 1.2020590616028388
+        }
+      },
+      {
+        "plant_pair": [
+          "comfrey",
+          "sainfoin"
+        ],
+        "included": false,
+        "gardens": 2,
+        "plants": 2,
+        "garden_pairs": 1,
+        "plant_pairs": 1,
+        "quartets": 1,
+        "sample_gate": false,
+        "estimate": {
+          "same_joint": 0.5066655907229629,
+          "same_itd": 0.08220860279221989,
+          "same_proboscis": 0.5159071455007913,
+          "swapped_joint": 0.6021403834165026,
+          "swapped_itd": 0.24947542200485243,
+          "swapped_proboscis": 0.5422091153898312,
+          "gain_joint": 0.09547479269353965,
+          "gain_itd": 0.16726681921263253,
+          "gain_proboscis": 0.026301969889039878
+        }
+      },
+      {
+        "plant_pair": [
+          "radish",
+          "sainfoin"
+        ],
+        "included": false,
+        "gardens": 6,
+        "plants": 2,
+        "garden_pairs": 13,
+        "plant_pairs": 1,
+        "quartets": 13,
+        "sample_gate": false,
+        "estimate": {
+          "same_joint": 0.6749877881116103,
+          "same_itd": 0.4927573509401064,
+          "same_proboscis": 0.43448472360487145,
+          "swapped_joint": 1.673890861058793,
+          "swapped_itd": 0.7948305048067552,
+          "swapped_proboscis": 1.4603667509051124,
+          "gain_joint": 0.9989030729471828,
+          "gain_itd": 0.30207315386664885,
+          "gain_proboscis": 1.025882027300241
+        }
+      }
+    ],
+    "primary": {
+      "gardens": 22,
+      "plants": 3,
+      "garden_pairs": 209,
+      "plant_pairs": 3,
+      "quartets": 329,
+      "sample_gate": true,
+      "robust_descriptive": true,
+      "estimate": {
+        "same_joint": 0.49881644208827486,
+        "same_itd": 0.23951503847894506,
+        "same_proboscis": 0.42045978130446393,
+        "swapped_joint": 1.767878820901266,
+        "swapped_itd": 0.9185238083265994,
+        "swapped_proboscis": 1.507421178519058,
+        "gain_joint": 1.2690623788129909,
+        "gain_itd": 0.6790087698476542,
+        "gain_proboscis": 1.0869613972145944
+      },
+      "status": "descriptive",
+      "bootstrap_draws": 9999,
+      "valid_bootstrap_draws": 9999,
+      "conditional_ci": {
+        "joint": [
+          1.125264783494524,
+          1.4109923009400474
+        ],
+        "itd": [
+          0.5823185073212148,
+          0.7695661774722211
+        ],
+        "proboscis": [
+          0.96938616563108,
+          1.209237135682573
+        ]
+      },
+      "garden_deletions_attempted": 22,
+      "garden_deletions_estimable": 22,
+      "garden_deletion_ranges": {
+        "joint": [
+          1.2305404242648494,
+          1.3042995487334597
+        ],
+        "itd": [
+          0.6557529555175384,
+          0.7147859958702961
+        ],
+        "proboscis": [
+          1.0558857835638407,
+          1.1198207567440357
+        ]
+      }
+    },
+    "all_eligible_descriptive": {
+      "gardens": 23,
+      "plants": 4,
+      "garden_pairs": 212,
+      "plant_pairs": 6,
+      "quartets": 360,
+      "sample_gate": true,
+      "robust_descriptive": false,
+      "estimate": {
+        "same_joint": 0.5156645126712075,
+        "same_itd": 0.2644733407183887,
+        "same_proboscis": 0.4137361615003445,
+        "swapped_joint": 1.5435609327355653,
+        "swapped_itd": 0.7593800321457577,
+        "swapped_proboscis": 1.337805474540122,
+        "gain_joint": 1.0278964200643577,
+        "gain_itd": 0.4949066914273689,
+        "gain_proboscis": 0.9240693130397775
+      },
+      "status": "descriptive"
+    },
+    "strict_post_exclusion_descriptive": {
+      "gardens": 18,
+      "plants": 3,
+      "garden_pairs": 26,
+      "plant_pairs": 3,
+      "quartets": 28,
+      "sample_gate": false,
+      "robust_descriptive": false,
+      "estimate": {
+        "same_joint": 0.2863634394023324,
+        "same_itd": 0.12290047529648711,
+        "same_proboscis": 0.249105151794997,
+        "swapped_joint": 1.6755115770201428,
+        "swapped_itd": 0.9736726460535573,
+        "swapped_proboscis": 1.3706169585443704,
+        "gain_joint": 1.3891481376178103,
+        "gain_itd": 0.8507721707570702,
+        "gain_proboscis": 1.1215118067493732
+      },
+      "status": "descriptive"
+    },
+    "plant_deletions_descriptive": [
+      {
+        "omitted_plant": "carrot",
+        "gardens": 20,
+        "plants": 2,
+        "garden_pairs": 69,
+        "plant_pairs": 1,
+        "quartets": 69,
+        "sample_gate": false,
+        "robust_descriptive": false,
+        "estimate": {
+          "same_joint": 0.5888214573550805,
+          "same_itd": 0.28195993191668983,
+          "same_proboscis": 0.500717104454155,
+          "swapped_joint": 2.0260090194359948,
+          "swapped_itd": 1.100612738595835,
+          "swapped_proboscis": 1.7027761660569936,
+          "gain_joint": 1.4371875620809147,
+          "gain_itd": 0.8186528066791451,
+          "gain_proboscis": 1.2020590616028388
+        },
+        "status": "descriptive"
+      },
+      {
+        "omitted_plant": "comfrey",
+        "gardens": 22,
+        "plants": 2,
+        "garden_pairs": 186,
+        "plant_pairs": 1,
+        "quartets": 186,
+        "sample_gate": false,
+        "robust_descriptive": false,
+        "estimate": {
+          "same_joint": 0.564780121063123,
+          "same_itd": 0.3106138698725125,
+          "same_proboscis": 0.45493592872574334,
+          "swapped_joint": 0.7240740460682654,
+          "swapped_itd": 0.3461748583144059,
+          "swapped_proboscis": 0.6201160875563106,
+          "gain_joint": 0.15929392500514236,
+          "gain_itd": 0.0355609884418934,
+          "gain_proboscis": 0.16518015883056716
+        },
+        "status": "descriptive"
+      },
+      {
+        "omitted_plant": "radish",
+        "gardens": 20,
+        "plants": 2,
+        "garden_pairs": 74,
+        "plant_pairs": 1,
+        "quartets": 74,
+        "sample_gate": false,
+        "robust_descriptive": false,
+        "estimate": {
+          "same_joint": 0.3428477478466212,
+          "same_itd": 0.12597131364763292,
+          "same_proboscis": 0.30572631073349343,
+          "swapped_joint": 2.5535533971995372,
+          "swapped_itd": 1.3087838280695572,
+          "swapped_proboscis": 2.19937128194387,
+          "gain_joint": 2.210705649352916,
+          "gain_itd": 1.1828125144219244,
+          "gain_proboscis": 1.8936449712103773
+        },
+        "status": "descriptive"
+      }
+    ],
+    "scope": "Measured individual joint morphology, four fixed plants, single city. No reproductive outcomes read, causal/independent population inference or island claim."
+  }
+}

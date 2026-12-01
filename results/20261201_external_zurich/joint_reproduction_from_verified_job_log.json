@@ -1,0 +1,300 @@
+{
+  "receipt": {
+    "run_id": 46527583239,
+    "job_id": 142232634056,
+    "head_sha": "8d24103bd6be26be4f1bc524ff7ff6e4a6c5230a",
+    "artifact_id": 15429688178,
+    "reported_archive_digest": "sha256:8da0396c45aefb81cea77de7ee0b55254bfccad3a7c4f2c1d5ebbd84b905de9d",
+    "archive_bytes_independently_checked": false,
+    "boundary_run": 46527582908
+  },
+  "result": {
+    "archive_sha256": "b1ea0dc54d0c6e33bfacb44d7285377ec3e113807cc945fc2dfbfcc3e534bcc9",
+    "effort": {
+      "member": "05_field_data/raw_sampling_data.xlsx",
+      "sha256": "e6498d739d255a39a0d2c9d4a6ab6ef3783bd406c16ff58ed54c185e83868370",
+      "sheet": "raw_sampling_data",
+      "rows": 670,
+      "gardens": 24,
+      "total_observer_minutes": 74630,
+      "garden_effort_range": [
+        510,
+        4320
+      ]
+    },
+    "captures": {
+      "all_captures": 5794,
+      "capture_years": [
+        2016
+      ],
+      "group_counts": {
+        "Anthophila": 3825,
+        "Hoverflies": 1674,
+        "Beetles": 157,
+        "Wasps": 138
+      },
+      "bee_captures": 3825,
+      "adult_legitimate_bees": 3615,
+      "joint_valid_bees": 3340,
+      "plants": {
+        "radish": 1626,
+        "carrot": 1620,
+        "comfrey": 280,
+        "sainfoin": 89
+      }
+    },
+    "traits": {
+      "carrot": {
+        "gardens_with_captures": 24,
+        "eligible_gardens": 23,
+        "local_attrition": {
+          "fewer_than_five_joint": 0,
+          "fewer_than_two_carrier_taxa": 0,
+          "joint_coverage_below_80pct": 1
+        },
+        "captures": 1620,
+        "complete_joint": 1475
+      },
+      "radish": {
+        "gardens_with_captures": 24,
+        "eligible_gardens": 23,
+        "local_attrition": {
+          "fewer_than_five_joint": 0,
+          "fewer_than_two_carrier_taxa": 0,
+          "joint_coverage_below_80pct": 1
+        },
+        "captures": 1626,
+        "complete_joint": 1507
+      },
+      "sainfoin": {
+        "gardens_with_captures": 22,
+        "eligible_gardens": 7,
+        "local_attrition": {
+          "fewer_than_five_joint": 15,
+          "fewer_than_two_carrier_taxa": 0,
+          "joint_coverage_below_80pct": 0
+        },
+        "captures": 89,
+        "complete_joint": 81
+      },
+      "comfrey": {
+        "gardens_with_captures": 24,
+        "eligible_gardens": 20,
+        "local_attrition": {
+          "fewer_than_five_joint": 2,
+          "fewer_than_two_carrier_taxa": 2,
+          "joint_coverage_below_80pct": 0
+        },
+        "captures": 280,
+        "complete_joint": 277
+      }
+    },
+    "panels": {
+      "carrot": {
+        "reproduction": {
+          "retained_rows": 277,
+          "valid_individuals": 106,
+          "gardens_at_least_two_individuals": 24,
+          "endpoint": "n_seeds"
+        },
+        "eligible_visitor_gardens": 23,
+        "matched_gardens": 23,
+        "primary_joint": {
+          "gardens": 23,
+          "status": "descriptive_estimate",
+          "reduced_rank": 6,
+          "full_rank": 7,
+          "residual_df": 16,
+          "coefficient": -178.28692032996398,
+          "partial_r2": 0.007550694522768131,
+          "reduced_sse": 24158.20555182983,
+          "full_sse": 23975.79432148972
+        },
+        "mean_joint_mismatch": 0.027420534414062732,
+        "itd_only_descriptive": {
+          "gardens": 23,
+          "status": "descriptive_estimate",
+          "reduced_rank": 6,
+          "full_rank": 7,
+          "residual_df": 16,
+          "coefficient": -466.70666276924214,
+          "partial_r2": 0.0171455412660807,
+          "reduced_sse": 24158.20555182983,
+          "full_sse": 23744.00004162647
+        },
+        "proboscis_only_descriptive": {
+          "gardens": 23,
+          "status": "descriptive_estimate",
+          "reduced_rank": 6,
+          "full_rank": 7,
+          "residual_df": 16,
+          "coefficient": -93.15185028116262,
+          "partial_r2": 0.00159067190198392,
+          "reduced_sse": 24158.20555182983,
+          "full_sse": 24119.777773056183
+        },
+        "leave_one_garden": {
+          "attempted": 23,
+          "estimable": 23,
+          "negative_coefficients": 21,
+          "coefficient_range": [
+            -361.0713898674368,
+            170.6582879874944
+          ],
+          "complete_prediction": true,
+          "reduced_mse": 3900.285619201076,
+          "joint_mse": 4015.569117315877,
+          "relative_mse_gain": -0.029557706632371117
+        }
+      },
+      "radish": {
+        "reproduction": {
+          "retained_rows": 786,
+          "valid_individuals": 144,
+          "gardens_at_least_two_individuals": 24,
+          "endpoint": "n_flowers_with_fruits/total"
+        },
+        "eligible_visitor_gardens": 23,
+        "matched_gardens": 23,
+        "primary_joint": {
+          "gardens": 23,
+          "status": "descriptive_estimate",
+          "reduced_rank": 6,
+          "full_rank": 7,
+          "residual_df": 16,
+          "coefficient": 0.16198768879145362,
+          "partial_r2": 0.042213584983530006,
+          "reduced_sse": 0.02057562381965996,
+          "full_sse": 0.0197070529749596
+        },
+        "mean_joint_mismatch": 0.052191700713462415,
+        "itd_only_descriptive": {
+          "gardens": 23,
+          "status": "descriptive_estimate",
+          "reduced_rank": 6,
+          "full_rank": 7,
+          "residual_df": 16,
+          "coefficient": 0.1413453546168359,
+          "partial_r2": 0.01144322844419976,
+          "reduced_sse": 0.02057562381965996,
+          "full_sse": 0.020340172255909672
+        },
+        "proboscis_only_descriptive": {
+          "gardens": 23,
+          "status": "descriptive_estimate",
+          "reduced_rank": 6,
+          "full_rank": 7,
+          "residual_df": 16,
+          "coefficient": 0.21811642243327023,
+          "partial_r2": 0.05392891443801939,
+          "reduced_sse": 0.02057562381965996,
+          "full_sse": 0.019466002763180643
+        },
+        "leave_one_garden": {
+          "attempted": 23,
+          "estimable": 23,
+          "negative_coefficients": 0,
+          "coefficient_range": [
+            0.018789592995769582,
+            0.27456126226786326
+          ],
+          "complete_prediction": true,
+          "reduced_mse": 0.0016345691635285763,
+          "joint_mse": 0.001719278940065759,
+          "relative_mse_gain": -0.051823916923966706
+        }
+      },
+      "sainfoin": {
+        "reproduction": {
+          "retained_rows": 72,
+          "valid_individuals": 68,
+          "gardens_at_least_two_individuals": 21,
+          "endpoint": "n_flowers_with_fruits/total"
+        },
+        "eligible_visitor_gardens": 7,
+        "matched_gardens": 7,
+        "primary_joint": {
+          "gardens": 7,
+          "status": "below_support"
+        },
+        "mean_joint_mismatch": 0.07213642805508476,
+        "itd_only_descriptive": {
+          "gardens": 7,
+          "status": "below_support"
+        },
+        "proboscis_only_descriptive": {
+          "gardens": 7,
+          "status": "below_support"
+        },
+        "leave_one_garden": {
+          "attempted": 0,
+          "estimable": 0,
+          "negative_coefficients": 0,
+          "coefficient_range": null,
+          "complete_prediction": false,
+          "reduced_mse": null,
+          "joint_mse": null,
+          "relative_mse_gain": null
+        }
+      },
+      "comfrey": {
+        "reproduction": {
+          "retained_rows": 158,
+          "valid_individuals": 72,
+          "gardens_at_least_two_individuals": 24,
+          "endpoint": "n_flowers_with_seeds/total"
+        },
+        "eligible_visitor_gardens": 20,
+        "matched_gardens": 20,
+        "primary_joint": {
+          "gardens": 20,
+          "status": "descriptive_estimate",
+          "reduced_rank": 6,
+          "full_rank": 7,
+          "residual_df": 13,
+          "coefficient": -0.8634003041685001,
+          "partial_r2": 0.030675246332975026,
+          "reduced_sse": 0.17668737608827,
+          "full_sse": 0.17126744730283533
+        },
+        "mean_joint_mismatch": 0.04350894461471167,
+        "itd_only_descriptive": {
+          "gardens": 20,
+          "status": "descriptive_estimate",
+          "reduced_rank": 6,
+          "full_rank": 7,
+          "residual_df": 13,
+          "coefficient": 1.723247445474244,
+          "partial_r2": 0.011551108311673941,
+          "reduced_sse": 0.17668737608827,
+          "full_sse": 0.17464644106976893
+        },
+        "proboscis_only_descriptive": {
+          "gardens": 20,
+          "status": "descriptive_estimate",
+          "reduced_rank": 6,
+          "full_rank": 7,
+          "residual_df": 13,
+          "coefficient": -0.5885530877129511,
+          "partial_r2": 0.01437899314363067,
+          "reduced_sse": 0.17668737608827,
+          "full_sse": 0.17414678951893067
+        },
+        "leave_one_garden": {
+          "attempted": 20,
+          "estimable": 20,
+          "negative_coefficients": 19,
+          "coefficient_range": [
+            -1.7630349142392063,
+            1.0498028797628627
+          ],
+          "complete_prediction": true,
+          "reduced_mse": 0.019729282079747366,
+          "joint_mse": 0.023654863020163765,
+          "relative_mse_gain": -0.19897231559409412
+        }
+      }
+    },
+    "scope": "Single-city observational case study; no causal, independent global replication, island, or formal confirmatory claim. Fixed four native outcomes; no pooling or post-outcome threshold changes."
+  }
+}
