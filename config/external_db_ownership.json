@@ -27,6 +27,7 @@
     ".github/workflows/external-eupolltrait-month-match.yml",
     ".github/workflows/external-eupolltrait-multivariate.yml",
     ".github/workflows/external-eupolltrait-non-bombus.yml",
+    ".github/workflows/external-eupolltrait-normalized-alignment.yml",
     ".github/workflows/external-eupolltrait-plant-identity.yml",
     ".github/workflows/external-eupolltrait-provenance.yml",
     ".github/workflows/external-eupolltrait-size-qc-family.yml",
@@ -137,6 +138,7 @@
     "docs/EXTERNAL_HUMMINGBIRD_TWO_BIRD_FLORAL_ORIENTATION_20261201.md",
     "docs/EXTERNAL_HUMMINGBIRD_V2_INTAKE_20261201.md",
     "docs/EXTERNAL_IZU_MORPHOLOGY_BRIDGE_20261201.md",
+    "docs/EXTERNAL_NORMALIZED_PLANT_ALIGNMENT_20261201.md",
     "docs/EXTERNAL_NZ_SEED_CASE_20261130.md",
     "docs/EXTERNAL_SOURCE_RESEARCH_INDEX.md",
     "docs/EXTERNAL_ZURICH_EUROPEAN_PROVENANCE_20261201.md",
@@ -282,6 +284,7 @@
     "scripts/external_eupolltrait_month_match.py",
     "scripts/external_eupolltrait_multivariate.py",
     "scripts/external_eupolltrait_non_bombus.py",
+    "scripts/external_eupolltrait_normalized_alignment.py",
     "scripts/external_eupolltrait_plant_identity.py",
     "scripts/external_eupolltrait_provenance.py",
     "scripts/external_eupolltrait_size_qc_family.py",
@@ -1207,6 +1210,14 @@
       ".github/workflows/external-global-bee-primary-source-audit.yml",
       "docs/EXTERNAL_GLOBAL_BEE_PRIMARY_SOURCE_AUDIT_20261129.md",
       "results/20261128_external_euppollnet/global_bee_primary_source_audit_from_verified_job_log.json"
+    ]
+  },
+  "external_normalized_plant_alignment_20261201": {
+    "scope": "Pinned public EuPPollNet and EuPollTrait; exact parent reciprocal quartet replay and post-result normalized CDF orientation diagnostic. External-only; no source-independent replication or causal claim.",
+    "paths": [
+      "scripts/external_eupolltrait_normalized_alignment.py",
+      ".github/workflows/external-eupolltrait-normalized-alignment.yml",
+      "docs/EXTERNAL_NORMALIZED_PLANT_ALIGNMENT_20261201.md"
     ]
   }
 }
