@@ -1,0 +1,165 @@
+{
+  "receipt": {
+    "run_id": 46542047476,
+    "job_id": 142282981565,
+    "head_sha": "059c58aa3040ca456af3b3bcce5d7d5c0bd5f7f0",
+    "artifact_id": 15437470157,
+    "reported_archive_digest": "sha256:683a21d9de2cc630db84d2a263a0f4d8faa977872a38d0502462794e62366f9c",
+    "archive_bytes_independently_checked": false,
+    "boundary_run": 46542047314
+  },
+  "result": {
+    "source_archive_sha256": "b1ea0dc54d0c6e33bfacb44d7285377ec3e113807cc945fc2dfbfcc3e534bcc9",
+    "effort": {
+      "member": "05_field_data/raw_sampling_data.xlsx",
+      "sha256": "e6498d739d255a39a0d2c9d4a6ab6ef3783bd406c16ff58ed54c185e83868370",
+      "sheet": "raw_sampling_data",
+      "rows": 670,
+      "gardens": 24,
+      "total_observer_minutes": 74630,
+      "garden_effort_range": [
+        510,
+        4320
+      ]
+    },
+    "parent_primary": {
+      "gardens": 22,
+      "plants": 3,
+      "garden_pairs": 209,
+      "plant_pairs": 3,
+      "quartets": 329,
+      "sample_gate": true,
+      "robust_descriptive": true,
+      "estimate": {
+        "same_joint": 0.49881644208827486,
+        "same_itd": 0.23951503847894506,
+        "same_proboscis": 0.42045978130446393,
+        "swapped_joint": 1.767878820901266,
+        "swapped_itd": 0.9185238083265994,
+        "swapped_proboscis": 1.507421178519058,
+        "gain_joint": 1.2690623788129909,
+        "gain_itd": 0.6790087698476542,
+        "gain_proboscis": 1.0869613972145944
+      },
+      "status": "descriptive",
+      "bootstrap_draws": 9999,
+      "valid_bootstrap_draws": 9999,
+      "conditional_ci": {
+        "joint": [
+          1.125264783494524,
+          1.4109923009400474
+        ],
+        "itd": [
+          0.5823185073212148,
+          0.7695661774722211
+        ],
+        "proboscis": [
+          0.96938616563108,
+          1.209237135682573
+        ]
+      },
+      "garden_deletions_attempted": 22,
+      "garden_deletions_estimable": 22,
+      "garden_deletion_ranges": {
+        "joint": [
+          1.2305404242648494,
+          1.3042995487334597
+        ],
+        "itd": [
+          0.6557529555175384,
+          0.7147859958702961
+        ],
+        "proboscis": [
+          1.0558857835638407,
+          1.1198207567440357
+        ]
+      }
+    },
+    "training_individuals": 3177,
+    "training_taxa": 64,
+    "primary_supported_descriptive": true,
+    "status": "descriptive",
+    "support": {
+      "gardens": 22,
+      "plants": 3,
+      "garden_pairs": 209,
+      "plant_pairs": 3,
+      "quartets": 329,
+      "sample_gate": true
+    },
+    "fit_audit": {
+      "models": 209,
+      "slope_range": [
+        1.4445372150935751,
+        1.5361875947275387
+      ],
+      "training_gardens_range": [
+        22,
+        22
+      ],
+      "training_taxa_range": [
+        58,
+        64
+      ]
+    },
+    "estimate": {
+      "same": 0.205443527713477,
+      "swapped": 0.24203784174151277,
+      "gain": 0.036594314028035764
+    },
+    "bootstrap": {
+      "valid_draws": 9999,
+      "conditional_ci95": [
+        0.003404109065209052,
+        0.07229494824314592
+      ]
+    },
+    "plant_pair_estimates": [
+      {
+        "plant_pair": [
+          "carrot",
+          "comfrey"
+        ],
+        "quartets": 74,
+        "same": 0.23492067212462106,
+        "swapped": 0.29613064250453525,
+        "gain": 0.06120997037991413
+      },
+      {
+        "plant_pair": [
+          "carrot",
+          "radish"
+        ],
+        "quartets": 186,
+        "same": 0.171790051412433,
+        "swapped": 0.23156684421411128,
+        "gain": 0.05977679280167832
+      },
+      {
+        "plant_pair": [
+          "comfrey",
+          "radish"
+        ],
+        "quartets": 69,
+        "same": 0.20961985960337692,
+        "swapped": 0.19841603850589176,
+        "gain": -0.011203821097485156
+      }
+    ],
+    "strict_descriptive": {
+      "quartets": 28,
+      "same": 0.17526833984066095,
+      "swapped": 0.1868654013582907,
+      "gain": 0.011597061517629736
+    },
+    "refitted_garden_deletions": {
+      "attempted": 22,
+      "estimable": 22,
+      "range": [
+        0.021943595887450953,
+        0.04479464600414904
+      ]
+    },
+    "scope": "Post-result measured morphology diagnostic on fixed plant quartets. Conditional linear allometric residual, not causal independence, reproductive or population-level inference."
+  }
+}

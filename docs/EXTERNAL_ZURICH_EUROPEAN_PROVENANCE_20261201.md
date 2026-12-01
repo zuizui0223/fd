@@ -1,0 +1,15 @@
+# Zurich–European source provenance audit
+
+The two published sources are not automatically independent just because their publication identifiers differ. Before describing the Zurich 2016 garden case as a distinct empirical extension of the European EuPPollNet–EuPollTrait analyses, inspect the original pinned inputs. No new biological endpoint, no plant-trait/reproduction association fitting.
+
+## Registered audit
+
+1. Reuse pinned EnviDat archive b1ea0dc54d0c6e33bfacb44d7285377ec3e113807cc945fc2dfbfcc3e534bcc9 and exact documented garden/date/plant fields. Use the publisher's garden coordinate file with exact Id/latitude/longitude schema and validated 24 distinct gardens; record its member hash. No site coordinates, capture dates, observer IDs, raw records or individual-level matches exported.
+2. Reuse EuPPollNet v1.3.0 Interaction_data.csv.gz and Metadata.csv through existing git-blob/SHA pins. Identify exact registered Zurich paper/data DOI tokens (10.1016/j.dib.2025.112013; 10.16904/envidat.676), and fixed textual source/project signals (Reji Chacko, BetterGardens, Zurich/Zürich, Moretti and Frey together in a source text row). Signals identify candidates only, not overlapping observations; report study IDs and counts, not author/contact fields. Inspect all publisher study rows, then original validation and discovery metadata scopes separately. Year 2016 from actual capture data. Report missing coordinate/date support.
+3. For all interaction records with 2016 in the publisher Date field and valid coordinates, compute nearest Zurich garden distances in memory, count at <=0.1, 1, 5 and 20 km; nested diagnostics are same recorded day at any garden within each radius and same recorded day plus matching accepted phytometer species (Daucus carota, Raphanus sativus, Onobrychis viciifolia, Symphytum officinale) actually captured at that garden that day. Plant keys exact normalized binomials only, no synonym expansion. A spatial/date/name match is a candidate, not proof of duplicate observation. Date and location missingness/rounding, source relabeling and differing taxonomic scope limit negative audits. Report all-network and discovery/validation strata; no exclusion based on effects.
+4. Inspect pinned EuPollTrait measurement-source fields and trait metadata for registered DOI and fixed project/author signals; report counts (especially bee ITD) without raw measurement values. No proof of absence of unrecorded lineage. A trait compilation dependence would be distinct from duplicating field records.
+5. The audit does not establish independent regions, randomized samples, or confirmatory replication. If no candidate signals or close 2016 field matches, label only **no detected overlap under this audit**. If candidates remain, keep them unresolved pending source-level review, no pooling or stronger claim. Preserve all European and Zurich estimates, nonestimable and negative outcomes.
+
+## Execution
+
+Audit registered before inspection of cross-source match results. The prior allometric and measured-morphology analyses are complete and archived.
