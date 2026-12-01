@@ -71,6 +71,7 @@
     ".github/workflows/external-zurich-joint-reproduction.yml",
     ".github/workflows/external-zurich-measured-plant-identity.yml",
     ".github/workflows/external-zurich-normalized-alignment.yml",
+    ".github/workflows/external-zurich-normalized-allometry.yml",
     ".github/workflows/external-zurich-proboscis-allometry.yml",
     ".github/workflows/global_bird_source_audit.yml",
     ".github/workflows/pollinator_guild_source_sensitivity.yml",
@@ -145,6 +146,7 @@
     "docs/EXTERNAL_ZURICH_EUROPEAN_PROVENANCE_20261201.md",
     "docs/EXTERNAL_ZURICH_MEASURED_PLANT_IDENTITY_20261201.md",
     "docs/EXTERNAL_ZURICH_NORMALIZED_ALIGNMENT_20261201.md",
+    "docs/EXTERNAL_ZURICH_NORMALIZED_ALLOMETRY_20261201.md",
     "docs/EXTERNAL_ZURICH_PROBOSCIS_ALLOMETRY_20261201.md",
     "docs/EXTERNAL_ZURICH_REPRODUCTION_INTAKE_20261201.md",
     "docs/FD_ANONYMOUS_REVIEW_PACKAGE_20261201.md",
@@ -331,6 +333,7 @@
     "scripts/external_zurich_joint_reproduction.py",
     "scripts/external_zurich_measured_plant_identity.py",
     "scripts/external_zurich_normalized_alignment.py",
+    "scripts/external_zurich_normalized_allometry.py",
     "scripts/external_zurich_proboscis_allometry.py",
     "scripts/global_bird_source_audit.py",
     "scripts/plot_eupolltrait_bee_genus_composition.py",
@@ -1233,6 +1236,14 @@
       ".github/workflows/external-zurich-normalized-alignment.yml",
       "docs/EXTERNAL_ZURICH_NORMALIZED_ALIGNMENT_20261201.md",
       "results/20261201_external_zurich/normalized_alignment_from_verified_job_log.json"
+    ]
+  },
+  "external_zurich_normalized_allometry_20261201": {
+    "scope": "Pinned external measured Zurich case, exact allometry replay, normalized residual orientation on fixed quartets and refitted deletions. No own flora or causal/independent regional inference.",
+    "paths": [
+      "scripts/external_zurich_normalized_allometry.py",
+      ".github/workflows/external-zurich-normalized-allometry.yml",
+      "docs/EXTERNAL_ZURICH_NORMALIZED_ALLOMETRY_20261201.md"
     ]
   }
 }
