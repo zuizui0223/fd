@@ -1,0 +1,516 @@
+{
+  "receipt": {
+    "run_id": 46675203127,
+    "job_id": 142741029822,
+    "head_sha": "1204b95f2942cc29c4452491a8581bf9f505d45a",
+    "artifact_id": 15502657879,
+    "artifact_reported_digest": "sha256:17aa280254d1c3483d7f92b31e8e3779433f1b4af71295278f5d0a3f38bf1651",
+    "artifact_size_bytes": 4347,
+    "archive_bytes_independently_checked": false,
+    "result_source": "unique FD_ABSOLUTE_ALIGNMENT_GEOMETRY_RESULT JSON in successful workflow job log"
+  },
+  "result": {
+    "europe": {
+      "source_pins": {
+        "archive_sha256": "b6e6b2c0b9f4c348e11185382d3f604610d1aad4181b0088b18a146f6180f782",
+        "dwc_taxon_core_bees_hoverflies.csv": {
+          "sha256": "17e487ecfe775858b786ca0e4e0e60529d5b7adfc670d18bde00d8f2ee193a2c",
+          "encoding": "utf-8-sig"
+        },
+        "dwc_mof_bees_hoverflies.csv": {
+          "sha256": "4c8f13913775483d458ed5e4f7946e6518873ed3b455a209b775bfa9c1cc310d",
+          "encoding": "cp1252"
+        },
+        "trait_metadata.csv": {
+          "sha256": "fae52c364472e36958e49864d509fb3e8c7828aee8b795ae6a4c7ce470292378",
+          "encoding": "utf-8-sig"
+        }
+      },
+      "network_source_pins": {
+        "Interaction_data.csv.gz": {
+          "sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+          "expected_sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+          "bytes": 2374060,
+          "git_blob": "6e639d4af81feee76eefa6804622f8b901c39feb"
+        },
+        "Metadata.csv": {
+          "sha256": "adb396f31e7e7e3257425872b92d56c1051ca05849c6228a39675a71364d4833",
+          "expected_sha256": null,
+          "bytes": 28483,
+          "git_blob": "f9708e2f2b142ab2437a8be9d16e33aaefdef0ed"
+        }
+      },
+      "panels": {
+        "validation_annual": {
+          "parent_replay": {
+            "quartets": 23633,
+            "same": 0.558014106784927,
+            "swapped": 0.694238050448879,
+            "gain": 0.13622394366395182
+          },
+          "all_quartets": {
+            "support": {
+              "quartets": 23633,
+              "studies": 28,
+              "plant_species": 397,
+              "plant_genera": 211,
+              "plant_pairs": 4949,
+              "study_years": 35,
+              "study_year_site_pairs": 4695,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 6583,
+              "groups": 14
+            },
+            "mean": {
+              "same_H": 0.4236113641456992,
+              "swap_H": 0.5598353078096511,
+              "local_H": 0.4787352045725714,
+              "common_shift": 0.2523557336913894,
+              "contrast_change": 0.17125563045430983,
+              "magnitude_change": 0.053418406606567555,
+              "direction_change": 0.11783722384774224,
+              "signed_gain": 0.13622394366395182,
+              "margin": 0.05512384042687223
+            },
+            "same_over_local": 0.8848552604856199,
+            "common_share_of_same": 0.5957246548385629,
+            "direction_share_of_contrast_change": 0.6880779541971359,
+            "group_ci95_margin": [
+              -0.024523155704632517,
+              0.1280886237918538
+            ],
+            "crossed_sensitivity_margin": [
+              -0.10591672110875064,
+              0.18509340983592984
+            ],
+            "crossed_valid_draws": 9999,
+            "leave_group_range": [
+              0.03315277671170749,
+              0.08399951949009672
+            ],
+            "leave_genus_range": [
+              0.04171391739144902,
+              0.06803425400941698
+            ],
+            "sample_gate": true,
+            "supported": false
+          },
+          "exclude_discovery_components_descriptive": {
+            "support": {
+              "quartets": 17606,
+              "studies": 21,
+              "plant_species": 352,
+              "plant_genera": 198,
+              "plant_pairs": 4213,
+              "study_years": 23,
+              "study_year_site_pairs": 3638,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 5178,
+              "groups": 12
+            },
+            "mean": {
+              "same_H": 0.40563000537847593,
+              "swap_H": 0.5302436843335224,
+              "local_H": 0.4397765875910181,
+              "common_shift": 0.24804855106049015,
+              "contrast_change": 0.15758145431798581,
+              "magnitude_change": 0.053311976041056267,
+              "direction_change": 0.10426947827692956,
+              "signed_gain": 0.12461367895504649,
+              "margin": 0.03414658221254224
+            },
+            "same_over_local": 0.9223547065122583,
+            "common_share_of_same": 0.611514305577682,
+            "direction_share_of_contrast_change": 0.6616862290566422,
+            "group_ci95_margin": [
+              -0.04635737754259145,
+              0.1359656232144867
+            ],
+            "crossed_sensitivity_margin": [
+              -0.15201233019722257,
+              0.20164350157645217
+            ],
+            "crossed_valid_draws": 9999,
+            "leave_group_range": [
+              0.016038855408615986,
+              0.06909997767394932
+            ],
+            "leave_genus_range": [
+              0.019820286075950804,
+              0.0593531042225642
+            ],
+            "sample_gate": true,
+            "supported": false
+          },
+          "strict_four_rosters_descriptive": {
+            "support": {
+              "quartets": 2373,
+              "studies": 20,
+              "plant_species": 182,
+              "plant_genera": 118,
+              "plant_pairs": 997,
+              "study_years": 23,
+              "study_year_site_pairs": 1039,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 1133,
+              "groups": 11
+            },
+            "mean": {
+              "same_H": 0.27876837863577286,
+              "swap_H": 0.3934458018757902,
+              "local_H": 0.3332995805692772,
+              "common_shift": 0.16945729997114295,
+              "contrast_change": 0.10931107866462994,
+              "magnitude_change": 0.03251518410355567,
+              "direction_change": 0.07679589456107429,
+              "signed_gain": 0.11467742324001733,
+              "margin": 0.05453120193350436
+            },
+            "same_over_local": 0.8363898273128193,
+            "common_share_of_same": 0.6078784860766033,
+            "direction_share_of_contrast_change": 0.7025444767285361,
+            "group_ci95_margin": [
+              0.004017958551127683,
+              0.0985933887201722
+            ],
+            "crossed_sensitivity_margin": [
+              -0.03179605830062448,
+              0.14432549772349507
+            ],
+            "crossed_valid_draws": 9999,
+            "leave_group_range": [
+              0.0320422343371655,
+              0.069676434459353
+            ],
+            "leave_genus_range": [
+              0.04617525183752353,
+              0.06511378091806491
+            ],
+            "sample_gate": true,
+            "supported": false
+          }
+        },
+        "validation_month": {
+          "parent_replay": {
+            "quartets": 4172,
+            "same": 0.5998687170252333,
+            "swapped": 0.7899738493858728,
+            "gain": 0.1901051323606395
+          },
+          "all_quartets": {
+            "support": {
+              "quartets": 4172,
+              "studies": 13,
+              "plant_species": 175,
+              "plant_genera": 117,
+              "plant_pairs": 1081,
+              "study_years": 14,
+              "study_year_site_pairs": 906,
+              "study_year_month_site_pairs": 1082,
+              "plant_pair_periods": 1342,
+              "groups": 8
+            },
+            "mean": {
+              "same_H": 0.44165421875604766,
+              "swap_H": 0.6317593511166872,
+              "local_H": 0.5297173526700625,
+              "common_shift": 0.27184810860133624,
+              "contrast_change": 0.16980611015471142,
+              "magnitude_change": 0.053471850316493805,
+              "direction_change": 0.11633425983821764,
+              "signed_gain": 0.1901051323606395,
+              "margin": 0.0880631339140148
+            },
+            "same_over_local": 0.8337544853493493,
+            "common_share_of_same": 0.615522499404663,
+            "direction_share_of_contrast_change": 0.685100552225269,
+            "group_ci95_margin": [
+              -0.04233324349093528,
+              0.18718097002580017
+            ],
+            "crossed_sensitivity_margin": [
+              -0.1698904994024317,
+              0.3126997013723968
+            ],
+            "crossed_valid_draws": 9999,
+            "leave_group_range": [
+              0.013346374877130984,
+              0.12670683944939043
+            ],
+            "leave_genus_range": [
+              0.04302868704524534,
+              0.13136166001842658
+            ],
+            "sample_gate": false,
+            "supported": false
+          }
+        },
+        "discovery_annual": {
+          "parent_replay": {
+            "quartets": 1210,
+            "same": 0.6436408768793138,
+            "swapped": 0.7633508428217447,
+            "gain": 0.119709965942431
+          },
+          "all_quartets": {
+            "support": {
+              "quartets": 1210,
+              "studies": 13,
+              "plant_species": 167,
+              "plant_genera": 112,
+              "plant_pairs": 586,
+              "study_years": 16,
+              "study_year_site_pairs": 340,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 622,
+              "groups": 10
+            },
+            "mean": {
+              "same_H": 0.472297740271222,
+              "swap_H": 0.5920077062136528,
+              "local_H": 0.48983775099392685,
+              "common_shift": 0.287233847745474,
+              "contrast_change": 0.18506389252574793,
+              "magnitude_change": 0.048502970980477435,
+              "direction_change": 0.13656092154527047,
+              "signed_gain": 0.11970996594243098,
+              "margin": 0.017540010722704887
+            },
+            "same_over_local": 0.9641922030567989,
+            "common_share_of_same": 0.6081626551516569,
+            "direction_share_of_contrast_change": 0.737912294405408,
+            "group_ci95_margin": [
+              -0.09858476106402937,
+              0.11364029225940071
+            ],
+            "crossed_sensitivity_margin": [
+              -0.18172173865485453,
+              0.1839520795504768
+            ],
+            "crossed_valid_draws": 9999,
+            "leave_group_range": [
+              -0.004063119532527074,
+              0.05009809137528771
+            ],
+            "leave_genus_range": [
+              -0.0018075754178796778,
+              0.04597875884889033
+            ],
+            "sample_gate": true,
+            "supported": false
+          }
+        }
+      },
+      "primary_supported": false
+    },
+    "zurich": {
+      "archive_sha256": "b1ea0dc54d0c6e33bfacb44d7285377ec3e113807cc945fc2dfbfcc3e534bcc9",
+      "parent_replay": {
+        "gardens": 22,
+        "plants": 3,
+        "garden_pairs": 209,
+        "plant_pairs": 3,
+        "quartets": 329,
+        "sample_gate": true,
+        "robust_descriptive": true,
+        "estimate": {
+          "same_joint": 0.49881644208827486,
+          "same_itd": 0.23951503847894506,
+          "same_proboscis": 0.42045978130446393,
+          "swapped_joint": 1.767878820901266,
+          "swapped_itd": 0.9185238083265994,
+          "swapped_proboscis": 1.507421178519058,
+          "gain_joint": 1.2690623788129909,
+          "gain_itd": 0.6790087698476542,
+          "gain_proboscis": 1.0869613972145944
+        },
+        "status": "descriptive",
+        "bootstrap_draws": 9999,
+        "valid_bootstrap_draws": 9999,
+        "conditional_ci": {
+          "joint": [
+            1.125264783494524,
+            1.4109923009400474
+          ],
+          "itd": [
+            0.5823185073212148,
+            0.7695661774722211
+          ],
+          "proboscis": [
+            0.96938616563108,
+            1.209237135682573
+          ]
+        },
+        "garden_deletions_attempted": 22,
+        "garden_deletions_estimable": 22,
+        "garden_deletion_ranges": {
+          "joint": [
+            1.2305404242648494,
+            1.3042995487334597
+          ],
+          "itd": [
+            0.6557529555175384,
+            0.7147859958702961
+          ],
+          "proboscis": [
+            1.0558857835638407,
+            1.1198207567440357
+          ]
+        }
+      },
+      "all_quartets_descriptive": {
+        "support": {
+          "quartets": 329,
+          "gardens": 22,
+          "garden_pairs": 209
+        },
+        "mean": {
+          "same_H": 0.49881644208827486,
+          "swap_H": 1.767878820901266,
+          "local_H": 1.737697111113566,
+          "common_shift": 0.26449907593798744,
+          "contrast_change": 0.23431736615028745,
+          "magnitude_change": 0.05311810572944354,
+          "direction_change": 0.18119926042084392,
+          "signed_gain": 1.269062378812991,
+          "margin": 1.2388806690252914
+        },
+        "plant_pair_types": [
+          {
+            "plant_pair": [
+              "carrot",
+              "comfrey"
+            ],
+            "quartets": 74,
+            "mean": {
+              "same_H": 0.34284774784662114,
+              "swap_H": 2.5535533971995372,
+              "local_H": 2.545141706438473,
+              "common_shift": 0.17562971930384255,
+              "contrast_change": 0.16721802854277862,
+              "magnitude_change": 0.02153783923205793,
+              "direction_change": 0.1456801893107207,
+              "signed_gain": 2.2107056493529162,
+              "margin": 2.202293958591852
+            }
+          },
+          {
+            "plant_pair": [
+              "carrot",
+              "radish"
+            ],
+            "quartets": 186,
+            "mean": {
+              "same_H": 0.5647801210631229,
+              "swap_H": 0.7240740460682654,
+              "local_H": 0.6491032586096654,
+              "common_shift": 0.3198754542608615,
+              "contrast_change": 0.24490466680226147,
+              "magnitude_change": 0.0625274175955689,
+              "direction_change": 0.18237724920669254,
+              "signed_gain": 0.1592939250051424,
+              "margin": 0.08432313754654239
+            }
+          },
+          {
+            "plant_pair": [
+              "comfrey",
+              "radish"
+            ],
+            "quartets": 69,
+            "mean": {
+              "same_H": 0.5888214573550805,
+              "swap_H": 2.0260090194359948,
+              "local_H": 2.0188463682925586,
+              "common_shift": 0.2979920542492581,
+              "contrast_change": 0.29082940310582234,
+              "magnitude_change": 0.07528906036070379,
+              "direction_change": 0.21554034274511857,
+              "signed_gain": 1.4371875620809147,
+              "margin": 1.4300249109374787
+            }
+          }
+        ],
+        "same_over_local": 0.2870560346207971,
+        "common_share_of_same": 0.5302533229070653
+      },
+      "strict_descriptive": {
+        "support": {
+          "quartets": 28,
+          "gardens": 18,
+          "garden_pairs": 26
+        },
+        "mean": {
+          "same_H": 0.28636343940233244,
+          "swap_H": 1.6755115770201428,
+          "local_H": 1.650474987543176,
+          "common_shift": 0.15570001443964968,
+          "contrast_change": 0.1306634249626828,
+          "magnitude_change": 0.012228864302660061,
+          "direction_change": 0.11843456066002274,
+          "signed_gain": 1.3891481376178103,
+          "margin": 1.3641115481408435
+        },
+        "plant_pair_types": [
+          {
+            "plant_pair": [
+              "carrot",
+              "comfrey"
+            ],
+            "quartets": 1,
+            "mean": {
+              "same_H": 0.2580717411239337,
+              "swap_H": 2.099760858124343,
+              "local_H": 2.0876544944393203,
+              "common_shift": 0.13508905240447833,
+              "contrast_change": 0.1229826887194555,
+              "magnitude_change": 0.00037840193022311094,
+              "direction_change": 0.12260428678923241,
+              "signed_gain": 1.8416891170004093,
+              "margin": 1.8295827533153866
+            }
+          },
+          {
+            "plant_pair": [
+              "carrot",
+              "radish"
+            ],
+            "quartets": 26,
+            "mean": {
+              "same_H": 0.32669852391848786,
+              "swap_H": 0.4427965791912273,
+              "local_H": 0.3800644681898619,
+              "common_shift": 0.1947153174599267,
+              "contrast_change": 0.1319832064585612,
+              "magnitude_change": 0.0299040943402445,
+              "direction_change": 0.10207911211831672,
+              "signed_gain": 0.11609805527273948,
+              "margin": 0.053365944271374026
+            }
+          },
+          {
+            "plant_pair": [
+              "comfrey",
+              "radish"
+            ],
+            "quartets": 1,
+            "mean": {
+              "same_H": 0.27432005316457575,
+              "swap_H": 2.483977293744858,
+              "local_H": 2.4837060000003457,
+              "common_shift": 0.13729567345454408,
+              "contrast_change": 0.13702437971003167,
+              "magnitude_change": 0.006404096637512568,
+              "direction_change": 0.13062028307251916,
+              "signed_gain": 2.2096572405802823,
+              "margin": 2.20938594683577
+            }
+          }
+        ],
+        "same_over_local": 0.17350365292636177,
+        "common_share_of_same": 0.5437147101061864
+      }
+    },
+    "scope": "Post-result absolute same-plant half-energy versus within-site plant separation; exact pool-shift/contrast-change accounting; no equivalence, causal or island claim."
+  }
+}

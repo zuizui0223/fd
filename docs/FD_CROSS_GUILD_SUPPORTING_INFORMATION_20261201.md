@@ -33,3 +33,5 @@ The one eligible network is an illustration of a different estimand; 16/17 fail 
 - Zurich measured normalized orientation extension: [protocol and result](EXTERNAL_ZURICH_NORMALIZED_ALIGNMENT_20261201.md). Main text reports the positive joint case and heterogeneity, Appendix S6 retains methods, fixed-pair support and marginal/strict diagnostics.
 
 - Zurich cross-fitted normalized mouthpart residual diagnostic: [protocol and result](EXTERNAL_ZURICH_NORMALIZED_ALLOMETRY_20261201.md). Substantive result and heterogeneity in main text; support, conditional bootstrap and refit details in S6.
+
+- Absolute versus relative alignment: [protocol and result](EXTERNAL_ABSOLUTE_ALIGNMENT_GEOMETRY_20261201.md). Primary absolute-distance contrast unsupported; exact mixture/contrast accounting and descriptive Zurich counterpart in main Results, details in S12.

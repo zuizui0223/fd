@@ -230,4 +230,32 @@ All examples have the same degree sequence and identical differentiation magnitu
 
 Synthetic checks used 1,000 reciprocal quartets and 250 fixed-margin ensembles, together with three explicit examples, to confirm the algebra. The recorded pool, amount of differentiation and cross-site alignment are distinct properties. A positive alignment statistic does not prove absolute morphological stability, temporal replacement, functional equivalence or a causal effect of island isolation.
 
+### Absolute versus relative distribution continuity
+
+Let h1 and h2 be the within-site plant-pair half-energy separations, S the mean same-plant cross-site half-energy distance, X its exchanged counterpart and L=(h1+h2)/2. In the Hilbert representation of half-energy, the exact common shift of the equal-plant mixture is M=(S+X−L)/2. The remaining plant-contrast change R=(h1+h2−2G)/4 satisfies S=M+R, with G=X−S. Further, R=A+O, where A=(sqrt(h1)−sqrt(h2))²/4 and O=(sqrt(h1 h2)−G)/2. All components are nonnegative. These identities do not require both separations to be positive. The mixtures are of the two selected plants, not whole-site pools. Arithmetic shares use ratios of hierarchical means, not average individual ratios or causal shares.
+
+The registered European primary is positive mean L−S on all original annual quartets, including zero separation, with the same hierarchical weighting, 9,999 group and crossed-weight draws, support rules and deletion checks as S3. All parent row gains and aggregate estimates replayed. The Zurich joint case uses identical 329 measured quartets, source pins, fixed plant pairs and original weights; accounting only, no new inferential primary.
+
+| Panel | Quartets / groups | L−S | Group interval | Crossed sensitivity |
+|---|---:|---:|---:|---:|
+| Annual primary | 23,633 / 14 | 0.055124 | [−0.024523, 0.128089] | [−0.105917, 0.185093] |
+| Exclude discovery-linked components | 17,606 / 12 | 0.034147 | [−0.046357, 0.135966] | [−0.152012, 0.201644] |
+| Four rosters each ≥2 species | 2,373 / 11 | 0.054531 | [0.004018, 0.098593] | [−0.031796, 0.144325] |
+| Same recorded month | 4,172 / 8 | 0.088063 | [−0.042333, 0.187181] | [−0.169890, 0.312700] |
+| Discovery | 1,210 / 10 | 0.017540 | [−0.098585, 0.113641] | [−0.181722, 0.183952] |
+
+| Mean component | Europe annual ITD | Zurich joint measured |
+|---|---:|---:|
+| S | 0.423611 | 0.498816 |
+| X | 0.559835 | 1.767879 |
+| L | 0.478735 | 1.737697 |
+| M | 0.252356 | 0.264499 |
+| R | 0.171256 | 0.234317 |
+| A | 0.053418 | 0.053118 |
+| O | 0.117837 | 0.181199 |
+| S/L | 0.884855 | 0.287056 |
+| M/S | 0.595725 | 0.530253 |
+
+The European primary fails both interval requirements. Strict roster sensitivity has a positive group-only interval but fails the crossed-weight range; monthly support is insufficient. Zurich pair margins are 2.202294, 0.084323 and 1.430025 (carrot–comfrey, carrot–radish, comfrey–radish). The strict 28-quartet Zurich subset lacks the original fixed-pair support. No equivalence, causal mechanism, independent geographic replication or tested difference of ratios. The signed and normalized relative alignment estimates remain unchanged.
+
 Literature references and dataset citations for this supplement are supplied in the accompanying main manuscript.
