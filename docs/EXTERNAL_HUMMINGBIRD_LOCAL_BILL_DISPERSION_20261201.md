@@ -13,3 +13,18 @@ Report geographic-region-specific coverage and gains as descriptive only; don't 
 ## Pre-outcome region-label repair
 
 Run [46601008690](https://github.com/zuizui0223/fd/actions/runs/46601008690), job 142481902614, head ec528d55cf406c25fb2911da339ef183f853f12f: source-boundary and synthetic tests passed; all four source files were re-fetched and their hashes checked. Execution stopped in metadata parsing before carrier-subweb construction or any morphological outcome. Publisher metadata region counts: Lowland South America 43, Central & North America 22, Andes 21, Caribbean 20 (106 metadata rows, 103 actual matrices). Map the explicitly observed exact label "Central & North America" to the previously registered North & Central America display stratum. This is a pre-outcome alias repair; no change to sample inclusion, trait values, geographic support thresholds, null, weights or inferential criterion. Metadata counts are not independent geographic groups or actual eligible network counts. No biological result from failed run; rerun the unchanged primary.
+
+## Completed local bill-length endpoint
+
+Run [46604631707](https://github.com/zuizui0223/fd/actions/runs/46604631707), job 142494173515, head aacc0e87d125da21c828fd12fb18d6caf96a50fb: success; source boundary 46604631684 and synthetic tests passed. [Aggregate ledger](../results/20261201_external_hummingbird/local_bill_from_verified_job_log.json) recovered from the completed job log; artifact 15463944978, reported archive digest sha256:5d6de9a35760b51e6623f8eae17b211747fdb9819617d4af2ca57b6d3b2533fb, ZIP bytes not independently checked.
+
+All 103 matrices joined to metadata; IDs 94, 105, 106 have no matrix. 180 exact positive finite bill carriers (range 7.2–97.5 in source units), 4784/4797 positive links retained. 70 carrier networks met the >=5 plants and >=5 birds gate; none frozen, median 5236.5 sample changes, median split-half null gap .014303. 946 eligible exact plant-network records, 639 plants, 259 genera, 36 reference/coordinate components. Observed .499973, null .563050, gain .063076 [crossed 95% .023624,.106529], arithmetic 11.20% reduction. All 9999 draws valid; component deletion [.054172,.065815], genus deletion [.060195,.068121]. Registered primary supported. Equal-component point estimate identical. Not pooled with bee estimates; this is local visitor morphology, not a cross-site bird replication or proof of pollination effectiveness.
+
+| Publisher region | Actual matrices | Eligible networks | Gain (descriptive only) |
+|---|---:|---:|---|
+| Andes | 21 | 21 | .104579 [.016423,.209334] |
+| Lowland South America | 41 | 35 | .044747 [.007458,.086119] |
+| North & Central America | 22 | 14 | .050839 [-.060788,.159371] |
+| Caribbean | 19 | 0 | nonestimable |
+
+Caribbean carrier richness: one bird in 2 webs, two in 13, three in 3, four in 1; 168/174 positive links retained. Only two reference labels. All Caribbean networks fail the original five-carrier gate; no island–mainland inference or zero-effect imputation. For one/two bird carriers the original distinct-pair distance is structurally fixed whenever defined under fixed binary margins (two birds: every multivisitor roster contains both). A separate post-result finite-pool capacity accounting is registered to quantify this mathematical constraint, not rescue a regional effect. See [capacity protocol](EXTERNAL_HUMMINGBIRD_FINITE_POOL_CAPACITY_20261201.md).
