@@ -4,7 +4,13 @@
 
 ## Abstract
 
-Plant–visitor interactions vary geographically, but changes in visitor taxa need not entail corresponding changes in morphology. Using European bee networks, we found that differences in body size between mutually exclusive visitors to the same plant were 16.7% smaller than under degree- and overlap-conditioned randomization (19,618 comparisons). Matching plant identities rather than exchanging them between sites reduced size distances by 19.6%. Bumblebee-status composition accounted arithmetically for 60.7% of the signed cross-site size gain on common support. In a separate garden dataset, measured body size and proboscis length showed a plant-identity matching advantage, including a smaller cross-fitted allometric residual component, but morphological mismatch did not improve reproductive prediction. The analogous local fixed-degree test supported within-plant similarity in both bees (21.4% reduction) and hummingbirds (11.2%; 70 networks). In a separate descriptive accounting of 19 Caribbean hummingbird webs, 15 had an invariant magnitude of between-plant bill-length differentiation under all degree-preserving assignments, including 13 with positive differentiation. Thus visitor morphology can be associated with plant identity across taxonomic turnover, yet the ability of magnitude-based statistics to distinguish alternative interaction allocations depends on the structure of the recorded visitor pool. These findings do not establish historical pollinator loss or conserved pollination function.
+1. Taxonomic turnover need not entail equivalent changes in visitor morphology. However, the local assembly of morphologically similar visitors and the limits imposed by small visitor pools are rarely considered together. We distinguish plant-associated morphological similarity, its continuity across sites, and the capacity of fixed-margin networks to express alternative amounts of trait differentiation.
+2. Local trait distances between distinct visitors to the same plant were smaller than fixed-degree expectations for European bees (21.4%; 4,390 plant–site records) and hummingbirds (11.2%; 946 plant–network records in 70 networks). Across European bee sites, body-size distances between mutually exclusive visitor sets of the same plant were 16.7% smaller than degree- and overlap-conditioned expectations (19,618 comparisons). Reciprocal plant matching reduced distances by 19.6%.
+3. Bumblebee-status composition accounted arithmetically for 60.7% of the signed cross-site gain on common support. In a separate Zurich garden dataset, measured body size and proboscis length retained plant-associated alignment across visitor turnover, including a modest residual proboscis signal after allometric adjustment. Morphological mismatch did not improve held-garden-out reproductive prediction.
+4. In 15 of 19 small Caribbean hummingbird webs, the magnitude of between-plant bill-length differentiation was invariant across every admissible fixed-margin network; 13 of those webs nevertheless had positive differentiation. The identity of plants assigned to particular birds could still vary. This diagnostic concerns finite observed webs rather than an island–mainland effect.
+5. Our results connect local morphological similarity across visitor guilds with geographic continuity in bees and structural limits on the interpretation of diversity-based network statistics. Trait similarity, the magnitude of differentiation, and partner-specific matching provide distinct information; none alone establishes conserved pollination function.
+
+**Keywords:** ecological networks; flower visitors; functional diversity; hummingbirds; islands; morphological traits; species turnover; trait matching
 
 ## Introduction
 
@@ -12,11 +18,28 @@ A plant species can encounter different communities of flower visitors across it
 
 We distinguish four questions. First, do different bee visitors to the same plant show less size disparity than degree-conditioned randomization predicts, locally and across sites? Second, when two plant species share a pair of sites, is matching by plant identity more effective than matching to the alternative species, and how is this related to visitor taxonomic composition? Third, does the identity-associated pattern extend beyond literature-derived species-level size values to measured individual size and proboscis length? Fourth, does the local pattern recur in a morphologically distinct visitor group, and what can a trait-differentiation statistic identify in small recorded visitor pools? We treat reproductive outcomes separately: a morphological matching advantage is not a test of effective pollination. Our approach assesses observed visitation, not temporal replacement following removal or extinction. The closest precedents are Cantwell-Jones et al. (2023), who compared trait and taxon turnover in an Arctic bumblebee system, and Cantwell-Jones et al. (2025), who showed that accounting for changing seasonal trait availability could erase apparent plant trait niches. Our contrast is not a test of niche volume, temporal extinction, or a claim of the first evidence of morphological turnover. It combines a multi-survey fixed-margin and overlap-conditioned reference with reciprocal identity comparisons on the same four taxon-exclusive rosters, then tests the corresponding contrast using individually measured morphology. The distinction is especially important because phenological context can affect both the accessible trait pool and the plants observed. A focused [literature comparison](EXTERNAL_BEE_LITERATURE_POSITIONING_20261201.md) documents the scope of this positioning, not an exhaustive systematic review.
 
-## Methods
+## Materials and methods
+
+### Replication statement
+
+The analyses are observational reanalyses of published data. No island treatment, visitor removal or flower morphology manipulation is imposed by the present analyses. The factors and units below refer to conditional comparisons within the recorded networks or garden dataset; repeated plant/site combinations are not independent replicates. We report source-specific support and uncertainty rather than a single pooled sample size.
+
+| Scale of inference | Scale of factor or comparison | Replication and dependence |
+|---|---|---|
+| European bee local trait similarity | Plant rosters within study–year–coordinate carrier webs; fixed binary degrees | 4,390 validation plant–site records, 33 study IDs / 15 linked groups, 571 plants; crossed source-component and plant-genus resampling. |
+| European bee cross-site continuity | Mutually exclusive visitor sets of a plant across two sites within survey and year | 19,618 validation comparisons, 29 study IDs / 14 linked groups, 405 plants; crossed component and genus resampling. |
+| Reciprocal plant alignment | Two plants present at two sites within study-year, identical four exclusive rosters under both pairings | 23,633 quartets, 28 surveys / 14 linked groups, 397 plants; component resampling conditional on sampled plants. |
+| Bumblebee composition accounting | Original cross-site comparisons with common pair-class support | 19,257 comparisons; nested in the parent European cohort, not an independent replication. |
+| Hummingbird local trait similarity | Plant rosters within fixed-margin measured-bill subwebs | 946 records, 70 webs, 639 plants, 36 reference/coordinate components; crossed component and plant-genus resampling. |
+| Finite-web differentiation | Observed carrier webs and their admissible degree-preserving allocations | 103 webs described; 30 with ≤4 birds exactly enumerated. Caribbean 19 webs, two reference labels, not 19 independent island replicates. |
+| Two-bird orientation | Exact flower-trait carriers recorded exclusively with either bird, fixed group sizes | 17 two-bird webs screened; one eligible web with eight plants. Exact conditional reference, no population inference. |
+| Measured Zurich alignment and allometry | Garden pairs and fixed phytometer plant pairs, after excluding shared visitor taxa | 329 quartets, 209 garden pairs, 22 gardens, three plant pairs; garden-level resampling conditional on plant pairs and fitted allometry. |
+| Zurich reproductive prediction | Native plant-specific garden outcomes; held-garden-out prediction | Carrot 23 gardens, radish 23, comfrey 20; sainfoin below support. Not independent new outcomes in the same gardens. |
+| NZ reproductive feasibility | Matched patch × plant cells | 26 exact matched cells, two plants; below frozen support, no model estimate. |
 
 ### European surveys and size measurements
 
-We used the corrected EuPPollNet v1.3.0 (Lanuza et al., 2025a, 2025b; dataset DOI 10.5281/zenodo.15183272) and EuPollTrait (Miličić et al., 2025; dataset DOI 10.5281/zenodo.18032357). Species-level female or worker ITD values were taken from the publisher's F/ITD_F_mm definition and log2 transformed; 1,754 species had eligible measurements. Exact binomial and family agreement and collision quarantine were required. Visit sex and caste are not inferred from the species-level traits. Binary plant–bee links were defined within survey, year and coordinate, retaining webs of at least five plants and five trait-linked bee species. Discovery used broad four-order protocols; validation used separately selected bee-inclusive survey IDs with discovery study and overlapping DOI exclusions. These are protocol-defined cohorts within one publisher's network data, not independent experiments. The underlying source contained 623,476 interaction rows.
+We used the corrected EuPPollNet v1.3.0 (Lanuza et al., 2025a, 2025b; dataset DOI 10.5281/zenodo.15183272) and EuPollTrait (Miličić et al., 2026; deposited dataset Miličić et al., 2025, DOI 10.5281/zenodo.18032357). Species-level female or worker ITD values were taken from the publisher's F/ITD_F_mm definition and log2 transformed; 1,754 species had eligible measurements. Exact binomial and family agreement and collision quarantine were required. Visit sex and caste are not inferred from the species-level traits. Binary plant–bee links were defined within survey, year and coordinate, retaining webs of at least five plants and five trait-linked bee species. Discovery used broad four-order protocols; validation used separately selected bee-inclusive survey IDs with discovery study and overlapping DOI exclusions. These are protocol-defined cohorts within one publisher's network data, not independent experiments. The underlying source contained 623,476 interaction rows.
 
 For a focal plant present at two sites, the cross-site distance was the mean absolute log2 ITD difference over every pairing of mutually exclusive visitor species. Local fixed-margin Curveball randomizations (Strona et al., 2014) preserved plant and visitor degrees within each carrier web; accepted cross-site draws preserved the focal number of shared visitors. The local endpoint used mean distance among distinct visitors to a plant within a site. The metrics have different eligibility and sampling units. Signed gains were expected minus observed distance. We averaged within plant/year/study hierarchies, giving studies equal weight, and used percentile intervals from crossed DOI/ORCID-linked survey components and focal plant genera. Survey recurrence and magnitude correlations were assessed using the corresponding study estimates, including complementary site partitions and proportional gains. Exact simulation, acceptance and bootstrap protocols are in the [European methods and results record](EXTERNAL_BEE_SIZE_MANUSCRIPT_RESULTS_20261129.md).
 
@@ -42,7 +65,7 @@ In a subsequent finite-web diagnostic, we asked whether plant–visitor morpholo
 
 ### Reproductive outcomes and provenance
 
-We tested native reproductive endpoints separately in Zurich: carrot seeds per assessed umbel, radish and sainfoin fruit proportions, and comfrey proportion of flowers with seeds. Flagged measurements were excluded as documented; within-individual measurements were aggregated and individuals equally weighted within gardens. Baseline garden-level models included log1p adult legitimate bee captures and richness, log observer-minutes, and mean log2 ITD and proboscis length. The full model added joint morphological half-energy mismatch relative to other gardens of the same plant. Model support required 18 gardens, full rank and residual degrees of freedom of at least eight. In leave-garden-out prediction, all training reference pools excluded the held garden. We report descriptive coefficients and predictive errors, not population p-values. The separately registered New Zealand experiment (Peralta et al. 2023; DOI 10.1111/ecog.06453; data DOI 10.5281/zenodo.7618753) could not meet the frozen support criterion; no reproductive coefficient was estimated. See [reproduction analysis](EXTERNAL_ZURICH_REPRODUCTION_INTAKE_20261201.md) and [NZ coverage audit](EXTERNAL_NZ_SEED_CASE_20261130.md).
+We tested native reproductive endpoints separately in Zurich: carrot seeds per assessed umbel, radish and sainfoin fruit proportions, and comfrey proportion of flowers with seeds. Flagged measurements were excluded as documented; within-individual measurements were aggregated and individuals equally weighted within gardens. Baseline garden-level models included log1p adult legitimate bee captures and richness, log observer-minutes, and mean log2 ITD and proboscis length. The full model added joint morphological half-energy mismatch relative to other gardens of the same plant. Model support required 18 gardens, full rank and residual degrees of freedom of at least eight. In leave-garden-out prediction, all training reference pools excluded the held garden. We report descriptive coefficients and predictive errors, not population p-values. The separately registered New Zealand experiment (Peralta et al. 2023; DOI 10.1111/ecog.06453; data DOI 10.5061/dryad.5qfttdz9q; acquired from the publicly posted Zenodo record 7618753) could not meet the frozen support criterion; no reproductive coefficient was estimated. See [reproduction analysis](EXTERNAL_ZURICH_REPRODUCTION_INTAKE_20261201.md) and [NZ coverage audit](EXTERNAL_NZ_SEED_CASE_20261130.md).
 
 We audited the pinned EuPPollNet, EuPollTrait and Zurich source metadata for matching project, author and DOI signals, and checked recorded 2016 European locations against all 24 garden coordinates. No such signal or European record within 20 km was detected; all 8,877 records dated 2016 had valid recorded locations and days. This supports separate observational sourcing under the audit, not complete independence under arbitrary relabeling or spatial dependence. No private project biological data were used. [Provenance audit](EXTERNAL_ZURICH_EUROPEAN_PROVENANCE_20261201.md).
 
@@ -108,50 +131,62 @@ The measured Zurich case shows that reciprocal plant identity can align two-dime
 
 Finally, the reproductive case study establishes a boundary of the current evidence. Reproductive outcomes can depend on pollen transport efficiency, resource availability, pollen limitation, visitation frequency and other guilds, rather than distance from an average visitor trait distribution. Earlier work related direct flower–visitor matching and phenological overlap to stable effective interactions (Peralta et al., 2020), and linked loss of long-tongued visitors to reduced community matching and pollination success (Hiraiwa & Ushimaru, 2024). These studies measure different biological properties: distance to a same-plant visitor reference distribution is not measured corolla–proboscis matching or pollen delivery. Poorer held-garden-out prediction does not prove the absence of a true relationship, but the results cannot substantiate functional equivalence or conservation of ecosystem services. A direct test would need suitable replication and pollen-deposition or reproductive measures at matched floral exposure and visitor composition. The present conclusion is limited to **plant-associated visitor morphological similarity across bee taxon turnover, cross-guild recurrence of local morphological similarity, and structural limits on scalar differentiation diagnostics in small recorded hummingbird webs**. This is a single study of interaction reassembly, not a direct island–mainland effect or a demonstration of conserved pollination function.
 
-## Data, code and evidence boundary
+## Data and code availability (working statement)
 
-All source records are from externally published archives and pinned versions. Recent derived aggregates were recovered from completed workflow job logs; recorded output ZIP digests have not been independently checked against bytes. The [source-to-figure manifest](../results/20261201_external_bee_manuscript/figure_source_manifest.json) links every plotted value and interval to an archived aggregate and exact JSON path. [Evidence synthesis and stop rule](EXTERNAL_BEE_EVIDENCE_SYNTHESIS_20261130.md), [complete European record](EXTERNAL_BEE_SIZE_MANUSCRIPT_RESULTS_20261129.md), and all negative and nonestimable panels are retained. No project-derived island biology enters this manuscript. The initial four-figure, 30-value numeric audit passed (run 46575556250; source boundary 46575556324). The updated five-figure, 37-value bundle audit and ownership guard passed (runs 46615576010 and 46615575939); this verifies numeric linkage, not visual production quality. Final literature coverage, bibliography formatting, author approval and visual/editorial review remain open.
+All source records are from externally published archives and pinned versions. Recent derived aggregates were recovered from completed workflow job logs; recorded output ZIP digests have not been independently checked against bytes. The [source-to-figure manifest](../results/20261201_external_bee_manuscript/figure_source_manifest.json) links every plotted value and interval to an archived aggregate and exact JSON path. [Evidence synthesis and stop rule](EXTERNAL_BEE_EVIDENCE_SYNTHESIS_20261130.md), [complete European record](EXTERNAL_BEE_SIZE_MANUSCRIPT_RESULTS_20261129.md), and all negative and nonestimable panels are retained. No project-derived island biology enters this manuscript. The [supporting-information index](FD_CROSS_GUILD_SUPPORTING_INFORMATION_20261201.md) connects methods, source checks, all reported adverse results and the aggregate ledgers. The data-source list below distinguishes empirical inputs from source-intake-only checks. The authors must arrange a permanent, suitably anonymised code and derived-result archive before submission; no new archive DOI or final access claim is made. The initial four-figure, 30-value numeric audit passed (run 46575556250; source boundary 46575556324). The updated five-figure, 37-value bundle audit and ownership guard passed (runs 46615576010 and 46615575939); this verifies numeric linkage, not visual production quality. Final literature coverage, bibliography formatting, author approval and visual/editorial review remain open.
 
-## Working references (DOI-linked; expand author lists and format before submission)
-
-Fang & Huang (2012). Relative stability of core groups in pollination networks in a biodiversity hotspot over four years. *PLoS ONE 7:e32663*. https://doi.org/10.1371/journal.pone.0032663
-
-Poisot et al. (2012). The dissimilarity of species interaction networks. *Ecology Letters 15:1353–1361*. https://doi.org/10.1111/ele.12002
-
-Carstensen et al. (2014). Beta diversity of plant-pollinator networks and the spatial turnover of pairwise interactions. *PLoS ONE 9:e112903*. https://doi.org/10.1371/journal.pone.0112903
-
-Trøjelsgaard et al. (2015). Geographical variation in mutualistic networks: similarity, turnover and partner fidelity. *Proceedings of the Royal Society B 282:20142925*. https://doi.org/10.1098/rspb.2014.2925
-
-Carstensen, Sabatino & Morellato (2016). Modularity, pollination systems, and interaction turnover in plant-pollinator networks across space. *Ecology 97:1298–1306*. https://doi.org/10.1890/15-0830.1
-
-Ollerton et al. (2009). A global test of the pollination syndrome hypothesis. *Annals of Botany 103:1471–1480*. https://doi.org/10.1093/aob/mcp031
-
-Rosas-Guerrero et al. (2014). A quantitative review of pollination syndromes: do floral traits predict effective pollinators? *Ecology Letters 17:388–400*. https://doi.org/10.1111/ele.12224
-
-Peralta et al. (2020). Trait matching and phenological overlap increase the spatio-temporal stability and functionality of plant-pollinator interactions. *Ecology Letters 23:1107–1116*. https://doi.org/10.1111/ele.13510
+## References (working DOI-linked bibliography; full author metadata pending)
 
 Cantwell-Jones et al. (2023). Mapping trait versus species turnover reveals spatiotemporal variation in functional redundancy and network robustness in a plant-pollinator community. *Functional Ecology 37:748–762*. https://doi.org/10.1111/1365-2435.14253
 
 Cantwell-Jones et al. (2024). Using individual-based trait frequency distributions to forecast plant-pollinator network responses to environmental change. *Ecology Letters 27:e14368*. https://doi.org/10.1111/ele.14368
 
-Hiraiwa & Ushimaru (2024). Loss of functional diversity rather than species diversity of pollinators decreases community-wide trait matching and pollination function. *Functional Ecology 38:1296–1308*. https://doi.org/10.1111/1365-2435.14527
-
 Cantwell-Jones et al. (2025). Phenological turnover matters when making trait-based predictions of plant-pollinator interactions. *Functional Ecology 39:2509–2525*. https://doi.org/10.1111/1365-2435.70113
 
-Strona et al. (2014). A fast and unbiased procedure to randomize ecological binary matrices with fixed row and column totals. *Nature Communications 5:4114*. https://doi.org/10.1038/ncomms5114
+Carstensen et al. (2014). Beta diversity of plant-pollinator networks and the spatial turnover of pairwise interactions. *PLoS ONE 9:e112903*. https://doi.org/10.1371/journal.pone.0112903
 
-Székely & Rizzo (2013). Energy statistics: A class of statistics based on distances. *Journal of Statistical Planning and Inference 143:1249–1272*. https://doi.org/10.1016/j.jspi.2013.03.018
+Carstensen, Sabatino & Morellato (2016). Modularity, pollination systems, and interaction turnover in plant-pollinator networks across space. *Ecology 97:1298–1306*. https://doi.org/10.1890/15-0830.1
+
+Dalsgaard et al. (2021). The influence of biogeographical and evolutionary histories on morphological trait-matching and resource specialization in mutualistic hummingbird–plant networks. *Functional Ecology 35*, 1120–1133. https://doi.org/10.1111/1365-2435.13784.
+
+Fang & Huang (2012). Relative stability of core groups in pollination networks in a biodiversity hotspot over four years. *PLoS ONE 7:e32663*. https://doi.org/10.1371/journal.pone.0032663
+
+Hiraiwa & Ushimaru (2024). Loss of functional diversity rather than species diversity of pollinators decreases community-wide trait matching and pollination function. *Functional Ecology 38:1296–1308*. https://doi.org/10.1111/1365-2435.14527
 
 Lanuza et al. (2025a). EuPPollNet: A European Database of Plant-Pollinator Networks. *Global Ecology and Biogeography 34:e70000*. https://doi.org/10.1111/geb.70000
 
 Lanuza et al. (2025b). Correction to EuPPollNet: A European Database of Plant–Pollinator Networks. *Global Ecology and Biogeography 34:e70054*. https://doi.org/10.1111/geb.70054
 
-Miličić et al. (2025). Dataset for EuPollTrait – Trait Data for 3,000 European Wild Bee and Hoverfly Species. *Zenodo, version 1.0*. https://doi.org/10.5281/zenodo.18032357
+Miličić et al. (2026). Trait Dataset for 3,000 European Wild Bee and Hoverfly Species. *Scientific Data 13*, 1260. https://doi.org/10.1038/s41597-026-07513-8
 
-Reji Chacko, Moretti & Frey (2025). A comprehensive dataset on pollinator diversity, visitation rates, individual-based traits, and pollination success across four plant species in an urban garden experiment in Zurich, Switzerland. *Data in Brief 62:112013*. https://doi.org/10.1016/j.dib.2025.112013
+Ollerton et al. (2009). A global test of the pollination syndrome hypothesis. *Annals of Botany 103:1471–1480*. https://doi.org/10.1093/aob/mcp031
+
+Peralta et al. (2020). Trait matching and phenological overlap increase the spatio-temporal stability and functionality of plant-pollinator interactions. *Ecology Letters 23:1107–1116*. https://doi.org/10.1111/ele.13510
 
 Peralta et al. (2023). Scale-dependent effects of landscape structure on pollinator traits, species interactions and pollination success. *Ecography*. https://doi.org/10.1111/ecog.06453 (existing NZ source record).
 
-Dalsgaard et al. (2021). The influence of biogeographical and evolutionary histories on morphological trait-matching and resource specialization in mutualistic hummingbird–plant networks. *Functional Ecology 35*, 1120–1133. https://doi.org/10.1111/1365-2435.13784.
+Poisot et al. (2012). The dissimilarity of species interaction networks. *Ecology Letters 15:1353–1361*. https://doi.org/10.1111/ele.12002
+
+Reji Chacko, Moretti & Frey (2025). A comprehensive dataset on pollinator diversity, visitation rates, individual-based traits, and pollination success across four plant species in an urban garden experiment in Zurich, Switzerland. *Data in Brief 62:112013*. https://doi.org/10.1016/j.dib.2025.112013
+
+Rosas-Guerrero et al. (2014). A quantitative review of pollination syndromes: do floral traits predict effective pollinators? *Ecology Letters 17:388–400*. https://doi.org/10.1111/ele.12224
+
+Strona et al. (2014). A fast and unbiased procedure to randomize ecological binary matrices with fixed row and column totals. *Nature Communications 5:4114*. https://doi.org/10.1038/ncomms5114
+
+Székely & Rizzo (2013). Energy statistics: A class of statistics based on distances. *Journal of Statistical Planning and Inference 143:1249–1272*. https://doi.org/10.1016/j.jspi.2013.03.018
+
+Trøjelsgaard et al. (2015). Geographical variation in mutualistic networks: similarity, turnover and partner fidelity. *Proceedings of the Royal Society B 282:20142925*. https://doi.org/10.1098/rspb.2014.2925
 
 Vollstädt et al. (2025). The role of insularity: Plants have few ornithophilous traits but are visited by morphologically more distinct hummingbirds in the Caribbean islands. *Functional Ecology 39*, 1678–1692. https://doi.org/10.1111/1365-2435.70068; versioned data https://doi.org/10.5281/zenodo.16760450.
+
+## Data sources
+
+| Source | Version and repository | Use |
+|---|---|---|
+| Lanuza et al. (2025), EuPPollNet: A European database of plant-pollinator networks | Zenodo v1.3.0, https://doi.org/10.5281/zenodo.15183272; corrected publisher GitHub tag | European network comparisons. Exact corrected interaction and metadata files pinned. |
+| Miličić et al. (2025), Dataset for EuPollTrait – Trait Data for 3,000 European Wild Bee and Hoverfly Species | Zenodo v1.0, https://doi.org/10.5281/zenodo.18032357 | Published species-mean ITD. Dataset deposit 23 December 2025; Scientific Data descriptor published 2 June 2026. |
+| Reji Chacko et al. (2025), Zurich garden pollinator data | EnviDat, https://doi.org/10.16904/envidat.676 | Measured morphology, effort and reproductive outcomes; resource identity and SHA256 pinned. |
+| Vollstädt et al. (2025), plant–hummingbird interactions and traits | Zenodo v2, https://doi.org/10.5281/zenodo.16760450 | Local bill-length similarity, exact small-web accounting and orientation; no independent count of overlapping Dalsgaard source. |
+| Webber (2023), Data from: Scale-dependent effects of landscape structure on pollinator traits, species interactions and pollination success | Zenodo record 7618753, https://zenodo.org/records/7618753 (repository displays Dryad DOI https://doi.org/10.5061/dryad.5qfttdz9q), v1 | Source and support audit only; no estimated reproductive effect. |
+
+Full dataset citation author lists and the rights/reuse audit remain author-review items. The Izu Figshare intake and other excluded external candidate datasets are documented in the supporting-information index, not counted as independent fitted analyses.

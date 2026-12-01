@@ -1,0 +1,56 @@
+{
+  "head_sha": "5ca4d82913d3a6b72190dafc09d70162229da4fa",
+  "method": "Read completed job logs; extract emitted result JSON; compare recursively to archived result (capacity reconstructs the 103 network rows). Numeric tolerance 1e-10 * max(1, abs(a), abs(b)); nonnumeric fields exact. Does not verify artifact ZIP bytes or independent original-data collection.",
+  "checks": [
+    {
+      "name": "bird_local",
+      "run_id": 46616691833,
+      "job_id": 142535527727,
+      "ledger": "results/20261201_external_hummingbird/local_bill_from_verified_job_log.json",
+      "exact_json_checked_result": true,
+      "differences_beyond_tolerance": 0
+    },
+    {
+      "name": "bird_orientation",
+      "run_id": 46616691616,
+      "job_id": 142535525794,
+      "ledger": "results/20261201_external_hummingbird/two_bird_orientation_from_verified_job_log.json",
+      "exact_json_checked_result": true,
+      "differences_beyond_tolerance": 0
+    },
+    {
+      "name": "bird_capacity",
+      "run_id": 46616691888,
+      "job_id": 142535527994,
+      "ledger": "results/20261201_external_hummingbird/finite_pool_capacity_from_verified_job_log.json",
+      "exact_json_checked_result": null,
+      "differences_beyond_tolerance": 0
+    },
+    {
+      "name": "zurich_allometry",
+      "run_id": 46616691906,
+      "job_id": 142535529067,
+      "ledger": "results/20261201_external_zurich/proboscis_allometry_from_verified_job_log.json",
+      "exact_json_checked_result": false,
+      "differences_beyond_tolerance": 0
+    },
+    {
+      "name": "zurich_joint",
+      "run_id": 46616691903,
+      "job_id": 142535527258,
+      "ledger": "results/20261201_external_zurich/measured_plant_identity_from_verified_job_log.json",
+      "exact_json_checked_result": null,
+      "differences_beyond_tolerance": 0
+    },
+    {
+      "name": "zurich_reproduction",
+      "run_id": 46616691952,
+      "job_id": 142535528295,
+      "ledger": "results/20261201_external_zurich/joint_reproduction_from_verified_job_log.json",
+      "exact_json_checked_result": null,
+      "differences_beyond_tolerance": 0
+    }
+  ],
+  "figure_audit_run": 46616691696,
+  "boundary_run": 46616691914
+}

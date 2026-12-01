@@ -47,3 +47,7 @@ The single fd manuscript now incorporates the independently sourced hummingbird 
 ## Final cross-guild evidence freeze (working author-review selection)
 
 The two-bird orientation diagnostic completed: one eligible illustrative web, 16 insufficient. This is not a new replicated finding. Keep the existing five main figures and archive the orientation as a textual/supplementary example. Use [the claim freeze](FD_SINGLE_PAPER_CLAIM_FREEZE_20261201.md) to prevent outcome-dependent promotion. Continue author-led manuscript review, complete bibliography/source citation and reproducibility/figure checks; no additional biological models unless a specific defect requires repair. The fd paper is not a direct island–mainland comparison, and the island chapter/S12 remain separate.
+
+## Functional Ecology working-copy preparation
+
+On 1 December the current draft was adapted to the numbered abstract, keywords, replication table, explicit data-source roster and supporting-information index required for initial author review. Six replay results matched archived summaries within tolerance; all 17 latest-head workflows completed successfully. See [author-review preparation](FD_FUNCTIONAL_ECOLOGY_AUTHOR_REVIEW_20261201.md). No scientific selector change, new ecological model or submission approval. Remaining: full bibliography and licensing, author verification and disclosures, anonymous package and permanent archive, final visual proof.
