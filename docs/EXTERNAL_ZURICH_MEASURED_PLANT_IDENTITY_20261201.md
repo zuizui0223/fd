@@ -13,3 +13,20 @@ Fix inclusion of a plant pair by >=10 distinct gardens and >=20 garden pairs wit
 ## Execution
 
 Analysis registered before measured quartet outcomes are inspected. The previous reproduction result is archived separately; nothing in it is changed.
+
+## Completed measured-morphology result
+
+Run [46541338941](https://github.com/zuizui0223/fd/actions/runs/46541338941), job 142280516151, head 4cbd0cbda38f0ebb2c2de8640439b0ae71603bea: success; source guard 46541338756 and synthetic tests passed. [Aggregate ledger](../results/20261201_external_zurich/measured_plant_identity_from_verified_job_log.json) recovered from completed job log. Artifact 15436616819 reported digest sha256:fca07bd3696e3ed6a9819aa91e06ca379185952f4c51fe02fb77ec68c7af6923; ZIP bytes not independently checked. All parent carrier/support assertions passed.
+
+| Pair | Quartets | Joint gain | Primary eligible? |
+|---|---:|---:|---|
+| Carrot–comfrey | 74 | 2.210706 | yes |
+| Carrot–radish | 186 | .159294 | yes |
+| Comfrey–radish | 69 | 1.437188 | yes |
+| Carrot–sainfoin | 17 | 1.265814 | no |
+| Comfrey–sainfoin | 1 | .095475 | no |
+| Radish–sainfoin | 13 | .998903 | no |
+
+Primary 329 quartets, 209 distinct garden pairs, 22 gardens, three fixed plants and three pair types, equally weighted by pair type. Same joint half-energy .498816, swapped 1.767879, difference 1.269062 [1.125265,1.410992], 71.8% smaller relative to exchanged pairing. All 9999 conditional garden-bootstrap draws valid; all 22 garden deletions positive [1.230540,1.304300]. Frozen robust-descriptive gate passed. Marginal ITD gain .679009 [.582319,.769566], proboscis 1.086961 [.969386,1.209237]; not co-primary tests or a tested between-axis contrast. The strict post-exclusion multi-taxon/multi-individual subset has 28 quartets, gain 1.389148 but insufficient garden pairs, descriptive only. Excluding comfrey leaves only carrot–radish (gain .159294), hence marked dependence of magnitude on sampled plant pair types; not a general effect of floral architecture. One-city fixed-plant case evidence, not an independent population-level or geographic replication, not the same distance scale as European cross-species mean absolute ITD. No causal or reproductive effect. Reproductive model negative results remain unchanged.
+
+Next bounded diagnostic: on the unchanged 329 quartets, test plant-specific proboscis residual alignment after fitting an equal-taxon mean log–log allometric relationship in other gardens (excluding both test gardens). Do not infer an independent functional mechanism from the raw marginal gains or use this follow-up to replace the primary measured result.
