@@ -1,0 +1,27 @@
+name: External hummingbird v2 network and morphology intake
+on:
+  pull_request:
+    paths:
+      - scripts/external_hummingbird_v2_intake.py
+      - .github/workflows/external-hummingbird-v2-intake.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  external:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install numpy pandas openpyxl
+      - run: python scripts/check_external_source_boundary.py
+      - run: python scripts/external_hummingbird_v2_intake.py --self-test
+      - run: python -u scripts/external_hummingbird_v2_intake.py --out /tmp/hummingbird_v2.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: external-hummingbird-v2-intake
+          path: /tmp/hummingbird_v2.json
+          if-no-files-found: error
