@@ -31,3 +31,5 @@ The one eligible network is an illustration of a different estimand; 16/17 fail 
 [Mathematical framework and constructed counterexample](FD_TRAIT_PARTITION_ALIGNMENT_FRAMEWORK_20261201.md). This appendix distinguishes the recorded link-weighted pool, trait partition and plant-identity alignment. It explicitly connects fixed-margin local distinct-pair gains to the link-weighted additive Rao between-plant distance, and records why the published empirical study-weighted gains are not interchangeable with the partition. The synthetic examples and code check no biological measurements. No change to the earlier S1–S11 evidence or five main figures.
 
 - Zurich measured normalized orientation extension: [protocol and result](EXTERNAL_ZURICH_NORMALIZED_ALIGNMENT_20261201.md). Main text reports the positive joint case and heterogeneity, Appendix S6 retains methods, fixed-pair support and marginal/strict diagnostics.
+
+- Zurich cross-fitted normalized mouthpart residual diagnostic: [protocol and result](EXTERNAL_ZURICH_NORMALIZED_ALLOMETRY_20261201.md). Substantive result and heterogeneity in main text; support, conditional bootstrap and refit details in S6.
