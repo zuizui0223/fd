@@ -116,6 +116,18 @@ Allometry fits taxon-mean log2 proboscis on taxon-mean log2 ITD with equal taxon
 
 Source overlap audit: match registered source identifiers and author/project signals, and compare all EuPPollNet 2016 records with the 24 garden coordinates. All 8,877 dated-2016 records have recorded coordinates and days; zero occur within 20 km and no registered metadata source signal was found. This is no detected overlap under the stated checks, not universal statistical independence.
 
+### Normalized measured joint alignment
+
+On the identical three eligible plant-pair types and 329 quartets, use the half-energy separations H1=H(A1,B1), H2=H(A2,B2), and original reciprocal gain G. Euclidean negative-type geometry yields |G|≤sqrt(H1 H2); C=G/sqrt(H1 H2) for both separations >10⁻¹². Individual weighting, shared-taxon exclusion and equal plant-pair-type means remain unchanged. Require ≥10 gardens and ≥20 garden pairs per fixed pair type, ≥15 gardens, ≥3 plants, ≥30 garden pairs and ≥2 pair types overall. Garden-product percentile intervals use 9,999 draws, with ≥95% valid and all leave-garden estimates positive. Primary is joint ITD/proboscis; marginal axes are descriptive, not additional primaries.
+
+| Axis | Mean C | Conditional interval | Leave-garden range |
+|---|---:|---:|---:|
+| Joint | 0.601574 | [0.534002, 0.682354] | [0.589793, 0.618534] |
+| ITD | 0.574341 | [0.509776, 0.650865] | [0.562396, 0.588686] |
+| Proboscis | 0.619460 | [0.543783, 0.709015] | [0.606264, 0.639403] |
+
+No undefined orientations on any axis. All 22 deletions and 9,999 draws valid. Joint pair means: carrot–comfrey 0.880582 (74 quartets), carrot–radish 0.180648 (186), comfrey–radish 0.743493 (69). Joint raw sign counts 259 positive, 70 negative, zero tied; the primary mean weights pair types equally. The strict 28-quartet subset yields 0.663849 but fails support (26 garden pairs; 4,057 valid draws; 16/18 estimable deletions). Single-city conditional case; do not compare the effect magnitude to European C as a tested regional or trait-dimensional difference. All original parent estimates and row gains replayed, with no reproductive outcome rerun.
+
 ## Appendix S7. Reproductive outcomes and feasibility
 
 For Zurich, use the recorded native endpoints separately: carrot seeds per assessed umbel; radish and sainfoin fruit proportions; comfrey fraction of flowers with seeds. Exclude flagged measurements as specified by the source and average within individual, then equally across individuals within garden. The baseline includes log1p legitimate adult bee captures and recorded richness, log observer-minutes, and mean log2 ITD and proboscis length. The full model adds joint morphological half-energy mismatch from other gardens of the same plant. Require ≥18 gardens, full rank and ≥8 residual degrees of freedom. Held-garden-out prediction recomputes all training reference pools excluding that garden.

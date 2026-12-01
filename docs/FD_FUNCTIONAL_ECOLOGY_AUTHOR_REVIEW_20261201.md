@@ -87,3 +87,7 @@ Author clarification implemented as an editorial revision on the current FD bran
 ## Normalized plant-contrast alignment revision
 
 The verified external-only PR #95 normalized diagnostic is added to the article Results, Methods, Abstract, Discussion and Figure 2C; full panels in S3/S12. Original 37 plotted estimates remain unchanged; four new ledger-linked estimates use the crossed-weight sensitivity ranges (not calibrated CIs). The strict four-roster and same-month limitations remain visible. No article A or island-B change. This candidate needs fresh CI/render and author review. A separate preregistered-after-discovery Zurich geometry check uses the fixed measured quartets and has no new result at this commit.
+
+## Measured morphology normalized diagnostic
+
+The original Zurich 329-quartet parent and all row gains replayed. After fixing CLI output-variable shadowing (failed run 46666208955; no output accepted), run 46666392354 succeeded. The fixed-pair joint normalized case mean +0.601574 [0.534002, 0.682354], all 22 deletions positive; strict subset failed support. The main manuscript and S6 now include the result and limits. The original negative reproductive result is unchanged. The five figures retain 41 ledger values (normalized Zurich in text, not a new figure). Full ledger archived from verified job log; artifact digest metadata checked, ZIP bytes not independently verified. No independent regional validation or new causal claim. New editorial build pending.
