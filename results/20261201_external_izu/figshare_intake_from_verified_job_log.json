@@ -1,0 +1,680 @@
+{
+  "receipt": {
+    "run_id": 46592676742,
+    "job_id": 142454114238,
+    "head_sha": "69481360565ae90f800df38e86d80fc28ee1ead7",
+    "artifact_id": 15460241536,
+    "reported_archive_digest": "sha256:133925e0d84827275586976d8f67f2fd0513bfcbe79058481a8f9745c31e4f48",
+    "archive_bytes_independently_checked": false
+  },
+  "result": {
+    "source": {
+      "article_id": 25025000,
+      "version": 1,
+      "doi": "10.6084/m9.figshare.25025000.v1",
+      "title": "Data and code from: Loss of functional diversity rather than species diversity of pollinators decreases community-wide trait matching and pollination function",
+      "metadata_sha256": "2a3607fc3188f14f3806ab57389230a2927c4c12bffcb80f0403ee4bb99f0dde",
+      "license": {
+        "value": 1,
+        "name": "CC BY 4.0",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "api": "https://api.figshare.com/v2/articles/25025000/versions/1"
+    },
+    "files": [
+      {
+        "name": "code.R",
+        "file_id": 44120978,
+        "size": 21836,
+        "download_url": "https://ndownloader.figshare.com/files/44120978",
+        "receipt": {
+          "bytes": 21836,
+          "md5": "de20726bd7899b2c1a0bcc66f1543a71",
+          "sha256": "2434867ef108f09d9ac36ec69d2c7972265f0160ca454b5025d6bd494de5a91a",
+          "publisher_md5": "de20726bd7899b2c1a0bcc66f1543a71"
+        },
+        "inventory": {
+          "bytes": 21836,
+          "sha256": "2434867ef108f09d9ac36ec69d2c7972265f0160ca454b5025d6bd494de5a91a",
+          "status": "inventory_only_no_execution"
+        },
+        "status": "verified_bytes"
+      },
+      {
+        "name": "data_main.csv",
+        "file_id": 44120981,
+        "size": 20817,
+        "download_url": "https://ndownloader.figshare.com/files/44120981",
+        "receipt": {
+          "bytes": 20817,
+          "md5": "63415103b856323ff4d9c8ce4d3ab835",
+          "sha256": "b508f9d1314c48d1eb7cee33b636d42b78c6808d841ce046b66c336a59764f39",
+          "publisher_md5": "63415103b856323ff4d9c8ce4d3ab835"
+        },
+        "inventory": {
+          "bytes": 20817,
+          "sha256": "b508f9d1314c48d1eb7cee33b636d42b78c6808d841ce046b66c336a59764f39",
+          "schema": {
+            "rows": 40,
+            "original_header": [
+              "",
+              "site",
+              "season",
+              "richness",
+              "D",
+              "FRic",
+              "FEve",
+              "FDQ",
+              "FDis",
+              "TM_z",
+              "FG_Pol_z",
+              "FG_Pla_z",
+              "TM_mean",
+              "TM_sd",
+              "TM_upper",
+              "TM_lower",
+              "FG_Pol_mean",
+              "FG_Pol_sd",
+              "FG_Pol_upper",
+              "FG_Pol_lower",
+              "FG_Pla_mean",
+              "FG_Pla_sd",
+              "FG_Pla_upper",
+              "FG_Pla_lower",
+              "connectance",
+              "weighted.NODF",
+              "Shannon.diversity",
+              "H2",
+              "niche.overlap.HL",
+              "niche.overlap.LL",
+              "modularity",
+              "interaction.evenness",
+              "dist",
+              "area"
+            ],
+            "parsed_columns": [
+              "Unnamed: 0",
+              "site",
+              "season",
+              "richness",
+              "D",
+              "FRic",
+              "FEve",
+              "FDQ",
+              "FDis",
+              "TM_z",
+              "FG_Pol_z",
+              "FG_Pla_z",
+              "TM_mean",
+              "TM_sd",
+              "TM_upper",
+              "TM_lower",
+              "FG_Pol_mean",
+              "FG_Pol_sd",
+              "FG_Pol_upper",
+              "FG_Pol_lower",
+              "FG_Pla_mean",
+              "FG_Pla_sd",
+              "FG_Pla_upper",
+              "FG_Pla_lower",
+              "connectance",
+              "weighted.NODF",
+              "Shannon.diversity",
+              "H2",
+              "niche.overlap.HL",
+              "niche.overlap.LL",
+              "modularity",
+              "interaction.evenness",
+              "dist",
+              "area"
+            ],
+            "encoding": "utf-8-sig",
+            "delimiter": ",",
+            "columns": {
+              "Unnamed: 0": {
+                "nonmissing": 40,
+                "distinct_nonmissing": 40,
+                "numeric_parseable": 40
+              },
+              "site": {
+                "nonmissing": 40,
+                "distinct_nonmissing": 8,
+                "numeric_parseable": 0
+              },
+              "season": {
+                "nonmissing": 40,
+                "distinct_nonmissing": 5,
+                "numeric_parseable": 40
+              },
+              "richness": {
+                "nonmissing": 40,
+                "distinct_nonmissing": 22,
+                "numeric_parseable": 40
+              },
+              "D": {
+                "nonmissing": 40,
+                "distinct_nonmissing": 40,
+                "numeric_parseable": 40
+              },
+              "FRic": {
+                "nonmissing": 40,
+                "distinct_nonmissing": 40,
+                "numeric_parseable": 40
+              },
+              "FEve": {
+                "nonmissing": 40,
+                "distinct_nonmissing": 40,
+                "numeric_parseable": 40
+              },
+              "FDQ": {
+                "nonmissing": 40,
+                "distinct_nonmissing": 40,
+                "numeric_parseable": 40
+              },
+              "FDis": {
+                "nonmissing": 40,
+                "distinct_nonmissing": 40,
+                "numeric_parseable": 40
+              },
+              "TM_z": {
+                "nonmissing": 40,
+                "distinct_nonmissing": 40,
+                "numeric_parseable": 40
+              },
+              "FG_Pol_z": {
+                "nonmissing": 40,
+                "distinct_nonmissing": 40,
+                "numeric_parseable": 40
+              },
+              "FG_Pla_z": {
+                "nonmissing": 40,
+                "distinct_nonmissing": 40,
+                "numeric_parseable": 40
+              },
+              "TM_mean": {
+                "nonmissing": 40,
+                "distinct_nonmissing": 40,
+                "numeric_parseable": 40
+              },
+              "TM_sd": {
+                "nonmissing": 40,
+                "distinct_nonmissing": 40,
+                "numeric_parseable": 40
+              },
+              "TM_upper": {
+                "nonmissing": 40,
+                "distinct_nonmissing": 40,
+                "numeric_parseable": 40
+              },
+              "TM_lower": {
+                "nonmissing": 40,
+                "distinct_nonmissing": 40,
+                "numeric_parseable": 40
+              },
+              "FG_Pol_mean": {
+                "nonmissing": 40,
+                "distinct_nonmissing": 40,
+                "numeric_parseable": 40
+              },
+              "FG_Pol_sd": {
+                "nonmissing": 40,
+                "distinct_nonmissing": 40,
+                "numeric_parseable": 40
+              },
+              "FG_Pol_upper": {
+                "nonmissing": 40,
+                "distinct_nonmissing": 40,
+                "numeric_parseable": 40
+              },
+              "FG_Pol_lower": {
+                "nonmissing": 40,
+                "distinct_nonmissing": 40,
+                "numeric_parseable": 40
+              },
+              "FG_Pla_mean": {
+                "nonmissing": 40,
+                "distinct_nonmissing": 40,
+                "numeric_parseable": 40
+              },
+              "FG_Pla_sd": {
+                "nonmissing": 40,
+                "distinct_nonmissing": 40,
+                "numeric_parseable": 40
+              },
+              "FG_Pla_upper": {
+                "nonmissing": 40,
+                "distinct_nonmissing": 40,
+                "numeric_parseable": 40
+              },
+              "FG_Pla_lower": {
+                "nonmissing": 40,
+                "distinct_nonmissing": 40,
+                "numeric_parseable": 40
+              },
+              "connectance": {
+                "nonmissing": 40,
+                "distinct_nonmissing": 40,
+                "numeric_parseable": 40
+              },
+              "weighted.NODF": {
+                "nonmissing": 40,
+                "distinct_nonmissing": 40,
+                "numeric_parseable": 40
+              },
+              "Shannon.diversity": {
+                "nonmissing": 40,
+                "distinct_nonmissing": 40,
+                "numeric_parseable": 40
+              },
+              "H2": {
+                "nonmissing": 40,
+                "distinct_nonmissing": 40,
+                "numeric_parseable": 40
+              },
+              "niche.overlap.HL": {
+                "nonmissing": 40,
+                "distinct_nonmissing": 40,
+                "numeric_parseable": 40
+              },
+              "niche.overlap.LL": {
+                "nonmissing": 40,
+                "distinct_nonmissing": 40,
+                "numeric_parseable": 40
+              },
+              "modularity": {
+                "nonmissing": 40,
+                "distinct_nonmissing": 40,
+                "numeric_parseable": 40
+              },
+              "interaction.evenness": {
+                "nonmissing": 40,
+                "distinct_nonmissing": 40,
+                "numeric_parseable": 40
+              },
+              "dist": {
+                "nonmissing": 40,
+                "distinct_nonmissing": 6,
+                "numeric_parseable": 40
+              },
+              "area": {
+                "nonmissing": 40,
+                "distinct_nonmissing": 6,
+                "numeric_parseable": 40
+              }
+            }
+          },
+          "status": "tabular_schema"
+        },
+        "status": "verified_bytes"
+      },
+      {
+        "name": "data_pollen.csv",
+        "file_id": 44120984,
+        "size": 102464,
+        "download_url": "https://ndownloader.figshare.com/files/44120984",
+        "receipt": {
+          "bytes": 102464,
+          "md5": "308d29e434afd392924300da7aa9db42",
+          "sha256": "b78537aada9a61600d173a260d9deb206423d5dca7ac4260b4cb051b8a29e173",
+          "publisher_md5": "308d29e434afd392924300da7aa9db42"
+        },
+        "inventory": {
+          "bytes": 102464,
+          "sha256": "b78537aada9a61600d173a260d9deb206423d5dca7ac4260b4cb051b8a29e173",
+          "schema": {
+            "rows": 572,
+            "original_header": [
+              "",
+              "site",
+              "season",
+              "plant",
+              "order",
+              "family",
+              "pollen",
+              "pollen_z",
+              "tube",
+              "visit_z",
+              "TM_z",
+              "FG_pla_z",
+              "TM_sp",
+              "FG_Pla_sp"
+            ],
+            "parsed_columns": [
+              "Unnamed: 0",
+              "site",
+              "season",
+              "plant",
+              "order",
+              "family",
+              "pollen",
+              "pollen_z",
+              "tube",
+              "visit_z",
+              "TM_z",
+              "FG_pla_z",
+              "TM_sp",
+              "FG_Pla_sp"
+            ],
+            "encoding": "utf-8-sig",
+            "delimiter": ",",
+            "columns": {
+              "Unnamed: 0": {
+                "nonmissing": 572,
+                "distinct_nonmissing": 572,
+                "numeric_parseable": 572
+              },
+              "site": {
+                "nonmissing": 572,
+                "distinct_nonmissing": 8,
+                "numeric_parseable": 0
+              },
+              "season": {
+                "nonmissing": 572,
+                "distinct_nonmissing": 5,
+                "numeric_parseable": 572
+              },
+              "plant": {
+                "nonmissing": 572,
+                "distinct_nonmissing": 10,
+                "numeric_parseable": 0
+              },
+              "order": {
+                "nonmissing": 572,
+                "distinct_nonmissing": 9,
+                "numeric_parseable": 0
+              },
+              "family": {
+                "nonmissing": 572,
+                "distinct_nonmissing": 9,
+                "numeric_parseable": 0
+              },
+              "pollen": {
+                "nonmissing": 572,
+                "distinct_nonmissing": 258,
+                "numeric_parseable": 572
+              },
+              "pollen_z": {
+                "nonmissing": 572,
+                "distinct_nonmissing": 395,
+                "numeric_parseable": 572
+              },
+              "tube": {
+                "nonmissing": 572,
+                "distinct_nonmissing": 67,
+                "numeric_parseable": 572
+              },
+              "visit_z": {
+                "nonmissing": 571,
+                "distinct_nonmissing": 110,
+                "numeric_parseable": 571
+              },
+              "TM_z": {
+                "nonmissing": 572,
+                "distinct_nonmissing": 38,
+                "numeric_parseable": 572
+              },
+              "FG_pla_z": {
+                "nonmissing": 572,
+                "distinct_nonmissing": 38,
+                "numeric_parseable": 572
+              },
+              "TM_sp": {
+                "nonmissing": 493,
+                "distinct_nonmissing": 105,
+                "numeric_parseable": 493
+              },
+              "FG_Pla_sp": {
+                "nonmissing": 448,
+                "distinct_nonmissing": 95,
+                "numeric_parseable": 448
+              }
+            }
+          },
+          "status": "tabular_schema"
+        },
+        "status": "verified_bytes"
+      },
+      {
+        "name": "data_sp_plant.csv",
+        "file_id": 44120987,
+        "size": 73810,
+        "download_url": "https://ndownloader.figshare.com/files/44120987",
+        "receipt": {
+          "bytes": 73810,
+          "md5": "66eaacdc0af918fb181ebdfaf3dfec42",
+          "sha256": "d3c59dd1cdc847f910530338eac9fe24e02c4f5ca11a51d7111861ce9b808e04",
+          "publisher_md5": "66eaacdc0af918fb181ebdfaf3dfec42"
+        },
+        "inventory": {
+          "bytes": 73810,
+          "sha256": "d3c59dd1cdc847f910530338eac9fe24e02c4f5ca11a51d7111861ce9b808e04",
+          "schema": {
+            "rows": 322,
+            "original_header": [
+              "",
+              "siteid",
+              "season",
+              "plant",
+              "order",
+              "family",
+              "FG_Pla_sp_z",
+              "d_Pla_sp_z",
+              "TM_sp_z",
+              "TM_sp",
+              "TM_sp_lower",
+              "TM_sp_upper",
+              "tube",
+              "richness",
+              "D",
+              "FRic",
+              "FEve",
+              "FDQ"
+            ],
+            "parsed_columns": [
+              "Unnamed: 0",
+              "siteid",
+              "season",
+              "plant",
+              "order",
+              "family",
+              "FG_Pla_sp_z",
+              "d_Pla_sp_z",
+              "TM_sp_z",
+              "TM_sp",
+              "TM_sp_lower",
+              "TM_sp_upper",
+              "tube",
+              "richness",
+              "D",
+              "FRic",
+              "FEve",
+              "FDQ"
+            ],
+            "encoding": "utf-8-sig",
+            "delimiter": ",",
+            "columns": {
+              "Unnamed: 0": {
+                "nonmissing": 322,
+                "distinct_nonmissing": 322,
+                "numeric_parseable": 322
+              },
+              "siteid": {
+                "nonmissing": 322,
+                "distinct_nonmissing": 8,
+                "numeric_parseable": 322
+              },
+              "season": {
+                "nonmissing": 322,
+                "distinct_nonmissing": 5,
+                "numeric_parseable": 322
+              },
+              "plant": {
+                "nonmissing": 322,
+                "distinct_nonmissing": 80,
+                "numeric_parseable": 0
+              },
+              "order": {
+                "nonmissing": 322,
+                "distinct_nonmissing": 22,
+                "numeric_parseable": 0
+              },
+              "family": {
+                "nonmissing": 322,
+                "distinct_nonmissing": 35,
+                "numeric_parseable": 0
+              },
+              "FG_Pla_sp_z": {
+                "nonmissing": 247,
+                "distinct_nonmissing": 247,
+                "numeric_parseable": 247
+              },
+              "d_Pla_sp_z": {
+                "nonmissing": 322,
+                "distinct_nonmissing": 322,
+                "numeric_parseable": 322
+              },
+              "TM_sp_z": {
+                "nonmissing": 322,
+                "distinct_nonmissing": 322,
+                "numeric_parseable": 322
+              },
+              "TM_sp": {
+                "nonmissing": 322,
+                "distinct_nonmissing": 317,
+                "numeric_parseable": 322
+              },
+              "TM_sp_lower": {
+                "nonmissing": 322,
+                "distinct_nonmissing": 319,
+                "numeric_parseable": 322
+              },
+              "TM_sp_upper": {
+                "nonmissing": 322,
+                "distinct_nonmissing": 317,
+                "numeric_parseable": 322
+              },
+              "tube": {
+                "nonmissing": 322,
+                "distinct_nonmissing": 190,
+                "numeric_parseable": 322
+              },
+              "richness": {
+                "nonmissing": 322,
+                "distinct_nonmissing": 22,
+                "numeric_parseable": 322
+              },
+              "D": {
+                "nonmissing": 322,
+                "distinct_nonmissing": 40,
+                "numeric_parseable": 322
+              },
+              "FRic": {
+                "nonmissing": 322,
+                "distinct_nonmissing": 40,
+                "numeric_parseable": 322
+              },
+              "FEve": {
+                "nonmissing": 322,
+                "distinct_nonmissing": 40,
+                "numeric_parseable": 322
+              },
+              "FDQ": {
+                "nonmissing": 322,
+                "distinct_nonmissing": 40,
+                "numeric_parseable": 322
+              }
+            }
+          },
+          "status": "tabular_schema"
+        },
+        "status": "verified_bytes"
+      },
+      {
+        "name": "data_sp_pollinator.csv",
+        "file_id": 44120990,
+        "size": 81619,
+        "download_url": "https://ndownloader.figshare.com/files/44120990",
+        "receipt": {
+          "bytes": 81619,
+          "md5": "a044cffeb31b128c96d7f88dfd72c852",
+          "sha256": "261a59febc28f7bdfc7fa6e489f3d0fef0947adcce35cb3f30ef00a44a49c627",
+          "publisher_md5": "a044cffeb31b128c96d7f88dfd72c852"
+        },
+        "inventory": {
+          "bytes": 81619,
+          "sha256": "261a59febc28f7bdfc7fa6e489f3d0fef0947adcce35cb3f30ef00a44a49c627",
+          "schema": {
+            "rows": 920,
+            "original_header": [
+              "",
+              "siteid",
+              "season",
+              "insect",
+              "order",
+              "family",
+              "FG_Pol_sp_z",
+              "d_Pol_sp_z"
+            ],
+            "parsed_columns": [
+              "Unnamed: 0",
+              "siteid",
+              "season",
+              "insect",
+              "order",
+              "family",
+              "FG_Pol_sp_z",
+              "d_Pol_sp_z"
+            ],
+            "encoding": "utf-8-sig",
+            "delimiter": ",",
+            "columns": {
+              "Unnamed: 0": {
+                "nonmissing": 920,
+                "distinct_nonmissing": 920,
+                "numeric_parseable": 920
+              },
+              "siteid": {
+                "nonmissing": 920,
+                "distinct_nonmissing": 8,
+                "numeric_parseable": 920
+              },
+              "season": {
+                "nonmissing": 920,
+                "distinct_nonmissing": 5,
+                "numeric_parseable": 920
+              },
+              "insect": {
+                "nonmissing": 920,
+                "distinct_nonmissing": 209,
+                "numeric_parseable": 0
+              },
+              "order": {
+                "nonmissing": 920,
+                "distinct_nonmissing": 11,
+                "numeric_parseable": 0
+              },
+              "family": {
+                "nonmissing": 920,
+                "distinct_nonmissing": 58,
+                "numeric_parseable": 0
+              },
+              "FG_Pol_sp_z": {
+                "nonmissing": 533,
+                "distinct_nonmissing": 533,
+                "numeric_parseable": 533
+              },
+              "d_Pol_sp_z": {
+                "nonmissing": 920,
+                "distinct_nonmissing": 920,
+                "numeric_parseable": 920
+              }
+            }
+          },
+          "status": "tabular_schema"
+        },
+        "status": "verified_bytes"
+      }
+    ],
+    "verified_files": 5
+  }
+}
