@@ -1,0 +1,33 @@
+# Single fd manuscript: submission preparation decision — 1 December 2026
+
+Author direction: submit one fd paper, not a two-paper programme. The scientific selector is the integrated visitor-morphology manuscript in PR #92, together with its stacked evidence history. Keep the original fd/island source-first policy. Do not import Chapter 1 S12, or make that chapter's publication a prerequisite. An optional companion-paper citation is an author-review item, not part of the current draft's empirical argument.
+
+## One paper, one biological question
+
+**Plant-specific conservation of visitor morphology across spatial taxon turnover**
+
+Why can plants retain morphological similarity of their observed visitors across geography even as the visitor taxa change, and how is that pattern structured by visitor taxonomic identity?
+
+| Role | Evidence to keep in this paper |
+|---|---|
+| Primary macroecological result | European cross-site exclusive ITD distance, 19,618 comparisons, 16.7% smaller than the locally degree/overlap-conditioned reference. Within-site 4,390 records, 21.4% smaller. Linked-survey and plant-genus resampling and discovery-linked exclusion. |
+| Plant-specific alignment | Same-four-roster reciprocal plant matching, 23,633 quartets, 19.6% distance reduction; distinguish alignment of plant contrasts from absolute distributional stability. |
+| Taxonomic structure | Bombus-status composition term .066223 on unchanged common support; arithmetic 60.7% of signed gain, not causal contribution. Binary matching and rarefied nearest-size coverage. Preserve non-Bombus, tail and symmetry primary non-support. |
+| Measured extension | Zurich 329 quartets, 22 gardens, three fixed plant pair types, joint half-energy gain 1.269062 and allometric residual .036594. No detected source overlap under registered audit; no population-level or global replication claim. |
+| Functional boundary | Zurich reproductive prediction worsens in all three estimable outcomes; sainfoin and NZ below support. No selective rescue or functional-equivalence claim. |
+
+Use the existing four figures and integrated manuscript, not a new omnibus paper made from unrelated estimands. Preserve the supporting evidence ledgers and all negative/nonestimable panels. Prior external-only GIFT floral assembly, rewards, other guilds and island-network feasibility are not forced into this article: they have different endpoints or inadequate support. #85 remains an archived readiness route, no second active submission or new intake requested.
+
+## Submission readiness (not submission authorization)
+
+- [x] Working English manuscript and four figures exist. Exact figure values and 30 plotted rows passed the prior numeric audit.
+- [x] Source ownership and Zurich–European overlap candidate audit documented.
+- [x] Targeted nearest-neighbour literature positioning and reciprocal-contrast mathematical interpretation recorded.
+- [ ] Author-led scientific/prose review and final title/abstract; no unverified claim of first discovery or causal filtering.
+- [ ] Full bibliography and source/data citations verified against publisher records, targeted comparison to closest phenology and trait-turnover studies, formal author list.
+- [ ] Independent output archive receipt checks and reproducibility review; preserve honest provenance limitations, inspect all figures visually and package methods/supplement.
+- [ ] Confirm actual journal instructions and data/AI disclosure requirements at preparation time; author verification and approval.
+- [ ] Choose final target; Functional Ecology is the current working first-shot recommendation, with Journal of Animal Ecology a possible alternative, not a decision or prediction of acceptance.
+- [ ] Final author-approved submission package, no submission without authorization.
+
+No new biological analysis is required to progress these editorial gates. Additional work only if it addresses a specific identified scientific or reproducibility problem, not to enlarge the scope or recover significance. Do not merge stacked draft PRs into main until their ancestry, audits and author approval have been checked. No actual journal submission in this commit.
