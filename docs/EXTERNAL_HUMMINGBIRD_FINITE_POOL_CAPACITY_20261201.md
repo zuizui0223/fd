@@ -13,3 +13,20 @@ At fixed row AND column degrees, T is constant. Enumerate the admissible labeled
 For all 103 matrices report carrier loss, network richness, aggregate observed T/W/B/B:T by publisher region; exact capacity counts and summary among <=4-bird networks by region/richness. These are finite observed-web accounting, not estimates of island effects. Do not compare raw distance magnitude with the bee metric or infer actual absence, historical loss, resource accessibility or reproduction. Separate low pool-distance T from low feasible allocation range, and distinguish a small community's structural identifiability from its ecological differentiation. Preserve original local positive result and regional nonestimability.
 
 Synthetic validation: enumerate all labeled matrices for small hand-built degree configurations independently of the DP; check counts, min/mean/max, weighted distance identity, invariant two-bird case with positive B, and an example with variable allocation for three birds. No data-derived result before this registration.
+
+## Completed exact capacity accounting
+
+Run [46613176405](https://github.com/zuizui0223/fd/actions/runs/46613176405), job 142523333957, head 305e99e05fd6ab8a44c8f167e6546419e806287a: success. Source guard and synthetic exact-versus-brute-force tests passed. [Aggregate ledger](../results/20261201_external_hummingbird/finite_pool_capacity_from_verified_job_log.json) recovered from completed job log, including all 103 network summaries. Artifact 15468602599 reported SHA256 af2e03c8f75c95a60c8ff58ac0ddace2a4847c447d2fae0a37c69262b6a4bd18; archive ZIP bytes not independently checked. All 103 webs nonempty, 4784 carrier links/4797 original links. All 30 webs with at most four carrier birds enumerated without state-cap failures. Nineteen of 30 have invariant B (16 have B>0), all 19 with one/two birds; 11 with three/four birds have variable B.
+
+| Publisher region | Webs | Median T | Median B | Median B/T (T>0) |
+|---|---:|---:|---:|---:|
+| Caribbean | 19 | .529303 | .197787 | .466667 (17 defined) |
+| Andes | 21 | .600750 | .201099 | .369955 |
+| Lowland South America | 41 | .394380 | .131320 | .354004 |
+| North & Central America | 22 | .309321 | .098711 | .321229 |
+
+These are separate network medians, not the ratio of region-median B to region-median T. Caribbean T is not uniformly lower than the other strata. All 19 Caribbean webs met the exact enumeration bound; 15 invariant (13 with B>0; 2 with T=B=0), four variable (two positive/two negative observed-minus-uniform-mean B gains; range -.036029 to .052823). The four variable webs have median attainable range .099836 and median relative position .502147. No regional contrast, calibrated significance, or evidence of universal stronger/weaker filtering. Only two source references in Caribbean; observations are networks, not independent island replicates.
+
+## Algebraic explanation and inference ceiling
+
+For two carrier species with log-bill distance delta, let a and b count the plants visited exclusively by each species and h count plants visited by both. Then L=a+b+2h, c1=a+h, c2=b+h, T=2 delta c1 c2/L^2, W=h delta/L, and B=T-W. Given binary row and column degrees, a,b,h are fixed. Therefore the overall among-plant differentiation B and B/T (when T>0) are invariant even though the identity of singleton plants allocated to each bird may change. If every plant has one recorded bird, B/T=1 (provided T>0); neither strong matching nor its absence follows. Invariant B is not evidence that no rewiring is possible: some graphs have many admissible assignments. This is a statement about a scalar magnitude statistic conditional on observed margins, not a theorem that plant choice itself is unidentifiable. A separately registered two-bird corolla-orientation diagnostic can examine the latter aspect on exact trait-linked singleton plants without relaxing the earlier regional or local gates.

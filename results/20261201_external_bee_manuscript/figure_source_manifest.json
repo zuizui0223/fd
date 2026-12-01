@@ -1,5 +1,5 @@
 {
-  "source_commit": "ceb7d68f1ec0290a192ecea105e6537b281c1536",
+  "source_commit": "305e99e05fd6ab8a44c8f167e6546419e806287a",
   "figures": [
     {
       "id": "fig1",
@@ -603,7 +603,154 @@
         }
       ],
       "foot": "A/B: conditional garden bootstrap on fixed plant pairs; individual pair means lack intervals. C: negative values = worse prediction. Sainfoin below support."
+    },
+    {
+      "id": "fig5",
+      "title": "Hummingbird morphology and the finite-web boundary",
+      "panels": [
+        {
+          "label": "A",
+          "title": "Local bill-length similarity",
+          "axis": "Null minus observed (absolute log2 bill length)",
+          "min": -0.03,
+          "max": 0.13,
+          "ticks": [
+            0,
+            0.025,
+            0.05,
+            0.075,
+            0.1,
+            0.125
+          ],
+          "rows": [
+            {
+              "label": "Hummingbird primary",
+              "value": 0.06307628429994723,
+              "interval": [
+                0.02362367151830586,
+                0.10652878495902393
+              ],
+              "note": "946 records; 70 networks; 36 reference components",
+              "source": {
+                "file": "results/20261201_external_hummingbird/local_bill_from_verified_job_log.json",
+                "value_path": "result.primary.estimate",
+                "interval_path": "result.primary.crossed_component_plant_genus_ci",
+                "multiplier": 1
+              }
+            }
+          ]
+        },
+        {
+          "label": "B",
+          "title": "Observed between-plant share of total distance",
+          "axis": "Median B/T among networks with T > 0 (%)",
+          "min": 0,
+          "max": 65,
+          "ticks": [
+            0,
+            10,
+            20,
+            30,
+            40,
+            50,
+            60
+          ],
+          "digits": 1,
+          "rows": [
+            {
+              "label": "Caribbean",
+              "value": 46.666666666666664,
+              "interval": null,
+              "note": "17 / 19 defined",
+              "source": {
+                "file": "results/20261201_external_hummingbird/finite_pool_capacity_from_verified_job_log.json",
+                "value_path": "result.region_descriptive.Caribbean islands.median_between_share",
+                "interval_path": null,
+                "multiplier": 100
+              }
+            },
+            {
+              "label": "Andes",
+              "value": 36.995533839801794,
+              "interval": null,
+              "note": "21 networks",
+              "source": {
+                "file": "results/20261201_external_hummingbird/finite_pool_capacity_from_verified_job_log.json",
+                "value_path": "result.region_descriptive.Andes.median_between_share",
+                "interval_path": null,
+                "multiplier": 100
+              }
+            },
+            {
+              "label": "Lowland South America",
+              "value": 35.40043535685135,
+              "interval": null,
+              "note": "41 networks",
+              "source": {
+                "file": "results/20261201_external_hummingbird/finite_pool_capacity_from_verified_job_log.json",
+                "value_path": "result.region_descriptive.Lowland South America.median_between_share",
+                "interval_path": null,
+                "multiplier": 100
+              }
+            },
+            {
+              "label": "North & Central America",
+              "value": 32.122926625603164,
+              "interval": null,
+              "note": "22 networks",
+              "source": {
+                "file": "results/20261201_external_hummingbird/finite_pool_capacity_from_verified_job_log.json",
+                "value_path": "result.region_descriptive.North & Central America.median_between_share",
+                "interval_path": null,
+                "multiplier": 100
+              }
+            }
+          ]
+        },
+        {
+          "label": "C",
+          "title": "Exact fixed-margin capacity in Caribbean webs",
+          "axis": "Number of networks (n = 19)",
+          "min": 0,
+          "max": 19,
+          "ticks": [
+            0,
+            5,
+            10,
+            15,
+            19
+          ],
+          "digits": 0,
+          "rows": [
+            {
+              "label": "Invariant differentiation magnitude",
+              "value": 15,
+              "interval": null,
+              "note": "13 with positive B",
+              "source": {
+                "file": "results/20261201_external_hummingbird/finite_pool_capacity_from_verified_job_log.json",
+                "value_path": "result.region_descriptive.Caribbean islands.invariant_small_webs",
+                "interval_path": null,
+                "multiplier": 1
+              }
+            },
+            {
+              "label": "Variable differentiation magnitude",
+              "value": 4,
+              "interval": null,
+              "note": "Mixed signs of observed-minus-expected B",
+              "source": {
+                "file": "results/20261201_external_hummingbird/finite_pool_capacity_from_verified_job_log.json",
+                "value_path": "result.region_descriptive.Caribbean islands.variable_small_webs",
+                "interval_path": null,
+                "multiplier": 1
+              }
+            }
+          ]
+        }
+      ],
+      "foot": "A: crossed reference-component × plant-genus interval. B/C: descriptive network summaries, no regional inference. B/T differs from the primary distinct-pair metric."
     }
   ],
-  "scope": "Exact archived aggregate values, signed orientation and scale documented. No new model or pooled inference."
+  "scope": "Exact archived aggregate values, signed orientation and scale documented. No pooled inference; includes separately sourced hummingbird local and descriptive finite-web results."
 }
