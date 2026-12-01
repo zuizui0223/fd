@@ -57,12 +57,12 @@ def parse_refs(text):
         if not year:raise ValueError("Reference year unresolved")
         title=(line[:year.start()].rstrip(". ") if doi=="10.1111/geb.70054" else line[year.end():].split(" *",1)[0].rstrip(". "))
         rows.append({"doi":doi,"draft_year":int(year[1]),"draft_title":title,"draft_author_label":line[:year.start()].strip()})
-    assert len(rows)==len({r["doi"] for r in rows})==22
+    assert len(rows)==len({r["doi"] for r in rows})==24
     return rows
 def self_test():
     assert norm("plant–pollinator") == norm("plant-pollinator")
     assert norm("A &amp; B")==norm("A & B")
-    assert len(parse_refs(MAN.read_text()))==22
+    assert len(parse_refs(MAN.read_text()))==24
     print("FD_EDITORIAL_REFERENCE_SELF_TEST_PASS",flush=True)
 def main():
     p=argparse.ArgumentParser();p.add_argument("--self-test",action="store_true");p.add_argument("--out",type=Path);a=p.parse_args()

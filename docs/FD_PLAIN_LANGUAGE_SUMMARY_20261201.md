@@ -6,7 +6,7 @@ Using published European records, we found that different bee species visiting t
 
 We found a related pattern in hummingbirds, for which earlier work has shown that bills and flowers often match in length. In larger recorded communities, birds visiting the same plant tended to have more similar bill lengths than expected from rearranging links.
 
-Small communities pose a special challenge. In most of the Caribbean networks we examined, the total amount of difference in bill length between plants was unchanged by any rearrangement that kept the numbers of partners fixed. The plants associated with particular birds could still change. A large difference in shape between plants' visitors does not necessarily tell us how those partnerships are organised.
+Small communities pose a special challenge. In most of the Caribbean networks we examined, the total amount of difference in bill length between plants was unchanged by any rearrangement that kept the numbers of partners fixed. The plants associated with particular birds could still change. For example, two plants could receive a short-billed bird and a long-billed bird, or the other way round. The difference in bill length between their visitors would be the same, but the partnerships would be reversed. This is why measuring trait diversity alone cannot tell us how those partnerships are organised.
 
 Our findings help separate changes in animal species, changes in their shapes, and changes in which plants they visit. Understanding these distinctions is important for assessing how interactions might reorganise as communities change, but it does not show that different visitors provide the same pollination service.
 

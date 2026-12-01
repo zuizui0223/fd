@@ -21,3 +21,7 @@ Closest comparisons:
 - Case 2026 (10.1111/1365-2435.70415, first published 24 July 2026; corrected author name August 2026) examined historical/extant bill–flower matching and contemporary interaction outcomes in Hawaii. Our networks neither reconstruct loss nor establish evolutionary consequences.
 
 No claim of first trait matching, functional equivalence, actual absence, or measured pollination service. The paper stays external-only; island S12 unchanged. No external correspondence, reviewer requests or submission.
+
+## Unified ecological interpretation
+
+The main result is not another demonstration of standard alpha–beta functional diversity partitioning (de Bello et al. 2009, 2010). Instead, the three properties of a recorded network are its pooled trait variation, the partition of that variation among plant-associated rosters, and the alignment of those contrasts across sites. [Appendix S12](FD_TRAIT_PARTITION_ALIGNMENT_FRAMEWORK_20261201.md) connects the two existing estimands exactly under matched within-web weights and demonstrates that the same B can coexist with reversed plant assignments. The local study-weighted results cannot be algebraically substituted for the link-weighted B. Caribbean capacity is conditional diagnostic power, not ecological impossibility of reassembly. No empirical endpoint or estimate changed; no new island paper or inferred insularity effect.
