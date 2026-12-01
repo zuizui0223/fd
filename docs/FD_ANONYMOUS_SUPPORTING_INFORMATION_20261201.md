@@ -1,0 +1,198 @@
+# Supporting Information
+
+## Morphological continuity and constraints in the spatial reassembly of plant–visitor interactions
+
+This supplement accompanies the article of the same title. All analyses re-use externally published observations. The original discovery, protocol-defined validation and subsequent diagnostics are distinguished throughout. The units are repeated combinations of plants, visitors and networks, not independently sampled individuals or islands. Intervals are conditional on the source and analysis design. Analyses that failed support or an inferential criterion are retained. No ecological model is newly fitted for this supplement.
+
+## Appendix S1. European network sources, trait selection and provenance
+
+The corrected EuPPollNet version 1.3.0 (Lanuza et al., 2025; DOI 10.5281/zenodo.15183272; correction 10.1111/geb.70054) contains 623,476 interaction rows. EuPollTrait (Miličić et al., 2026; data DOI 10.5281/zenodo.18032357) supplies positive, unambiguous published female/worker intertegular distance (ITD) values in millimetres; 1,754 bee species have eligible measurements. A measurement-definition correction restored 86 species relative to an earlier parse. Species-mean traits are not the measured size or sex of each recorded visitor. Exact binomials, family agreement and exclusion of conflicting name keys were applied before network construction.
+
+The broad discovery protocol selects surveys covering four insect orders. The validation cohort uses other documented bee-inclusive survey protocols, excluding original discovery study IDs, exact discovery-publication DOI overlaps and Bombus-only protocols. These are protocol-defined disjoint study IDs within the same database, not an independently acquired blind holdout. Discovery: 45,164 linked records, 484 bee species, 126 networks. Validation: 438,950 linked records, 501 bee species, 633 networks. Each network is a study–year–coordinate unit with positive binary links, at least five plant species and five trait-linked bees. Sampling protocols and effort differ across surveys.
+
+To account for source dependence, connect all 54 metadata study IDs (including otherwise excluded IDs) sharing exact publication DOIs or checksum-valid contributor ORCIDs. Transitive connected components define 26 source groups; the largest contains nine study IDs. Two studies lack a valid ORCID, 16 lack a DOI and one lacks both. These are conservative provenance components, not certified independent field projects. No contributor identifiers or raw observations are exported. Discovery has 14 contributing study IDs. Validation has 29 contributing study IDs in 14 components for the cross-site endpoint; local and reciprocal analyses have their own support.
+
+## Appendix S2. Conditional network references, local dispersion and recurrence
+
+The local endpoint is the average absolute log2 ITD distance among distinct visitor species recorded on a plant. For a plant at two distinct coordinates in the same study-year, the cross-site endpoint averages absolute trait distance over all ordered pairs with one visitor exclusive to either site. Both exclusive rosters must be nonempty. Within each carrier web, 399 Curveball samples retain both binary degree sequences (Strona et al., 2014). The algorithm attempts ten times the number of plants in trades during burn-in and twice that number between samples. Cross-site comparisons retain simulated pairs only when the shared visitor count equals the observed count, with at least 30 accepted draws and at least ten in each half of the chain. Finite-chain mixing is not certified. The local endpoint requires at least two visitors, including plants observed at only one site.
+
+Gains are null minus observed distance. Site records or pairs are averaged within plant/year/study, then plants within year, years within study and studies equally. Crossed product-weight bootstrap resamples source groups and plant genera independently (9,999 draws, fixed original cell weights). Positive crossed interval and positive leave-group/genus minima are required, with at least ten groups, 50 plants, 20 genera and 30 site pairs for the cross-site comparison; the local gate requires 30 contributing networks. Exact eligibility differs by endpoint.
+
+| Comparison | Records | Gain (95% interval) |
+|---|---:|---:|
+| Discovery cross-site | 1,261 | 0.110649 [0.024189, 0.191188], study × genus |
+| Validation cross-site | 19,618 | 0.109531 [0.041240, 0.174949] |
+| Exclude discovery-linked components | 15,329 | 0.094601 [0.026666, 0.165620] |
+| Validation, both exclusive sets ≥2 | 6,220 | 0.096933 [0.024309, 0.160632] |
+| Validation, novel focal genera only | 4,936 | 0.092491 [−0.058961, 0.251585] |
+| Validation local | 4,390 | 0.132339 [0.061921, 0.203740] |
+| Local, exclude discovery-linked groups | 3,405 | 0.111533 [0.043915, 0.193118] |
+
+Validation cross-site: 20,593 candidates, 19,621 conditional-supported pairs and 19,618 exact-name comparisons, 405 plants, 212 genera, 8,073 study-year site pairs. The local sample includes 571 plants, 285 genera, 630 sites and 33 study IDs in 15 groups. Cross-site and local gains are positive in 24/29 and 29/33 surveys respectively. Among 29 surveys contributing both, 21 have two positive gains; random pairing of signs with the marginal totals fixed would give 20.7, so recurrence counts alone do not establish coupling. The absolute Spearman association is 0.703 [0.458, 0.864], and separate complementary coordinate partitions (200 orientations) give 0.516 [0.325, 0.634]. Proportional gains yield 0.500 [0.149, 0.804] and 0.302 [0.018, 0.533] respectively. These descriptive correlations condition on source groups and do not imply that local clustering causes geographical continuity.
+
+## Appendix S3. Reciprocal plant identities
+
+Two plant species occurring at the same two sites within a study-year form a quartet of visitor rosters. Remove from all four the union of species shared between sites on either focal plant. Require all four residual rosters to be nonempty. Average absolute log2 ITD distances for A1–A2 and B1–B2 (same), then A1–B2 and B1–A2 (exchanged). Gain G is exchanged minus same; divide by exchanged distance for a relative reduction. Site pairs, plant pairs, years and surveys are averaged hierarchically. Component bootstrap intervals condition on sampled plants; the quartet records are not independent replicates.
+
+| Panel | Quartets or contexts | Estimate |
+|---|---:|---|
+| Annual validation, all plants | 23,633 | 19.6% [13.8, 25.6] |
+| Different plant genera | 23,063 | 20.1% [14.1, 26.5] |
+| Congeneric plants | 570 | 0.2% [−5.0, 6.1] |
+| Matched alternative contexts, different minus same genus | 909 | 0.098 [0.034, 0.160] log2 ITD units |
+| Same calendar month | 4,172 | 24.1% [12.7, 31.5]; eight groups, descriptive |
+
+Annual support: 397 plants, 211 genera, 4,949 plant pairs, 4,695 study-year site pairs, 28 surveys and 14 linked groups. The matched-alternative design compares different- and same-genus alternatives on the same focal plant/site pair/year. Same-month comparisons require at least two distinct dates of eligible records per site-month; this does not match actual flowering or visitor activity. The monthly subset lacks the ten-group primary threshold. Appendix S12 gives the signed CDF-product identity and distinguishes relative alignment from absolute distributional stability.
+
+## Appendix S4. Taxonomic accounting and nearest-size coverage
+
+On the unchanged parent cross-site networks, split each cross-exclusive pair into neither Bombus, mixed or both Bombus. For class h, observed and accepted-null pair proportions are p_h and q_h; conditional within-class distances are ν_h and μ_h. The gain is exactly Σ(q_h−p_h)μ_h + Σp_h(μ_h−ν_h). Every observed positive-mass class must occur in at least ten accepted null draws. This is arithmetic accounting with common support, not the effect of deleting Bombus. Of 19,618 parent comparisons, 19,257 remain. Total gain 0.1091 consists of composition 0.066223 [0.024415, 0.108522] and within-class 0.042896 [−0.005249, 0.086868]. Mixed pair probability is 29.3% observed and 37.9% under the accepted null. Composition is 60.7% of the signed total. The reciprocal binary Bombus-status endpoint gives a mixed-pair distance reduction of 0.102360 [0.069558, 0.135684], or 28.36%, across the same 23,633 quartets. Congeneric binary alignment and discovery estimates were uncertain; the monthly panel has eight source groups.
+
+A separate comparison pairs sites P and N within the same plant/study-year: Bombus is recorded on the focal plant at P but not N. Neither label proves local presence/absence outside the focal records. For each target Bombus species at P, compute the expected nearest log2 ITD distance among non-Bombus focal visitors, drawing the same number k=min(n_P,n_N) of distinct species from each list. For n candidates, distance rank j (zero-based) is the minimum with probability C(n−j−1,k−1)/C(n,k). Target species are equally weighted. A further comparison balances the focal and other-flower lists at both sites using the smallest of four sizes; other-flower lists require at least three plants and five non-Bombus species.
+
+| Nearest-size diagnostic | Comparisons | Widening or paired contrast (95% group interval) |
+|---|---:|---:|
+| Annual, ≥2 non-Bombus candidates per site | 2,072 | 0.065 [0.033, 0.107] |
+| Same-month sensitivity | 536 | 0.137 [0.046, 0.216] |
+| Discovery sensitivity | 152 | 0.058 [0.021, 0.121] |
+| Focal minus other-flower change, annual | 1,982 | 0.052 [0.008, 0.111] |
+| Same comparison, monthly | 525 | 0.156 [0.107, 0.217] |
+| Same comparison, discovery | 146 | 0.056 [0.002, 0.118] |
+
+At N, 65.1% of weighted target records have no other bee within a factor of 1.20 of target ITD in the recorded local web; 26.5% have a match only on other flowers and 8.4% on the focal plant. The size window is illustrative, not calibrated to pollination. A closer candidate is recorded elsewhere in 77.5% of weighted records at N, but the comparison with random focal lists does not establish an annual excess of such candidates. The nearest-distance results are conditional on observed species and do not show actual functional substitution.
+
+## Appendix S5. Adverse, limited and complementary European results
+
+These follow-ups differ in support or estimand. No null result establishes equivalence. Where source groups are below their registered thresholds, estimates are descriptive even if a nominal interval excludes zero. We did not redefine endpoints, pool panels or lower support criteria to obtain positive results.
+
+| Analysis | Support and result | Interpretation |
+|---|---|---|
+| Half-energy, full validation | 19,618; gain 0.074812 [0.012577, 0.134273], crossed component × genus | Full panel positive; not robust to stricter support |
+| Half-energy, exclude discovery-linked groups | 15,329; 0.060319 [−0.000820, 0.123411] | Uncertain |
+| Half-energy, both exclusive sets ≥2 | 6,220; 0.016497 [−0.036946, 0.054874] | Uncertain |
+| ITD/hair length/hair density joint half-energy | 644; 0.098272 [−0.071285, 0.259573] | Unsupported; different carrier sample and hair-unit ambiguity |
+| General upper-versus-lower size tail | 6,220; 0.055361 [−0.010802, 0.140118] | No general upper-tail asymmetry established |
+| Rebuilt non-Bombus webs | 12,593; 0.025314 [−0.047939, 0.104960] | Primary unsupported, different network margins |
+| Binary Bombus identity by floral symmetry | 1,613 contexts; 0.046335 [−0.032048, 0.146429] | Crossed primary unsupported |
+| Broad bee/hoverfly visitor guild concordance | 2,537; observed 42.2% vs expected 37.8%, interval spans zero | No generalized guild retention claim |
+| Hoverfly relative share where focal Bombus unrecorded | 6,311; +1.46 pp [−4.06, 7.14] | Substitution not supported |
+| Background Bombus record-fraction gradient | 4,839; +0.011584 [−0.017032, 0.041571] focal detection per +0.10 background fraction | Primary unsupported |
+
+Half-energy removes half each within-set expected distance (with replacement) from cross distance. Its gain is the cross-distance gain minus the within-spread gain; singletons have zero within spread. Strict two-exclusive support and linked-group exclusion therefore matter. For the general tail test, the extremal species in each exclusive roster is matched to the nearest trait in the opposite roster and the two directions averaged; upper excess mismatch minus lower excess mismatch is the registered directional contrast. The non-Bombus analysis removes the entire genus and rebuilds the carrier webs, rather than keeping the original observed margins.
+
+Bilateral floral symmetry is associated with 36.9% [20.4, 51.8] larger visitor ITD than radial symmetry on the annual opposite-symmetry sample (646 plant pairs, 2,964 quartets, 21 surveys). Replacing bee ITD by its genus mean recovers the contrast: 0.459 versus 0.454 log2 units, residual −0.005 [−0.046, 0.029]. Bombus represents 52.5% of the bilateral roster and 28.5% of the radial roster; after matched Bombus exclusion the difference remains 27.5%. Most opposite-symmetry pairs differ in plant family, so the pattern does not isolate floral symmetry. Monthly and matched same-family support is limited. The subsequent crossed binary-status moderation test in the table fails. Different measures of visitor richness, focal detection, background species composition and trait means cannot be treated as repeated estimates of the same substitution effect.
+
+## Appendix S6. Zurich measured morphology and cross-fitted allometry
+
+Reji Chacko et al. (2025), DOI 10.1016/j.dib.2025.112013 and EnviDat 10.16904/envidat.676, provide 5,794 captured insects across 24 gardens and four phytometer plants in 2016. Of 3,825 bees, 3,615 were recorded adult legitimate visitors; 3,340 had positive finite joint ITD and proboscis measurements. A garden–plant cell requires at least five complete individuals, two measured taxa and 80% joint coverage. Preserve the publisher's taxon labels; weight taxa equally and individuals equally within taxa. Eligible garden counts before pairwise exclusion: carrot 23, radish 23, comfrey 20, sainfoin seven.
+
+Remove the union of shared visitor taxa from each of four rosters for a fixed garden pair and plant pair. Compute the weighted joint half-energy distance on log2 ITD and proboscis length, and the swapped-minus-same contrast. Pair types need at least ten gardens and 20 garden pairs; three eligible pair types are equally weighted, garden pairs equally within type. A 9,999-draw conditional garden-product bootstrap retains the fixed plant set. Main support: 329 quartets, 209 garden pairs, 22 gardens. All 22 garden deletions are positive; stricter post-exclusion support requiring at least two taxa and five individuals in every roster has only 28 quartets and does not meet the main gate.
+
+| Plant-pair type | Quartets | Joint half-energy gain | Cross-fitted residual gain |
+|---|---:|---:|---:|
+| Carrot–comfrey | 74 | 2.210706 | 0.061210 |
+| Carrot–radish | 186 | 0.159294 | 0.059777 |
+| Comfrey–radish | 69 | 1.437188 | −0.011204 |
+| Equal pair-type mean | 329 | 1.269062 [1.125265, 1.410992] | 0.036594 [0.003404, 0.072295] |
+
+Allometry fits taxon-mean log2 proboscis on taxon-mean log2 ITD with equal taxon weights in other eligible gardens, excluding both gardens in the test pair. Require ten training gardens and taxa and full rank. The 209 fits use 22 other gardens and 58–64 taxa (overall 3,177 training-pool individuals, 64 taxa); slopes range 1.444537–1.536188. Apply each held-pair fit to its individual rosters, and recompute all relevant fits under each garden deletion. Residual same/swapped distance is 0.205444/0.242038; all 22 deletion gains are positive. The conditional interval is not a full spatial population interval. A negative plant-pair effect and the small strict subset limit generalisation. No raw-to-residual ratio is a mediation fraction.
+
+Source overlap audit: match registered source identifiers and author/project signals, and compare all EuPPollNet 2016 records with the 24 garden coordinates. All 8,877 dated-2016 records have recorded coordinates and days; zero occur within 20 km and no registered metadata source signal was found. This is no detected overlap under the stated checks, not universal statistical independence.
+
+## Appendix S7. Reproductive outcomes and feasibility
+
+For Zurich, use the recorded native endpoints separately: carrot seeds per assessed umbel; radish and sainfoin fruit proportions; comfrey fraction of flowers with seeds. Exclude flagged measurements as specified by the source and average within individual, then equally across individuals within garden. The baseline includes log1p legitimate adult bee captures and recorded richness, log observer-minutes, and mean log2 ITD and proboscis length. The full model adds joint morphological half-energy mismatch from other gardens of the same plant. Require ≥18 gardens, full rank and ≥8 residual degrees of freedom. Held-garden-out prediction recomputes all training reference pools excluding that garden.
+
+| Plant | Matched gardens | Partial R² | Relative held-out MSE gain |
+|---|---:|---:|---:|
+| Carrot | 23 | 0.007551 | −2.9558% |
+| Radish | 23 | 0.042214 | −5.1824% |
+| Comfrey | 20 | 0.030675 | −19.8972% |
+| Sainfoin | 7 | Not estimated | Below support |
+
+All three estimable predictions worsen with the mismatch covariate; this does not prove no biological relationship. The New Zealand source (Peralta et al., 2023; data DOI 10.5061/dryad.5qfttdz9q; acquired public Zenodo record 7618753 v1) contains 1,470 visitor ITD observations and 3,430 seed observations from 14 patches. The original joint support gate required at least 40 cells, five plants and eight patches. Exact linkage leaves 26 cells and two plants. Even treating two unresolved plant-label links as equivalent would yield at most 41 cells and four plants; no coefficient or predictive gain is estimated. No threshold relaxation.
+
+## Appendix S8. Hummingbird sources and the analogous local endpoint
+
+Vollstädt et al. (2025), version 2 DOI 10.5281/zenodo.16760450, adds the original network archive to the earlier data release. Four published files were verified by MD5 and SHA256. This compilation overlaps Dalsgaard et al. (2021) and is not a second independent study of bill–corolla matching. All 103 matrices parse unambiguously and join to unique network IDs in a 106-row metadata table; three metadata IDs have no matrix. The trait table has 181 species, 180 positive finite species-mean bill lengths. Exact normalised taxon names match the visitor columns. Retain 4,784 of 4,797 positive binary links before carrier size screening. No inferred traits or flower-trait predictor in the local endpoint.
+
+The local distinct-pair absolute log2 bill-length distance uses the same 399-draw Curveball reference as the bee local test. Require five plants and five measured birds in a carrier network; exclude frozen chains, retain exact multi-visitor focal plants. Weight networks within plant/reference, plants within reference and references equally. Reference strings joined by identical coordinates define source components for crossed reference-component × genus resampling; no visit dates are supplied. Seventy networks contribute 946 records, 639 plants, 259 genera and 36 contributing reference components; gain 0.063076 [0.023624, 0.106529], observed 0.499973 versus null 0.563050. No eligible network was frozen. The component-deletion range is [0.054172, 0.065815], genus-deletion [0.060195, 0.068121]; all 9,999 crossed draws valid.
+
+| Region | Available matrices | Eligible local networks | Gain, descriptive regional panel |
+|---|---:|---:|---|
+| Andes | 21 | 21 | 0.104579 [0.016423, 0.209334] |
+| Lowland South America | 41 | 35 | 0.044747 [0.007458, 0.086119] |
+| North and Central America | 22 | 14 | 0.050839 [−0.060788, 0.159371] |
+| Caribbean | 19 | 0 | Not estimable |
+
+Regional estimates are not an island–mainland contrast. All Caribbean webs fail the five-bird threshold; two reference groups cannot supply geographic replication. This failure motivated a different descriptive estimand rather than a lowered primary criterion.
+
+## Appendix S9. Exact finite-web capacity and corolla orientation
+
+Let Q be the binary observed carrier matrix, d_i its plant row sums, c_j its bird column sums, L the number of links, and D_jk absolute log2 bill-length distance. T = cᵀDc/L², W = Σ_i Σ_(j,k in roster i) D_jk/(Ld_i), B = T−W. These use independent draws with replacement; B/T is undefined for T=0. At fixed margins T is constant. Memoised dynamic programming enumerates labelled binary matrices for all webs with at most four measured bird species. At each row, consider all subsets of birds of its required degree; decrement remaining column counts, discard infeasible states, and retain counts, sum of within-distance contributions (or exact-count-weighted mean), minimum and maximum. Row order is fixed. The original observed allocation is within the attainable range. A limit of 500,000 states per web was registered; no state-cap failure occurred. Enumeration counts distinct labelled graphs, not biological transition probabilities. No regional significance test was computed.
+
+| Region | Webs | Median T | Median B | Median B/T (T>0) |
+|---|---:|---:|---:|---:|
+| Caribbean | 19 | 0.529303 | 0.197787 | 0.466667 (17 defined) |
+| Andes | 21 | 0.600750 | 0.201099 | 0.369955 |
+| Lowland South America | 41 | 0.394380 | 0.131320 | 0.354004 |
+| North and Central America | 22 | 0.309321 | 0.098711 | 0.321229 |
+
+All 30 webs with ≤4 carriers were enumerated exactly. Nineteen have invariant B, 16 of these positive; 11 have variable B. All 19 Caribbean networks are within the exact bound; 15 invariant, 13 of these positive (two zero-T webs), and four variable with two positive and two negative observed-minus-reference gains (range −0.036029 to 0.052823). Median attainable-range position among those four is 0.502147. Region medians are separate network summaries; their ratios need not equal the median B/T.
+
+For two carrier species with trait distance δ, let a and b count singleton plants of the two birds, h count plants shared by both. Then L=a+b+2h, T=2δ(a+h)(b+h)/L² and W=hδ/L. All are determined by fixed degrees. A magnitude statistic can thus be invariant despite different feasible plant identities. The supplementary corolla orientation uses exact unique positive corolla traits, requires at least two measured singleton plants per bird and nonconstant corolla length, and fixes the measured group counts under assignment. The rank statistic A is the probability that a plant associated with the longer-billed bird has a longer corolla than one associated with the shorter-billed bird, with half weight for ties. The 1,031 source rows yield 836 eligible exact unique corolla carriers. Of 17 candidate two-bird webs, 16 fail support; the sole eligible Caribbean web (publisher ID 17) has two longer-billed and six shorter-billed singleton plants, A=1, expectation 0.5, 28 admissible assignments, inclusive upper fraction 1/28, and invariant B=0.282295. Requiring singleton status in the original web gives the same result. This is a single illustration, not a population p-value or replicated regional matching effect.
+
+## Appendix S10. Other source-readiness and excluded claims
+
+Independent global bee local comparison candidates did not meet support and measurement-definition gates. The separately specified reported-mean sensitivity yielded 15 networks from seven source groups, gain 0.034397 [−0.032428, 0.092869]; original direct-method screen had no eligible species means under its strict text rules. Source-level primary-method review gives a limited alternative estimate, not independent global replication. A spatial network inventory of 42 EMLN candidates yielded only one study with strict qualifying two-sided turnover pairs; no macro-scale confirmation. Island–mainland EuPPollNet support was inadequate (no matched within-study island–mainland comparison for the target estimand). The Izu 2024 Figshare source (10.6084/m9.figshare.25025000.v1) was acquired and verified, but its four tables contain derived metrics, not linked raw visitor rosters and individual mouthpart measurements. The earlier Izu Dryad data DOI 10.5061/dryad.pm29d was inaccessible (HTTP 403); no alternative unauthorised route was used. None contributes a newly fitted island effect or reproductive confirmation. Other guilds and floral symmetry results cannot be combined into a generic channel-loss conclusion.
+
+## Appendix S11. Reproducibility, source pins and evidence scope
+
+The exact analysis scripts and derived ledgers are retained for an appropriately anonymised reproducibility archive. Permanent review access and full author approval remain pending. Primary inputs use the published versions listed in the article. The Zurich EnviDat ZIP SHA256 is b1ea0dc54d0c6e33bfacb44d7285377ec3e113807cc945fc2dfbfcc3e534bcc9; hummingbird v2 network ZIP SHA256 is 18a7a5e42d0dfe0a32858bdd4569d7bb3b66b0567249f8ec51aa565584a55622; bill trait CSV SHA256 is f9137be677f9496ca68c27b625ad310eda02da1ccb43aadba7107e674378ebdc. Hummingbird metadata and plant trait files are also pinned. Six newer biological result sets (bird local, capacity, orientation; Zurich joint, allometry, reproduction) were rerun and matched their archived numerical results within a relative/absolute tolerance of 10⁻¹⁰ times max(1, absolute values). Six empirical output ZIPs and one editorial archive were independently downloaded and matched their recorded SHA256 digests. This does not certify all older European artifact bytes, independent data collection or source-level permissions. All five figure files contain 37 explicitly mapped aggregate values; numerical source linkage has been checked. No confidential contributor data, unpublished flora or raw third-party biological observations are provided in this document. The registered empirical-source dataset licences are CC BY 4.0; final source-specific attribution and any underlying restrictions must be checked before release.
+
+## Appendix S12. Trait partition, alignment and a constructed counterexample
+
+The link-weighted additive partition builds on de Bello et al. (2009, 2010) and the energy distance identity (Székely & Rizzo, 2013). The following equations connect existing estimands, not new empirical estimates.
+
+### Exact link between local dispersion and partition
+
+Let Q be a binary plant-by-visitor carrier matrix, L its number of positive links, d_i plant degree, c_j visitor degree, and w_i=d_i/L. Let P_i be the uniform distribution on a plant's visitor roster; P=sum_i w_i P_i is the link-weighted visitor mixture, giving each visitor mass c_j/L. For D(P,Q)=E|X−Y| on scalar log-length traits, define T=D(P,P), W=sum_i w_i D(P_i,P_i), B=T−W. With half-energy H(P,Q)=D(P,Q)−D(P,P)/2−D(Q,Q)/2:
+
+B = sum_i sum_j w_i w_j H(P_i,P_j)
+  = 2 integral Var_w[F_i(t)] dt >= 0.
+
+The first identity follows by expansion, and the second from H(P_i,P_j)=integral (F_i−F_j)^2 dt. These are ordinary additive Rao and energy identities, not proposed novel statistics. B/T is undefined when T=0 and is not the effective-number beta correction.
+
+For d_i>=2 let U_i be the mean distance over distinct ordered visitors on plant i. Then D(P_i,P_i)=(d_i−1)U_i/d_i. Set the singleton contribution to zero. Consequently,
+
+W = sum_i (d_i−1)U_i/L.
+
+Under fixed binary row and column margins, all coefficients and T are constant. For ANY distribution on this fixed-margin ensemble (including its uniform law or a finite Monte Carlo approximation):
+
+B_observed−E[B_reference] = sum_i (d_i−1)(E[U_i,reference]−U_i,observed)/L.
+
+Local visitor similarity and greater differentiation across plants are therefore two views of the same quantity ONLY under this particular within-web weighting and complete carrier support. The published bee and hummingbird local endpoints average focal plant and study cells differently and exclude some focal names; no exact aggregate equality, pooled effect or causal mediation is claimed for them. The B partition was empirically calculated on hummingbirds, not newly estimated on the European data here.
+
+### Exact link between differentiation and spatial alignment
+
+For a fixed reciprocal quartet of two plant identities A,B at two sites after its documented taxon exclusion, Delta_s=F_As−F_Bs. H_s=integral Delta_s^2 is that plant pair's within-site half-energy separation. The already established reciprocal contrast is
+
+G = integral Delta_1 Delta_2,
+
+with |G| <= sqrt(H_1 H_2). It is a signed inner product of contrasts, not a normalized stability score. Positive G can reflect strong separation at each site and/or alignment of those contrasts. H_s is for the selected quartet, not the whole-web B. The whole-web B averages pairwise H with specific link weights. We have not fitted a new decomposition of empirical G into angle and magnitude.
+
+### Constructed example (not observed data)
+
+Use two plant identities A and B, and two visitor taxa at each site (different taxonomic labels between sites). Assign scalar traits 0 and 2, with one link for every plant and visitor. The common pooled trait distribution has T=1. W=0 and B=1, regardless of which plant receives which trait. At site 1 let A receive trait 0 and B trait 2.
+
+| Site 2 allocation | Site 2 T | Site 2 B | Reciprocal G | Interpretation |
+|---|---:|---:|---:|---|
+| A=0, B=2 | 1 | 1 | +2 | aligned contrasts |
+| A=2, B=0 | 1 | 1 | −2 | reversed contrasts |
+| A=1, B=3 | 1 | 1 | +1 | aligned over part of trait range despite absolute shifts |
+
+All examples have the same degree sequence and identical differentiation magnitude. In the first two, the pooled trait values are also identical; only the assignments differ. In the third, the pool's location shifts while its distance magnitude remains the same. This is why an index of diversity or its partition does not by itself determine plant-specific continuity. Even complete scalar trait alignment would not establish unchanged reproductive function. With two birds in a fixed-margin observed network, the empirical invariant-B result is a generalization of this assignment ambiguity in the particular weighted statistic, not evidence of no ecological variation.
+
+Synthetic checks used 1,000 reciprocal quartets and 250 fixed-margin ensembles, together with three explicit examples, to confirm the algebra. The recorded pool, amount of differentiation and cross-site alignment are distinct properties. A positive alignment statistic does not prove absolute morphological stability, temporal replacement, functional equivalence or a causal effect of island isolation.
+
+Literature references and dataset citations for this supplement are supplied in the accompanying main manuscript.

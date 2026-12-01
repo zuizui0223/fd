@@ -33,3 +33,7 @@ The author requested the current ecological argument be developed. The introduct
 ## Shortened author-review draft
 
 All four checks at head ea385ef3330277551b8fbe1d4920d6d3c4d9e0e0 passed, including the synthetic partition/reciprocal identities, 24 article/5 dataset metadata audit, five figures and ownership guard. The subsequent editorial compression reduces the working Markdown from 7407 to 6239 whitespace-counted words/tokens; this is not the journal's final word-count calculation. Results, replication statement, citations/data-source records and five figures are preserved verbatim. Appendix S12 retains the full derivation. Main text concentrates on the distinction between trait amounts, allocation and cross-site alignment. See the [updated audit](FD_REFERENCE_AND_RENDER_AUDIT_20261201.md). Next prepare a review-safe manuscript/SI package only after author decisions on anonymisation, archive and disclosure; no submission authorization.
+
+## Anonymous package preparation
+
+Shortened-head 3dc4b94d02f117501a7fa7090d22318a029c3eb1 passed all four checks (46633615951, 46633615652, 46633615637, 46633615826). The standalone twelve-appendix SI and an automated candidate export now separate neutral manuscript/figures from author-only notes and repository links. See [package preparation](FD_ANONYMOUS_REVIEW_PACKAGE_20261201.md). Actual Word build and page rendering/inspection are separate gates; permanent anonymous access, author review, permissions and final submission remain pending. No new science or figures.
