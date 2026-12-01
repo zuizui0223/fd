@@ -13,7 +13,40 @@ def at(obj,path):
         obj=obj[int(key)] if isinstance(obj,list) else obj[key]
     return obj
 
+def check_finite_web_ambiguity():
+    """Separate a singleton admissible set from genuine scalar non-identifiability."""
+    ledger=ROOT/"results/20261201_external_hummingbird/finite_pool_capacity_from_verified_job_log.json"
+    result=json.loads(ledger.read_text())["result"]
+    rows=[r for r in result["networks"] if r.get("capacity",{}).get("status")=="exact"]
+    def classify(items):
+        unique=multi_invariant=multi_variable=0
+        for r in items:
+            c=r["capacity"]
+            count=int(c["matrices"])
+            assert count>=1
+            if count==1:
+                assert c["allocation_invariant"]
+                unique+=1
+            elif c["allocation_invariant"]:
+                assert r["between"]>1e-10
+                multi_invariant+=1
+            else:
+                assert c["between_range"]>0
+                multi_variable+=1
+        return unique,multi_invariant,multi_variable
+    caribbean=[r for r in rows if r["region"]=="Caribbean islands"]
+    two=[r for r in rows if r["birds"]==2]
+    assert len(rows)==30 and len(caribbean)==19 and len(two)==17
+    assert classify(rows)==(8,11,11)
+    assert classify(caribbean)==(5,10,4)
+    assert classify(two)==(6,11,0)
+    assert all(r["birds"]==2 for r in caribbean
+               if int(r["capacity"]["matrices"])>1 and r["capacity"]["allocation_invariant"])
+    print("FD_FINITE_WEB_AMBIGUITY_PASS",
+          {"all":classify(rows),"caribbean":classify(caribbean),"two_bird":classify(two)})
+
 def main():
+    check_finite_web_ambiguity()
     manifest=json.loads((DIR/"figure_source_manifest.json").read_text())
     n=0
     for fig in manifest["figures"]:
