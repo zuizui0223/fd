@@ -289,9 +289,88 @@
               }
             }
           ]
+        },
+        {
+          "label": "C",
+          "title": "Normalized CDF contrast alignment",
+          "axis": "Normalized inner product (crossed sensitivity range)",
+          "min": -0.1,
+          "max": 0.5,
+          "ticks": [
+            -0.1,
+            0,
+            0.1,
+            0.2,
+            0.3,
+            0.4,
+            0.5
+          ],
+          "digits": 3,
+          "rows": [
+            {
+              "label": "Annual informative",
+              "value": 0.19588546282769076,
+              "interval": [
+                0.09370822291562654,
+                0.308529082421218
+              ],
+              "note": "22,523 quartets; 13 groups",
+              "source": {
+                "file": "results/20261201_external_normalized_alignment/normalized_alignment_from_verified_job_log.json",
+                "value_path": "result.panels.validation_annual.conditional_orientation.mean.cosine",
+                "interval_path": "result.panels.validation_annual.conditional_orientation.crossed_weight_sensitivity_ci95",
+                "multiplier": 1
+              }
+            },
+            {
+              "label": "Exclude linked discovery groups",
+              "value": 0.20845026142131204,
+              "interval": [
+                0.07958255934303199,
+                0.341249874186037
+              ],
+              "note": "16,833 quartets; 11 groups",
+              "source": {
+                "file": "results/20261201_external_normalized_alignment/normalized_alignment_from_verified_job_log.json",
+                "value_path": "result.panels.validation_annual.excluding_discovery_components_descriptive.mean.cosine",
+                "interval_path": "result.panels.validation_annual.excluding_discovery_components_descriptive.crossed_weight_sensitivity_ci95",
+                "multiplier": 1
+              }
+            },
+            {
+              "label": "All four rosters ≥2 species",
+              "value": 0.2330837681946548,
+              "interval": [
+                -0.03812654981428394,
+                0.4256127105953754
+              ],
+              "note": "2,357 quartets; crossed range spans zero",
+              "source": {
+                "file": "results/20261201_external_normalized_alignment/normalized_alignment_from_verified_job_log.json",
+                "value_path": "result.panels.validation_annual.all_four_rosters_ge2_descriptive.mean.cosine",
+                "interval_path": "result.panels.validation_annual.all_four_rosters_ge2_descriptive.crossed_weight_sensitivity_ci95",
+                "multiplier": 1
+              }
+            },
+            {
+              "label": "Same recorded month",
+              "value": 0.21314167510078927,
+              "interval": [
+                0.025694530995160676,
+                0.4264507715437908
+              ],
+              "note": "3,983 quartets; only 8 groups",
+              "source": {
+                "file": "results/20261201_external_normalized_alignment/normalized_alignment_from_verified_job_log.json",
+                "value_path": "result.panels.validation_month.conditional_orientation.mean.cosine",
+                "interval_path": "result.panels.validation_month.conditional_orientation.crossed_weight_sensitivity_ci95",
+                "multiplier": 1
+              }
+            }
+          ]
         }
       ],
-      "foot": "Both comparisons use identical four taxon-exclusive rosters. Percentile intervals resample survey groups, conditional on sampled plants. Strata descriptive."
+      "foot": "A–B: group percentile intervals, conditional on sampled plants. C: crossed-weight sensitivity ranges; strict roster and monthly support limits. All use the European records."
     },
     {
       "id": "fig3",
@@ -752,5 +831,5 @@
       "foot": "A: crossed reference-component × plant-genus interval. B/C: descriptive network summaries, no regional inference. B/T differs from the primary distinct-pair metric."
     }
   ],
-  "scope": "Exact archived aggregate values, signed orientation and scale documented. No pooled inference; includes separately sourced hummingbird local and descriptive finite-web results."
+  "scope": "Exact archived aggregate values, signed orientation and scale documented. No pooled inference; includes separately sourced hummingbird local and descriptive finite-web results. Figure 2C adds four verified normalized alignment estimates; preceding values unchanged."
 }
