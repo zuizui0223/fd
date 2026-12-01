@@ -1,0 +1,20 @@
+name: External bee reciprocal alignment identity
+on:
+  pull_request:
+    paths:
+      - scripts/check_external_bee_reciprocal_identity.py
+      - docs/EXTERNAL_BEE_RECIPROCAL_ALIGNMENT_IDENTITY_20261201.md
+      - .github/workflows/external-bee-reciprocal-identity.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python scripts/check_external_source_boundary.py
+      - run: python scripts/check_external_bee_reciprocal_identity.py
