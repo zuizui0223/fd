@@ -13,3 +13,9 @@ The two published sources are not automatically independent just because their p
 ## Execution
 
 Audit registered before inspection of cross-source match results. The prior allometric and measured-morphology analyses are complete and archived.
+
+## Completed provenance audit
+
+Run [46547208504](https://github.com/zuizui0223/fd/actions/runs/46547208504), job 142300996466, head ceb7d68f1ec0290a192ecea105e6537b281c1536: success; source guard 46547208299 passed. [Aggregate ledger](../results/20261201_external_zurich/european_provenance_from_verified_job_log.json) recovered from completed job log. Artifact 15439555586 reported digest sha256:60e2a6ed2b9f13d88d9e4168330bbb6b99c71da1e7e69cc326f0e2ffc88212b6; ZIP bytes not independently checked. Pinned garden coordinate CSV SHA256 b39328000d2cd400286c8bdd0c98d16552a6f4327ea6b08ad1e253ec13d8a9b3, 24 distinct gardens.
+
+All 623476 EuPPollNet rows have a parseable year; 8877 were from 2016, all with valid coordinates and recorded ISO days. None was within 20 km of any Zurich garden (nor smaller radii); discovery candidate studies contributed 3366 and validation candidate study-years 5511 of these 2016 records. All registered metadata/project/name/DOI searches returned zero candidate rows. The EuPollTrait matched taxonomic measurement table (72169 rows; 2386 bee ITD rows) and trait metadata likewise returned no registered source signals. The source audit did not discover overlap under the declared geographic/year and metadata checks; source relabeling, shifted records and undocumented trait provenance remain possible. Describe Zurich as a separately sourced measured-morphology case extension with no detected overlap, not certified statistically independent observations or a global replication. No raw records, coordinates, dates or contributor identifiers were exported. No ecological effects were recomputed.
