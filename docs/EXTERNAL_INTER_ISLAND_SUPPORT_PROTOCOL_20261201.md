@@ -17,3 +17,28 @@ Primary: validation cohort, two-sided exclusive candidate pairs. Carry over the 
 External data only, no island-derived flora, labels, traits, or outcomes. island Ch1 S12.3 also uses published EuPPollNet island webs; source overlap is possible and should be disclosed if this extension is pursued. Different questions/response variables do not establish independent observations; exact overlapping network records have not been audited. Neither manuscript changes in this PR.
 
 The older #85 island–mainland numbers motivated this alternative question but are not outcomes for this census. The original five-figure FD paper remains general.
+
+## Completed count-only result
+
+Run [46646737488](https://github.com/zuizui0223/fd/actions/runs/46646737488), job 142639886829, head 5802c5c35c02842118312674cde48b73f51a854a, completed successfully. Ownership guard 46646737299 passed. All four geographic controls, synthetic count tests and exact parent carrier censuses passed. The [aggregate ledger](../results/20261201_external_inter_island_support/counts_from_verified_job_log.json) is recovered from the completed job log; artifact 15488705173 reported SHA256 54db4d3afdff3d3507577a063e992f7898d22b4429aa8eaa5c3f2cab8a15ea01. Artifact ZIP bytes have not been independently verified. No trait distance, permutation, fitted effect or inferential test was calculated.
+
+| Count | Discovery | Validation | Validation excluding discovery-linked components | Combined descriptive only |
+|---|---:|---:|---:|---:|
+| All-visitor island study-year-coordinate networks | 43 | 157 | 128 | 200 |
+| Eligible measured-bee island networks | 42 | 75 | 53 | 117 |
+| All-visitor exact same-plant cross-island pairs | 48 | 0 | 0 | 48 |
+| All-visitor exact focal species | 26 | 0 | 0 | 26 |
+| Measured-bee same-plant pairs | 43 | 0 | 0 | 43 |
+| Measured-bee same-plant focal species | 23 | 0 | 0 | 23 |
+| Two-sided exclusive pre-null pairs | 35 | 0 | 0 | 35 |
+| Two-sided exclusive focal species / genera | 19 / 19 | 0 / 0 | 0 / 0 | 19 / 19 |
+| Contributing study IDs / linked components | 1 / 1 | 0 / 0 | 0 / 0 | 1 / 1 |
+| Study-year coordinate pairs | 4 | 0 | 0 | 4 |
+| Contributing islands / distinct island pairs | 5 / 4 | 0 / 0 | 0 / 0 | 5 / 4 |
+| Geographic clusters | 1 | 0 | 0 | 1 |
+| Strict >=2 exclusive species each side | 18 records, 11 plants | 0 | 0 | 18 records, 11 plants |
+| Coast-clear two-sided exclusive pairs | 11 records, 11 plants | 0 | 0 | 11 records, 11 plants |
+
+The primary validation cohort fails every frozen feasibility threshold. Importantly the all-visitor exact same-plant census is already empty in validation: the failure precedes trait availability, minimum measured-bee subweb size and null acceptance. Discovery contains a single study and one geographic cluster across two study-years; it cannot rescue validation. Neither combined descriptive nor the two registered sensitivities changes the decision. No claim about island ecology, reduced trait matching, geographic turnover, functional redundancy or effect equivalence follows from this lack of support.
+
+**Stop: keep option 1, the general FD paper.** See [decision record](FD_ISLAND_EXTENSION_DECISION_20261201.md). This closes the registered inter-island feasibility question with these sources and eligibility rules. The existing primary manuscript and island chapter are unchanged in this PR. No relaxation, new dataset search, further island effect estimation or repeated testing is authorized by these results.
