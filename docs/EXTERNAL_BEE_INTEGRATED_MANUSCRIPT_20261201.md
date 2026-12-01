@@ -1,6 +1,6 @@
 # Morphological continuity and constraints in the spatial reassembly of plant–visitor interactions
 
-**Working manuscript — 1 December 2026.** The single fd manuscript selected for submission preparation. Internal draft, not submission-ready; independent of any companion manuscript's publication schedule. Author list, full bibliography and final literature coverage require review; the targeted nearest-neighbor literature audit is documented below. Aggregate results and protocols are archived; original record reuse is audited but not certified absent under every possible transformation. The European, Zurich and hummingbird estimands are not pooled. Title and five-figure organization are provisional author-review choices. The revised emphasis uses hummingbirds as a comparative benchmark and moves the sparse orientation example to Appendix S9. No ecological endpoint or value has changed.
+**Working manuscript — 1 December 2026.** The single fd manuscript selected for submission preparation. Internal draft, not submission-ready; independent of any companion manuscript's publication schedule. Author list, final citation-context and literature coverage require review; the targeted nearest-neighbor literature audit is documented below. Aggregate results and protocols are archived; original record reuse is audited but not certified absent under every possible transformation. The European, Zurich and hummingbird estimands are not pooled. Title and five-figure organization are provisional author-review choices. The revised emphasis uses hummingbirds as a comparative benchmark and moves the sparse orientation example to Appendix S9. No ecological endpoint or value has changed.
 
 ## Abstract
 
@@ -39,7 +39,7 @@ The analyses are observational reanalyses of published data. No island treatment
 
 ### European surveys and size measurements
 
-We used the corrected EuPPollNet v1.3.0 (Lanuza et al., 2025a, 2025b; dataset DOI 10.5281/zenodo.15183272) and EuPollTrait (Miličić et al., 2026; deposited dataset Miličić et al., 2025, DOI 10.5281/zenodo.18032357). Species-level female or worker ITD values were taken from the publisher's F/ITD_F_mm definition and log2 transformed; 1,754 species had eligible measurements. Exact binomial and family agreement and collision quarantine were required. Visit sex and caste are not inferred from the species-level traits. Binary plant–bee links were defined within survey, year and coordinate, retaining webs of at least five plants and five trait-linked bee species. Discovery used broad four-order protocols; validation used separately selected bee-inclusive survey IDs with discovery study and overlapping DOI exclusions. These are protocol-defined cohorts within one publisher's network data, not independent experiments. The underlying source contained 623,476 interaction rows.
+We used the corrected EuPPollNet v1.3.0 (Lanuza et al., 2025; Correction to EuPPollNet, 2025; dataset DOI 10.5281/zenodo.15183272) and EuPollTrait (Miličić et al., 2026; deposited dataset Miličić et al., 2025, DOI 10.5281/zenodo.18032357). Species-level female or worker ITD values were taken from the publisher's F/ITD_F_mm definition and log2 transformed; 1,754 species had eligible measurements. Exact binomial and family agreement and collision quarantine were required. Visit sex and caste are not inferred from the species-level traits. Binary plant–bee links were defined within survey, year and coordinate, retaining webs of at least five plants and five trait-linked bee species. Discovery used broad four-order protocols; validation used separately selected bee-inclusive survey IDs with discovery study and overlapping DOI exclusions. These are protocol-defined cohorts within one publisher's network data, not independent experiments. The underlying source contained 623,476 interaction rows.
 
 For a focal plant present at two sites, the cross-site distance was the mean absolute log2 ITD difference over every pairing of mutually exclusive visitor species. Local fixed-margin Curveball randomizations (Strona et al., 2014) preserved plant and visitor degrees within each carrier web; accepted cross-site draws preserved the focal number of shared visitors. The local endpoint used mean distance among distinct visitors to a plant within a site. The metrics have different eligibility and sampling units. Signed gains were expected minus observed distance. We averaged within plant/year/study hierarchies, giving studies equal weight, and used percentile intervals from crossed DOI/ORCID-linked survey components and focal plant genera. Survey recurrence and magnitude correlations were assessed using the corresponding study estimates, including complementary site partitions and proportional gains. Exact simulation, acceptance and bootstrap protocols are in the [European methods and results record](EXTERNAL_BEE_SIZE_MANUSCRIPT_RESULTS_20261129.md).
 
@@ -137,51 +137,51 @@ Finally, the reproductive case study establishes a boundary of the current evide
 
 All source records are from externally published archives and pinned versions. Recent derived aggregates were recovered from completed workflow job logs; recorded output ZIP digests have not been independently checked against bytes. The [source-to-figure manifest](../results/20261201_external_bee_manuscript/figure_source_manifest.json) links every plotted value and interval to an archived aggregate and exact JSON path. [Evidence synthesis and stop rule](EXTERNAL_BEE_EVIDENCE_SYNTHESIS_20261130.md), [complete European record](EXTERNAL_BEE_SIZE_MANUSCRIPT_RESULTS_20261129.md), and all negative and nonestimable panels are retained. No project-derived island biology enters this manuscript. The [supporting-information index](FD_CROSS_GUILD_SUPPORTING_INFORMATION_20261201.md) connects methods, source checks, all reported adverse results and the aggregate ledgers. The data-source list below distinguishes empirical inputs from source-intake-only checks. The authors must arrange a permanent, suitably anonymised code and derived-result archive before submission; no new archive DOI or final access claim is made. The initial four-figure, 30-value numeric audit passed (run 46575556250; source boundary 46575556324). The updated five-figure, 37-value bundle audit and ownership guard passed (runs 46615576010 and 46615575939); this verifies numeric linkage, not visual production quality. Final literature coverage, bibliography formatting, author approval and visual/editorial review remain open.
 
-## References (working DOI-linked bibliography; full author metadata pending)
+## References
 
-Cantwell-Jones et al. (2023). Mapping trait versus species turnover reveals spatiotemporal variation in functional redundancy and network robustness in a plant-pollinator community. *Functional Ecology 37:748–762*. https://doi.org/10.1111/1365-2435.14253
+Cantwell-Jones, A., Everson, J., Bates, O. K., Al-Hayali, A. M. R., Allen, G., Berard, L., Caliebe, F., Egleston, S., Hudson, L., James, J. A. S., Jung, L., Kattan, M., Lejeune, R., Svedin, J., van Brakel, S., van Unen, M., Tylianakis, J. M., Larson, K., & Gill, R. J. (2025). Phenological turnover matters when making trait-based predictions of plant–pollinator interactions. *Functional Ecology, 39(9)*, 2509–2525. https://doi.org/10.1111/1365-2435.70113
 
-Cantwell-Jones et al. (2024). Using individual-based trait frequency distributions to forecast plant-pollinator network responses to environmental change. *Ecology Letters 27:e14368*. https://doi.org/10.1111/ele.14368
+Cantwell-Jones, A., Larson, K., Ward, A., Bates, O. K., Cox, T., Gibbons, C., Richardson, R., Al-Hayali, A. M. R., Svedin, J., Aronsson, M., Brannlund, F., Tylianakis, J. M., Johansson, J., & Gill, R. J. (2023). Mapping trait versus species turnover reveals spatiotemporal variation in functional redundancy and network robustness in a plant-pollinator community. *Functional Ecology, 37(3)*, 748–762. https://doi.org/10.1111/1365-2435.14253
 
-Cantwell-Jones et al. (2025). Phenological turnover matters when making trait-based predictions of plant-pollinator interactions. *Functional Ecology 39:2509–2525*. https://doi.org/10.1111/1365-2435.70113
+Cantwell-Jones, A., Tylianakis, J. M., Larson, K., & Gill, R. J. (2024). Using individual-based trait frequency distributions to forecast plant-pollinator network responses to environmental change. *Ecology Letters, 27(1)*, e14368. https://doi.org/10.1111/ele.14368
 
-Carstensen et al. (2014). Beta diversity of plant-pollinator networks and the spatial turnover of pairwise interactions. *PLoS ONE 9:e112903*. https://doi.org/10.1371/journal.pone.0112903
+Carstensen, D. W., Sabatino, M., & Morellato, L. P. C. (2016). Modularity, pollination systems, and interaction turnover in plant-pollinator networks across space. *Ecology, 97(5)*, 1298–1306. https://doi.org/10.1890/15-0830.1
 
-Carstensen, Sabatino & Morellato (2016). Modularity, pollination systems, and interaction turnover in plant-pollinator networks across space. *Ecology 97:1298–1306*. https://doi.org/10.1890/15-0830.1
+Carstensen, D. W., Sabatino, M., Trøjelsgaard, K., & Morellato, L. P. C. (2014). Beta Diversity of Plant-Pollinator Networks and the Spatial Turnover of Pairwise Interactions. *PLoS ONE, 9(11)*, e112903. https://doi.org/10.1371/journal.pone.0112903
 
-Case et al. (2026). Bird extinctions shift bill–flower trait matching in Hawaiian lobelioids. *Functional Ecology 40*, 2972–2981. https://doi.org/10.1111/1365-2435.70415.
+Case, S. B., Hagemann, M. E., Drake, D. R., Postelli, K., Pender, R. J., Millikin, P. W., & Rico-Guevara, A. (2026). Bird extinctions shift bill–flower trait matching in Hawaiian lobelioids. *Functional Ecology, 40(9)*, 2972–2981. https://doi.org/10.1111/1365-2435.70415
 
-Dalsgaard et al. (2021). The influence of biogeographical and evolutionary histories on morphological trait-matching and resource specialization in mutualistic hummingbird–plant networks. *Functional Ecology 35*, 1120–1133. https://doi.org/10.1111/1365-2435.13784.
+Correction to EuPPollNet : A European Database of Plant–Pollinator Networks. (2025). *Global Ecology and Biogeography, 34(5)*, e70054. https://doi.org/10.1111/geb.70054
 
-Fang & Huang (2012). Relative stability of core groups in pollination networks in a biodiversity hotspot over four years. *PLoS ONE 7:e32663*. https://doi.org/10.1371/journal.pone.0032663
+Dalsgaard, B., Maruyama, P. K., Sonne, J., Hansen, K., Zanata, T. B., Abrahamczyk, S., Alarcón, R., Araujo, A. C., Araújo, F. P., Buzato, S., Chávez-González, E., Coelho, A. G., Cotton, P. A., Díaz-Valenzuela, R., Dufke, M. F., Enríquez, P. L., Martins Dias Filho, M., Fischer, E., Kohler, G., … Martín González, A. M. (2021). The influence of biogeographical and evolutionary histories on morphological trait-matching and resource specialization in mutualistic hummingbird–plant networks. *Functional Ecology, 35(5)*, 1120–1133. https://doi.org/10.1111/1365-2435.13784
 
-Hiraiwa & Ushimaru (2024). Loss of functional diversity rather than species diversity of pollinators decreases community-wide trait matching and pollination function. *Functional Ecology 38:1296–1308*. https://doi.org/10.1111/1365-2435.14527
+Fang, Q., & Huang, S.-Q. (2012). Relative Stability of Core Groups in Pollination Networks in a Biodiversity Hotspot over Four Years. *PLoS ONE, 7(3)*, e32663. https://doi.org/10.1371/journal.pone.0032663
 
-Lanuza et al. (2025a). EuPPollNet: A European Database of Plant-Pollinator Networks. *Global Ecology and Biogeography 34:e70000*. https://doi.org/10.1111/geb.70000
+Hiraiwa, M. K., & Ushimaru, A. (2024). Loss of functional diversity rather than species diversity of pollinators decreases community-wide trait matching and pollination function. *Functional Ecology, 38(5)*, 1296–1308. https://doi.org/10.1111/1365-2435.14527
 
-Lanuza et al. (2025b). Correction to EuPPollNet: A European Database of Plant–Pollinator Networks. *Global Ecology and Biogeography 34:e70054*. https://doi.org/10.1111/geb.70054
+Lanuza, J. B., Knight, T. M., Montes-Perez, N., Glenny, W., Acuña, P., Albrecht, M., Artamendi, M., Badenhausser, I., Bennett, J. M., Biella, P., Bommarco, R., Cappellari, A., Castro, S., Clough, Y., Colom, P., Costa, J., Cyrille, N., de Manincor, N., Dominguez-Lapido, P., … Bartomeus, I. (2025). EuPPollNet: A European Database of Plant-Pollinator Networks. *Global Ecology and Biogeography, 34(2)*, e70000. https://doi.org/10.1111/geb.70000
 
-Miličić et al. (2026). Trait Dataset for 3,000 European Wild Bee and Hoverfly Species. *Scientific Data 13*, 1260. https://doi.org/10.1038/s41597-026-07513-8
+Miličić, M., Sentil, A., Ačanski, J., Bartholomée, O., Benrezkallah, J., Bogusch, P., Brau, T., Breuer, L., Carion, F., de Manincor, N., De Tandt, B., Devorsine, R., Dorchin, A., Đorđević, A., Dorio, L., Dormal, A., Duez, T., Fiordaliso, W., Flaminio, S., … Andrić, A. (2026). Trait Dataset for 3,000 European Wild Bee and Hoverfly Species. *Scientific Data, 13(1)*, 1260. https://doi.org/10.1038/s41597-026-07513-8
 
-Ollerton et al. (2009). A global test of the pollination syndrome hypothesis. *Annals of Botany 103:1471–1480*. https://doi.org/10.1093/aob/mcp031
+Ollerton, J., Alarcón, R., Waser, N. M., Price, M. V., Watts, S., Cranmer, L., Hingston, A., Peter, C. I., & Rotenberry, J. (2009). A global test of the pollination syndrome hypothesis. *Annals of Botany, 103(9)*, 1471–1480. https://doi.org/10.1093/aob/mcp031
 
-Peralta et al. (2020). Trait matching and phenological overlap increase the spatio-temporal stability and functionality of plant-pollinator interactions. *Ecology Letters 23:1107–1116*. https://doi.org/10.1111/ele.13510
+Peralta, G., Vázquez, D. P., Chacoff, N. P., Lomáscolo, S. B., Perry, G. L. W., & Tylianakis, J. M. (2020). Trait matching and phenological overlap increase the spatio-temporal stability and functionality of plant–pollinator interactions. *Ecology Letters, 23(7)*, 1107–1116. https://doi.org/10.1111/ele.13510
 
-Peralta et al. (2023). Scale-dependent effects of landscape structure on pollinator traits, species interactions and pollination success. *Ecography*. https://doi.org/10.1111/ecog.06453 (existing NZ source record).
+Peralta, G., Webber, C. J., Perry, G. L. W., Stouffer, D. B., Vázquez, D. P., & Tylianakis, J. M. (2023). Scale-dependent effects of landscape structure on pollinator traits, species interactions and pollination success. *Ecography, 2023(5)*, e06453. https://doi.org/10.1111/ecog.06453
 
-Poisot et al. (2012). The dissimilarity of species interaction networks. *Ecology Letters 15:1353–1361*. https://doi.org/10.1111/ele.12002
+Poisot, T., Canard, E., Mouillot, D., Mouquet, N., & Gravel, D. (2012). The dissimilarity of species interaction networks. *Ecology Letters, 15(12)*, 1353–1361. https://doi.org/10.1111/ele.12002
 
-Reji Chacko, Moretti & Frey (2025). A comprehensive dataset on pollinator diversity, visitation rates, individual-based traits, and pollination success across four plant species in an urban garden experiment in Zurich, Switzerland. *Data in Brief 62:112013*. https://doi.org/10.1016/j.dib.2025.112013
+Reji Chacko, M., Moretti, M., & Frey, D. J. (2025). A comprehensive dataset on pollinator diversity, visitation rates, individual-based traits, and pollination success across four plant species in an urban garden experiment in Zurich, Switzerland. *Data in Brief, 62*, 112013. https://doi.org/10.1016/j.dib.2025.112013
 
-Rosas-Guerrero et al. (2014). A quantitative review of pollination syndromes: do floral traits predict effective pollinators? *Ecology Letters 17:388–400*. https://doi.org/10.1111/ele.12224
+Rosas-Guerrero, V., Aguilar, R., Martén-Rodríguez, S., Ashworth, L., Lopezaraiza-Mikel, M., Bastida, J. M., & Quesada, M. (2014). A quantitative review of pollination syndromes: do floral traits predict effective pollinators?. *Ecology Letters, 17(3)*, 388–400. https://doi.org/10.1111/ele.12224
 
-Strona et al. (2014). A fast and unbiased procedure to randomize ecological binary matrices with fixed row and column totals. *Nature Communications 5:4114*. https://doi.org/10.1038/ncomms5114
+Strona, G., Nappo, D., Boccacci, F., Fattorini, S., & San-Miguel-Ayanz, J. (2014). A fast and unbiased procedure to randomize ecological binary matrices with fixed row and column totals. *Nature Communications, 5(1)*, 4114. https://doi.org/10.1038/ncomms5114
 
-Székely & Rizzo (2013). Energy statistics: A class of statistics based on distances. *Journal of Statistical Planning and Inference 143:1249–1272*. https://doi.org/10.1016/j.jspi.2013.03.018
+Székely, G. J., & Rizzo, M. L. (2013). Energy statistics: A class of statistics based on distances. *Journal of Statistical Planning and Inference, 143(8)*, 1249–1272. https://doi.org/10.1016/j.jspi.2013.03.018
 
-Trøjelsgaard et al. (2015). Geographical variation in mutualistic networks: similarity, turnover and partner fidelity. *Proceedings of the Royal Society B 282:20142925*. https://doi.org/10.1098/rspb.2014.2925
+Trøjelsgaard, K., Jordano, P., Carstensen, D. W., & Olesen, J. M. (2015). Geographical variation in mutualistic networks: similarity, turnover and partner fidelity. *Proceedings of the Royal Society B: Biological Sciences, 282(1802)*, 20142925. https://doi.org/10.1098/rspb.2014.2925
 
-Vollstädt et al. (2025). The role of insularity: Plants have few ornithophilous traits but are visited by morphologically more distinct hummingbirds in the Caribbean islands. *Functional Ecology 39*, 1678–1692. https://doi.org/10.1111/1365-2435.70068; versioned data https://doi.org/10.5281/zenodo.16760450.
+Vollstädt, M. G. R., Jensen, R. D., Maruyama, P. K., Schleuning, M., Araújo-Hoffmann, F. P., Sazima, M., Sonne, J., Schrøder, T. S. O., Møller-Stranges, F., Abrahamczyk, S., Ramírez-Burbano, M. B., de Vasconcelos, M. F., Tinoco, B. A., Maglianesi, M. A., Partida-Lara, R., Vázquez-Pérez, J. R., Enríquez, P. L., Rech, A. R., Coelho, A. G., … Dalsgaard, B. (2025). The role of insularity: Plants have few ornithophilous traits but are visited by morphologically more distinct hummingbirds in the Caribbean islands. *Functional Ecology, 39(7)*, 1678–1692. https://doi.org/10.1111/1365-2435.70068
 
 ## Data sources
 
@@ -193,4 +193,16 @@ Vollstädt et al. (2025). The role of insularity: Plants have few ornithophilous
 | Vollstädt et al. (2025), plant–hummingbird interactions and traits | Zenodo v2, https://doi.org/10.5281/zenodo.16760450 | Local bill-length similarity, exact small-web accounting and orientation; no independent count of overlapping Dalsgaard source. |
 | Webber (2023), Data from: Scale-dependent effects of landscape structure on pollinator traits, species interactions and pollination success | Zenodo record 7618753, https://zenodo.org/records/7618753 (repository displays Dryad DOI https://doi.org/10.5061/dryad.5qfttdz9q), v1 | Source and support audit only; no estimated reproductive effect. |
 
-Full dataset citation author lists and the rights/reuse audit remain author-review items. The Izu Figshare intake and other excluded external candidate datasets are documented in the supporting-information index, not counted as independent fitted analyses.
+The DOI-linked citations below use registry-supplied creators; full untruncated author metadata are in the author-side bibliography record. Registered dataset licences are documented in the source audit; underlying study-level restrictions and final attribution remain author-review items. The Izu Figshare intake and other excluded external candidate datasets are documented in the supporting-information index, not counted as independent fitted analyses.
+
+### Data citations
+
+Lanuza, J. B., Knight, T., Montes-Perez, N., Glenny, W., & Bartomeus, I. (2025). JoseBSL/EuPPollNet: EuPPollNet: A European database of plant-pollinator networks [Data set; v1.3.0]. Zenodo. https://doi.org/10.5281/zenodo.15183272
+
+Miličić, M., Sentil, A., Ačanski, J., Bartholomée, O., Benrezkallah, J., Bogusch, P., Brau, T., Breuer, L., Carion, F., de Manincor, N., De Tandt, B., Devorsine, R., Dorchin, A., Đorđević, A., Dorio, L., Dormal, A., Duez, T., Fiordaliso, W., Flaminio, S., … Andrić, A. (2025). Dataset for EuPollTrait - Trait Data for 3,000 European Wild Bee and Hoverfly Species [Data set; Version 1.0]. Zenodo. https://doi.org/10.5281/zenodo.18032357
+
+Reji Chacko, M., Moretti, M., & Frey, D. J. (2025). Comprehensive dataset of pollinator diversity and visitation rates with individual-based traits and pollination success across four urban garden plant species [Data set; 1.0]. EnviDat. https://doi.org/10.16904/envidat.676
+
+Vollstaedt, M., Jensen, R. D., Maruyama Mendonça, P. K., Schleuning, M., Araújo-Hoffmann, F. P. D., Sazima, M., Sonne, J., Schrøder, T. S. O., Møller-Stranges, F., Abrahamczyk, S., Ramírez-Burbano, M. B., de Vasconcelos, M. F., Tinoco, B., Maglianesi, M. A., Partida-Lara, R., Vázquez-Pérez, J. R., Enriquéz, P. L., Rech, R., Coelho, A. G., … Dalsgard, B. (2025). The role of insularity: plants have few ornithophilous traits but are visited by morphologically more distinct hummingbirds in the Caribbean islands. [Data set; Version 2]. Zenodo. https://doi.org/10.5281/zenodo.16760450
+
+Webber, C. (2023). Data from: Scale-dependent effects of landscape structure on pollinator traits, species interactions and pollination success [Data set; Dryad record; acquired via separate Zenodo v1 mirror, see source receipt]. Dryad. https://doi.org/10.5061/dryad.5qfttdz9q

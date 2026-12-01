@@ -8,6 +8,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+  actions: read
 jobs:
   editorial:
     runs-on: ubuntu-latest
@@ -45,7 +46,26 @@ jobs:
           (output/"figure_render_receipt.json").write_text(json.dumps(receipts,indent=2))
           print("FD_EDITORIAL_RENDER_RESULT",json.dumps(receipts))
           PY
+      - name: Review-size previews of the actual rendered figures
+        run: |
+          python - <<'PY'
+          import base64,io,json
+          from pathlib import Path
+          from PIL import Image
+          for i in range(1,6):
+              with Image.open(Path("/tmp/fd-editorial")/f"fig{i}.png") as im:
+                  im=im.convert("RGB")
+                  im.thumbnail((850,1100))
+                  b=io.BytesIO()
+                  im.save(b,format="JPEG",quality=82,optimize=True)
+              print("FD_EDITORIAL_FIGURE_PREVIEW",json.dumps({"figure":i,"jpeg":base64.b64encode(b.getvalue()).decode("ascii")}),flush=True)
+          PY
+      - name: Verify archived result ZIP bytes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python -u scripts/check_external_fd_artifact_bytes.py --out /tmp/fd-editorial/artifact_byte_audit.json
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: fd-editorial-review
           path: /tmp/fd-editorial/

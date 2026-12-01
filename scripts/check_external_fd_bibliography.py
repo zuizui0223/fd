@@ -55,7 +55,7 @@ def parse_refs(text):
         doi=m.group(1).rstrip(".").lower()
         year=re.search(r"\((\d{4})[ab]?\)\.\s+",line)
         if not year:raise ValueError("Reference year unresolved")
-        title=line[year.end():].split(" *",1)[0].rstrip(". ")
+        title=(line[:year.start()].rstrip(". ") if doi=="10.1111/geb.70054" else line[year.end():].split(" *",1)[0].rstrip(". "))
         rows.append({"doi":doi,"draft_year":int(year[1]),"draft_title":title,"draft_author_label":line[:year.start()].strip()})
     assert len(rows)==len({r["doi"] for r in rows})==22
     return rows

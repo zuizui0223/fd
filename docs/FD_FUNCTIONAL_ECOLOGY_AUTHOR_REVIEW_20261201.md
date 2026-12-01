@@ -17,3 +17,7 @@ Author-led scientific review, full reference metadata and citation-context verif
 ## Editorial branch above #92
 
 The author requested the five-figure version be tightened rather than additional tests. The working abstract now follows question → bees → measured/reproductive boundary → hummingbird benchmark and small-web constraint → significance. The bird result is a comparative benchmark, not an experimental positive control. The sparse two-bird example has been relocated into S9 without changing its numerical result. A separate plain language summary, editorial-position note and author-only credit/AI-use record are included. Latest initial guidelines and BES editorial policies checked on 2026-12-01; double-anonymous preparation, human validation, licence review and permanent archive remain open. The initial #92 working manuscript already had the replication statement, data roster and numbered abstract, so these were not duplicated.
+
+## Bibliographic and render audit result
+
+22/22 literature and 5/5 dataset DOI metadata retrieved. Literature titles all match after normalisation; two manual citation decisions recorded (Cantwell-Jones issue year; authorless EuPPollNet correction). Full untruncated BibTeX, registry receipt and complete working bibliography are added. All five SVGs rendered successfully into the editorial artifact. [Metadata and render audit](FD_REFERENCE_AND_RENDER_AUDIT_20261201.md). Human visual review, citation-context approval and independent archive verification remain separate gates.
