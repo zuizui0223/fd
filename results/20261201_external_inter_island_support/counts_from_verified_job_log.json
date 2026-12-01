@@ -1,0 +1,865 @@
+{
+  "receipt": {
+    "run_id": 46646737488,
+    "job_id": 142639886829,
+    "head_sha": "5802c5c35c02842118312674cde48b73f51a854a",
+    "artifact_id": 15488705173,
+    "reported_archive_digest": "sha256:54db4d3afdff3d3507577a063e992f7898d22b4429aa8eaa5c3f2cab8a15ea01",
+    "archive_bytes_independently_checked": false,
+    "boundary_run": 46646737299
+  },
+  "result": {
+    "protocol": "counts-only; no trait distances or null draws; no fitted effect",
+    "network_source_pins": {
+      "Interaction_data.csv.gz": {
+        "sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+        "expected_sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+        "bytes": 2374060,
+        "git_blob": "6e639d4af81feee76eefa6804622f8b901c39feb"
+      },
+      "Metadata.csv": {
+        "sha256": "adb396f31e7e7e3257425872b92d56c1051ca05849c6228a39675a71364d4833",
+        "expected_sha256": null,
+        "bytes": 28483,
+        "git_blob": "f9708e2f2b142ab2437a8be9d16e33aaefdef0ed"
+      }
+    },
+    "trait_source_pins": {
+      "archive_sha256": "b6e6b2c0b9f4c348e11185382d3f604610d1aad4181b0088b18a146f6180f782",
+      "dwc_taxon_core_bees_hoverflies.csv": {
+        "sha256": "17e487ecfe775858b786ca0e4e0e60529d5b7adfc670d18bde00d8f2ee193a2c",
+        "encoding": "utf-8-sig"
+      },
+      "dwc_mof_bees_hoverflies.csv": {
+        "sha256": "4c8f13913775483d458ed5e4f7946e6518873ed3b455a209b775bfa9c1cc310d",
+        "encoding": "cp1252"
+      },
+      "trait_metadata.csv": {
+        "sha256": "fae52c364472e36958e49864d509fb3e8c7828aee8b795ae6a4c7ce470292378",
+        "encoding": "utf-8-sig"
+      }
+    },
+    "geography": {
+      "source_sha256": "8dbbe7e071e77e9e75f2d639239099ebca8d5c16d6a07df8169729d49f15cf41",
+      "area_min_km2": 20,
+      "continental_threshold_km2": 7000000,
+      "unmatched_or_small_is_unresolved": true,
+      "classification_counts": {
+        "island": 169,
+        "mainland": 769,
+        "unresolved": 8
+      },
+      "fixed_controls_passed": 4
+    },
+    "source_component_audit": {
+      "all_studies": 54,
+      "components": 26,
+      "component_sizes": [
+        9,
+        7,
+        5,
+        4,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "studies_without_valid_orcid": 2,
+      "studies_without_doi": 16,
+      "studies_without_either": 1,
+      "invalid_orcid_study_token_count": 0
+    },
+    "discovery": {
+      "parent_carrier_identity": {
+        "linked_visit_rows": 45164,
+        "linked_visitor_species": 484,
+        "eligible_coordinate_networks_all_land": 126
+      },
+      "all_visitor_island_networks": 43,
+      "linked_eligible_island_networks": 42,
+      "same_plant_all_visitor_upper_bound": {
+        "comparisons": 48,
+        "plant_species": 26,
+        "plant_genera": 26,
+        "study_ids": 1,
+        "source_components": 1,
+        "study_years": 2,
+        "study_year_coordinate_pairs": 4,
+        "study_year_island_pairs": 4,
+        "distinct_islands": 5,
+        "distinct_island_pairs": 4,
+        "ten_degree_blocks": 1,
+        "geographic_clusters": 1,
+        "same_block_comparisons": 48,
+        "name_audit": {
+          "input_pairs": 48,
+          "exact_name_pairs": 48,
+          "colliding_exact_names": 0
+        }
+      },
+      "same_plant_linked_eligible_networks": {
+        "comparisons": 43,
+        "plant_species": 23,
+        "plant_genera": 23,
+        "study_ids": 1,
+        "source_components": 1,
+        "study_years": 2,
+        "study_year_coordinate_pairs": 4,
+        "study_year_island_pairs": 4,
+        "distinct_islands": 5,
+        "distinct_island_pairs": 4,
+        "ten_degree_blocks": 1,
+        "geographic_clusters": 1,
+        "same_block_comparisons": 43,
+        "name_audit": {
+          "input_pairs": 43,
+          "exact_name_pairs": 43,
+          "colliding_exact_names": 0
+        }
+      },
+      "two_sided_exclusive_pre_null": {
+        "comparisons": 35,
+        "plant_species": 19,
+        "plant_genera": 19,
+        "study_ids": 1,
+        "source_components": 1,
+        "study_years": 2,
+        "study_year_coordinate_pairs": 4,
+        "study_year_island_pairs": 4,
+        "distinct_islands": 5,
+        "distinct_island_pairs": 4,
+        "ten_degree_blocks": 1,
+        "geographic_clusters": 1,
+        "same_block_comparisons": 35,
+        "name_audit": {
+          "input_pairs": 35,
+          "exact_name_pairs": 35,
+          "colliding_exact_names": 0
+        },
+        "gate_requirements": {
+          "source_components": {
+            "observed": 1,
+            "minimum": 10,
+            "pass": false
+          },
+          "plant_species": {
+            "observed": 19,
+            "minimum": 50,
+            "pass": false
+          },
+          "plant_genera": {
+            "observed": 19,
+            "minimum": 20,
+            "pass": false
+          },
+          "study_year_coordinate_pairs": {
+            "observed": 4,
+            "minimum": 30,
+            "pass": false
+          },
+          "geographic_clusters": {
+            "observed": 1,
+            "minimum": 3,
+            "pass": false
+          }
+        },
+        "pre_null_support_gate": false
+      },
+      "strict_two_exclusive_each_pre_null": {
+        "comparisons": 18,
+        "plant_species": 11,
+        "plant_genera": 11,
+        "study_ids": 1,
+        "source_components": 1,
+        "study_years": 2,
+        "study_year_coordinate_pairs": 4,
+        "study_year_island_pairs": 4,
+        "distinct_islands": 5,
+        "distinct_island_pairs": 4,
+        "ten_degree_blocks": 1,
+        "geographic_clusters": 1,
+        "same_block_comparisons": 18,
+        "name_audit": {
+          "input_pairs": 18,
+          "exact_name_pairs": 18,
+          "colliding_exact_names": 0
+        },
+        "gate_requirements": {
+          "source_components": {
+            "observed": 1,
+            "minimum": 10,
+            "pass": false
+          },
+          "plant_species": {
+            "observed": 11,
+            "minimum": 50,
+            "pass": false
+          },
+          "plant_genera": {
+            "observed": 11,
+            "minimum": 20,
+            "pass": false
+          },
+          "study_year_coordinate_pairs": {
+            "observed": 4,
+            "minimum": 30,
+            "pass": false
+          },
+          "geographic_clusters": {
+            "observed": 1,
+            "minimum": 3,
+            "pass": false
+          }
+        },
+        "pre_null_support_gate": false
+      },
+      "coast_clear_two_sided_pre_null": {
+        "comparisons": 11,
+        "plant_species": 11,
+        "plant_genera": 11,
+        "study_ids": 1,
+        "source_components": 1,
+        "study_years": 1,
+        "study_year_coordinate_pairs": 1,
+        "study_year_island_pairs": 1,
+        "distinct_islands": 2,
+        "distinct_island_pairs": 1,
+        "ten_degree_blocks": 1,
+        "geographic_clusters": 1,
+        "same_block_comparisons": 11,
+        "name_audit": {
+          "input_pairs": 11,
+          "exact_name_pairs": 11,
+          "colliding_exact_names": 0
+        },
+        "gate_requirements": {
+          "source_components": {
+            "observed": 1,
+            "minimum": 10,
+            "pass": false
+          },
+          "plant_species": {
+            "observed": 11,
+            "minimum": 50,
+            "pass": false
+          },
+          "plant_genera": {
+            "observed": 11,
+            "minimum": 20,
+            "pass": false
+          },
+          "study_year_coordinate_pairs": {
+            "observed": 1,
+            "minimum": 30,
+            "pass": false
+          },
+          "geographic_clusters": {
+            "observed": 1,
+            "minimum": 3,
+            "pass": false
+          }
+        },
+        "pre_null_support_gate": false
+      }
+    },
+    "validation": {
+      "parent_carrier_identity": {
+        "linked_visit_rows": 438950,
+        "linked_visitor_species": 501,
+        "eligible_coordinate_networks_all_land": 633
+      },
+      "all_visitor_island_networks": 157,
+      "linked_eligible_island_networks": 75,
+      "same_plant_all_visitor_upper_bound": {
+        "comparisons": 0,
+        "plant_species": 0,
+        "plant_genera": 0,
+        "study_ids": 0,
+        "source_components": 0,
+        "study_years": 0,
+        "study_year_coordinate_pairs": 0,
+        "study_year_island_pairs": 0,
+        "distinct_islands": 0,
+        "distinct_island_pairs": 0,
+        "ten_degree_blocks": 0,
+        "geographic_clusters": 0,
+        "same_block_comparisons": 0,
+        "name_audit": {
+          "input_pairs": 0,
+          "exact_name_pairs": 0,
+          "colliding_exact_names": 0
+        }
+      },
+      "same_plant_linked_eligible_networks": {
+        "comparisons": 0,
+        "plant_species": 0,
+        "plant_genera": 0,
+        "study_ids": 0,
+        "source_components": 0,
+        "study_years": 0,
+        "study_year_coordinate_pairs": 0,
+        "study_year_island_pairs": 0,
+        "distinct_islands": 0,
+        "distinct_island_pairs": 0,
+        "ten_degree_blocks": 0,
+        "geographic_clusters": 0,
+        "same_block_comparisons": 0,
+        "name_audit": {
+          "input_pairs": 0,
+          "exact_name_pairs": 0,
+          "colliding_exact_names": 0
+        }
+      },
+      "two_sided_exclusive_pre_null": {
+        "comparisons": 0,
+        "plant_species": 0,
+        "plant_genera": 0,
+        "study_ids": 0,
+        "source_components": 0,
+        "study_years": 0,
+        "study_year_coordinate_pairs": 0,
+        "study_year_island_pairs": 0,
+        "distinct_islands": 0,
+        "distinct_island_pairs": 0,
+        "ten_degree_blocks": 0,
+        "geographic_clusters": 0,
+        "same_block_comparisons": 0,
+        "name_audit": {
+          "input_pairs": 0,
+          "exact_name_pairs": 0,
+          "colliding_exact_names": 0
+        },
+        "gate_requirements": {
+          "source_components": {
+            "observed": 0,
+            "minimum": 10,
+            "pass": false
+          },
+          "plant_species": {
+            "observed": 0,
+            "minimum": 50,
+            "pass": false
+          },
+          "plant_genera": {
+            "observed": 0,
+            "minimum": 20,
+            "pass": false
+          },
+          "study_year_coordinate_pairs": {
+            "observed": 0,
+            "minimum": 30,
+            "pass": false
+          },
+          "geographic_clusters": {
+            "observed": 0,
+            "minimum": 3,
+            "pass": false
+          }
+        },
+        "pre_null_support_gate": false
+      },
+      "strict_two_exclusive_each_pre_null": {
+        "comparisons": 0,
+        "plant_species": 0,
+        "plant_genera": 0,
+        "study_ids": 0,
+        "source_components": 0,
+        "study_years": 0,
+        "study_year_coordinate_pairs": 0,
+        "study_year_island_pairs": 0,
+        "distinct_islands": 0,
+        "distinct_island_pairs": 0,
+        "ten_degree_blocks": 0,
+        "geographic_clusters": 0,
+        "same_block_comparisons": 0,
+        "name_audit": {
+          "input_pairs": 0,
+          "exact_name_pairs": 0,
+          "colliding_exact_names": 0
+        },
+        "gate_requirements": {
+          "source_components": {
+            "observed": 0,
+            "minimum": 10,
+            "pass": false
+          },
+          "plant_species": {
+            "observed": 0,
+            "minimum": 50,
+            "pass": false
+          },
+          "plant_genera": {
+            "observed": 0,
+            "minimum": 20,
+            "pass": false
+          },
+          "study_year_coordinate_pairs": {
+            "observed": 0,
+            "minimum": 30,
+            "pass": false
+          },
+          "geographic_clusters": {
+            "observed": 0,
+            "minimum": 3,
+            "pass": false
+          }
+        },
+        "pre_null_support_gate": false
+      },
+      "coast_clear_two_sided_pre_null": {
+        "comparisons": 0,
+        "plant_species": 0,
+        "plant_genera": 0,
+        "study_ids": 0,
+        "source_components": 0,
+        "study_years": 0,
+        "study_year_coordinate_pairs": 0,
+        "study_year_island_pairs": 0,
+        "distinct_islands": 0,
+        "distinct_island_pairs": 0,
+        "ten_degree_blocks": 0,
+        "geographic_clusters": 0,
+        "same_block_comparisons": 0,
+        "name_audit": {
+          "input_pairs": 0,
+          "exact_name_pairs": 0,
+          "colliding_exact_names": 0
+        },
+        "gate_requirements": {
+          "source_components": {
+            "observed": 0,
+            "minimum": 10,
+            "pass": false
+          },
+          "plant_species": {
+            "observed": 0,
+            "minimum": 50,
+            "pass": false
+          },
+          "plant_genera": {
+            "observed": 0,
+            "minimum": 20,
+            "pass": false
+          },
+          "study_year_coordinate_pairs": {
+            "observed": 0,
+            "minimum": 30,
+            "pass": false
+          },
+          "geographic_clusters": {
+            "observed": 0,
+            "minimum": 3,
+            "pass": false
+          }
+        },
+        "pre_null_support_gate": false
+      }
+    },
+    "validation_excluding_discovery_linked_components": {
+      "parent_carrier_identity": {
+        "linked_visit_rows": 420184,
+        "linked_visitor_species": 433,
+        "eligible_coordinate_networks_all_land": 464
+      },
+      "all_visitor_island_networks": 128,
+      "linked_eligible_island_networks": 53,
+      "same_plant_all_visitor_upper_bound": {
+        "comparisons": 0,
+        "plant_species": 0,
+        "plant_genera": 0,
+        "study_ids": 0,
+        "source_components": 0,
+        "study_years": 0,
+        "study_year_coordinate_pairs": 0,
+        "study_year_island_pairs": 0,
+        "distinct_islands": 0,
+        "distinct_island_pairs": 0,
+        "ten_degree_blocks": 0,
+        "geographic_clusters": 0,
+        "same_block_comparisons": 0,
+        "name_audit": {
+          "input_pairs": 0,
+          "exact_name_pairs": 0,
+          "colliding_exact_names": 0
+        }
+      },
+      "same_plant_linked_eligible_networks": {
+        "comparisons": 0,
+        "plant_species": 0,
+        "plant_genera": 0,
+        "study_ids": 0,
+        "source_components": 0,
+        "study_years": 0,
+        "study_year_coordinate_pairs": 0,
+        "study_year_island_pairs": 0,
+        "distinct_islands": 0,
+        "distinct_island_pairs": 0,
+        "ten_degree_blocks": 0,
+        "geographic_clusters": 0,
+        "same_block_comparisons": 0,
+        "name_audit": {
+          "input_pairs": 0,
+          "exact_name_pairs": 0,
+          "colliding_exact_names": 0
+        }
+      },
+      "two_sided_exclusive_pre_null": {
+        "comparisons": 0,
+        "plant_species": 0,
+        "plant_genera": 0,
+        "study_ids": 0,
+        "source_components": 0,
+        "study_years": 0,
+        "study_year_coordinate_pairs": 0,
+        "study_year_island_pairs": 0,
+        "distinct_islands": 0,
+        "distinct_island_pairs": 0,
+        "ten_degree_blocks": 0,
+        "geographic_clusters": 0,
+        "same_block_comparisons": 0,
+        "name_audit": {
+          "input_pairs": 0,
+          "exact_name_pairs": 0,
+          "colliding_exact_names": 0
+        },
+        "gate_requirements": {
+          "source_components": {
+            "observed": 0,
+            "minimum": 10,
+            "pass": false
+          },
+          "plant_species": {
+            "observed": 0,
+            "minimum": 50,
+            "pass": false
+          },
+          "plant_genera": {
+            "observed": 0,
+            "minimum": 20,
+            "pass": false
+          },
+          "study_year_coordinate_pairs": {
+            "observed": 0,
+            "minimum": 30,
+            "pass": false
+          },
+          "geographic_clusters": {
+            "observed": 0,
+            "minimum": 3,
+            "pass": false
+          }
+        },
+        "pre_null_support_gate": false
+      },
+      "strict_two_exclusive_each_pre_null": {
+        "comparisons": 0,
+        "plant_species": 0,
+        "plant_genera": 0,
+        "study_ids": 0,
+        "source_components": 0,
+        "study_years": 0,
+        "study_year_coordinate_pairs": 0,
+        "study_year_island_pairs": 0,
+        "distinct_islands": 0,
+        "distinct_island_pairs": 0,
+        "ten_degree_blocks": 0,
+        "geographic_clusters": 0,
+        "same_block_comparisons": 0,
+        "name_audit": {
+          "input_pairs": 0,
+          "exact_name_pairs": 0,
+          "colliding_exact_names": 0
+        },
+        "gate_requirements": {
+          "source_components": {
+            "observed": 0,
+            "minimum": 10,
+            "pass": false
+          },
+          "plant_species": {
+            "observed": 0,
+            "minimum": 50,
+            "pass": false
+          },
+          "plant_genera": {
+            "observed": 0,
+            "minimum": 20,
+            "pass": false
+          },
+          "study_year_coordinate_pairs": {
+            "observed": 0,
+            "minimum": 30,
+            "pass": false
+          },
+          "geographic_clusters": {
+            "observed": 0,
+            "minimum": 3,
+            "pass": false
+          }
+        },
+        "pre_null_support_gate": false
+      },
+      "coast_clear_two_sided_pre_null": {
+        "comparisons": 0,
+        "plant_species": 0,
+        "plant_genera": 0,
+        "study_ids": 0,
+        "source_components": 0,
+        "study_years": 0,
+        "study_year_coordinate_pairs": 0,
+        "study_year_island_pairs": 0,
+        "distinct_islands": 0,
+        "distinct_island_pairs": 0,
+        "ten_degree_blocks": 0,
+        "geographic_clusters": 0,
+        "same_block_comparisons": 0,
+        "name_audit": {
+          "input_pairs": 0,
+          "exact_name_pairs": 0,
+          "colliding_exact_names": 0
+        },
+        "gate_requirements": {
+          "source_components": {
+            "observed": 0,
+            "minimum": 10,
+            "pass": false
+          },
+          "plant_species": {
+            "observed": 0,
+            "minimum": 50,
+            "pass": false
+          },
+          "plant_genera": {
+            "observed": 0,
+            "minimum": 20,
+            "pass": false
+          },
+          "study_year_coordinate_pairs": {
+            "observed": 0,
+            "minimum": 30,
+            "pass": false
+          },
+          "geographic_clusters": {
+            "observed": 0,
+            "minimum": 3,
+            "pass": false
+          }
+        },
+        "pre_null_support_gate": false
+      }
+    },
+    "combined_descriptive_only": {
+      "parent_carrier_identity": {
+        "linked_visit_rows": 484114,
+        "linked_visitor_species": 697,
+        "eligible_coordinate_networks_all_land": 759
+      },
+      "all_visitor_island_networks": 200,
+      "linked_eligible_island_networks": 117,
+      "same_plant_all_visitor_upper_bound": {
+        "comparisons": 48,
+        "plant_species": 26,
+        "plant_genera": 26,
+        "study_ids": 1,
+        "source_components": 1,
+        "study_years": 2,
+        "study_year_coordinate_pairs": 4,
+        "study_year_island_pairs": 4,
+        "distinct_islands": 5,
+        "distinct_island_pairs": 4,
+        "ten_degree_blocks": 1,
+        "geographic_clusters": 1,
+        "same_block_comparisons": 48,
+        "name_audit": {
+          "input_pairs": 48,
+          "exact_name_pairs": 48,
+          "colliding_exact_names": 0
+        }
+      },
+      "same_plant_linked_eligible_networks": {
+        "comparisons": 43,
+        "plant_species": 23,
+        "plant_genera": 23,
+        "study_ids": 1,
+        "source_components": 1,
+        "study_years": 2,
+        "study_year_coordinate_pairs": 4,
+        "study_year_island_pairs": 4,
+        "distinct_islands": 5,
+        "distinct_island_pairs": 4,
+        "ten_degree_blocks": 1,
+        "geographic_clusters": 1,
+        "same_block_comparisons": 43,
+        "name_audit": {
+          "input_pairs": 43,
+          "exact_name_pairs": 43,
+          "colliding_exact_names": 0
+        }
+      },
+      "two_sided_exclusive_pre_null": {
+        "comparisons": 35,
+        "plant_species": 19,
+        "plant_genera": 19,
+        "study_ids": 1,
+        "source_components": 1,
+        "study_years": 2,
+        "study_year_coordinate_pairs": 4,
+        "study_year_island_pairs": 4,
+        "distinct_islands": 5,
+        "distinct_island_pairs": 4,
+        "ten_degree_blocks": 1,
+        "geographic_clusters": 1,
+        "same_block_comparisons": 35,
+        "name_audit": {
+          "input_pairs": 35,
+          "exact_name_pairs": 35,
+          "colliding_exact_names": 0
+        },
+        "gate_requirements": {
+          "source_components": {
+            "observed": 1,
+            "minimum": 10,
+            "pass": false
+          },
+          "plant_species": {
+            "observed": 19,
+            "minimum": 50,
+            "pass": false
+          },
+          "plant_genera": {
+            "observed": 19,
+            "minimum": 20,
+            "pass": false
+          },
+          "study_year_coordinate_pairs": {
+            "observed": 4,
+            "minimum": 30,
+            "pass": false
+          },
+          "geographic_clusters": {
+            "observed": 1,
+            "minimum": 3,
+            "pass": false
+          }
+        },
+        "pre_null_support_gate": false
+      },
+      "strict_two_exclusive_each_pre_null": {
+        "comparisons": 18,
+        "plant_species": 11,
+        "plant_genera": 11,
+        "study_ids": 1,
+        "source_components": 1,
+        "study_years": 2,
+        "study_year_coordinate_pairs": 4,
+        "study_year_island_pairs": 4,
+        "distinct_islands": 5,
+        "distinct_island_pairs": 4,
+        "ten_degree_blocks": 1,
+        "geographic_clusters": 1,
+        "same_block_comparisons": 18,
+        "name_audit": {
+          "input_pairs": 18,
+          "exact_name_pairs": 18,
+          "colliding_exact_names": 0
+        },
+        "gate_requirements": {
+          "source_components": {
+            "observed": 1,
+            "minimum": 10,
+            "pass": false
+          },
+          "plant_species": {
+            "observed": 11,
+            "minimum": 50,
+            "pass": false
+          },
+          "plant_genera": {
+            "observed": 11,
+            "minimum": 20,
+            "pass": false
+          },
+          "study_year_coordinate_pairs": {
+            "observed": 4,
+            "minimum": 30,
+            "pass": false
+          },
+          "geographic_clusters": {
+            "observed": 1,
+            "minimum": 3,
+            "pass": false
+          }
+        },
+        "pre_null_support_gate": false
+      },
+      "coast_clear_two_sided_pre_null": {
+        "comparisons": 11,
+        "plant_species": 11,
+        "plant_genera": 11,
+        "study_ids": 1,
+        "source_components": 1,
+        "study_years": 1,
+        "study_year_coordinate_pairs": 1,
+        "study_year_island_pairs": 1,
+        "distinct_islands": 2,
+        "distinct_island_pairs": 1,
+        "ten_degree_blocks": 1,
+        "geographic_clusters": 1,
+        "same_block_comparisons": 11,
+        "name_audit": {
+          "input_pairs": 11,
+          "exact_name_pairs": 11,
+          "colliding_exact_names": 0
+        },
+        "gate_requirements": {
+          "source_components": {
+            "observed": 1,
+            "minimum": 10,
+            "pass": false
+          },
+          "plant_species": {
+            "observed": 11,
+            "minimum": 50,
+            "pass": false
+          },
+          "plant_genera": {
+            "observed": 11,
+            "minimum": 20,
+            "pass": false
+          },
+          "study_year_coordinate_pairs": {
+            "observed": 1,
+            "minimum": 30,
+            "pass": false
+          },
+          "geographic_clusters": {
+            "observed": 1,
+            "minimum": 3,
+            "pass": false
+          }
+        },
+        "pre_null_support_gate": false
+      }
+    },
+    "decision": "stop_insufficient_pre_null_support_keep_general_paper",
+    "limitations": "Pre-null candidates are upper bounds; null acceptance and dependence may reduce support. Ten-degree blocks and connected island groups are geographic coverage proxies, not named archipelagos or independently sampled regions. No inferred species absence or historical loss; no overlap audit with island Ch1 S12.3; no project-derived inputs."
+  }
+}

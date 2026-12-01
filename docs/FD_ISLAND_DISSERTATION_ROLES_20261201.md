@@ -1,0 +1,29 @@
+# Research roles and dissertation synthesis — 1 December 2026
+
+This author-side planning note clarifies the scientific roles of existing repositories. It does not amend the merged source-first policy, the scientific result locks, or the journal selectors. No biological files, cohorts or results are migrated.
+
+## Two complementary papers, with source-first routing
+
+| | island | FD |
+|---|---|---|
+| Scientific emphasis | Island plant assemblages: reproductive systems and floral traits | Recorded visitor morphology and the structure of plant–visitor interactions |
+| Question | How do plant trait composition and its associations vary with island geography and contemporary pollen limitation? | When the identities of recorded visitors differ across sites, does plant-associated morphology remain similar and how is it partitioned among plant partners? |
+| Active manuscript sources | Project GBIF island flora and integrated plant traits; GloPL supporting evidence; mixed external inputs where required | Corrected EuPPollNet, EuPollTrait, Zurich individual morphology/reproduction, published hummingbird networks and neutral geography |
+| Publication scope | Current Chapter 1 PRSB baseline; one or two plant-side papers remains undecided | One general visitor-morphology paper, Functional Ecology first choice; JAE fallback |
+
+The scientific emphasis is not a source classifier. The source-first policy remains controlling: all direct or transitive dependence on project flora, integrated plant traits, derived aggregates or own-data cohort selectors belongs to island. External-only plant-trait analyses can remain in FD. Mixed animal/own-flora analyses, including the existing S12 bird, bat and Bombus checks, remain in island. Frozen GloPL-only H3 is the explicit Chapter 1 supporting-evidence exception. Existing historical shared-source archives remain provenance; no deletion, movement or duplicate publication. The distinct questions and response variables do not establish non-overlap of original observations; island S12.3 and FD may use overlapping EuPPollNet observations, with no exact record-level overlap count established.
+
+## Dissertation-level bridge
+
+1. **Chapter 1 — plant side (island):** selected H1–H4 address geographical associations of floral and reproductive assemblage composition, with experimental pollen limitation as supporting context. Assemblage patterns do not by themselves establish evolution within lineages or a decline of a named pollinator.
+2. **FD — visitor side (complementary paper):** same-plant bee morphological similarity across recorded species turnover and plant-identity alignment, with measured individual morphology as a case extension. The Bombus/non-Bombus composition term accounts arithmetically for 60.7% of the signed cross-site gain on common support. Recorded non-Bombus nearest-size distance increases by 0.065 [0.033, 0.107] log2 ITD units in the paired comparison where focal Bombus goes unrecorded. These are conditional records, not an exclusion experiment, true absence, actual replacement or reproductive equivalence. Zurich predictive gains were negative. The hummingbird local result is a comparative benchmark; the Caribbean fixed-margin invariance is a statistical boundary, not an island ecological effect.
+3. **Chapter 2 — theoretical bridge (izu-core):** formulate and evaluate conditional predictions linking available visitor functional channels, floral trait responses and reproductive assurance. The FD observations and island patterns motivate the hypothesis, rather than provide a fitted causal chain. Theory results and their validation status are not decided here.
+4. **Chapter 3 — empirical integration (Izu fieldwork, proposed):** repeated same-plant, same-season observations across islands, measured visitor and floral traits, effort-standardised visitation and suitable reproductive endpoints can test channel availability, matching and function separately. Treat this as a research direction, not a claim of completed fieldwork or a confirmed causal mechanism.
+
+A useful dissertation-level hypothesis is that the consequences of a restricted visitor pool depend not only on its morphological variation but on how that variation is associated with particular flowers. Altered visitor-channel availability could affect floral architecture and reproductive assurance through distinct pathways. Do not equate these predictions with support from the island-versus-mainland or inter-island FD tests. The FD support census failed in validation even before trait filtering (zero exact same-plant inter-island pairs within study-year); discovery yielded only 35 candidate pairs, 19 plants, and one linked source group. This motivates appropriately replicated prospective field sampling rather than weaker retrospective gates.
+
+## Publication decisions still open
+
+The FD paper is already a single general manuscript; neither paper depends on publication of the other. Optional dissertation cross-references must be labelled appropriately as unpublished or published and cannot become causal evidence. The author may retain island Chapter 1 as one PRSB paper with a comprehensive supplement, or later develop distinct plant-side papers (e.g., reproductive assurance/pollen limitation versus floral joint architecture), only after a claim/estimand overlap review. No second island paper is selected or authorized in this note. Any proposed second paper would need a distinct question and nonduplicated headline results, and must not treat the existing mixed-input tests as independent replication. Do not modify the current H1–H4 selection, S12, or PRSB editorial target.
+
+See [the FD island feasibility decision](FD_ISLAND_EXTENSION_DECISION_20261201.md), [the existing source boundary](FD_ISLAND_COMPANION_PAPER_BOUNDARY_20261201.md) and [island README proposal](ISLAND_README_SCOPE_PROPOSAL_20261201.md).

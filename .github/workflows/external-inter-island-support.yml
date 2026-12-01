@@ -1,0 +1,28 @@
+name: External inter-island same-plant support census
+on:
+  pull_request:
+    paths:
+      - scripts/audit_external_inter_island_support.py
+      - docs/EXTERNAL_INTER_ISLAND_SUPPORT_PROTOCOL_20261201.md
+      - .github/workflows/external-inter-island-support.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  census:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install numpy pandas geopandas shapely pyogrio
+      - run: python scripts/check_external_source_boundary.py
+      - run: python scripts/audit_external_inter_island_support.py --self-test
+      - run: python -u scripts/audit_external_inter_island_support.py --out /tmp/inter_island_support.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: external-inter-island-support-counts
+          path: /tmp/inter_island_support.json
+          if-no-files-found: error
