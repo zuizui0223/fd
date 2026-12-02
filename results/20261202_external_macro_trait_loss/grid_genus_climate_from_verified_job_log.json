@@ -1,0 +1,185 @@
+{
+  "receipt": {
+    "run_id": 46893556586,
+    "job_id": 143503785788,
+    "head_sha": "b3f139648b0e9dbbd626b040a5c5afab3be86206",
+    "artifact_id": 15610317281,
+    "artifact_reported_digest": "sha256:a3a6f5a1f13f38a5bcc798d38542b65b2234baf6764d6c08a73d8ea202dc6e16",
+    "artifact_size_bytes": 2389,
+    "archive_bytes_independently_checked": false,
+    "result_source": "unique result JSON in successful workflow job log"
+  },
+  "result": {
+    "source_receipt": {
+      "version_id": "229629",
+      "archive_bytes": 101473895,
+      "verified_member_sha256": {
+        "Aggregated_Data.csv": "13db98622515f3db172cf429682f307ce6f7170916d2759f65131932feac8bb2",
+        "Diversity_Env_All.csv": "9c74b779bd11423494583417a17f86b2bb0d058bed41eb409d7dca8e4538d170",
+        "Grid.dbf": "780c3512665737a621720b7ac08c6b8d0b2d8b462fcc7c8f0f064ca8ebca8d6c",
+        "Grid.prj": "da5ba59a3aab0d7f6ee209750f35a3642f308afee1f6313cee3707ef7a62c18b",
+        "Grid.shp": "19a15db3c50fa41e86dd34d40bea8f27dd477595a912bfd1cd25fc8318028f83",
+        "Grid.shx": "63ac00af0d9e8b8bbf3f7c9a98813738ce969c06cf5009760ce4b2af2513e3de"
+      },
+      "extra_pin_source": "publisher file-list job 143391433125, run 46861425048"
+    },
+    "trait_pins": {
+      "archive_sha256": "b6e6b2c0b9f4c348e11185382d3f604610d1aad4181b0088b18a146f6180f782",
+      "dwc_taxon_core_bees_hoverflies.csv": {
+        "sha256": "17e487ecfe775858b786ca0e4e0e60529d5b7adfc670d18bde00d8f2ee193a2c",
+        "encoding": "utf-8-sig"
+      },
+      "dwc_mof_bees_hoverflies.csv": {
+        "sha256": "4c8f13913775483d458ed5e4f7946e6518873ed3b455a209b775bfa9c1cc310d",
+        "encoding": "cp1252"
+      },
+      "trait_metadata.csv": {
+        "sha256": "fae52c364472e36958e49864d509fb3e8c7828aee8b795ae6a4c7ce470292378",
+        "encoding": "utf-8-sig"
+      }
+    },
+    "distribution_census": {
+      "matrix_rows": 8809,
+      "species_columns": 1515,
+      "grid_cells": 8983,
+      "positive_species_cell_pairs": 363054,
+      "total_reported_counts": 2974081,
+      "rows_with_equal_matrix_sum_and_source_abun": 8809,
+      "joint_climate_valid_cells": 8809,
+      "species_with_ge30_occupied_cells": 803,
+      "species_passing_joint_climate_support": 803,
+      "valid_cell_count_quantiles": [
+        30,
+        66.5,
+        166,
+        504,
+        4830
+      ],
+      "central90_temperature_width_quantiles": [
+        1.1455624569702128,
+        7.047424260676557,
+        8.587733699999998,
+        10.232585242074965,
+        17.448351069999994
+      ],
+      "period": "all-period published matrix; no species-by-year rows in source"
+    },
+    "species_pool_support": {
+      "matched_species": 770,
+      "matched_families": 6,
+      "genus_family_conflicts": 0,
+      "eligible_families": 6,
+      "eligible_species": 770,
+      "eligible_multi_species_genera": 41,
+      "eligible_species_in_multi_species_genera": 758,
+      "gate": true
+    },
+    "spatial": {
+      "status": "summarized",
+      "flow": {
+        "blocks_with_records": 44,
+        "below_family_support": 3499,
+        "below_local_species_min": 3710,
+        "below_holdout_coverage": 465,
+        "blocks_below_cell_support": 25,
+        "cells_excluded_small_blocks": 46,
+        "retained_cells": 1089,
+        "retained_blocks": 19,
+        "species_in_scored_family_candidates": 596
+      },
+      "descriptive": {
+        "block_equal_means": {
+          "itd": 0.619670141468806,
+          "thermal": 0.9118025709641235,
+          "D": 0.29213242949531776,
+          "temperature": 8.618485005274714,
+          "log2_precip": 9.632437453386057,
+          "richness": 111.88999745234241,
+          "coverage": 0.9426907744184155,
+          "families": 3.748010097064823
+        },
+        "cells_per_block_quantiles": [
+          10,
+          17.5,
+          41,
+          88.5,
+          187
+        ],
+        "cell_D_quantiles": [
+          -0.26374977800378374,
+          0.2279567359827147,
+          0.3137464995119225,
+          0.40197654496886165,
+          0.8358268742523803
+        ],
+        "temperature_block_range": [
+          2.583004872004191,
+          16.1323
+        ],
+        "family_block_equal_presence": {
+          "andrenidae": 0.23313477053746756,
+          "apidae": 0.9933238545352417,
+          "colletidae": 0.6135214804861803,
+          "halictidae": 0.9704177115167142,
+          "megachilidae": 0.8583406621893357,
+          "melittidae": 0.0792716177998831
+        }
+      },
+      "temperature_primary": {
+        "blocks": 19,
+        "status": "estimated",
+        "supported": false,
+        "block_mean_covariate_span": 13.54929512799581,
+        "slope": -0.036478635005564454,
+        "block_bootstrap_sensitivity": [
+          -0.08911653875258363,
+          0.00482807294664178
+        ],
+        "valid_draws": 9999,
+        "leave_block_range": [
+          -0.05395497627197491,
+          -0.02017335063704864
+        ],
+        "slope_units": "per 5 C",
+        "descriptive_interval_direction_stable": false
+      },
+      "precipitation_descriptive": {
+        "blocks": 19,
+        "status": "estimated",
+        "supported": false,
+        "block_mean_covariate_span": 1.0837624138012583,
+        "slope": -0.08921509082945157,
+        "block_bootstrap_sensitivity": [
+          -0.18774919508678856,
+          0.003137433862746135
+        ],
+        "valid_draws": 9999,
+        "leave_block_range": [
+          -0.10794596615247486,
+          -0.04560937159782685
+        ],
+        "slope_units": "per doubling precipitation",
+        "descriptive_interval_direction_stable": false
+      },
+      "bands_descriptive": {
+        "below_8": {
+          "cells": 464,
+          "blocks": 16,
+          "block_equal_D": 0.31236412559151616
+        },
+        "8_to_below_12": {
+          "cells": 537,
+          "blocks": 14,
+          "block_equal_D": 0.284546391865698
+        },
+        "at_least_12": {
+          "cells": 88,
+          "blocks": 6,
+          "block_equal_D": 0.21909947927301118
+        }
+      },
+      "primary_supported": false
+    },
+    "scope": "Recorded regional species pool geometry only; block-plus-buffer held-out climatic distributions, no plant association, actual climate response, phylogeny or causal inference."
+  }
+}

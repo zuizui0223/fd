@@ -143,3 +143,7 @@ At 58296104723a89590c1fa79e9c410775cad28966 both new workflows passed. Verified 
 ## Geographic moderation support boundary
 
 All five final #107 CI passed. #108 run 46890233691 succeeded, original parent and spatial matches verified, both validation and discovery climate slopes fail registered support before estimation. Descriptive bands retained, no inferred regional moderation or relaxed threshold. Exact aggregate from successful job log archived; output ZIP bytes not independently checked. Main limitation and S2 updated. No new figures, no merge/submission or island changes. Fresh builds pending.
+
+## Regional held-out species-pool geometry
+
+Verified #109 run 46893556586/job 143503785788, both CI passed at b3f139648b0e9dbbd626b040a5c5afab3be86206. 1,089 cells/19 blocks, descriptive D .292132, primary slope −.036479 [−.089117,.004828], unsupported. All prior positives and geographic support failure retained. Job-log aggregate archived, ZIP bytes not independently checked. Main/S2 and freeze updated; no claim of climate moderation, actual responses or equivalence. Fresh editorial checks pending, no merge/submission or island changes.
