@@ -63,3 +63,5 @@ The one eligible network is an illustration of a different estimand; 16/17 fail 
 - [Species-pool relative genus coherence](EXTERNAL_MACRO_SPECIES_POOL_GENUS_COHERENCE_20261202.md): supported family-conditioned D .322517, 770 species, five of six family means positive; main/S2, no evolutionary or measured-response claim.
 
 - [Geographic climate-gradient support boundary](EXTERNAL_MACRO_CLIMATE_GRADIENT_20261202.md): complete spatial match, within-plant climate slope support fails before effect calculation; no regional trend claim. Main limitation/S2.
+
+- [Spatially held-out regional species-pool geometry](EXTERNAL_MACRO_GRID_GENUS_CLIMATE_20261202.md): 1,089 cells, 19 blocks; descriptive D .292132, registered geographic slope unsupported. Main limitation/S2, no climate-response claim.
