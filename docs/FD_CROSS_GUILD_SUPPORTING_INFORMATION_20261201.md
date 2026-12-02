@@ -61,3 +61,5 @@ The one eligible network is an illustration of a different estimand; 16/17 fail 
 - [Nested genus-by-coverage morphology-climate allocation](EXTERNAL_MACRO_ROSTER_GENUS_CLIMATE_20261202.md): supported direct A, residual uncertain; main/S2, no causal or equivalence claim.
 
 - [Species-pool relative genus coherence](EXTERNAL_MACRO_SPECIES_POOL_GENUS_COHERENCE_20261202.md): supported family-conditioned D .322517, 770 species, five of six family means positive; main/S2, no evolutionary or measured-response claim.
+
+- [Geographic climate-gradient support boundary](EXTERNAL_MACRO_CLIMATE_GRADIENT_20261202.md): complete spatial match, within-plant climate slope support fails before effect calculation; no regional trend claim. Main limitation/S2.

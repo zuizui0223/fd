@@ -1,0 +1,532 @@
+{
+  "receipt": {
+    "run_id": 46890233691,
+    "job_id": 143492033170,
+    "head_sha": "f405a3a44e050fff1102346fb30e29ac69f60459",
+    "artifact_id": 15607989228,
+    "artifact_reported_digest": "sha256:98db4179b2f8d3e424af176825a5f4f03917d94f29de3e75edcefedb5c73fe89",
+    "artifact_size_bytes": 4021,
+    "archive_bytes_independently_checked": false,
+    "result_source": "unique result JSON in successful workflow job log"
+  },
+  "result": {
+    "source_receipt": {
+      "version_id": "229629",
+      "archive_bytes": 101473735,
+      "verified_member_sha256": {
+        "Aggregated_Data.csv": "13db98622515f3db172cf429682f307ce6f7170916d2759f65131932feac8bb2",
+        "Diversity_Env_All.csv": "9c74b779bd11423494583417a17f86b2bb0d058bed41eb409d7dca8e4538d170",
+        "Grid.dbf": "780c3512665737a621720b7ac08c6b8d0b2d8b462fcc7c8f0f064ca8ebca8d6c",
+        "Grid.prj": "da5ba59a3aab0d7f6ee209750f35a3642f308afee1f6313cee3707ef7a62c18b",
+        "Grid.shp": "19a15db3c50fa41e86dd34d40bea8f27dd477595a912bfd1cd25fc8318028f83",
+        "Grid.shx": "63ac00af0d9e8b8bbf3f7c9a98813738ce969c06cf5009760ce4b2af2513e3de"
+      },
+      "extra_pin_source": "publisher file-list job 143391433125, run 46861425048"
+    },
+    "trait_pins": {
+      "archive_sha256": "b6e6b2c0b9f4c348e11185382d3f604610d1aad4181b0088b18a146f6180f782",
+      "dwc_taxon_core_bees_hoverflies.csv": {
+        "sha256": "17e487ecfe775858b786ca0e4e0e60529d5b7adfc670d18bde00d8f2ee193a2c",
+        "encoding": "utf-8-sig"
+      },
+      "dwc_mof_bees_hoverflies.csv": {
+        "sha256": "4c8f13913775483d458ed5e4f7946e6518873ed3b455a209b775bfa9c1cc310d",
+        "encoding": "cp1252"
+      },
+      "trait_metadata.csv": {
+        "sha256": "fae52c364472e36958e49864d509fb3e8c7828aee8b795ae6a4c7ce470292378",
+        "encoding": "utf-8-sig"
+      }
+    },
+    "network_pins": {
+      "Interaction_data.csv.gz": {
+        "sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+        "expected_sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+        "bytes": 2374060,
+        "git_blob": "6e639d4af81feee76eefa6804622f8b901c39feb"
+      },
+      "Metadata.csv": {
+        "sha256": "adb396f31e7e7e3257425872b92d56c1051ca05849c6228a39675a71364d4833",
+        "expected_sha256": null,
+        "bytes": 28483,
+        "git_blob": "f9708e2f2b142ab2437a8be9d16e33aaefdef0ed"
+      }
+    },
+    "distribution_census": {
+      "matrix_rows": 8809,
+      "species_columns": 1515,
+      "grid_cells": 8983,
+      "positive_species_cell_pairs": 363054,
+      "total_reported_counts": 2974081,
+      "rows_with_equal_matrix_sum_and_source_abun": 8809,
+      "joint_climate_valid_cells": 8809,
+      "species_with_ge30_occupied_cells": 803,
+      "species_passing_joint_climate_support": 803,
+      "valid_cell_count_quantiles": [
+        30,
+        66.5,
+        166,
+        504,
+        4830
+      ],
+      "central90_temperature_width_quantiles": [
+        1.1455624569702128,
+        7.047424260676557,
+        8.587733699999998,
+        10.232585242074965,
+        17.448351069999994
+      ],
+      "period": "all-period published matrix; no species-by-year rows in source"
+    },
+    "panels": {
+      "validation": {
+        "flow": {
+          "annual_eligible_sites": 633,
+          "site_climate_coverage_pass": 615,
+          "linked_visits": 438950,
+          "linked_species": 501,
+          "linked_sti_species": 444,
+          "linked_sci_species": 444
+        },
+        "support_audit": {
+          "parent_support": {
+            "records": 2430,
+            "sites": 583,
+            "plants": 416,
+            "genera": 228,
+            "studies": 33,
+            "groups": 15
+          },
+          "spatial_match": {
+            "distinct_coordinate_status": {
+              "matched": 531,
+              "distinct_matched_grid_cells": 126
+            },
+            "row_status": {
+              "matched": 2430
+            }
+          },
+          "matched_support": {
+            "records": 2430,
+            "sites": 583,
+            "plants": 416,
+            "genera": 228,
+            "studies": 33,
+            "groups": 15
+          },
+          "temperature_support": {
+            "records": 207,
+            "sites": 74,
+            "plants": 39,
+            "genera": 28,
+            "studies": 4,
+            "groups": 2,
+            "plant_study_year_cells": 52,
+            "distinct_grid_cells": 27,
+            "gate": false
+          },
+          "precipitation_support": {
+            "records": 384,
+            "sites": 165,
+            "plants": 63,
+            "genera": 49,
+            "studies": 10,
+            "groups": 8,
+            "plant_study_year_cells": 79,
+            "distinct_grid_cells": 60,
+            "gate": false
+          }
+        },
+        "parent_replay": {
+          "itd_obs": 0.7715157805472608,
+          "itd_ref": 0.9467269595632355,
+          "itd_gain": 0.17521117901597463,
+          "thermal_obs": 0.9533590712624637,
+          "thermal_ref": 0.9717458573883482,
+          "thermal_gain": 0.018386786125884454,
+          "centered_thermal_obs": 0.6316774336688312,
+          "centered_thermal_ref": 0.6388159740813888,
+          "centered_thermal_gain": 0.0071385404125576795,
+          "mean_temperature_obs": 1.3017086275885785,
+          "mean_temperature_ref": 1.331755915702506,
+          "mean_temperature_gain": 0.030047288113927352,
+          "precipitation_obs": 59.74310919396003,
+          "precipitation_ref": 60.3471727452761,
+          "precipitation_gain": 0.6040635513160684,
+          "joint_bin_coverage_obs": 0.8843903554866839,
+          "joint_bin_coverage_ref": 0.8977381014536218,
+          "joint_bin_coverage_gain": 0.013347745966937764,
+          "itd_range_coverage_obs": 0.5159007571344217,
+          "itd_range_coverage_ref": 0.6283925419364691,
+          "itd_range_coverage_gain": 0.11249178480204745,
+          "differential_gain": 0.15682439289009015
+        },
+        "temperature_primary": {
+          "status": "support_gate_failed_no_effect",
+          "support": {
+            "records": 207,
+            "sites": 74,
+            "plants": 39,
+            "genera": 28,
+            "studies": 4,
+            "groups": 2,
+            "plant_study_year_cells": 52,
+            "distinct_grid_cells": 27,
+            "gate": false
+          },
+          "supported": false
+        },
+        "precipitation_descriptive": {
+          "status": "support_gate_failed_no_effect",
+          "support": {
+            "records": 384,
+            "sites": 165,
+            "plants": 63,
+            "genera": 49,
+            "studies": 10,
+            "groups": 8,
+            "plant_study_year_cells": 79,
+            "distinct_grid_cells": 60,
+            "gate": false
+          },
+          "directional_interval_only": false
+        },
+        "climate_band_descriptive": {
+          "temperature_below_8_c": {
+            "support": {
+              "records": 478,
+              "sites": 110,
+              "plants": 165,
+              "genera": 105,
+              "studies": 12,
+              "groups": 6
+            },
+            "status": "descriptive_only",
+            "means": {
+              "itd_gain": 0.18470466574484984,
+              "thermal_gain": 0.037036366002162216,
+              "differential_gain": 0.14766829974268764,
+              "temp": 5.76566529253697,
+              "rain": 776.8773027814357
+            }
+          },
+          "temperature_8_to_below_12_c": {
+            "support": {
+              "records": 1461,
+              "sites": 349,
+              "plants": 304,
+              "genera": 187,
+              "studies": 22,
+              "groups": 10
+            },
+            "status": "descriptive_only",
+            "means": {
+              "itd_gain": 0.17308889764376917,
+              "thermal_gain": -0.005318691073649466,
+              "differential_gain": 0.17840758871741863,
+              "temp": 9.156685823080226,
+              "rain": 780.2041517438821
+            }
+          },
+          "temperature_at_least_12_c": {
+            "support": {
+              "records": 491,
+              "sites": 124,
+              "plants": 100,
+              "genera": 77,
+              "studies": 6,
+              "groups": 4
+            },
+            "status": "descriptive_only",
+            "means": {
+              "itd_gain": 0.20706227381291986,
+              "thermal_gain": -0.002324509776014921,
+              "differential_gain": 0.20938678358893478,
+              "temp": 13.521114963589936,
+              "rain": 851.9342374378977
+            }
+          },
+          "precipitation_below_600_mm": {
+            "support": {
+              "records": 351,
+              "sites": 100,
+              "plants": 148,
+              "genera": 110,
+              "studies": 8,
+              "groups": 6
+            },
+            "status": "descriptive_only",
+            "means": {
+              "itd_gain": 0.16100350130981483,
+              "thermal_gain": 0.02176097873926096,
+              "differential_gain": 0.13924252257055392,
+              "temp": 7.783926341491664,
+              "rain": 563.4471389819541
+            }
+          },
+          "precipitation_600_to_below_1000_mm": {
+            "support": {
+              "records": 1733,
+              "sites": 427,
+              "plants": 313,
+              "genera": 185,
+              "studies": 30,
+              "groups": 13
+            },
+            "status": "descriptive_only",
+            "means": {
+              "itd_gain": 0.19092603896125562,
+              "thermal_gain": -0.0031957721968529917,
+              "differential_gain": 0.19412181115810861,
+              "temp": 8.537525986178817,
+              "rain": 755.4193540939949
+            }
+          },
+          "precipitation_at_least_1000_mm": {
+            "support": {
+              "records": 346,
+              "sites": 56,
+              "plants": 123,
+              "genera": 83,
+              "studies": 6,
+              "groups": 4
+            },
+            "status": "descriptive_only",
+            "means": {
+              "itd_gain": 0.12114035011498542,
+              "thermal_gain": 0.008913421580758724,
+              "differential_gain": 0.11222692853422668,
+              "temp": 7.6130049762238015,
+              "rain": 1164.3436440550665
+            }
+          }
+        }
+      },
+      "discovery": {
+        "flow": {
+          "annual_eligible_sites": 126,
+          "site_climate_coverage_pass": 90,
+          "linked_visits": 45164,
+          "linked_species": 484,
+          "linked_sti_species": 352,
+          "linked_sci_species": 352
+        },
+        "support_audit": {
+          "parent_support": {
+            "records": 326,
+            "sites": 84,
+            "plants": 184,
+            "genera": 129,
+            "studies": 15,
+            "groups": 11
+          },
+          "spatial_match": {
+            "distinct_coordinate_status": {
+              "matched": 80,
+              "distinct_matched_grid_cells": 35
+            },
+            "row_status": {
+              "matched": 326
+            }
+          },
+          "matched_support": {
+            "records": 326,
+            "sites": 84,
+            "plants": 184,
+            "genera": 129,
+            "studies": 15,
+            "groups": 11
+          },
+          "temperature_support": {
+            "records": 22,
+            "sites": 11,
+            "plants": 6,
+            "genera": 6,
+            "studies": 1,
+            "groups": 1,
+            "plant_study_year_cells": 6,
+            "distinct_grid_cells": 4,
+            "gate": false
+          },
+          "precipitation_support": {
+            "records": 8,
+            "sites": 5,
+            "plants": 2,
+            "genera": 2,
+            "studies": 1,
+            "groups": 1,
+            "plant_study_year_cells": 2,
+            "distinct_grid_cells": 4,
+            "gate": false
+          }
+        },
+        "parent_replay": {
+          "itd_obs": 0.8412631530729369,
+          "itd_ref": 0.9643500745558384,
+          "itd_gain": 0.12308692148290155,
+          "thermal_obs": 0.9729031393635831,
+          "thermal_ref": 0.9974954180482085,
+          "thermal_gain": 0.024592278684625532,
+          "centered_thermal_obs": 0.7026995900962353,
+          "centered_thermal_ref": 0.7023931528528006,
+          "centered_thermal_gain": -0.0003064372434348272,
+          "mean_temperature_obs": 1.7666413751007806,
+          "mean_temperature_ref": 1.8530485396832361,
+          "mean_temperature_gain": 0.08640716458245562,
+          "precipitation_obs": 75.84883516470771,
+          "precipitation_ref": 76.06053717005061,
+          "precipitation_gain": 0.21170200534288816,
+          "joint_bin_coverage_obs": 0.8708238751861106,
+          "joint_bin_coverage_ref": 0.8877345286227359,
+          "joint_bin_coverage_gain": 0.016910653436625553,
+          "itd_range_coverage_obs": 0.5651356390913801,
+          "itd_range_coverage_ref": 0.6351406120868774,
+          "itd_range_coverage_gain": 0.07000497299549742,
+          "differential_gain": 0.09849464279827602
+        },
+        "temperature_primary": {
+          "status": "support_gate_failed_no_effect",
+          "support": {
+            "records": 22,
+            "sites": 11,
+            "plants": 6,
+            "genera": 6,
+            "studies": 1,
+            "groups": 1,
+            "plant_study_year_cells": 6,
+            "distinct_grid_cells": 4,
+            "gate": false
+          },
+          "supported": false
+        },
+        "precipitation_descriptive": {
+          "status": "support_gate_failed_no_effect",
+          "support": {
+            "records": 8,
+            "sites": 5,
+            "plants": 2,
+            "genera": 2,
+            "studies": 1,
+            "groups": 1,
+            "plant_study_year_cells": 2,
+            "distinct_grid_cells": 4,
+            "gate": false
+          },
+          "directional_interval_only": false
+        },
+        "climate_band_descriptive": {
+          "temperature_below_8_c": {
+            "support": {
+              "records": 102,
+              "sites": 26,
+              "plants": 51,
+              "genera": 44,
+              "studies": 4,
+              "groups": 4
+            },
+            "status": "descriptive_only",
+            "means": {
+              "itd_gain": 0.11880340332852747,
+              "thermal_gain": 0.010913552423542652,
+              "differential_gain": 0.10788985090498482,
+              "temp": 7.187271261915724,
+              "rain": 853.6874003066195
+            }
+          },
+          "temperature_8_to_below_12_c": {
+            "support": {
+              "records": 114,
+              "sites": 25,
+              "plants": 73,
+              "genera": 60,
+              "studies": 5,
+              "groups": 5
+            },
+            "status": "descriptive_only",
+            "means": {
+              "itd_gain": 0.14485897849360838,
+              "thermal_gain": -0.05681158832799562,
+              "differential_gain": 0.201670566821604,
+              "temp": 9.581894813975694,
+              "rain": 967.1104819414062
+            }
+          },
+          "temperature_at_least_12_c": {
+            "support": {
+              "records": 110,
+              "sites": 33,
+              "plants": 77,
+              "genera": 59,
+              "studies": 7,
+              "groups": 5
+            },
+            "status": "descriptive_only",
+            "means": {
+              "itd_gain": 0.09927172458286669,
+              "thermal_gain": 0.06718597055445817,
+              "differential_gain": 0.03208575402840848,
+              "temp": 15.754102039724984,
+              "rain": 749.810575522027
+            }
+          },
+          "precipitation_below_600_mm": {
+            "support": {
+              "records": 62,
+              "sites": 28,
+              "plants": 38,
+              "genera": 31,
+              "studies": 5,
+              "groups": 4
+            },
+            "status": "descriptive_only",
+            "means": {
+              "itd_gain": 0.1298413810759896,
+              "thermal_gain": 0.046190941473153266,
+              "differential_gain": 0.08365043960283633,
+              "temp": 14.697028788120495,
+              "rain": 536.1390516945274
+            }
+          },
+          "precipitation_600_to_below_1000_mm": {
+            "support": {
+              "records": 160,
+              "sites": 33,
+              "plants": 96,
+              "genera": 75,
+              "studies": 6,
+              "groups": 6
+            },
+            "status": "descriptive_only",
+            "means": {
+              "itd_gain": 0.13960102670309174,
+              "thermal_gain": 0.018110881219923495,
+              "differential_gain": 0.12149014548316824,
+              "temp": 10.86479698852013,
+              "rain": 787.059411920573
+            }
+          },
+          "precipitation_at_least_1000_mm": {
+            "support": {
+              "records": 104,
+              "sites": 23,
+              "plants": 71,
+              "genera": 60,
+              "studies": 5,
+              "groups": 4
+            },
+            "status": "descriptive_only",
+            "means": {
+              "itd_gain": 0.11755943236162374,
+              "thermal_gain": -0.01415525684361509,
+              "differential_gain": 0.13171468920523882,
+              "temp": 11.398890482688175,
+              "rain": 1227.8073311827957
+            }
+          }
+        }
+      }
+    },
+    "primary_supported": false,
+    "scope": "Exact grid polygon join, within-plant/study/year across grid cells association with long-term climate, not causal climate response, independent sites or observed extinction."
+  }
+}
