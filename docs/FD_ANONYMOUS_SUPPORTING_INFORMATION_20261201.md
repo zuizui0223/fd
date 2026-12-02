@@ -30,6 +30,18 @@ Gains are null minus observed distance. Site records or pairs are averaged withi
 
 Validation cross-site: 20,593 candidates, 19,621 conditional-supported pairs and 19,618 exact-name comparisons, 405 plants, 212 genera, 8,073 study-year site pairs. The local sample includes 571 plants, 285 genera, 630 sites and 33 study IDs in 15 groups. Cross-site and local gains are positive in 24/29 and 29/33 surveys respectively. Among 29 surveys contributing both, 21 have two positive gains; random pairing of signs with the marginal totals fixed would give 20.7, so recurrence counts alone do not establish coupling. The absolute Spearman association is 0.703 [0.458, 0.864], and separate complementary coordinate partitions (200 orientations) give 0.516 [0.325, 0.634]. Proportional gains yield 0.500 [0.149, 0.804] and 0.302 [0.018, 0.533] respectively. These descriptive correlations condition on source groups and do not imply that local clustering causes geographical continuity.
 
+### Hypothetical species-loss morphology stress test
+
+Replay all original local fixed-margin banks and pair distances. For k recorded partners, condition on losing one uniform focal species and independently deleting each other species with probability p. Probability of no remaining recorded partner is p^(k−1). Conditional on at least one other survivor, the j-th ordered distance (j=0,...,k−2, excluding self but retaining equal trait values) has weight (1−p)p^j/(1−p^(k−1)). Average the exact expected nearest gap across focal species. Compute observed and null distances with identical degrees and 399 original Curveball draws. Primary is 50% hypothetical loss and k>=3, original plant/year/study hierarchy, 9,999 component × genus resamples and original support/deletion gates. Other p and degree subsets descriptive.
+
+| Loss probability | Observed | Null | Gain |
+|---|---:|---:|---:|
+| 25% | 0.298771 | 0.381835 | 0.083064 |
+| 50% | 0.363891 | 0.466249 | 0.102358 |
+| 75% | 0.431016 | 0.550928 | 0.119912 |
+
+Primary 2,724 records/602 site-years/436 plants/235 genera/33 studies/15 components; crossed interval [0.054218,0.153359], leave-component [0.081932,0.115182], leave-genus [0.097980,0.105641]. All draws valid. At 50%, discovery 604 records +0.080498 [0.033115,0.122821]; exclusion of discovery-linked groups 2,163 +0.082589 [0.042909,0.130211]; degree>=4 1,772 +0.084269 [0.036959,0.135115]. Structural loss, including singletons: 7,856 exact-name records; hierarchical singleton fraction .534812; conditional no partner .593876/.674344/.794313 at p=.25/.50/.75, unconditional complete loss .148469/.337172/.595735. These probabilities are identical in observed and fixed-margin webs and are hypothetical expectations, not ecological extinction forecasts. Conditional gaps ignore no-survivor events, which are explicitly reported separately. No substitution/rewiring inferred. Original 21.4% local pair-distance reduction replayed; this alone does not distinguish narrower whole-roster morphology from unusual internal spacing.
+
 ## Appendix S3. Reciprocal plant identities
 
 Two plant species occurring at the same two sites within a study-year form a quartet of visitor rosters. Remove from all four the union of species shared between sites on either focal plant. Require all four residual rosters to be nonempty. Average absolute log2 ITD distances for A1–A2 and B1–B2 (same), then A1–B2 and B1–A2 (exchanged). Gain G is exchanged minus same; divide by exchanged distance for a relative reduction. Site pairs, plant pairs, years and surveys are averaged hierarchically. Component bootstrap intervals condition on sampled plants; the quartet records are not independent replicates.

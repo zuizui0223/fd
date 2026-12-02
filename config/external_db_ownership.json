@@ -67,6 +67,7 @@
     ".github/workflows/external-hummingbird-v2-intake.yml",
     ".github/workflows/external-izu-figshare-intake.yml",
     ".github/workflows/external-macro-trait-loss-buffering.yml",
+    ".github/workflows/external-macro-trait-loss-shape.yml",
     ".github/workflows/external-north-american-measured-intake.yml",
     ".github/workflows/external-nz-plant-label-audit.yml",
     ".github/workflows/external-nz-seed-alignment.yml",
@@ -157,6 +158,7 @@
     "docs/EXTERNAL_HUMMINGBIRD_V2_INTAKE_20261201.md",
     "docs/EXTERNAL_IZU_MORPHOLOGY_BRIDGE_20261201.md",
     "docs/EXTERNAL_MACRO_TRAIT_LOSS_BUFFERING_20261202.md",
+    "docs/EXTERNAL_MACRO_TRAIT_LOSS_SHAPE_20261202.md",
     "docs/EXTERNAL_NORMALIZED_PLANT_ALIGNMENT_20261201.md",
     "docs/EXTERNAL_NORTH_AMERICAN_MEASURED_INTAKE_20261202.md",
     "docs/EXTERNAL_NZ_SEED_CASE_20261130.md",
@@ -284,6 +286,7 @@
     "results/20261202_external_grass_dopi_readiness/dopi_counts_from_verified_job_log.json",
     "results/20261202_external_grass_dopi_readiness/grass_case_from_verified_job_log.json",
     "results/20261202_external_grass_dopi_readiness/grass_schema_from_verified_job_log.json",
+    "results/20261202_external_macro_trait_loss/macro_trait_loss_from_verified_job_log.json",
     "results/20261202_external_na_measured_intake/attempt1_from_verified_job_log.json",
     "results/20261202_external_na_measured_intake/attempt2_from_verified_job_log.json",
     "results/20261202_external_olympus_overlap/attempt1_from_verified_job_log.json",
@@ -361,6 +364,7 @@
     "scripts/external_hummingbird_v2_intake.py",
     "scripts/external_izu_figshare_intake.py",
     "scripts/external_macro_trait_loss_buffering.py",
+    "scripts/external_macro_trait_loss_shape.py",
     "scripts/external_north_american_measured_intake.py",
     "scripts/external_nz_plant_label_audit.py",
     "scripts/external_nz_seed_alignment.py",
@@ -1370,7 +1374,16 @@
     "paths": [
       "scripts/external_macro_trait_loss_buffering.py",
       ".github/workflows/external-macro-trait-loss-buffering.yml",
-      "docs/EXTERNAL_MACRO_TRAIT_LOSS_BUFFERING_20261202.md"
+      "docs/EXTERNAL_MACRO_TRAIT_LOSS_BUFFERING_20261202.md",
+      "results/20261202_external_macro_trait_loss/macro_trait_loss_from_verified_job_log.json"
+    ]
+  },
+  "external_macro_trait_loss_shape_20261202": {
+    "scope": "Original fixed-margin loss replay and dimensionless conditional nearest gap spacing diagnostic; external inputs only.",
+    "paths": [
+      "scripts/external_macro_trait_loss_shape.py",
+      ".github/workflows/external-macro-trait-loss-shape.yml",
+      "docs/EXTERNAL_MACRO_TRAIT_LOSS_SHAPE_20261202.md"
     ]
   }
 }
