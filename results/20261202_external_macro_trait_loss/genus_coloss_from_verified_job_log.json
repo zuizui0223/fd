@@ -1,0 +1,817 @@
+{
+  "receipt": {
+    "run_id": 46837811620,
+    "job_id": 143310506829,
+    "head_sha": "f4dad632481682c1e02526c443779d6e72543958",
+    "artifact_id": 15582348753,
+    "artifact_reported_digest": "sha256:500bdad7252596aa77d60c7ee8f899080d7f327d123ba07d1aa105ebc2ab9500",
+    "artifact_size_bytes": 5369,
+    "archive_bytes_independently_checked": false,
+    "result_source": "unique result JSON in successful workflow job log"
+  },
+  "result": {
+    "source_pins": {
+      "archive_sha256": "b6e6b2c0b9f4c348e11185382d3f604610d1aad4181b0088b18a146f6180f782",
+      "dwc_taxon_core_bees_hoverflies.csv": {
+        "sha256": "17e487ecfe775858b786ca0e4e0e60529d5b7adfc670d18bde00d8f2ee193a2c",
+        "encoding": "utf-8-sig"
+      },
+      "dwc_mof_bees_hoverflies.csv": {
+        "sha256": "4c8f13913775483d458ed5e4f7946e6518873ed3b455a209b775bfa9c1cc310d",
+        "encoding": "cp1252"
+      },
+      "trait_metadata.csv": {
+        "sha256": "fae52c364472e36958e49864d509fb3e8c7828aee8b795ae6a4c7ce470292378",
+        "encoding": "utf-8-sig"
+      }
+    },
+    "network_source_pins": {
+      "Interaction_data.csv.gz": {
+        "sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+        "expected_sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+        "bytes": 2374060,
+        "git_blob": "6e639d4af81feee76eefa6804622f8b901c39feb"
+      },
+      "Metadata.csv": {
+        "sha256": "adb396f31e7e7e3257425872b92d56c1051ca05849c6228a39675a71364d4833",
+        "expected_sha256": null,
+        "bytes": 28483,
+        "git_blob": "f9708e2f2b142ab2437a8be9d16e33aaefdef0ed"
+      }
+    },
+    "close_trait_window_log2": 0.2630344058337938,
+    "panels": {
+      "validation": {
+        "network": {
+          "sites": 633,
+          "linked_visits": 438950,
+          "linked_species": 501,
+          "median_null_split_half_risk_gap": 0.00484296482412061
+        },
+        "all_name_audit": {
+          "input_pairs": 7870,
+          "exact_name_pairs": 7856,
+          "colliding_exact_names": 0
+        },
+        "multi_name_audit": {
+          "input_pairs": 4392,
+          "exact_name_pairs": 4390,
+          "colliding_exact_names": 0
+        },
+        "all_records_descriptive": {
+          "support": {
+            "records": 7856,
+            "sites": 633,
+            "studies": 33,
+            "groups": 15,
+            "plants": 802,
+            "genera": 362
+          },
+          "means": {
+            "genera_obs": 1.5534537082471547,
+            "genera_ref": 1.6379132095571451,
+            "risk25_iid_obs": 0.14846900585383,
+            "risk25_iid_ref": 0.14846900585383,
+            "risk25_genus_obs": 0.18295022967090954,
+            "risk25_genus_ref": 0.1742859937130304,
+            "risk50_iid_obs": 0.33717202670516927,
+            "risk50_iid_ref": 0.33717202670516927,
+            "risk50_mixed_obs": 0.3677023659384076,
+            "risk50_mixed_ref": 0.3609957131835622,
+            "risk50_genus_obs": 0.39900589314957247,
+            "risk50_genus_ref": 0.3854075422390748,
+            "risk75_iid_obs": 0.5957348572620021,
+            "risk75_iid_ref": 0.5957348572620021,
+            "risk75_genus_obs": 0.66267633348135,
+            "risk75_genus_ref": 0.6502689460450626,
+            "close50_iid_obs": 0.17233407483040855,
+            "close50_iid_ref": 0.14783346271348757,
+            "close50_genus_obs": 0.04883501358720359,
+            "close50_genus_ref": 0.04340438094889107,
+            "excess_risk": 0.013598350910497686,
+            "stress_increase_obs": 0.061833866444403265,
+            "stress_increase_ref": 0.048235515533905586
+          },
+          "supported": false
+        },
+        "degree_ge2": {
+          "support": {
+            "records": 4390,
+            "sites": 630,
+            "studies": 33,
+            "groups": 15,
+            "plants": 571,
+            "genera": 285
+          },
+          "means": {
+            "genera_obs": 2.10218597257061,
+            "genera_ref": 2.2742676417199648,
+            "risk25_iid_obs": 0.03378599199559286,
+            "risk25_iid_ref": 0.03378599199559286,
+            "risk25_genus_obs": 0.11074649438825576,
+            "risk25_genus_ref": 0.09228275951110132,
+            "risk50_iid_obs": 0.15756452470766297,
+            "risk50_iid_ref": 0.15756452470766297,
+            "risk50_mixed_obs": 0.22436060368597013,
+            "risk50_mixed_ref": 0.2102385786852307,
+            "risk50_genus_obs": 0.2925337740977925,
+            "risk50_genus_ref": 0.2639487971961333,
+            "risk75_iid_obs": 0.43114419885796895,
+            "risk75_iid_ref": 0.43114419885796895,
+            "risk75_genus_obs": 0.5730293852499632,
+            "risk75_genus_ref": 0.5472886371722789,
+            "close50_iid_obs": 0.36639307466217824,
+            "close50_iid_ref": 0.31219192470598156,
+            "close50_genus_obs": 0.10202805627847915,
+            "close50_genus_ref": 0.08771323391421283,
+            "excess_risk": 0.028584976901659207,
+            "stress_increase_obs": 0.13496924939012955,
+            "stress_increase_ref": 0.10638427248847036
+          },
+          "supported": true,
+          "inference_observed_minus_reference": {
+            "name_audit": {
+              "input_pairs": 4390,
+              "exact_name_pairs": 4390,
+              "colliding_exact_names": 0
+            },
+            "comparisons": 4390,
+            "site_units": 630,
+            "study_count": 33,
+            "component_count": 15,
+            "plant_species": 571,
+            "plant_genera": 285,
+            "contributing_component_sizes": [
+              7,
+              6,
+              5,
+              3,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "largest_component_weight_fraction": 0.21212121212121213,
+            "study_equal_with_component_bootstrap": true,
+            "estimate": 0.028584976901659207,
+            "observed": 0.2639487971961333,
+            "null": 0.2925337740977925,
+            "gate": true,
+            "supported": true,
+            "crossed_component_plant_genus_valid_draws": 9999,
+            "crossed_component_plant_genus_ci": [
+              0.013466002251158323,
+              0.04281084945763682
+            ],
+            "component_valid_draws": 9999,
+            "component_ci": [
+              0.020979917550285016,
+              0.03692253270421012
+            ],
+            "plant_genus_valid_draws": 9999,
+            "plant_genus_ci": [
+              0.018339424498302687,
+              0.0383974886333916
+            ],
+            "leave_component_range": [
+              0.02535954394957208,
+              0.030983309413478554
+            ],
+            "leave_plant_genus_range": [
+              0.026272872309744323,
+              0.02982539027821971
+            ]
+          }
+        },
+        "degree_ge3_descriptive": {
+          "support": {
+            "records": 2724,
+            "sites": 602,
+            "studies": 33,
+            "groups": 15,
+            "plants": 436,
+            "genera": 235
+          },
+          "means": {
+            "genera_obs": 2.5256740688848143,
+            "genera_ref": 2.7523458177556446,
+            "risk25_iid_obs": 0.007905787472453596,
+            "risk25_iid_ref": 0.007905787472453596,
+            "risk25_genus_obs": 0.08195551780375428,
+            "risk25_genus_ref": 0.06255341806713267,
+            "risk50_iid_obs": 0.0758912712877239,
+            "risk50_iid_ref": 0.0758912712877239,
+            "risk50_mixed_obs": 0.15526519417028845,
+            "risk50_mixed_ref": 0.1391617666724532,
+            "risk50_genus_obs": 0.23712055365630771,
+            "risk50_genus_ref": 0.20430303754842788,
+            "risk75_iid_obs": 0.3180802523550553,
+            "risk75_iid_ref": 0.3180802523550553,
+            "risk75_genus_obs": 0.5152663835965713,
+            "risk75_genus_ref": 0.48333495897027756,
+            "close50_iid_obs": 0.48336642459246193,
+            "close50_iid_ref": 0.4235182157157723,
+            "close50_genus_obs": 0.13559543631710294,
+            "close50_genus_ref": 0.11887285952830826,
+            "excess_risk": 0.03281751610787983,
+            "stress_increase_obs": 0.1612292823685838,
+            "stress_increase_ref": 0.128411766260704
+          },
+          "supported": true,
+          "inference_observed_minus_reference": {
+            "name_audit": {
+              "input_pairs": 2724,
+              "exact_name_pairs": 2724,
+              "colliding_exact_names": 0
+            },
+            "comparisons": 2724,
+            "site_units": 602,
+            "study_count": 33,
+            "component_count": 15,
+            "plant_species": 436,
+            "plant_genera": 235,
+            "contributing_component_sizes": [
+              7,
+              6,
+              5,
+              3,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "largest_component_weight_fraction": 0.21212121212121213,
+            "study_equal_with_component_bootstrap": true,
+            "estimate": 0.03281751610787983,
+            "observed": 0.20430303754842788,
+            "null": 0.23712055365630771,
+            "gate": true,
+            "supported": true,
+            "crossed_component_plant_genus_valid_draws": 9999,
+            "crossed_component_plant_genus_ci": [
+              0.01428229095744305,
+              0.05021326881653188
+            ],
+            "component_valid_draws": 9999,
+            "component_ci": [
+              0.02175159317319515,
+              0.04418243355976338
+            ],
+            "plant_genus_valid_draws": 9999,
+            "plant_genus_ci": [
+              0.020467216258371543,
+              0.04382387626932457
+            ],
+            "leave_component_range": [
+              0.027413541658876377,
+              0.036449505052779455
+            ],
+            "leave_plant_genus_range": [
+              0.030646671880247476,
+              0.0345188082877316
+            ]
+          }
+        },
+        "degree_ge4_descriptive": {
+          "support": {
+            "records": 1772,
+            "sites": 532,
+            "studies": 33,
+            "groups": 15,
+            "plants": 329,
+            "genera": 190
+          },
+          "means": {
+            "genera_obs": 2.9009448379169442,
+            "genera_ref": 3.2189254714641424,
+            "risk25_iid_obs": 0.001984823979795634,
+            "risk25_iid_ref": 0.001984823979795634,
+            "risk25_genus_obs": 0.0627302202908308,
+            "risk25_genus_ref": 0.0456447130028296,
+            "risk50_iid_obs": 0.03815401543504545,
+            "risk50_iid_ref": 0.03815401543504545,
+            "risk50_mixed_obs": 0.11580329615016262,
+            "risk50_mixed_ref": 0.09907464355874689,
+            "risk50_genus_obs": 0.19837653396093083,
+            "risk50_genus_ref": 0.16328688834800184,
+            "risk75_iid_obs": 0.23854836743590832,
+            "risk75_iid_ref": 0.23854836743590832,
+            "risk75_genus_obs": 0.4704579413403427,
+            "risk75_genus_ref": 0.43050383408595516,
+            "close50_iid_obs": 0.5654324397701345,
+            "close50_iid_ref": 0.5000430605176476,
+            "close50_genus_obs": 0.16450254451999546,
+            "close50_genus_ref": 0.15076091089908297,
+            "excess_risk": 0.03508964561292904,
+            "stress_increase_obs": 0.1602225185258854,
+            "stress_increase_ref": 0.12513287291295638
+          },
+          "supported": true,
+          "inference_observed_minus_reference": {
+            "name_audit": {
+              "input_pairs": 1772,
+              "exact_name_pairs": 1772,
+              "colliding_exact_names": 0
+            },
+            "comparisons": 1772,
+            "site_units": 532,
+            "study_count": 33,
+            "component_count": 15,
+            "plant_species": 329,
+            "plant_genera": 190,
+            "contributing_component_sizes": [
+              7,
+              6,
+              5,
+              3,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "largest_component_weight_fraction": 0.21212121212121213,
+            "study_equal_with_component_bootstrap": true,
+            "estimate": 0.03508964561292904,
+            "observed": 0.16328688834800184,
+            "null": 0.19837653396093083,
+            "gate": true,
+            "supported": true,
+            "crossed_component_plant_genus_valid_draws": 9999,
+            "crossed_component_plant_genus_ci": [
+              0.014637035915498003,
+              0.05441083382497409
+            ],
+            "component_valid_draws": 9999,
+            "component_ci": [
+              0.026276664868827033,
+              0.045389186814392135
+            ],
+            "plant_genus_valid_draws": 9999,
+            "plant_genus_ci": [
+              0.021015269011527195,
+              0.0482017312763842
+            ],
+            "leave_component_range": [
+              0.03237172776965525,
+              0.03880608121391486
+            ],
+            "leave_plant_genus_range": [
+              0.029822023920991727,
+              0.03719759065304127
+            ]
+          }
+        },
+        "exclude_discovery_linked_descriptive": {
+          "support": {
+            "records": 3405,
+            "sites": 461,
+            "studies": 26,
+            "groups": 13,
+            "plants": 525,
+            "genera": 270
+          },
+          "means": {
+            "genera_obs": 2.107516385119507,
+            "genera_ref": 2.265547933063423,
+            "risk25_iid_obs": 0.03335903445130613,
+            "risk25_iid_ref": 0.03335903445130613,
+            "risk25_genus_obs": 0.11116714983656364,
+            "risk25_genus_ref": 0.09442839498411981,
+            "risk50_iid_obs": 0.1556598252855011,
+            "risk50_iid_ref": 0.1556598252855011,
+            "risk50_mixed_obs": 0.2234874126856572,
+            "risk50_mixed_ref": 0.2107546894211329,
+            "risk50_genus_obs": 0.2928219611054168,
+            "risk50_genus_ref": 0.26694032206419555,
+            "risk75_iid_obs": 0.42742521598801564,
+            "risk75_iid_ref": 0.42742521598801564,
+            "risk75_genus_obs": 0.5728588940257846,
+            "risk75_genus_ref": 0.5494651553616835,
+            "close50_iid_obs": 0.3755995408956919,
+            "close50_iid_ref": 0.3251264267580165,
+            "close50_genus_obs": 0.09670449445350457,
+            "close50_genus_ref": 0.08383704410165205,
+            "excess_risk": 0.0258816390412213,
+            "stress_increase_obs": 0.13716213581991576,
+            "stress_increase_ref": 0.11128049677869446
+          },
+          "supported": true,
+          "inference_observed_minus_reference": {
+            "name_audit": {
+              "input_pairs": 3405,
+              "exact_name_pairs": 3405,
+              "colliding_exact_names": 0
+            },
+            "comparisons": 3405,
+            "site_units": 461,
+            "study_count": 26,
+            "component_count": 13,
+            "plant_species": 525,
+            "plant_genera": 270,
+            "contributing_component_sizes": [
+              7,
+              5,
+              3,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "largest_component_weight_fraction": 0.2692307692307692,
+            "study_equal_with_component_bootstrap": true,
+            "estimate": 0.0258816390412213,
+            "observed": 0.26694032206419555,
+            "null": 0.2928219611054168,
+            "gate": true,
+            "supported": true,
+            "crossed_component_plant_genus_valid_draws": 9999,
+            "crossed_component_plant_genus_ci": [
+              0.010355044019859332,
+              0.041860202838962864
+            ],
+            "component_valid_draws": 9999,
+            "component_ci": [
+              0.019713633411162966,
+              0.03533121213387274
+            ],
+            "plant_genus_valid_draws": 9999,
+            "plant_genus_ci": [
+              0.015285320526076411,
+              0.03663114644068003
+            ],
+            "leave_component_range": [
+              0.024557126770628865,
+              0.028435763852114264
+            ],
+            "leave_plant_genus_range": [
+              0.023597577392861675,
+              0.02721879988069355
+            ]
+          }
+        }
+      },
+      "discovery": {
+        "network": {
+          "sites": 126,
+          "linked_visits": 45164,
+          "linked_species": 484,
+          "median_null_split_half_risk_gap": 0.0025329773869346706
+        },
+        "all_name_audit": {
+          "input_pairs": 1574,
+          "exact_name_pairs": 1571,
+          "colliding_exact_names": 0
+        },
+        "multi_name_audit": {
+          "input_pairs": 888,
+          "exact_name_pairs": 885,
+          "colliding_exact_names": 0
+        },
+        "all_records_descriptive": {
+          "support": {
+            "records": 1571,
+            "sites": 126,
+            "studies": 17,
+            "groups": 12,
+            "plants": 577,
+            "genera": 302
+          },
+          "means": {
+            "genera_obs": 2.0407415848041905,
+            "genera_ref": 2.1499613021496633,
+            "risk25_iid_obs": 0.12469745070555222,
+            "risk25_iid_ref": 0.12469745070555222,
+            "risk25_genus_obs": 0.145321830918515,
+            "risk25_genus_ref": 0.13945287377854107,
+            "risk50_iid_obs": 0.29372073400790877,
+            "risk50_iid_ref": 0.29372073400790877,
+            "risk50_mixed_obs": 0.3139091369202395,
+            "risk50_mixed_ref": 0.3083723178328131,
+            "risk50_genus_obs": 0.3349489543060928,
+            "risk50_genus_ref": 0.3234769085613909,
+            "risk75_iid_obs": 0.547180574330123,
+            "risk75_iid_ref": 0.547180574330123,
+            "risk75_genus_obs": 0.5986293152468972,
+            "risk75_genus_ref": 0.5855934710845406,
+            "close50_iid_obs": 0.18666787412164337,
+            "close50_iid_ref": 0.16078687340706302,
+            "close50_genus_obs": 0.10090062056196673,
+            "close50_genus_ref": 0.09898363900208591,
+            "excess_risk": 0.011472045744701863,
+            "stress_increase_obs": 0.04122822029818392,
+            "stress_increase_ref": 0.02975617455348206
+          },
+          "supported": false
+        },
+        "degree_ge2": {
+          "support": {
+            "records": 885,
+            "sites": 126,
+            "studies": 17,
+            "groups": 12,
+            "plants": 374,
+            "genera": 217
+          },
+          "means": {
+            "genera_obs": 2.7253902733060227,
+            "genera_ref": 2.9008579611167438,
+            "risk25_iid_obs": 0.02884632697071248,
+            "risk25_iid_ref": 0.02884632697071248,
+            "risk25_genus_obs": 0.06935390869627801,
+            "risk25_genus_ref": 0.058835026717325066,
+            "risk50_iid_obs": 0.1405386799179759,
+            "risk50_iid_ref": 0.1405386799179759,
+            "risk50_mixed_obs": 0.17875221083249782,
+            "risk50_mixed_ref": 0.1691736991451523,
+            "risk50_genus_obs": 0.21819809465791765,
+            "risk50_genus_ref": 0.19850026824911238,
+            "risk75_iid_obs": 0.40338746156661864,
+            "risk75_iid_ref": 0.40338746156661864,
+            "risk75_genus_obs": 0.4949956894698044,
+            "risk75_genus_ref": 0.47342595000160315,
+            "close50_iid_obs": 0.3153831656914707,
+            "close50_iid_ref": 0.27097066357232086,
+            "close50_genus_obs": 0.1625445975986004,
+            "close50_genus_ref": 0.1584074547494008,
+            "excess_risk": 0.01969782640880525,
+            "stress_increase_obs": 0.07765941473994176,
+            "stress_increase_ref": 0.05796158833113648
+          },
+          "supported": true,
+          "inference_observed_minus_reference": {
+            "name_audit": {
+              "input_pairs": 885,
+              "exact_name_pairs": 885,
+              "colliding_exact_names": 0
+            },
+            "comparisons": 885,
+            "site_units": 126,
+            "study_count": 17,
+            "component_count": 12,
+            "plant_species": 374,
+            "plant_genera": 217,
+            "contributing_component_sizes": [
+              3,
+              2,
+              2,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "largest_component_weight_fraction": 0.17647058823529413,
+            "study_equal_with_component_bootstrap": true,
+            "estimate": 0.019697826408805255,
+            "observed": 0.19850026824911238,
+            "null": 0.21819809465791765,
+            "gate": true,
+            "supported": true,
+            "crossed_component_plant_genus_valid_draws": 9999,
+            "crossed_component_plant_genus_ci": [
+              0.008884231846470943,
+              0.033220500433425865
+            ],
+            "component_valid_draws": 9999,
+            "component_ci": [
+              0.013222960367635197,
+              0.027987057381557167
+            ],
+            "plant_genus_valid_draws": 9999,
+            "plant_genus_ci": [
+              0.013307263439535614,
+              0.02670986416086161
+            ],
+            "leave_component_range": [
+              0.017662286986948002,
+              0.021384228125146693
+            ],
+            "leave_plant_genus_range": [
+              0.018503667498428786,
+              0.020347380390725124
+            ]
+          }
+        },
+        "degree_ge3_descriptive": {
+          "support": {
+            "records": 604,
+            "sites": 125,
+            "studies": 17,
+            "groups": 12,
+            "plants": 272,
+            "genera": 171
+          },
+          "means": {
+            "genera_obs": 3.2974186293594543,
+            "genera_ref": 3.5140986113987944,
+            "risk25_iid_obs": 0.007615844259372558,
+            "risk25_iid_ref": 0.007615844259372558,
+            "risk25_genus_obs": 0.045482506763043266,
+            "risk25_genus_ref": 0.03755993185013628,
+            "risk50_iid_obs": 0.07308725417269969,
+            "risk50_iid_ref": 0.07308725417269969,
+            "risk50_mixed_obs": 0.11604550060684904,
+            "risk50_mixed_ref": 0.10705535491329321,
+            "risk50_genus_obs": 0.16070829076414328,
+            "risk50_genus_ref": 0.1419595887467493,
+            "risk75_iid_obs": 0.30908786321452997,
+            "risk75_iid_ref": 0.30908786321452997,
+            "risk75_genus_obs": 0.4257658903331514,
+            "risk75_genus_ref": 0.4018070445495468,
+            "close50_iid_obs": 0.3892979370944906,
+            "close50_iid_ref": 0.34855041479268595,
+            "close50_genus_obs": 0.2099185820359909,
+            "close50_genus_ref": 0.20331261986764085,
+            "excess_risk": 0.018748702017393967,
+            "stress_increase_obs": 0.08762103659144355,
+            "stress_increase_ref": 0.06887233457404957
+          },
+          "supported": true,
+          "inference_observed_minus_reference": {
+            "name_audit": {
+              "input_pairs": 604,
+              "exact_name_pairs": 604,
+              "colliding_exact_names": 0
+            },
+            "comparisons": 604,
+            "site_units": 125,
+            "study_count": 17,
+            "component_count": 12,
+            "plant_species": 272,
+            "plant_genera": 171,
+            "contributing_component_sizes": [
+              3,
+              2,
+              2,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "largest_component_weight_fraction": 0.17647058823529413,
+            "study_equal_with_component_bootstrap": true,
+            "estimate": 0.018748702017393967,
+            "observed": 0.1419595887467493,
+            "null": 0.16070829076414328,
+            "gate": true,
+            "supported": true,
+            "crossed_component_plant_genus_valid_draws": 9999,
+            "crossed_component_plant_genus_ci": [
+              0.0037366122687177293,
+              0.03391670783462308
+            ],
+            "component_valid_draws": 9999,
+            "component_ci": [
+              0.008914121825444704,
+              0.028069511235485532
+            ],
+            "plant_genus_valid_draws": 9999,
+            "plant_genus_ci": [
+              0.011134268074060266,
+              0.026865812389171524
+            ],
+            "leave_component_range": [
+              0.015699411280910996,
+              0.021878515943606403
+            ],
+            "leave_plant_genus_range": [
+              0.01735278865570458,
+              0.020162904607859716
+            ]
+          }
+        },
+        "degree_ge4_descriptive": {
+          "support": {
+            "records": 386,
+            "sites": 111,
+            "studies": 17,
+            "groups": 12,
+            "plants": 193,
+            "genera": 131
+          },
+          "means": {
+            "genera_obs": 3.824144366462706,
+            "genera_ref": 4.11363047924981,
+            "risk25_iid_obs": 0.0020016290733711555,
+            "risk25_iid_ref": 0.0020016290733711555,
+            "risk25_genus_obs": 0.032916133069567,
+            "risk25_genus_ref": 0.024914990160803355,
+            "risk50_iid_obs": 0.03798389760266678,
+            "risk50_iid_ref": 0.03798389760266678,
+            "risk50_mixed_obs": 0.07979738949402228,
+            "risk50_mixed_ref": 0.0696338812102083,
+            "risk50_genus_obs": 0.12406183547871198,
+            "risk50_genus_ref": 0.10281814291604059,
+            "risk75_iid_obs": 0.23620503166973245,
+            "risk75_iid_ref": 0.23620503166973245,
+            "risk75_genus_obs": 0.3721944347918408,
+            "risk75_genus_ref": 0.3424407639543839,
+            "close50_iid_obs": 0.4830785260933203,
+            "close50_iid_ref": 0.4172073829277438,
+            "close50_genus_obs": 0.27454257286313155,
+            "close50_genus_ref": 0.2552328159747295,
+            "excess_risk": 0.021243692562671394,
+            "stress_increase_obs": 0.0860779378760452,
+            "stress_increase_ref": 0.06483424531337381
+          },
+          "supported": true,
+          "inference_observed_minus_reference": {
+            "name_audit": {
+              "input_pairs": 386,
+              "exact_name_pairs": 386,
+              "colliding_exact_names": 0
+            },
+            "comparisons": 386,
+            "site_units": 111,
+            "study_count": 17,
+            "component_count": 12,
+            "plant_species": 193,
+            "plant_genera": 131,
+            "contributing_component_sizes": [
+              3,
+              2,
+              2,
+              2,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "largest_component_weight_fraction": 0.17647058823529413,
+            "study_equal_with_component_bootstrap": true,
+            "estimate": 0.021243692562671397,
+            "observed": 0.10281814291604059,
+            "null": 0.12406183547871198,
+            "gate": true,
+            "supported": true,
+            "crossed_component_plant_genus_valid_draws": 9999,
+            "crossed_component_plant_genus_ci": [
+              0.0036674356133547985,
+              0.050853028280173476
+            ],
+            "component_valid_draws": 9999,
+            "component_ci": [
+              0.00910981568744205,
+              0.03619351991765188
+            ],
+            "plant_genus_valid_draws": 9999,
+            "plant_genus_ci": [
+              0.009371837037121489,
+              0.03695352645813801
+            ],
+            "leave_component_range": [
+              0.015806464074655403,
+              0.023844136380419812
+            ],
+            "leave_plant_genus_range": [
+              0.015078527604141754,
+              0.023844136380419812
+            ]
+          }
+        }
+      }
+    },
+    "primary_supported": true,
+    "scope": "Hypothetical synchronized within-genus loss at fixed marginal species probability, no observed decline, genus vulnerability model, rewiring, pollination or independent field claim."
+  }
+}

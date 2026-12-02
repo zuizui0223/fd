@@ -30,6 +30,47 @@ Gains are null minus observed distance. Site records or pairs are averaged withi
 
 Validation cross-site: 20,593 candidates, 19,621 conditional-supported pairs and 19,618 exact-name comparisons, 405 plants, 212 genera, 8,073 study-year site pairs. The local sample includes 571 plants, 285 genera, 630 sites and 33 study IDs in 15 groups. Cross-site and local gains are positive in 24/29 and 29/33 surveys respectively. Among 29 surveys contributing both, 21 have two positive gains; random pairing of signs with the marginal totals fixed would give 20.7, so recurrence counts alone do not establish coupling. The absolute Spearman association is 0.703 [0.458, 0.864], and separate complementary coordinate partitions (200 orientations) give 0.516 [0.325, 0.634]. Proportional gains yield 0.500 [0.149, 0.804] and 0.302 [0.018, 0.533] respectively. These descriptive correlations condition on source groups and do not imply that local clustering causes geographical continuity.
 
+### Hypothetical species-loss morphology stress test
+
+Replay all original local fixed-margin banks and pair distances. For k recorded partners, condition on losing one uniform focal species and independently deleting each other species with probability p. Probability of no remaining recorded partner is p^(k−1). Conditional on at least one other survivor, the j-th ordered distance (j=0,...,k−2, excluding self but retaining equal trait values) has weight (1−p)p^j/(1−p^(k−1)). Average the exact expected nearest gap across focal species. Compute observed and null distances with identical degrees and 399 original Curveball draws. Primary is 50% hypothetical loss and k>=3, original plant/year/study hierarchy, 9,999 component × genus resamples and original support/deletion gates. Other p and degree subsets descriptive.
+
+| Loss probability | Observed | Null | Gain |
+|---|---:|---:|---:|
+| 25% | 0.298771 | 0.381835 | 0.083064 |
+| 50% | 0.363891 | 0.466249 | 0.102358 |
+| 75% | 0.431016 | 0.550928 | 0.119912 |
+
+Primary 2,724 records/602 site-years/436 plants/235 genera/33 studies/15 components; crossed interval [0.054218,0.153359], leave-component [0.081932,0.115182], leave-genus [0.097980,0.105641]. All draws valid. At 50%, discovery 604 records +0.080498 [0.033115,0.122821]; exclusion of discovery-linked groups 2,163 +0.082589 [0.042909,0.130211]; degree>=4 1,772 +0.084269 [0.036959,0.135115]. Structural loss, including singletons: 7,856 exact-name records; hierarchical singleton fraction .534812; conditional no partner .593876/.674344/.794313 at p=.25/.50/.75, unconditional complete loss .148469/.337172/.595735. These probabilities are identical in observed and fixed-margin webs and are hypothetical expectations, not ecological extinction forecasts. Conditional gaps ignore no-survivor events, which are explicitly reported separately. No substitution/rewiring inferred. Original 21.4% local pair-distance reduction replayed. The registered scale-normalized spacing diagnostic divides each roster's own p=.50 nearest gap by its own distinct-pair distance before averaging null ratios. Require observed distance >10⁻¹² and at least 95% nonzero null distances. All original degree>=3 records retained, 2,724 validation and 604 discovery. Validation observed/reference 0.753186/0.749943, gain −0.003243 [−0.008365,0.002541]; leave-component and genus ranges negative. Degree>=4 −0.002920 [−0.011289,0.007089]; exclude linked discovery −0.001842 [−0.008050,0.004014]; discovery −0.003355 [−0.009096,0.002026]. No supported additional scale-free spacing advantage, no equivalence or causal decomposition. Absolute nearest-distance gain unchanged.
+
+### Equal-marginal genus-synchronous loss
+
+For each roster of k original species in g genera, independent Bernoulli species loss gives complete recorded-partner loss p^k. Synchronous genus shocks give p^g at the same marginal p for each species. With independently chosen within-genus common shock probability rho=.5, mixed risk is the product of [rho p+(1−rho)p^(k_g)] across genera, where k_g is the genus count of species. The original 399 fixed-margin draws and hierarchical weights are retained. The primary on degree>=2 at p=.50 is excess observed minus reference synchronous risk; independent risk is equal by fixed degree. Positive crossed component × focal genus interval and leave-group/genus minima, with original >=10 groups/50 plants/20 genera/30 sites. No estimated biological loss rates or synchrony.
+
+| Panel | Records | Independent risk | Synchronous observed | Synchronous reference | Excess (percentage points; crossed range) |
+|---|---:|---:|---:|---:|---:|
+| Validation degree>=2 | 4,390 | .157565 | .292534 | .263949 | 2.8585 [1.3466,4.2811] |
+| Matched degree>=3 | 2,724 | .075891 | .237121 | .204303 | 3.2818 [1.4282,5.0213] |
+| Degree>=4 | 1,772 | .038154 | .198377 | .163287 | 3.5090 [1.4637,5.4411] |
+| Exclude discovery-linked groups | 3,405 | .155660 | .292822 | .266940 | 2.5882 [1.0355,4.1860] |
+| Discovery | 885 | .140539 | .218198 | .198500 | 1.9698 [.8884,3.3221] |
+
+Primary 630 site-years, 571 plants, 285 genera, 33 studies, 15 components; all 9,999 crossed draws valid, leave-component [.025360,.030983], leave-genus [.026273,.029825] in probability units. Partial sync .224361/.210239 observed/reference; p=.25 synchronous .110746/.092283, p=.75 .573029/.547289. On all exact-name records (7,856), p=.50 independent .337172, partial .367702/.360996, synchronous .399006/.385408. All non-primary panels are descriptive.
+
+Conditional on losing one uniform original visitor, let m be the number of other original visitor species within a 1.20-fold ITD window and g_close be their number of distinct genera excluding the focal genus. At p=.50 close-survivor probability is 1−p^m or 1−p^g_close under the respective loss models. No-candidate cases contribute zero. Degree>=2 independent .366393/.312192 observed/reference and synchronous .102028/.087713; degree>=3 .483366/.423518 and .135595/.118873. These are descriptive probabilities, not validated functional tolerance. No tested reversal, association of gains within plants, observed extinction or pollination response. All source pins and parent pair/nearest-gap and independent loss means replayed.
+
+### Nested genus-count-conditioned reference
+
+Use identical original full-margin draw banks and separately seed independent within-genus Curveball banks, restricting each genus block to nonempty plant rows. Combine samples by draw index. Preserve every plant's genus-specific species counts and all species degrees, assert margins at every draw, and retain fixed blocks. The exact risk p^g is invariant under the nested reference. The registered primary at degree>=3 is F−Q, the original full reference minus the nested nearest-gap expectation, with original crossed and deletion gates. Residual Q−O and arithmetic ratio F−Q/(F−O) descriptive; neither mediation nor variance explained.
+
+| Panel | Records | O | F | Q | F−Q [crossed range] | Q−O [crossed range] |
+|---|---:|---:|---:|---:|---:|---:|
+| Validation | 2,724 | .363891 | .466249 | .367673 | .098576 [.052109,.146480] | .003782 [−.005588,.013372] |
+| Degree>=4 | 1,772 | .325548 | .409817 | .328899 | .080919 [.038870,.126287] | .003350 [−.006059,.012324] |
+| Exclude discovery-linked | 2,163 | .362235 | .444823 | .363388 | .081436 [.040983,.127699] | .001153 [−.008106,.011837] |
+| Discovery | 604 | .431387 | .511885 | .440567 | .071317 [.027653,.111000] | .009181 [−.006329,.025421] |
+
+Primary 602 site-years, 436 plants, 235 genera, 33 studies, 15 components; all 9,999 crossed draws valid, leave-component [.080192,.111642], leave-genus [.093113,.102424]. Validation 1,541 movable and 2,923 fixed genus blocks, 12 frozen sites among 603 with core rosters before exact focal-name screen. 2,559,075 changes, median nested split-half gap .003496, weighted changing-roster fraction .917588. Primary arithmetic allocation fraction .963051; Q−O uncertain, not equivalence. Risk O=Q=.237121, F=.204303. Both original positive gains occur together in 1,244/2,724 records, weighted .449440; no covariance inference. Source and parent replay exact. The loss scenario remains hypothetical and no observed function or response diversity is estimated.
+
 ## Appendix S3. Reciprocal plant identities
 
 Two plant species occurring at the same two sites within a study-year form a quartet of visitor rosters. Remove from all four the union of species shared between sites on either focal plant. Require all four residual rosters to be nonempty. Average absolute log2 ITD distances for A1–A2 and B1–B2 (same), then A1–B2 and B1–A2 (exchanged). Gain G is exchanged minus same; divide by exchanged distance for a relative reduction. Site pairs, plant pairs, years and surveys are averaged hierarchically. Component bootstrap intervals condition on sampled plants; the quartet records are not independent replicates.

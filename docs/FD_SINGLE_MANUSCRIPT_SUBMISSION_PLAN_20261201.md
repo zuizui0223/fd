@@ -63,6 +63,7 @@ The author clarifies that substantive positive results should have an article-le
 | FD evidence family | Article-text placement | Supporting explanation |
 |---|---|---|
 | Local/cross-site body-size similarity, dependence and strict turnover checks | Main Results: first subsection, Fig. 1 | S1–S2 exact source, null, support and intervals |
+| Hypothetical independent versus genus-synchronous visitor loss | Main Results: absolute buffering, scale-normalized boundary, complete-partner loss and same-support contrast | S2 exact expectations, support and descriptive panels; no actual extinction or functional equivalence |
 | Plant-specific reciprocal alignment, genus contrast, binary Bombus alignment | Main Results: Fig. 2 | S3–S4 weighting and complete panels |
 | Bombus composition, nearest-size coverage, focal versus other-flower coverage | Main Results: Fig. 3 and text; the paired coverage comparison is now explicit in text | S4 exact rarefaction, local union comparator and sensitivity tables |
 | Bilateral/radial size difference, genus accounting and local genus matching, background context | Main Results and Discussion: conditional taxonomic structure, explicitly not causal | S5 full methods, support and failed moderation |
