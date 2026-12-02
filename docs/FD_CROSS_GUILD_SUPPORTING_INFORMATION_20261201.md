@@ -35,3 +35,5 @@ The one eligible network is an illustration of a different estimand; 16/17 fail 
 - Zurich cross-fitted normalized mouthpart residual diagnostic: [protocol and result](EXTERNAL_ZURICH_NORMALIZED_ALLOMETRY_20261201.md). Substantive result and heterogeneity in main text; support, conditional bootstrap and refit details in S6.
 
 - Absolute versus relative alignment: [protocol and result](EXTERNAL_ABSOLUTE_ALIGNMENT_GEOMETRY_20261201.md). Primary absolute-distance contrast unsupported; exact mixture/contrast accounting and descriptive Zurich counterpart in main Results, details in S12.
+
+- Reciprocal visitor-genus-conditioned reference: [protocol and executed result](EXTERNAL_RECIPROCAL_VISITOR_GENUS_20261202.md). Exact expected signed G reproduces most of the observed gain; residual fails registered intervals and permutation. Main Results and S4; not a causal taxonomic contribution or equivalence claim.

@@ -63,6 +63,22 @@ Annual informative leave-group range [0.184416, 0.204125]; leave-genus range [0.
 
 On the unchanged parent cross-site networks, split each cross-exclusive pair into neither Bombus, mixed or both Bombus. For class h, observed and accepted-null pair proportions are p_h and q_h; conditional within-class distances are ν_h and μ_h. The gain is exactly Σ(q_h−p_h)μ_h + Σp_h(μ_h−ν_h). Every observed positive-mass class must occur in at least ten accepted null draws. This is arithmetic accounting with common support, not the effect of deleting Bombus. Of 19,618 parent comparisons, 19,257 remain. Total gain 0.1091 consists of composition 0.066223 [0.024415, 0.108522] and within-class 0.042896 [−0.005249, 0.086868]. Mixed pair probability is 29.3% observed and 37.9% under the accepted null. Composition is 60.7% of the signed total. The reciprocal binary Bombus-status endpoint gives a mixed-pair distance reduction of 0.102360 [0.069558, 0.135684], or 28.36%, across the same 23,633 quartets. Congeneric binary alignment and discovery estimates were uncertain; the monthly panel has eight source groups.
 
+### Coherent visitor-genus reference on reciprocal quartets
+
+For each quartet, write u and v for the signed uniform-species plant contrasts at each site; signed G=−u'Dv/2, where D is the absolute log2 ITD distance matrix. Since the sites have disjoint species after exclusion, every cross-site pair contains distinct species. Permute each species' ITD once within its family–genus group, coherently across all occurrences. Exact expected distances are between-genus means or within-genus distinct-species means without replacement. The reference uses the full exact-name trait-linked annual cohort (501 validation species, 52 groups; separate discovery cohort with 484 species, 47 groups). The month subset uses the annual reference. Retain original rosters, hierarchy and signed G. Require positive residual group and crossed ranges, positive leave-group/genus minima, ≥10 linked groups, ≥50 plants, ≥20 plant genera and ≥30 site pairs, plus 999 coherent permutations (one-sided P<0.05; at least 10 movable visitor groups and 30 active movable species). Crossed ranges use the fixed-cell-weight multi-membership sensitivity, not a calibrated population interval. This registered post-result test does not estimate a residual normalized orientation.
+
+| Panel | Quartets | Observed G | Exact reference | Residual | Crossed sensitivity |
+|---|---:|---:|---:|---:|---:|
+| Annual primary | 23,633 | 0.136224 | 0.127285 | 0.008939 | [−0.029378, 0.044471] |
+| Exclude discovery-linked groups | 17,606 | 0.124614 | 0.119748 | 0.004866 | [−0.040894, 0.047781] |
+| Four rosters ≥2 species | 2,373 | 0.114677 | 0.101867 | 0.012810 | [−0.012408, 0.049523] |
+| Recorded month | 4,172 | 0.190105 | 0.169651 | 0.020454 | [−0.022622, 0.084664] |
+| Discovery | 1,210 | 0.119710 | 0.094937 | 0.024773 | [−0.019810, 0.082230] |
+
+Annual primary group interval [−0.010121, 0.028573], coherent permutation P=0.205; 38 movable groups, 462 active movable species. Month P=0.270 and discovery P=0.057 are descriptive; all sensitivities fail the crossed criterion, and month also fails group support. Parent flow and signed gains reproduced exactly within tolerance. The reference/observed ratio is 0.934378; it is arithmetic accounting, not a causal share or explained variance. Failure to detect an additional within-genus contribution is not equivalence. This is distinct from the earlier discovery-only family-standardized cross-exclusive-pair genus diagnostic and does not replace it.
+
+### Nearest-size coverage
+
 A separate comparison pairs sites P and N within the same plant/study-year: Bombus is recorded on the focal plant at P but not N. Neither label proves local presence/absence outside the focal records. For each target Bombus species at P, compute the expected nearest log2 ITD distance among non-Bombus focal visitors, drawing the same number k=min(n_P,n_N) of distinct species from each list. For n candidates, distance rank j (zero-based) is the minimum with probability C(n−j−1,k−1)/C(n,k). Target species are equally weighted. A further comparison balances the focal and other-flower lists at both sites using the smallest of four sizes; other-flower lists require at least three plants and five non-Bombus species.
 
 | Nearest-size diagnostic | Comparisons | Widening or paired contrast (95% group interval) |

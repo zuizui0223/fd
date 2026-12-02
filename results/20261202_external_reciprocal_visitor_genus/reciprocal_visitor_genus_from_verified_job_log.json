@@ -1,0 +1,336 @@
+{
+  "receipt": {
+    "run_id": 46789670620,
+    "job_id": 143148593994,
+    "head_sha": "70763b560de125c237d88805622b200f8cd84baf",
+    "artifact_id": 15561771692,
+    "artifact_reported_digest": "sha256:d061f0135d8b862c4d0787153621badaea681be8209c4c022d8bc577d7b505b6",
+    "artifact_size_bytes": 2772,
+    "archive_bytes_independently_checked": false,
+    "result_source": "unique FD_RECIPROCAL_VISITOR_GENUS_RESULT JSON in successful workflow job log"
+  },
+  "result": {
+    "source_pins": {
+      "archive_sha256": "b6e6b2c0b9f4c348e11185382d3f604610d1aad4181b0088b18a146f6180f782",
+      "dwc_taxon_core_bees_hoverflies.csv": {
+        "sha256": "17e487ecfe775858b786ca0e4e0e60529d5b7adfc670d18bde00d8f2ee193a2c",
+        "encoding": "utf-8-sig"
+      },
+      "dwc_mof_bees_hoverflies.csv": {
+        "sha256": "4c8f13913775483d458ed5e4f7946e6518873ed3b455a209b775bfa9c1cc310d",
+        "encoding": "cp1252"
+      },
+      "trait_metadata.csv": {
+        "sha256": "fae52c364472e36958e49864d509fb3e8c7828aee8b795ae6a4c7ce470292378",
+        "encoding": "utf-8-sig"
+      }
+    },
+    "network_source_pins": {
+      "Interaction_data.csv.gz": {
+        "sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+        "expected_sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+        "bytes": 2374060,
+        "git_blob": "6e639d4af81feee76eefa6804622f8b901c39feb"
+      },
+      "Metadata.csv": {
+        "sha256": "adb396f31e7e7e3257425872b92d56c1051ca05849c6228a39675a71364d4833",
+        "expected_sha256": null,
+        "bytes": 28483,
+        "git_blob": "f9708e2f2b142ab2437a8be9d16e33aaefdef0ed"
+      }
+    },
+    "selection": {
+      "raw_rows": 2386,
+      "exact_f_rows": 1754,
+      "excluded": {},
+      "original_subset_species": 1668,
+      "restored_source_f_species": 86,
+      "retained_species": 1754,
+      "range_mm": [
+        0.63,
+        8.019999999999998
+      ],
+      "definition": "Published female ITD, explicitly workers for social bees; exact F/ITD_F_mm. Species-level measurements, visit sex unknown."
+    },
+    "panels": {
+      "validation_annual": {
+        "parent_replay": {
+          "quartets": 23633,
+          "same": 0.558014106784927,
+          "swapped": 0.694238050448879,
+          "gain": 0.13622394366395182
+        },
+        "all_quartets": {
+          "support": {
+            "quartets": 23633,
+            "studies": 28,
+            "plant_species": 397,
+            "plant_genera": 211,
+            "plant_pairs": 4949,
+            "study_years": 35,
+            "study_year_site_pairs": 4695,
+            "study_year_month_site_pairs": null,
+            "plant_pair_periods": 6583,
+            "groups": 14
+          },
+          "estimate": {
+            "observed": 0.13622394366395182,
+            "expected": 0.1272847149478819,
+            "residual": 0.008939228716069933
+          },
+          "sample_gate": true,
+          "group_ci95_residual": [
+            -0.010121453004999042,
+            0.028573118051366427
+          ],
+          "crossed_sensitivity_residual": [
+            -0.02937756381388164,
+            0.044470762937137406
+          ],
+          "crossed_valid_draws": 9999,
+          "leave_group_range": [
+            0.0056341513225601665,
+            0.019637698234268187
+          ],
+          "leave_genus_range": [
+            0.005445923330877788,
+            0.014784030869363118
+          ],
+          "supported_residual_intervals": false,
+          "expected_over_observed": 0.9343784324867153
+        },
+        "coherent_permutation": {
+          "observed": 0.13622394366395185,
+          "exact_expectation": 0.1272847149478819,
+          "mc_mean": 0.12715503331910116,
+          "mc_ci95": [
+            0.10421057046595526,
+            0.14996119779394074
+          ],
+          "one_sided_p": 0.205,
+          "draws": 999,
+          "reference_species": 501,
+          "reference_family_genus_groups": 52,
+          "active_species": 472,
+          "movable_groups": 38,
+          "active_movable_species": 462,
+          "permutation_gate": true,
+          "supported": false
+        },
+        "supported_residual": false,
+        "exclude_discovery_components_descriptive": {
+          "support": {
+            "quartets": 17606,
+            "studies": 21,
+            "plant_species": 352,
+            "plant_genera": 198,
+            "plant_pairs": 4213,
+            "study_years": 23,
+            "study_year_site_pairs": 3638,
+            "study_year_month_site_pairs": null,
+            "plant_pair_periods": 5178,
+            "groups": 12
+          },
+          "estimate": {
+            "observed": 0.12461367895504649,
+            "expected": 0.11974792284278851,
+            "residual": 0.004865756112258014
+          },
+          "sample_gate": true,
+          "group_ci95_residual": [
+            -0.015721645867281128,
+            0.032933201288742435
+          ],
+          "crossed_sensitivity_residual": [
+            -0.04089448451810039,
+            0.04778099583070832
+          ],
+          "crossed_valid_draws": 9999,
+          "leave_group_range": [
+            0.0002002280008292362,
+            0.01897184585597678
+          ],
+          "leave_genus_range": [
+            0.0008230595280381195,
+            0.013002831960662714
+          ],
+          "supported_residual_intervals": false,
+          "expected_over_observed": 0.9609532745276442
+        },
+        "strict_four_rosters_descriptive": {
+          "support": {
+            "quartets": 2373,
+            "studies": 20,
+            "plant_species": 182,
+            "plant_genera": 118,
+            "plant_pairs": 997,
+            "study_years": 23,
+            "study_year_site_pairs": 1039,
+            "study_year_month_site_pairs": null,
+            "plant_pair_periods": 1133,
+            "groups": 11
+          },
+          "estimate": {
+            "observed": 0.11467742324001733,
+            "expected": 0.10186722863596549,
+            "residual": 0.012810194604051837
+          },
+          "sample_gate": true,
+          "group_ci95_residual": [
+            0.000970759526102824,
+            0.024370789805898477
+          ],
+          "crossed_sensitivity_residual": [
+            -0.012408363644418033,
+            0.0495228548660706
+          ],
+          "crossed_valid_draws": 9999,
+          "leave_group_range": [
+            0.007452615383474041,
+            0.016689504037202717
+          ],
+          "leave_genus_range": [
+            0.009808494041508128,
+            0.018151105674986304
+          ],
+          "supported_residual_intervals": false,
+          "expected_over_observed": 0.8882936654650814
+        }
+      },
+      "validation_month": {
+        "parent_replay": {
+          "quartets": 4172,
+          "same": 0.5998687170252333,
+          "swapped": 0.7899738493858728,
+          "gain": 0.1901051323606395
+        },
+        "all_quartets": {
+          "support": {
+            "quartets": 4172,
+            "studies": 13,
+            "plant_species": 175,
+            "plant_genera": 117,
+            "plant_pairs": 1081,
+            "study_years": 14,
+            "study_year_site_pairs": 906,
+            "study_year_month_site_pairs": 1082,
+            "plant_pair_periods": 1342,
+            "groups": 8
+          },
+          "estimate": {
+            "observed": 0.1901051323606395,
+            "expected": 0.1696514793081351,
+            "residual": 0.020453653052504406
+          },
+          "sample_gate": false,
+          "group_ci95_residual": [
+            -0.0052589655547427725,
+            0.03707755935800804
+          ],
+          "crossed_sensitivity_residual": [
+            -0.022622437112637304,
+            0.08466498293440139
+          ],
+          "crossed_valid_draws": 9999,
+          "leave_group_range": [
+            0.007522323516959417,
+            0.025119100634470815
+          ],
+          "leave_genus_range": [
+            0.004286942030256735,
+            0.03545028721999442
+          ],
+          "supported_residual_intervals": false,
+          "expected_over_observed": 0.8924087277470093
+        },
+        "coherent_permutation": {
+          "observed": 0.1901051323606395,
+          "exact_expectation": 0.16965147930813507,
+          "mc_mean": 0.16962615196403766,
+          "mc_ci95": [
+            0.11021453461267058,
+            0.22766448280784907
+          ],
+          "one_sided_p": 0.27,
+          "draws": 999,
+          "reference_species": 501,
+          "reference_family_genus_groups": 52,
+          "active_species": 301,
+          "movable_groups": 33,
+          "active_movable_species": 293,
+          "permutation_gate": true,
+          "supported": false
+        },
+        "supported_residual": false
+      },
+      "discovery_annual": {
+        "parent_replay": {
+          "quartets": 1210,
+          "same": 0.6436408768793138,
+          "swapped": 0.7633508428217447,
+          "gain": 0.119709965942431
+        },
+        "all_quartets": {
+          "support": {
+            "quartets": 1210,
+            "studies": 13,
+            "plant_species": 167,
+            "plant_genera": 112,
+            "plant_pairs": 586,
+            "study_years": 16,
+            "study_year_site_pairs": 340,
+            "study_year_month_site_pairs": null,
+            "plant_pair_periods": 622,
+            "groups": 10
+          },
+          "estimate": {
+            "observed": 0.119709965942431,
+            "expected": 0.09493700948549064,
+            "residual": 0.024772956456940366
+          },
+          "sample_gate": true,
+          "group_ci95_residual": [
+            0.0014349352669742763,
+            0.054478590569365666
+          ],
+          "crossed_sensitivity_residual": [
+            -0.019809883315033826,
+            0.08223015336865233
+          ],
+          "crossed_valid_draws": 9999,
+          "leave_group_range": [
+            0.016183726657921664,
+            0.034449705708816794
+          ],
+          "leave_genus_range": [
+            0.015244626986223309,
+            0.029371874119846264
+          ],
+          "supported_residual_intervals": false,
+          "expected_over_observed": 0.7930585289043205
+        },
+        "coherent_permutation": {
+          "observed": 0.119709965942431,
+          "exact_expectation": 0.09493700948549061,
+          "mc_mean": 0.09533296004451233,
+          "mc_ci95": [
+            0.06578232904136246,
+            0.12387852381193672
+          ],
+          "one_sided_p": 0.057,
+          "draws": 999,
+          "reference_species": 484,
+          "reference_family_genus_groups": 47,
+          "active_species": 372,
+          "movable_groups": 34,
+          "active_movable_species": 364,
+          "permutation_gate": true,
+          "supported": false
+        },
+        "supported_residual": false
+      }
+    },
+    "primary_supported": false,
+    "scope": "Post-result coherent within-visitor-genus trait-label reference on original signed reciprocal gain; not causal taxonomy, an independent replication or pollination test."
+  }
+}
