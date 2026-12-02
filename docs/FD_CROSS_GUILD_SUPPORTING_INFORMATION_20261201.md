@@ -57,3 +57,5 @@ The one eligible network is an illustration of a different estimand; 16/17 fail 
 - [Recorded climate distributions of morphological backups](EXTERNAL_MACRO_CLIMATE_DISTRIBUTION_20261202.md): modest supported thermal W1 contrast (2.06%); source and support, unchanged width difference, discovery uncertainty and prior STI non-support retained. Main text and S2.
 
 - [Whole-roster morphology versus climate concentration](EXTERNAL_MACRO_ROSTER_CLIMATE_SPACE_20261202.md): supported paired differential .156824, same coverage margins and both axes; descriptive joint-bin coverage, no climate equivalence. Main and S2.
+
+- [Nested genus-by-coverage morphology-climate allocation](EXTERNAL_MACRO_ROSTER_GENUS_CLIMATE_20261202.md): supported direct A, residual uncertain; main/S2, no causal or equivalence claim.

@@ -127,6 +127,19 @@ Same 2,430 complete validation and 326 discovery rosters as the distribution-lev
 
 Primary 583 site-years, 416 plants, 228 genera, 33 surveys, 15 groups; all 9,999 crossed draws valid; leave-component [.125777,.183236], leave-genus [.149942,.162436]. No degenerate sites, 626 movable/64 fixed coverage blocks, 3,481,125 sampled changes, no frozen sites, weighted changed-roster share .994242; median split-half differential gap .034921. All previous source and outcome replays passed. Marginal normalized observed/reference ITD .771516/.946727, thermal .953359/.971746; descriptive gain intervals [.089901,.260412] and [−.022594,.063736]. Raw ITD .496414/.631674, thermal W1 1.388014/1.420425 °C, centered thermal .631677/.638816, mean-temperature distance 1.301709/1.331756, precipitation 59.743109/60.347173 mm. Climate bin union 353 source bins; local pool-relative coverage .884390/.897738, deficit .013348 [.000431,.031476] descriptive (degree>=4 and linked-discovery exclusion uncertain); size range .515901/.628393. Positive D does not imply no climatic concentration or equivalence. Coverage axes not commensurate and no response, actual loss, causal or physiology inference.
 
+### Nested genus-by-coverage allocation of the whole-roster differential
+
+Same two-axis pool scales and original coverage-fixed reference F; independent nested Curveball bank Q (399 draws, seed 20261202+2701) within blocks defined jointly by visitor genus and climate-support status. Preserve all original plant-by-block and species margins, keep frozen rosters, replay all parent means and support. For each axis F−O=(F−Q)+(Q−O); primary A=(F_M−Q_M)−(F_C−Q_C), residual R=(Q_M−O_M)−(Q_C−O_C), D=A+R. Same crossed 9,999 weights and original gates. A/D descriptive arithmetic ratio.
+
+| Panel | Records | D | A [crossed range] | R [crossed range] |
+|---|---:|---:|---:|---:|
+| Validation | 2,430 | .156824 | .154217 [.075558,.230864] | .002608 [−.034790,.039232] |
+| Degree>=4 | 1,522 | .166360 | .150064 [.072790,.220317] | .016296 [−.017370,.047687] |
+| Exclude discovery-linked | 1,986 | .124151 | .123740 [.048904,.202181] | .000411 [−.037828,.045691] |
+| Discovery | 326 | .098495 | .083558 [−.000736,.173212] | .014937 [−.053859,.090028] |
+
+Primary A supported, 15 linked groups, all crossed draws valid, leave-component [.127662,.173495], leave-genus [.149267,.159845]. Nested blocks 1,483 movable/2,873 fixed, 2,450,321 sample changes, 12 frozen sites, weighted changed fraction .914336, split-half gap .013922. ITD O/F/Q .771516/.946727/.776486, thermal .953359/.971746/.955722. A/D=.983371, not causal mediation or explained variance; residual uncertainty not equivalence. Synchronous risk p^g invariant O=Q=.237970, F=.205314; descriptive. Climate-bin coverage .884390/.897738/.887491 and scalar range coverage .515901/.628393/.517901. All prior results retained, no actual response, climate resilience or physiological claim.
+
 ## Appendix S3. Reciprocal plant identities
 
 Two plant species occurring at the same two sites within a study-year form a quartet of visitor rosters. Remove from all four the union of species shared between sites on either focal plant. Require all four residual rosters to be nonempty. Average absolute log2 ITD distances for A1–A2 and B1–B2 (same), then A1–B2 and B1–A2 (exchanged). Gain G is exchanged minus same; divide by exchanged distance for a relative reduction. Site pairs, plant pairs, years and surveys are averaged hierarchically. Component bootstrap intervals condition on sampled plants; the quartet records are not independent replicates.

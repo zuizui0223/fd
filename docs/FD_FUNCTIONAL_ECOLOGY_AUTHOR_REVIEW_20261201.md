@@ -131,3 +131,7 @@ All five #104 final checks passed. Verified source grid intake run 46861425048 a
 ## Whole-roster climate concentration
 
 All six final #105 checks passed. Verified #106 run 46864724454 at 3fb3ac91a1ebfb68c18415ce255ebc4fe5de41e3: exact parent replay; direct size minus thermal normalized gain .156824 [.071515,.241842] on 2,430 records/15 groups; both marginal and descriptive coverage results retained. Output job-log aggregate archived, ZIP bytes not independently checked. Main/S2 updated; no new figure or bibliography change. New nested genus × climate-coverage contrast specified before outcome; no equivalence or response inference. Fresh builds pending, no merge/submission.
+
+## Nested whole-roster genus allocation
+
+All six workflows at 97bf2fa827045420cf8325cffc2bfd633fe02807 passed. Verified run 46877766024, A .154217 [.075558,.230864], 98.3% arithmetic share of D; R .002608 [−.034790,.039232], uncertain. All exact parent replays passed. Main/S2 and freeze updated; exact job-log aggregate saved, ZIP bytes not independently checked. No new figures, bibliography, merge or submission. Fresh builds pending. Distinct species-pool test can ask whether genus coherence is stronger for morphology than recorded climate without plant selection.
