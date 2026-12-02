@@ -1,0 +1,336 @@
+{
+  "receipt": {
+    "run_id": 46673800573,
+    "job_id": 142735973235,
+    "head_sha": "bdd3824c68fdccc77e8a973370312c7029ab41f3",
+    "artifact_id": 15499869122,
+    "artifact_reported_digest": "sha256:0376b07b9c07751c2a1bb24b672ac05dfb76757424d300584137837e9d29149b",
+    "artifact_size_bytes": 1759,
+    "archive_bytes_independently_checked": false,
+    "result_source": "unique FD_ZURICH_NORMALIZED_ALLOMETRY_RESULT JSON in successful workflow job log"
+  },
+  "result": {
+    "archive_sha256": "b1ea0dc54d0c6e33bfacb44d7285377ec3e113807cc945fc2dfbfcc3e534bcc9",
+    "training_individuals": 3177,
+    "training_taxa": 64,
+    "parent_primary": {
+      "gardens": 22,
+      "plants": 3,
+      "garden_pairs": 209,
+      "plant_pairs": 3,
+      "quartets": 329,
+      "sample_gate": true,
+      "robust_descriptive": true,
+      "estimate": {
+        "same_joint": 0.49881644208827486,
+        "same_itd": 0.23951503847894506,
+        "same_proboscis": 0.42045978130446393,
+        "swapped_joint": 1.767878820901266,
+        "swapped_itd": 0.9185238083265994,
+        "swapped_proboscis": 1.507421178519058,
+        "gain_joint": 1.2690623788129909,
+        "gain_itd": 0.6790087698476542,
+        "gain_proboscis": 1.0869613972145944
+      },
+      "status": "descriptive",
+      "bootstrap_draws": 9999,
+      "valid_bootstrap_draws": 9999,
+      "conditional_ci": {
+        "joint": [
+          1.125264783494524,
+          1.4109923009400474
+        ],
+        "itd": [
+          0.5823185073212148,
+          0.7695661774722211
+        ],
+        "proboscis": [
+          0.96938616563108,
+          1.209237135682573
+        ]
+      },
+      "garden_deletions_attempted": 22,
+      "garden_deletions_estimable": 22,
+      "garden_deletion_ranges": {
+        "joint": [
+          1.2305404242648494,
+          1.3042995487334597
+        ],
+        "itd": [
+          0.6557529555175384,
+          0.7147859958702961
+        ],
+        "proboscis": [
+          1.0558857835638407,
+          1.1198207567440357
+        ]
+      }
+    },
+    "fixed_pair_types": [
+      [
+        "carrot",
+        "comfrey"
+      ],
+      [
+        "carrot",
+        "radish"
+      ],
+      [
+        "comfrey",
+        "radish"
+      ]
+    ],
+    "parent_residual_replay": {
+      "same": 0.205443527713477,
+      "swapped": 0.24203784174151277,
+      "gain": 0.036594314028035764
+    },
+    "result": {
+      "status": "estimated",
+      "supported_descriptive": true,
+      "fit_audit": {
+        "models": 209,
+        "slope_range": [
+          1.4445372150935751,
+          1.5361875947275387
+        ]
+      },
+      "parent_estimate": {
+        "same": 0.205443527713477,
+        "swapped": 0.24203784174151277,
+        "gain": 0.036594314028035764
+      },
+      "undefined": 0,
+      "conditional": {
+        "support": {
+          "gardens": 22,
+          "plants": 3,
+          "garden_pairs": 209,
+          "plant_pairs": 3,
+          "quartets": 329,
+          "sample_gate": true
+        },
+        "pair_support": [
+          {
+            "plant_pair": [
+              "carrot",
+              "comfrey"
+            ],
+            "gardens": 20,
+            "plants": 2,
+            "garden_pairs": 74,
+            "plant_pairs": 1,
+            "quartets": 74,
+            "sample_gate": false,
+            "mean": 0.23403376441215978
+          },
+          {
+            "plant_pair": [
+              "carrot",
+              "radish"
+            ],
+            "gardens": 22,
+            "plants": 2,
+            "garden_pairs": 186,
+            "plant_pairs": 1,
+            "quartets": 186,
+            "sample_gate": false,
+            "mean": 0.2468956687326226
+          },
+          {
+            "plant_pair": [
+              "comfrey",
+              "radish"
+            ],
+            "gardens": 20,
+            "plants": 2,
+            "garden_pairs": 69,
+            "plant_pairs": 1,
+            "quartets": 69,
+            "sample_gate": false,
+            "mean": -0.02377338917458037
+          }
+        ],
+        "fixed_pair_support": true,
+        "mean": 0.15238534799006734,
+        "conditional_ci95": [
+          0.04061305501140849,
+          0.27607136281216327
+        ],
+        "deletion_range": [
+          0.12731333098469785,
+          0.187408668401441
+        ],
+        "supported_descriptive": true,
+        "positive_negative_tied_raw": [
+          211,
+          113,
+          5
+        ],
+        "mean_H1": 0.23818108284278017,
+        "mean_H2": 0.20029223450310818,
+        "valid_draws": 9999,
+        "deletions_attempted": 22,
+        "deletions_estimable": 22
+      },
+      "neutral_descriptive": {
+        "support": {
+          "gardens": 22,
+          "plants": 3,
+          "garden_pairs": 209,
+          "plant_pairs": 3,
+          "quartets": 329,
+          "sample_gate": true
+        },
+        "pair_support": [
+          {
+            "plant_pair": [
+              "carrot",
+              "comfrey"
+            ],
+            "gardens": 20,
+            "plants": 2,
+            "garden_pairs": 74,
+            "plant_pairs": 1,
+            "quartets": 74,
+            "sample_gate": false,
+            "mean": 0.23403376441215978
+          },
+          {
+            "plant_pair": [
+              "carrot",
+              "radish"
+            ],
+            "gardens": 22,
+            "plants": 2,
+            "garden_pairs": 186,
+            "plant_pairs": 1,
+            "quartets": 186,
+            "sample_gate": false,
+            "mean": 0.2468956687326226
+          },
+          {
+            "plant_pair": [
+              "comfrey",
+              "radish"
+            ],
+            "gardens": 20,
+            "plants": 2,
+            "garden_pairs": 69,
+            "plant_pairs": 1,
+            "quartets": 69,
+            "sample_gate": false,
+            "mean": -0.02377338917458037
+          }
+        ],
+        "fixed_pair_support": true,
+        "mean": 0.15238534799006734,
+        "conditional_ci95": [
+          0.04061305501140849,
+          0.27607136281216327
+        ],
+        "deletion_range": [
+          0.12731333098469785,
+          0.187408668401441
+        ],
+        "supported_descriptive": true,
+        "positive_negative_tied_raw": [
+          211,
+          113,
+          5
+        ],
+        "mean_H1": 0.23818108284278017,
+        "mean_H2": 0.20029223450310818,
+        "valid_draws": 9999,
+        "deletions_attempted": 22,
+        "deletions_estimable": 22
+      },
+      "strict_descriptive": {
+        "support": {
+          "gardens": 18,
+          "plants": 3,
+          "garden_pairs": 26,
+          "plant_pairs": 3,
+          "quartets": 28,
+          "sample_gate": false
+        },
+        "pair_support": [
+          {
+            "plant_pair": [
+              "carrot",
+              "comfrey"
+            ],
+            "gardens": 2,
+            "plants": 2,
+            "garden_pairs": 1,
+            "plant_pairs": 1,
+            "quartets": 1,
+            "sample_gate": false,
+            "mean": -0.5296239735254976
+          },
+          {
+            "plant_pair": [
+              "carrot",
+              "radish"
+            ],
+            "gardens": 18,
+            "plants": 2,
+            "garden_pairs": 26,
+            "plant_pairs": 1,
+            "quartets": 26,
+            "sample_gate": false,
+            "mean": 0.29381210939933083
+          },
+          {
+            "plant_pair": [
+              "comfrey",
+              "radish"
+            ],
+            "gardens": 2,
+            "plants": 2,
+            "garden_pairs": 1,
+            "plant_pairs": 1,
+            "quartets": 1,
+            "sample_gate": false,
+            "mean": 0.5615647445056225
+          }
+        ],
+        "fixed_pair_support": false,
+        "mean": 0.10858429345981858,
+        "conditional_ci95": null,
+        "deletion_range": [
+          0.0872169739876855,
+          0.1619869062624011
+        ],
+        "supported_descriptive": false,
+        "positive_negative_tied_raw": [
+          18,
+          10,
+          0
+        ],
+        "mean_H1": 0.21425246022295977,
+        "mean_H2": 0.09645653653757381,
+        "valid_draws": 4057,
+        "deletions_attempted": 18,
+        "deletions_estimable": 16
+      },
+      "refitted_deletions": {
+        "attempted": 22,
+        "estimable": 22,
+        "range": [
+          0.10760566952671818,
+          0.18106609343632205
+        ]
+      },
+      "neutral_refitted_deletions": {
+        "attempted": 22,
+        "estimable": 22,
+        "range": [
+          0.10760566952671818,
+          0.18106609343632205
+        ]
+      }
+    },
+    "scope": "Post-result normalized cross-fitted residual energy alignment, fixed three plant pairs and one city; no causal independence, independent regional replication or reproductive inference."
+  }
+}

@@ -44,9 +44,40 @@ Two plant species occurring at the same two sites within a study-year form a qua
 
 Annual support: 397 plants, 211 genera, 4,949 plant pairs, 4,695 study-year site pairs, 28 surveys and 14 linked groups. The matched-alternative design compares different- and same-genus alternatives on the same focal plant/site pair/year. Same-month comparisons require at least two distinct dates of eligible records per site-month; this does not match actual flowering or visitor activity. The monthly subset lacks the ten-group primary threshold. Appendix S12 gives the signed CDF-product identity and distinguishes relative alignment from absolute distributional stability.
 
+### Normalized alignment on the identical parent quartets
+
+Integrate the empirical CDF contrasts exactly across the union of observed trait cutpoints. The row identity G = integral Delta1 × Delta2 is checked against every original reciprocal gain (tolerance 10⁻¹⁰). For H1 and H2 > 10⁻¹², C = G/sqrt(H1 H2); otherwise orientation is undefined. The primary weights site pairs within plant-pair/year, plant pairs within year, years within survey, and surveys equally, as in the parent. The primary conditional estimate drops zero-separation quartets; the full-parent descriptive panel assigns them zero without defining their angle. Group percentile intervals use 9,999 resamples; the crossed-weight sensitivity multiplies independent component and genus multinomial weights at fixed original cell weights, counting a shared genus once. This is not a calibrated multiway population confidence interval. A minimum 10 groups, 50 plants, 20 genera and 30 study-year site pairs, positive group and crossed lower ranges, and positive leave-group/genus minima are required.
+
+| Panel | Quartets / groups | C | Group interval | Crossed sensitivity range |
+|---|---:|---:|---:|---:|
+| Annual informative (primary) | 22,523 / 13 | 0.195885 | [0.170424, 0.241001] | [0.093708, 0.308529] |
+| Annual neutral convention | 23,633 / 14 | 0.158927 | [0.124287, 0.207010] | [0.078072, 0.259666] |
+| Discovery-linked groups excluded | 16,833 / 11 | 0.208450 | [0.174659, 0.262949] | [0.079583, 0.341250] |
+| Four rosters each ≥2 species | 2,357 / 11 | 0.233084 | [0.159532, 0.295104] | [−0.038127, 0.425613] |
+| Same recorded month | 3,983 / 8 | 0.213142 | [0.091765, 0.298974] | [0.025695, 0.426451] |
+| Discovery | 1,150 / 10 | 0.193064 | [0.130419, 0.267854] | [0.037484, 0.370707] |
+
+Annual informative leave-group range [0.184416, 0.204125]; leave-genus range [0.172745, 0.214414]. Raw directions: 13,330 positive, 7,211 negative, 1,982 tied. Hierarchical shares: 55.99%, 31.62%, 12.39%, respectively. 1,110 parent quartets have undefined orientation. The 23,633 annual, 4,172 monthly and 1,210 discovery parent gains replay exactly within tolerance. This post-result diagnostic is not independent source validation; strict-roster crossed sensitivity and monthly support limitations remain.
+
 ## Appendix S4. Taxonomic accounting and nearest-size coverage
 
 On the unchanged parent cross-site networks, split each cross-exclusive pair into neither Bombus, mixed or both Bombus. For class h, observed and accepted-null pair proportions are p_h and q_h; conditional within-class distances are ν_h and μ_h. The gain is exactly Σ(q_h−p_h)μ_h + Σp_h(μ_h−ν_h). Every observed positive-mass class must occur in at least ten accepted null draws. This is arithmetic accounting with common support, not the effect of deleting Bombus. Of 19,618 parent comparisons, 19,257 remain. Total gain 0.1091 consists of composition 0.066223 [0.024415, 0.108522] and within-class 0.042896 [−0.005249, 0.086868]. Mixed pair probability is 29.3% observed and 37.9% under the accepted null. Composition is 60.7% of the signed total. The reciprocal binary Bombus-status endpoint gives a mixed-pair distance reduction of 0.102360 [0.069558, 0.135684], or 28.36%, across the same 23,633 quartets. Congeneric binary alignment and discovery estimates were uncertain; the monthly panel has eight source groups.
+
+### Coherent visitor-genus reference on reciprocal quartets
+
+For each quartet, write u and v for the signed uniform-species plant contrasts at each site; signed G=−u'Dv/2, where D is the absolute log2 ITD distance matrix. Since the sites have disjoint species after exclusion, every cross-site pair contains distinct species. Permute each species' ITD once within its family–genus group, coherently across all occurrences. Exact expected distances are between-genus means or within-genus distinct-species means without replacement. The reference uses the full exact-name trait-linked annual cohort (501 validation species, 52 groups; separate discovery cohort with 484 species, 47 groups). The month subset uses the annual reference. Retain original rosters, hierarchy and signed G. Require positive residual group and crossed ranges, positive leave-group/genus minima, ≥10 linked groups, ≥50 plants, ≥20 plant genera and ≥30 site pairs, plus 999 coherent permutations (one-sided P<0.05; at least 10 movable visitor groups and 30 active movable species). Crossed ranges use the fixed-cell-weight multi-membership sensitivity, not a calibrated population interval. This registered post-result test does not estimate a residual normalized orientation.
+
+| Panel | Quartets | Observed G | Exact reference | Residual | Crossed sensitivity |
+|---|---:|---:|---:|---:|---:|
+| Annual primary | 23,633 | 0.136224 | 0.127285 | 0.008939 | [−0.029378, 0.044471] |
+| Exclude discovery-linked groups | 17,606 | 0.124614 | 0.119748 | 0.004866 | [−0.040894, 0.047781] |
+| Four rosters ≥2 species | 2,373 | 0.114677 | 0.101867 | 0.012810 | [−0.012408, 0.049523] |
+| Recorded month | 4,172 | 0.190105 | 0.169651 | 0.020454 | [−0.022622, 0.084664] |
+| Discovery | 1,210 | 0.119710 | 0.094937 | 0.024773 | [−0.019810, 0.082230] |
+
+Annual primary group interval [−0.010121, 0.028573], coherent permutation P=0.205; 38 movable groups, 462 active movable species. Month P=0.270 and discovery P=0.057 are descriptive; all sensitivities fail the crossed criterion, and month also fails group support. Parent flow and signed gains reproduced exactly within tolerance. The reference/observed ratio is 0.934378; it is arithmetic accounting, not a causal share or explained variance. Failure to detect an additional within-genus contribution is not equivalence. This is distinct from the earlier discovery-only family-standardized cross-exclusive-pair genus diagnostic and does not replace it.
+
+### Nearest-size coverage
 
 A separate comparison pairs sites P and N within the same plant/study-year: Bombus is recorded on the focal plant at P but not N. Neither label proves local presence/absence outside the focal records. For each target Bombus species at P, compute the expected nearest log2 ITD distance among non-Bombus focal visitors, drawing the same number k=min(n_P,n_N) of distinct species from each list. For n candidates, distance rank j (zero-based) is the minimum with probability C(n−j−1,k−1)/C(n,k). Target species are equally weighted. A further comparison balances the focal and other-flower lists at both sites using the smallest of four sizes; other-flower lists require at least three plants and five non-Bombus species.
 
@@ -101,6 +132,24 @@ Allometry fits taxon-mean log2 proboscis on taxon-mean log2 ITD with equal taxon
 
 Source overlap audit: match registered source identifiers and author/project signals, and compare all EuPPollNet 2016 records with the 24 garden coordinates. All 8,877 dated-2016 records have recorded coordinates and days; zero occur within 20 km and no registered metadata source signal was found. This is no detected overlap under the stated checks, not universal statistical independence.
 
+### Normalized measured joint alignment
+
+On the identical three eligible plant-pair types and 329 quartets, use the half-energy separations H1=H(A1,B1), H2=H(A2,B2), and original reciprocal gain G. Euclidean negative-type geometry yields |G|≤sqrt(H1 H2); C=G/sqrt(H1 H2) for both separations >10⁻¹². Individual weighting, shared-taxon exclusion and equal plant-pair-type means remain unchanged. Require ≥10 gardens and ≥20 garden pairs per fixed pair type, ≥15 gardens, ≥3 plants, ≥30 garden pairs and ≥2 pair types overall. Garden-product percentile intervals use 9,999 draws, with ≥95% valid and all leave-garden estimates positive. Primary is joint ITD/proboscis; marginal axes are descriptive, not additional primaries.
+
+| Axis | Mean C | Conditional interval | Leave-garden range |
+|---|---:|---:|---:|
+| Joint | 0.601574 | [0.534002, 0.682354] | [0.589793, 0.618534] |
+| ITD | 0.574341 | [0.509776, 0.650865] | [0.562396, 0.588686] |
+| Proboscis | 0.619460 | [0.543783, 0.709015] | [0.606264, 0.639403] |
+
+No undefined orientations on any axis. All 22 deletions and 9,999 draws valid. Joint pair means: carrot–comfrey 0.880582 (74 quartets), carrot–radish 0.180648 (186), comfrey–radish 0.743493 (69). Joint raw sign counts 259 positive, 70 negative, zero tied; the primary mean weights pair types equally. The strict 28-quartet subset yields 0.663849 but fails support (26 garden pairs; 4,057 valid draws; 16/18 estimable deletions). Single-city conditional case; do not compare the effect magnitude to European C as a tested regional or trait-dimensional difference. All original parent estimates and row gains replayed, with no reproductive outcome rerun.
+
+### Normalized cross-fitted proboscis residual alignment
+
+Reuse the 209 held-pair allometric fits and the same 329 taxon-exclusive measured quartets. On the residual distributions, C=G/sqrt(H1 H2) for both separations >10⁻¹²; the original row distances and gain are checked within 10⁻¹⁰. Use the joint diagnostic's original fixed plant pairs, equal pair-type weighting, support gates and 9,999 conditional garden-product draws. The interval conditions on the original fitted allometry. In addition to fixed-fit garden deletions, recalculate residuals and C with models refitted after excluding the deleted garden and the focal test pair. Require every refitted deletion to be estimable and positive. No full refitted bootstrap or causal allometry interpretation.
+
+Mean C = 0.152385 [0.040613, 0.276071]; 329 informative quartets, no undefined cases, 211 positive, 113 negative, five tied raw directions. All 9,999 draws valid; 22/22 positive fixed-fit deletions [0.127313, 0.187409] and 22/22 positive refitted deletions [0.107606, 0.181066]. Pair-type means: carrot–comfrey 0.234034 (74 quartets), carrot–radish 0.246896 (186), comfrey–radish −0.023773 (69). The strict subset mean 0.108584 on 28 quartets fails support (4,057 valid draws, 16/18 estimable fixed-fit deletions). No interval for that subset. Retain the negative plant-pair result, the limits of one city and fixed plants and the earlier failed reproductive prediction. Differences between normalized joint and residual orientation are not mediation estimates or independent validation.
+
 ## Appendix S7. Reproductive outcomes and feasibility
 
 For Zurich, use the recorded native endpoints separately: carrot seeds per assessed umbel; radish and sainfoin fruit proportions; comfrey fraction of flowers with seeds. Exclude flagged measurements as specified by the source and average within individual, then equally across individuals within garden. The baseline includes log1p legitimate adult bee captures and recorded richness, log observer-minutes, and mean log2 ITD and proboscis length. The full model adds joint morphological half-energy mismatch from other gardens of the same plant. Require ≥18 gardens, full rank and ≥8 residual degrees of freedom. Held-garden-out prediction recomputes all training reference pools excluding that garden.
@@ -150,7 +199,7 @@ Independent global bee local comparison candidates did not meet support and meas
 
 ## Appendix S11. Reproducibility, source pins and evidence scope
 
-The exact analysis scripts and derived ledgers are retained for an appropriately anonymised reproducibility archive. Permanent review access and full author approval remain pending. Primary inputs use the published versions listed in the article. The Zurich EnviDat ZIP SHA256 is b1ea0dc54d0c6e33bfacb44d7285377ec3e113807cc945fc2dfbfcc3e534bcc9; hummingbird v2 network ZIP SHA256 is 18a7a5e42d0dfe0a32858bdd4569d7bb3b66b0567249f8ec51aa565584a55622; bill trait CSV SHA256 is f9137be677f9496ca68c27b625ad310eda02da1ccb43aadba7107e674378ebdc. Hummingbird metadata and plant trait files are also pinned. Six newer biological result sets (bird local, capacity, orientation; Zurich joint, allometry, reproduction) were rerun and matched their archived numerical results within a relative/absolute tolerance of 10⁻¹⁰ times max(1, absolute values). Six empirical output ZIPs and one editorial archive were independently downloaded and matched their recorded SHA256 digests. This does not certify all older European artifact bytes, independent data collection or source-level permissions. All five figure files contain 37 explicitly mapped aggregate values; numerical source linkage has been checked. No confidential contributor data, unpublished flora or raw third-party biological observations are provided in this document. The registered empirical-source dataset licences are CC BY 4.0; final source-specific attribution and any underlying restrictions must be checked before release.
+The exact analysis scripts and derived ledgers are retained for an appropriately anonymised reproducibility archive. Permanent review access and full author approval remain pending. Primary inputs use the published versions listed in the article. The Zurich EnviDat ZIP SHA256 is b1ea0dc54d0c6e33bfacb44d7285377ec3e113807cc945fc2dfbfcc3e534bcc9; hummingbird v2 network ZIP SHA256 is 18a7a5e42d0dfe0a32858bdd4569d7bb3b66b0567249f8ec51aa565584a55622; bill trait CSV SHA256 is f9137be677f9496ca68c27b625ad310eda02da1ccb43aadba7107e674378ebdc. Hummingbird metadata and plant trait files are also pinned. Six newer biological result sets (bird local, capacity, orientation; Zurich joint, allometry, reproduction) were rerun and matched their archived numerical results within a relative/absolute tolerance of 10⁻¹⁰ times max(1, absolute values). Six empirical output ZIPs and one editorial archive were independently downloaded and matched their recorded SHA256 digests. This does not certify all older European artifact bytes, independent data collection or source-level permissions. The five figure files map 41 aggregate values, including four normalized alignment estimates added from the verified annual analysis and sensitivities. The new figure and review package require fresh numerical and rendering checks. No confidential contributor data, unpublished flora or raw third-party biological observations are provided in this document. The registered empirical-source dataset licences are CC BY 4.0; final source-specific attribution and any underlying restrictions must be checked before release.
 
 ## Appendix S12. Trait partition, alignment and a constructed counterexample
 
@@ -181,7 +230,7 @@ For a fixed reciprocal quartet of two plant identities A,B at two sites after it
 
 G = integral Delta_1 Delta_2,
 
-with |G| <= sqrt(H_1 H_2). It is a signed inner product of contrasts, not a normalized stability score. Positive G can reflect strong separation at each site and/or alignment of those contrasts. H_s is for the selected quartet, not the whole-web B. The whole-web B averages pairwise H with specific link weights. We have not fitted a new decomposition of empirical G into angle and magnitude.
+with |G| <= sqrt(H_1 H_2). It is a signed inner product of contrasts, not a normalized stability score. Positive G can reflect strong separation at each site and/or alignment of those contrasts. H_s is for the selected quartet, not the whole-web B. The whole-web B averages pairwise H with specific link weights. For informative quartets define C=G/sqrt(H1 H2), so G=sqrt(H1 H2)C. The normalized orientation diagnostic in Appendix S3 evaluates the equal-study mean C separately from G; the product of mean C and mean magnitude need not equal mean G. At zero separation C is undefined. This diagnostic was registered after the original reciprocal result, with its original source and rosters.
 
 ### Constructed example (not observed data)
 
@@ -196,5 +245,33 @@ Use two plant identities A and B, and two visitor taxa at each site (different t
 All examples have the same degree sequence and identical differentiation magnitude. In the first two, the pooled trait values are also identical; only the assignments differ. In the third, the pool's location shifts while its distance magnitude remains the same. This is why an index of diversity or its partition does not by itself determine plant-specific continuity. Even complete scalar trait alignment would not establish unchanged reproductive function. With two birds in a fixed-margin observed network, the empirical invariant-B result is a generalization of this assignment ambiguity in the particular weighted statistic, not evidence of no ecological variation.
 
 Synthetic checks used 1,000 reciprocal quartets and 250 fixed-margin ensembles, together with three explicit examples, to confirm the algebra. The recorded pool, amount of differentiation and cross-site alignment are distinct properties. A positive alignment statistic does not prove absolute morphological stability, temporal replacement, functional equivalence or a causal effect of island isolation.
+
+### Absolute versus relative distribution continuity
+
+Let h1 and h2 be the within-site plant-pair half-energy separations, S the mean same-plant cross-site half-energy distance, X its exchanged counterpart and L=(h1+h2)/2. In the Hilbert representation of half-energy, the exact common shift of the equal-plant mixture is M=(S+X−L)/2. The remaining plant-contrast change R=(h1+h2−2G)/4 satisfies S=M+R, with G=X−S. Further, R=A+O, where A=(sqrt(h1)−sqrt(h2))²/4 and O=(sqrt(h1 h2)−G)/2. All components are nonnegative. These identities do not require both separations to be positive. The mixtures are of the two selected plants, not whole-site pools. Arithmetic shares use ratios of hierarchical means, not average individual ratios or causal shares.
+
+The registered European primary is positive mean L−S on all original annual quartets, including zero separation, with the same hierarchical weighting, 9,999 group and crossed-weight draws, support rules and deletion checks as S3. All parent row gains and aggregate estimates replayed. The Zurich joint case uses identical 329 measured quartets, source pins, fixed plant pairs and original weights; accounting only, no new inferential primary.
+
+| Panel | Quartets / groups | L−S | Group interval | Crossed sensitivity |
+|---|---:|---:|---:|---:|
+| Annual primary | 23,633 / 14 | 0.055124 | [−0.024523, 0.128089] | [−0.105917, 0.185093] |
+| Exclude discovery-linked components | 17,606 / 12 | 0.034147 | [−0.046357, 0.135966] | [−0.152012, 0.201644] |
+| Four rosters each ≥2 species | 2,373 / 11 | 0.054531 | [0.004018, 0.098593] | [−0.031796, 0.144325] |
+| Same recorded month | 4,172 / 8 | 0.088063 | [−0.042333, 0.187181] | [−0.169890, 0.312700] |
+| Discovery | 1,210 / 10 | 0.017540 | [−0.098585, 0.113641] | [−0.181722, 0.183952] |
+
+| Mean component | Europe annual ITD | Zurich joint measured |
+|---|---:|---:|
+| S | 0.423611 | 0.498816 |
+| X | 0.559835 | 1.767879 |
+| L | 0.478735 | 1.737697 |
+| M | 0.252356 | 0.264499 |
+| R | 0.171256 | 0.234317 |
+| A | 0.053418 | 0.053118 |
+| O | 0.117837 | 0.181199 |
+| S/L | 0.884855 | 0.287056 |
+| M/S | 0.595725 | 0.530253 |
+
+The European primary fails both interval requirements. Strict roster sensitivity has a positive group-only interval but fails the crossed-weight range; monthly support is insufficient. Zurich pair margins are 2.202294, 0.084323 and 1.430025 (carrot–comfrey, carrot–radish, comfrey–radish). The strict 28-quartet Zurich subset lacks the original fixed-pair support. No equivalence, causal mechanism, independent geographic replication or tested difference of ratios. The signed and normalized relative alignment estimates remain unchanged.
 
 Literature references and dataset citations for this supplement are supplied in the accompanying main manuscript.

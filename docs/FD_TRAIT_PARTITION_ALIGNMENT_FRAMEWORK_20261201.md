@@ -35,7 +35,7 @@ For a fixed reciprocal quartet of two plant identities A,B at two sites after it
 
 G = integral Delta_1 Delta_2,
 
-with |G| <= sqrt(H_1 H_2). It is a signed inner product of contrasts, not a normalized stability score. Positive G can reflect strong separation at each site and/or alignment of those contrasts. H_s is for the selected quartet, not the whole-web B. The whole-web B averages pairwise H with specific link weights. We have not fitted a new decomposition of empirical G into angle and magnitude.
+with |G| <= sqrt(H_1 H_2). It is a signed inner product of contrasts, not a normalized stability score. Positive G can reflect strong separation at each site and/or alignment of those contrasts. H_s is for the selected quartet, not the whole-web B. The whole-web B averages pairwise H with specific link weights. The later [normalized diagnostic](EXTERNAL_NORMALIZED_PLANT_ALIGNMENT_20261201.md) estimates C=G/sqrt(H1 H2) on the identical informative quartets. This is an empirical check of alignment separately from magnitude weighting, not a replacement of G. Mean C is +0.195885; the strict four-roster sensitivity remains uncertain.
 
 ## Constructed example (not observed data)
 

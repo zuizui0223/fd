@@ -1,0 +1,735 @@
+{
+  "receipt": {
+    "run_id": 46666392354,
+    "job_id": 142709367759,
+    "head_sha": "37341f179f155793ace66631655a31f5ee96c515",
+    "artifact_id": 15497400698,
+    "artifact_reported_digest": "sha256:6b07b3ad30dff3dd4372b9e0ab29a371e5c7f7a7fec8107c13ab87c2f0bd7faf",
+    "artifact_size_bytes": 2218,
+    "archive_bytes_independently_checked": false,
+    "result_source": "unique FD_ZURICH_NORMALIZED_ALIGNMENT_RESULT JSON in successful workflow job log",
+    "previous_failed_run": 46666208955
+  },
+  "result": {
+    "archive_sha256": "b1ea0dc54d0c6e33bfacb44d7285377ec3e113807cc945fc2dfbfcc3e534bcc9",
+    "parent_replay": {
+      "gardens": 22,
+      "plants": 3,
+      "garden_pairs": 209,
+      "plant_pairs": 3,
+      "quartets": 329,
+      "sample_gate": true,
+      "robust_descriptive": true,
+      "estimate": {
+        "same_joint": 0.49881644208827486,
+        "same_itd": 0.23951503847894506,
+        "same_proboscis": 0.42045978130446393,
+        "swapped_joint": 1.767878820901266,
+        "swapped_itd": 0.9185238083265994,
+        "swapped_proboscis": 1.507421178519058,
+        "gain_joint": 1.2690623788129909,
+        "gain_itd": 0.6790087698476542,
+        "gain_proboscis": 1.0869613972145944
+      },
+      "status": "descriptive",
+      "bootstrap_draws": 9999,
+      "valid_bootstrap_draws": 9999,
+      "conditional_ci": {
+        "joint": [
+          1.125264783494524,
+          1.4109923009400474
+        ],
+        "itd": [
+          0.5823185073212148,
+          0.7695661774722211
+        ],
+        "proboscis": [
+          0.96938616563108,
+          1.209237135682573
+        ]
+      },
+      "garden_deletions_attempted": 22,
+      "garden_deletions_estimable": 22,
+      "garden_deletion_ranges": {
+        "joint": [
+          1.2305404242648494,
+          1.3042995487334597
+        ],
+        "itd": [
+          0.6557529555175384,
+          0.7147859958702961
+        ],
+        "proboscis": [
+          1.0558857835638407,
+          1.1198207567440357
+        ]
+      }
+    },
+    "fixed_pair_types": [
+      [
+        "carrot",
+        "comfrey"
+      ],
+      [
+        "carrot",
+        "radish"
+      ],
+      [
+        "comfrey",
+        "radish"
+      ]
+    ],
+    "panels": {
+      "joint": {
+        "undefined": 0,
+        "conditional": {
+          "support": {
+            "gardens": 22,
+            "plants": 3,
+            "garden_pairs": 209,
+            "plant_pairs": 3,
+            "quartets": 329,
+            "sample_gate": true
+          },
+          "pair_support": [
+            {
+              "plant_pair": [
+                "carrot",
+                "comfrey"
+              ],
+              "gardens": 20,
+              "plants": 2,
+              "garden_pairs": 74,
+              "plant_pairs": 1,
+              "quartets": 74,
+              "sample_gate": false,
+              "mean": 0.8805822297844355
+            },
+            {
+              "plant_pair": [
+                "carrot",
+                "radish"
+              ],
+              "gardens": 22,
+              "plants": 2,
+              "garden_pairs": 186,
+              "plant_pairs": 1,
+              "quartets": 186,
+              "sample_gate": false,
+              "mean": 0.18064787090031972
+            },
+            {
+              "plant_pair": [
+                "comfrey",
+                "radish"
+              ],
+              "gardens": 20,
+              "plants": 2,
+              "garden_pairs": 69,
+              "plant_pairs": 1,
+              "quartets": 69,
+              "sample_gate": false,
+              "mean": 0.7434930606796633
+            }
+          ],
+          "fixed_pair_support": true,
+          "mean": 0.6015743871214728,
+          "conditional_ci95": [
+            0.5340018782177928,
+            0.6823537654731243
+          ],
+          "deletion_range": [
+            0.589792503929643,
+            0.6185338821298167
+          ],
+          "supported_descriptive": true,
+          "positive_negative_tied_raw": [
+            259,
+            70,
+            0
+          ],
+          "mean_H1": 1.7753800635758863,
+          "mean_H2": 1.7000141586512456,
+          "valid_draws": 9999,
+          "deletions_attempted": 22,
+          "deletions_estimable": 22
+        },
+        "neutral_descriptive": {
+          "support": {
+            "gardens": 22,
+            "plants": 3,
+            "garden_pairs": 209,
+            "plant_pairs": 3,
+            "quartets": 329,
+            "sample_gate": true
+          },
+          "pair_support": [
+            {
+              "plant_pair": [
+                "carrot",
+                "comfrey"
+              ],
+              "gardens": 20,
+              "plants": 2,
+              "garden_pairs": 74,
+              "plant_pairs": 1,
+              "quartets": 74,
+              "sample_gate": false,
+              "mean": 0.8805822297844355
+            },
+            {
+              "plant_pair": [
+                "carrot",
+                "radish"
+              ],
+              "gardens": 22,
+              "plants": 2,
+              "garden_pairs": 186,
+              "plant_pairs": 1,
+              "quartets": 186,
+              "sample_gate": false,
+              "mean": 0.18064787090031972
+            },
+            {
+              "plant_pair": [
+                "comfrey",
+                "radish"
+              ],
+              "gardens": 20,
+              "plants": 2,
+              "garden_pairs": 69,
+              "plant_pairs": 1,
+              "quartets": 69,
+              "sample_gate": false,
+              "mean": 0.7434930606796633
+            }
+          ],
+          "fixed_pair_support": true,
+          "mean": 0.6015743871214728,
+          "conditional_ci95": [
+            0.5340018782177928,
+            0.6823537654731243
+          ],
+          "deletion_range": [
+            0.589792503929643,
+            0.6185338821298167
+          ],
+          "supported_descriptive": true,
+          "positive_negative_tied_raw": [
+            259,
+            70,
+            0
+          ],
+          "mean_H1": 1.7753800635758863,
+          "mean_H2": 1.7000141586512456,
+          "valid_draws": 9999,
+          "deletions_attempted": 22,
+          "deletions_estimable": 22
+        },
+        "strict_descriptive": {
+          "support": {
+            "gardens": 18,
+            "plants": 3,
+            "garden_pairs": 26,
+            "plant_pairs": 3,
+            "quartets": 28,
+            "sample_gate": false
+          },
+          "pair_support": [
+            {
+              "plant_pair": [
+                "carrot",
+                "comfrey"
+              ],
+              "gardens": 2,
+              "plants": 2,
+              "garden_pairs": 1,
+              "plant_pairs": 1,
+              "quartets": 1,
+              "sample_gate": false,
+              "mean": 0.8825009128691653
+            },
+            {
+              "plant_pair": [
+                "carrot",
+                "radish"
+              ],
+              "gardens": 18,
+              "plants": 2,
+              "garden_pairs": 26,
+              "plant_pairs": 1,
+              "quartets": 26,
+              "sample_gate": false,
+              "mean": 0.21477200664954102
+            },
+            {
+              "plant_pair": [
+                "comfrey",
+                "radish"
+              ],
+              "gardens": 2,
+              "plants": 2,
+              "garden_pairs": 1,
+              "plant_pairs": 1,
+              "quartets": 1,
+              "sample_gate": false,
+              "mean": 0.8942730187246148
+            }
+          ],
+          "fixed_pair_support": false,
+          "mean": 0.663848646081107,
+          "conditional_ci95": null,
+          "deletion_range": [
+            0.6327525773942435,
+            0.6960924975695316
+          ],
+          "supported_descriptive": false,
+          "positive_negative_tied_raw": [
+            20,
+            8,
+            0
+          ],
+          "mean_H1": 1.5549657257552099,
+          "mean_H2": 1.7459842493311417,
+          "valid_draws": 4057,
+          "deletions_attempted": 18,
+          "deletions_estimable": 16
+        }
+      },
+      "itd": {
+        "undefined": 0,
+        "conditional": {
+          "support": {
+            "gardens": 22,
+            "plants": 3,
+            "garden_pairs": 209,
+            "plant_pairs": 3,
+            "quartets": 329,
+            "sample_gate": true
+          },
+          "pair_support": [
+            {
+              "plant_pair": [
+                "carrot",
+                "comfrey"
+              ],
+              "gardens": 20,
+              "plants": 2,
+              "garden_pairs": 74,
+              "plant_pairs": 1,
+              "quartets": 74,
+              "sample_gate": false,
+              "mean": 0.915611801292287
+            },
+            {
+              "plant_pair": [
+                "carrot",
+                "radish"
+              ],
+              "gardens": 22,
+              "plants": 2,
+              "garden_pairs": 186,
+              "plant_pairs": 1,
+              "quartets": 186,
+              "sample_gate": false,
+              "mean": 0.028800744929584517
+            },
+            {
+              "plant_pair": [
+                "comfrey",
+                "radish"
+              ],
+              "gardens": 20,
+              "plants": 2,
+              "garden_pairs": 69,
+              "plant_pairs": 1,
+              "quartets": 69,
+              "sample_gate": false,
+              "mean": 0.7786091007967849
+            }
+          ],
+          "fixed_pair_support": true,
+          "mean": 0.5743405490062189,
+          "conditional_ci95": [
+            0.5097755557199558,
+            0.6508649958178899
+          ],
+          "deletion_range": [
+            0.5623963799607524,
+            0.5886862944260213
+          ],
+          "supported_descriptive": true,
+          "positive_negative_tied_raw": [
+            234,
+            92,
+            3
+          ],
+          "mean_H1": 0.9089632159915245,
+          "mean_H2": 0.9010308153970423,
+          "valid_draws": 9999,
+          "deletions_attempted": 22,
+          "deletions_estimable": 22
+        },
+        "neutral_descriptive": {
+          "support": {
+            "gardens": 22,
+            "plants": 3,
+            "garden_pairs": 209,
+            "plant_pairs": 3,
+            "quartets": 329,
+            "sample_gate": true
+          },
+          "pair_support": [
+            {
+              "plant_pair": [
+                "carrot",
+                "comfrey"
+              ],
+              "gardens": 20,
+              "plants": 2,
+              "garden_pairs": 74,
+              "plant_pairs": 1,
+              "quartets": 74,
+              "sample_gate": false,
+              "mean": 0.915611801292287
+            },
+            {
+              "plant_pair": [
+                "carrot",
+                "radish"
+              ],
+              "gardens": 22,
+              "plants": 2,
+              "garden_pairs": 186,
+              "plant_pairs": 1,
+              "quartets": 186,
+              "sample_gate": false,
+              "mean": 0.028800744929584517
+            },
+            {
+              "plant_pair": [
+                "comfrey",
+                "radish"
+              ],
+              "gardens": 20,
+              "plants": 2,
+              "garden_pairs": 69,
+              "plant_pairs": 1,
+              "quartets": 69,
+              "sample_gate": false,
+              "mean": 0.7786091007967849
+            }
+          ],
+          "fixed_pair_support": true,
+          "mean": 0.5743405490062189,
+          "conditional_ci95": [
+            0.5097755557199558,
+            0.6508649958178899
+          ],
+          "deletion_range": [
+            0.5623963799607524,
+            0.5886862944260213
+          ],
+          "supported_descriptive": true,
+          "positive_negative_tied_raw": [
+            234,
+            92,
+            3
+          ],
+          "mean_H1": 0.9089632159915245,
+          "mean_H2": 0.9010308153970423,
+          "valid_draws": 9999,
+          "deletions_attempted": 22,
+          "deletions_estimable": 22
+        },
+        "strict_descriptive": {
+          "support": {
+            "gardens": 18,
+            "plants": 3,
+            "garden_pairs": 26,
+            "plant_pairs": 3,
+            "quartets": 28,
+            "sample_gate": false
+          },
+          "pair_support": [
+            {
+              "plant_pair": [
+                "carrot",
+                "comfrey"
+              ],
+              "gardens": 2,
+              "plants": 2,
+              "garden_pairs": 1,
+              "plant_pairs": 1,
+              "quartets": 1,
+              "sample_gate": false,
+              "mean": 0.9835307955666995
+            },
+            {
+              "plant_pair": [
+                "carrot",
+                "radish"
+              ],
+              "gardens": 18,
+              "plants": 2,
+              "garden_pairs": 26,
+              "plant_pairs": 1,
+              "quartets": 26,
+              "sample_gate": false,
+              "mean": 0.002291448274024405
+            },
+            {
+              "plant_pair": [
+                "comfrey",
+                "radish"
+              ],
+              "gardens": 2,
+              "plants": 2,
+              "garden_pairs": 1,
+              "plant_pairs": 1,
+              "quartets": 1,
+              "sample_gate": false,
+              "mean": 0.9056026344094533
+            }
+          ],
+          "fixed_pair_support": false,
+          "mean": 0.6304749594167257,
+          "conditional_ci95": null,
+          "deletion_range": [
+            0.599878191821202,
+            0.646555316360845
+          ],
+          "supported_descriptive": false,
+          "positive_negative_tied_raw": [
+            14,
+            14,
+            0
+          ],
+          "mean_H1": 0.8421695193942643,
+          "mean_H2": 1.0933553550839876,
+          "valid_draws": 4057,
+          "deletions_attempted": 18,
+          "deletions_estimable": 16
+        }
+      },
+      "proboscis": {
+        "undefined": 0,
+        "conditional": {
+          "support": {
+            "gardens": 22,
+            "plants": 3,
+            "garden_pairs": 209,
+            "plant_pairs": 3,
+            "quartets": 329,
+            "sample_gate": true
+          },
+          "pair_support": [
+            {
+              "plant_pair": [
+                "carrot",
+                "comfrey"
+              ],
+              "gardens": 20,
+              "plants": 2,
+              "garden_pairs": 74,
+              "plant_pairs": 1,
+              "quartets": 74,
+              "sample_gate": false,
+              "mean": 0.8776662677284337
+            },
+            {
+              "plant_pair": [
+                "carrot",
+                "radish"
+              ],
+              "gardens": 22,
+              "plants": 2,
+              "garden_pairs": 186,
+              "plant_pairs": 1,
+              "quartets": 186,
+              "sample_gate": false,
+              "mean": 0.23407284858353328
+            },
+            {
+              "plant_pair": [
+                "comfrey",
+                "radish"
+              ],
+              "gardens": 20,
+              "plants": 2,
+              "garden_pairs": 69,
+              "plant_pairs": 1,
+              "quartets": 69,
+              "sample_gate": false,
+              "mean": 0.7466413041109525
+            }
+          ],
+          "fixed_pair_support": true,
+          "mean": 0.6194601401409733,
+          "conditional_ci95": [
+            0.5437834827280521,
+            0.7090142065977986
+          ],
+          "deletion_range": [
+            0.6062642590223833,
+            0.6394031109616202
+          ],
+          "supported_descriptive": true,
+          "positive_negative_tied_raw": [
+            269,
+            58,
+            2
+          ],
+          "mean_H1": 1.521312078104577,
+          "mean_H2": 1.4402053767728302,
+          "valid_draws": 9999,
+          "deletions_attempted": 22,
+          "deletions_estimable": 22
+        },
+        "neutral_descriptive": {
+          "support": {
+            "gardens": 22,
+            "plants": 3,
+            "garden_pairs": 209,
+            "plant_pairs": 3,
+            "quartets": 329,
+            "sample_gate": true
+          },
+          "pair_support": [
+            {
+              "plant_pair": [
+                "carrot",
+                "comfrey"
+              ],
+              "gardens": 20,
+              "plants": 2,
+              "garden_pairs": 74,
+              "plant_pairs": 1,
+              "quartets": 74,
+              "sample_gate": false,
+              "mean": 0.8776662677284337
+            },
+            {
+              "plant_pair": [
+                "carrot",
+                "radish"
+              ],
+              "gardens": 22,
+              "plants": 2,
+              "garden_pairs": 186,
+              "plant_pairs": 1,
+              "quartets": 186,
+              "sample_gate": false,
+              "mean": 0.23407284858353328
+            },
+            {
+              "plant_pair": [
+                "comfrey",
+                "radish"
+              ],
+              "gardens": 20,
+              "plants": 2,
+              "garden_pairs": 69,
+              "plant_pairs": 1,
+              "quartets": 69,
+              "sample_gate": false,
+              "mean": 0.7466413041109525
+            }
+          ],
+          "fixed_pair_support": true,
+          "mean": 0.6194601401409733,
+          "conditional_ci95": [
+            0.5437834827280521,
+            0.7090142065977986
+          ],
+          "deletion_range": [
+            0.6062642590223833,
+            0.6394031109616202
+          ],
+          "supported_descriptive": true,
+          "positive_negative_tied_raw": [
+            269,
+            58,
+            2
+          ],
+          "mean_H1": 1.521312078104577,
+          "mean_H2": 1.4402053767728302,
+          "valid_draws": 9999,
+          "deletions_attempted": 22,
+          "deletions_estimable": 22
+        },
+        "strict_descriptive": {
+          "support": {
+            "gardens": 18,
+            "plants": 3,
+            "garden_pairs": 26,
+            "plant_pairs": 3,
+            "quartets": 28,
+            "sample_gate": false
+          },
+          "pair_support": [
+            {
+              "plant_pair": [
+                "carrot",
+                "comfrey"
+              ],
+              "gardens": 2,
+              "plants": 2,
+              "garden_pairs": 1,
+              "plant_pairs": 1,
+              "quartets": 1,
+              "sample_gate": false,
+              "mean": 0.8560270312881808
+            },
+            {
+              "plant_pair": [
+                "carrot",
+                "radish"
+              ],
+              "gardens": 18,
+              "plants": 2,
+              "garden_pairs": 26,
+              "plant_pairs": 1,
+              "quartets": 26,
+              "sample_gate": false,
+              "mean": 0.267194213340882
+            },
+            {
+              "plant_pair": [
+                "comfrey",
+                "radish"
+              ],
+              "gardens": 2,
+              "plants": 2,
+              "garden_pairs": 1,
+              "plant_pairs": 1,
+              "quartets": 1,
+              "sample_gate": false,
+              "mean": 0.8923979113314917
+            }
+          ],
+          "fixed_pair_support": false,
+          "mean": 0.6718730519868515,
+          "conditional_ci95": null,
+          "deletion_range": [
+            0.6394489147039742,
+            0.7169338303613548
+          ],
+          "supported_descriptive": false,
+          "positive_negative_tied_raw": [
+            21,
+            7,
+            0
+          ],
+          "mean_H1": 1.3000160680278918,
+          "mean_H2": 1.388921074566266,
+          "valid_draws": 4057,
+          "deletions_attempted": 18,
+          "deletions_estimable": 16
+        }
+      }
+    },
+    "primary_supported_descriptive": true,
+    "scope": "Post-result joint normalized energy contrast, three fixed plant-pair types, single-city measured case; marginals and strict roster descriptive. No independent regional, causal or reproductive inference."
+  }
+}

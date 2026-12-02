@@ -6,6 +6,7 @@
   "source_migration": "https://github.com/zuizui0223/island/pull/347",
   "source_pins": "https://github.com/zuizui0223/island/blob/64a58cd4817ccf1c54c179aa7fd1c5585f57dd43/config/fd_data_ownership_20261125.json",
   "allowed_paths": [
+    ".github/workflows/external-absolute-alignment-geometry.yml",
     ".github/workflows/external-bee-manuscript-bundle.yml",
     ".github/workflows/external-bee-reciprocal-identity.yml",
     ".github/workflows/external-db-boundary.yml",
@@ -27,6 +28,7 @@
     ".github/workflows/external-eupolltrait-month-match.yml",
     ".github/workflows/external-eupolltrait-multivariate.yml",
     ".github/workflows/external-eupolltrait-non-bombus.yml",
+    ".github/workflows/external-eupolltrait-normalized-alignment.yml",
     ".github/workflows/external-eupolltrait-plant-identity.yml",
     ".github/workflows/external-eupolltrait-provenance.yml",
     ".github/workflows/external-eupolltrait-size-qc-family.yml",
@@ -60,15 +62,19 @@
     ".github/workflows/external-hummingbird-two-bird-orientation.yml",
     ".github/workflows/external-hummingbird-v2-intake.yml",
     ".github/workflows/external-izu-figshare-intake.yml",
+    ".github/workflows/external-north-american-measured-intake.yml",
     ".github/workflows/external-nz-plant-label-audit.yml",
     ".github/workflows/external-nz-seed-alignment.yml",
     ".github/workflows/external-nz-zenodo-intake.yml",
     ".github/workflows/external-nz-zenodo-seed.yml",
+    ".github/workflows/external-reciprocal-visitor-genus.yml",
     ".github/workflows/external-wang-nhm-trait-bridge.yml",
     ".github/workflows/external-zurich-envidat-intake.yml",
     ".github/workflows/external-zurich-european-provenance.yml",
     ".github/workflows/external-zurich-joint-reproduction.yml",
     ".github/workflows/external-zurich-measured-plant-identity.yml",
+    ".github/workflows/external-zurich-normalized-alignment.yml",
+    ".github/workflows/external-zurich-normalized-allometry.yml",
     ".github/workflows/external-zurich-proboscis-allometry.yml",
     ".github/workflows/global_bird_source_audit.yml",
     ".github/workflows/pollinator_guild_source_sensitivity.yml",
@@ -85,6 +91,7 @@
     "README.md",
     "config/external_db_ownership.json",
     "config/external_emln_spatial_source_manifest_20261128.json",
+    "docs/EXTERNAL_ABSOLUTE_ALIGNMENT_GEOMETRY_20261201.md",
     "docs/EXTERNAL_BEE_EVIDENCE_SYNTHESIS_20261130.md",
     "docs/EXTERNAL_BEE_INTEGRATED_MANUSCRIPT_20261201.md",
     "docs/EXTERNAL_BEE_LITERATURE_POSITIONING_20261201.md",
@@ -137,10 +144,15 @@
     "docs/EXTERNAL_HUMMINGBIRD_TWO_BIRD_FLORAL_ORIENTATION_20261201.md",
     "docs/EXTERNAL_HUMMINGBIRD_V2_INTAKE_20261201.md",
     "docs/EXTERNAL_IZU_MORPHOLOGY_BRIDGE_20261201.md",
+    "docs/EXTERNAL_NORMALIZED_PLANT_ALIGNMENT_20261201.md",
+    "docs/EXTERNAL_NORTH_AMERICAN_MEASURED_INTAKE_20261202.md",
     "docs/EXTERNAL_NZ_SEED_CASE_20261130.md",
+    "docs/EXTERNAL_RECIPROCAL_VISITOR_GENUS_20261202.md",
     "docs/EXTERNAL_SOURCE_RESEARCH_INDEX.md",
     "docs/EXTERNAL_ZURICH_EUROPEAN_PROVENANCE_20261201.md",
     "docs/EXTERNAL_ZURICH_MEASURED_PLANT_IDENTITY_20261201.md",
+    "docs/EXTERNAL_ZURICH_NORMALIZED_ALIGNMENT_20261201.md",
+    "docs/EXTERNAL_ZURICH_NORMALIZED_ALLOMETRY_20261201.md",
     "docs/EXTERNAL_ZURICH_PROBOSCIS_ALLOMETRY_20261201.md",
     "docs/EXTERNAL_ZURICH_REPRODUCTION_INTAKE_20261201.md",
     "docs/FD_ANONYMOUS_REVIEW_PACKAGE_20261201.md",
@@ -228,6 +240,7 @@
     "results/20261128_external_euppollnet/global_bee_local_dispersion_from_verified_job_log.json",
     "results/20261128_external_euppollnet/global_bee_primary_source_audit_from_verified_job_log.json",
     "results/20261128_external_euppollnet/spatial_scaling_from_verified_job_log.json",
+    "results/20261201_external_absolute_alignment/absolute_alignment_from_verified_job_log.json",
     "results/20261201_external_bee_manuscript/editorial_reference_audit.json",
     "results/20261201_external_bee_manuscript/fig1.svg",
     "results/20261201_external_bee_manuscript/fig2.svg",
@@ -241,6 +254,7 @@
     "results/20261201_external_hummingbird/two_bird_orientation_from_verified_job_log.json",
     "results/20261201_external_hummingbird/v2_intake_from_verified_job_log.json",
     "results/20261201_external_izu/figshare_intake_from_verified_job_log.json",
+    "results/20261201_external_normalized_alignment/normalized_alignment_from_verified_job_log.json",
     "results/20261201_external_nz_seed/plant_label_audit_from_verified_job_log.json",
     "results/20261201_external_nz_seed/zenodo_intake_from_verified_job_log.json",
     "results/20261201_external_nz_seed/zenodo_seed_from_verified_job_log.json",
@@ -248,7 +262,12 @@
     "results/20261201_external_zurich/european_provenance_from_verified_job_log.json",
     "results/20261201_external_zurich/joint_reproduction_from_verified_job_log.json",
     "results/20261201_external_zurich/measured_plant_identity_from_verified_job_log.json",
+    "results/20261201_external_zurich/normalized_alignment_from_verified_job_log.json",
+    "results/20261201_external_zurich/normalized_allometry_from_verified_job_log.json",
     "results/20261201_external_zurich/proboscis_allometry_from_verified_job_log.json",
+    "results/20261202_external_na_measured_intake/attempt1_from_verified_job_log.json",
+    "results/20261202_external_na_measured_intake/attempt2_from_verified_job_log.json",
+    "results/20261202_external_reciprocal_visitor_genus/reciprocal_visitor_genus_from_verified_job_log.json",
     "scripts/audit_mdd_bat_diet_metadata.py",
     "scripts/bat_mdd_synonym_audit.py",
     "scripts/build_external_fd_review_package.py",
@@ -264,6 +283,7 @@
     "scripts/eupolltrait_plant_swap_summary.py",
     "scripts/euppollnet_hoverfly_holdout.py",
     "scripts/export_mdd_bat_ranges.R",
+    "scripts/external_absolute_alignment_geometry.py",
     "scripts/external_emln_spatial_audit.py",
     "scripts/external_emln_trait_turnover.py",
     "scripts/external_eupolltrait_bee_genus_composition.py",
@@ -282,6 +302,7 @@
     "scripts/external_eupolltrait_month_match.py",
     "scripts/external_eupolltrait_multivariate.py",
     "scripts/external_eupolltrait_non_bombus.py",
+    "scripts/external_eupolltrait_normalized_alignment.py",
     "scripts/external_eupolltrait_plant_identity.py",
     "scripts/external_eupolltrait_provenance.py",
     "scripts/external_eupolltrait_size_qc_family.py",
@@ -314,15 +335,19 @@
     "scripts/external_hummingbird_two_bird_orientation.py",
     "scripts/external_hummingbird_v2_intake.py",
     "scripts/external_izu_figshare_intake.py",
+    "scripts/external_north_american_measured_intake.py",
     "scripts/external_nz_plant_label_audit.py",
     "scripts/external_nz_seed_alignment.py",
     "scripts/external_nz_zenodo_intake.py",
     "scripts/external_nz_zenodo_seed_run.py",
+    "scripts/external_reciprocal_visitor_genus.py",
     "scripts/external_wang_nhm_trait_bridge.py",
     "scripts/external_zurich_envidat_intake.py",
     "scripts/external_zurich_european_provenance.py",
     "scripts/external_zurich_joint_reproduction.py",
     "scripts/external_zurich_measured_plant_identity.py",
+    "scripts/external_zurich_normalized_alignment.py",
+    "scripts/external_zurich_normalized_allometry.py",
     "scripts/external_zurich_proboscis_allometry.py",
     "scripts/global_bird_source_audit.py",
     "scripts/plot_eupolltrait_bee_genus_composition.py",
@@ -1207,6 +1232,61 @@
       ".github/workflows/external-global-bee-primary-source-audit.yml",
       "docs/EXTERNAL_GLOBAL_BEE_PRIMARY_SOURCE_AUDIT_20261129.md",
       "results/20261128_external_euppollnet/global_bee_primary_source_audit_from_verified_job_log.json"
+    ]
+  },
+  "external_normalized_plant_alignment_20261201": {
+    "scope": "Pinned public EuPPollNet and EuPollTrait; exact parent reciprocal quartet replay and post-result normalized CDF orientation diagnostic. External-only; no source-independent replication or causal claim.",
+    "paths": [
+      "scripts/external_eupolltrait_normalized_alignment.py",
+      ".github/workflows/external-eupolltrait-normalized-alignment.yml",
+      "docs/EXTERNAL_NORMALIZED_PLANT_ALIGNMENT_20261201.md",
+      "results/20261201_external_normalized_alignment/normalized_alignment_from_verified_job_log.json"
+    ]
+  },
+  "external_zurich_normalized_alignment_20261201": {
+    "scope": "Pinned external EnviDat measured bee archive only; exact prior quartets, normalized energy geometry, fixed plant-pair conditional case; no own flora, raw rows, new reproductive outcomes or island inference.",
+    "paths": [
+      "scripts/external_zurich_normalized_alignment.py",
+      ".github/workflows/external-zurich-normalized-alignment.yml",
+      "docs/EXTERNAL_ZURICH_NORMALIZED_ALIGNMENT_20261201.md",
+      "results/20261201_external_zurich/normalized_alignment_from_verified_job_log.json"
+    ]
+  },
+  "external_zurich_normalized_allometry_20261201": {
+    "scope": "Pinned external measured Zurich case, exact allometry replay, normalized residual orientation on fixed quartets and refitted deletions. No own flora or causal/independent regional inference.",
+    "paths": [
+      "scripts/external_zurich_normalized_allometry.py",
+      ".github/workflows/external-zurich-normalized-allometry.yml",
+      "docs/EXTERNAL_ZURICH_NORMALIZED_ALLOMETRY_20261201.md",
+      "results/20261201_external_zurich/normalized_allometry_from_verified_job_log.json"
+    ]
+  },
+  "external_absolute_alignment_geometry_20261201": {
+    "scope": "Pinned external European and measured Zurich quartet replays; exact absolute versus relative half-energy geometry, single European primary, Zurich descriptive; no own inputs or causal inference.",
+    "paths": [
+      "scripts/external_absolute_alignment_geometry.py",
+      ".github/workflows/external-absolute-alignment-geometry.yml",
+      "docs/EXTERNAL_ABSOLUTE_ALIGNMENT_GEOMETRY_20261201.md",
+      "results/20261201_external_absolute_alignment/absolute_alignment_from_verified_job_log.json"
+    ]
+  },
+  "external_reciprocal_visitor_genus_20261202": {
+    "scope": "Pinned external reciprocal quartets, coherent within-family/genus visitor ITD label reference; post-result exact signed gain accounting; no own inputs or causal inference.",
+    "paths": [
+      "scripts/external_reciprocal_visitor_genus.py",
+      ".github/workflows/external-reciprocal-visitor-genus.yml",
+      "docs/EXTERNAL_RECIPROCAL_VISITOR_GENUS_20261202.md",
+      "results/20261202_external_reciprocal_visitor_genus/reciprocal_visitor_genus_from_verified_job_log.json"
+    ]
+  },
+  "external_north_american_measured_intake_20261202": {
+    "scope": "Public original North American measured visitor dataset source and necessary support audit only; no ecological outcome or own flora.",
+    "paths": [
+      "scripts/external_north_american_measured_intake.py",
+      ".github/workflows/external-north-american-measured-intake.yml",
+      "docs/EXTERNAL_NORTH_AMERICAN_MEASURED_INTAKE_20261202.md",
+      "results/20261202_external_na_measured_intake/attempt1_from_verified_job_log.json",
+      "results/20261202_external_na_measured_intake/attempt2_from_verified_job_log.json"
     ]
   }
 }
