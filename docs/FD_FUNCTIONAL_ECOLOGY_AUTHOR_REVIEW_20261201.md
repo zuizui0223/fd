@@ -111,3 +111,7 @@ Grass source schema and measured case completed in #96/#97, runs 46810465414 and
 ## Original macroanalytical extension
 
 At f4dad632481682c1e02526c443779d6e72543958 all seven listed CI runs passed. Absolute virtual-loss morphology gain .102358 on 2,724 records, 21.95% reduction; normalized spacing unsupported on identical support. New synchronous genus-loss run 46837811620 completed successfully, original pins and parent means replayed; primary excess risk .028585 [.013466,.042811] on 4,390 records, +.032818 on the identical degree>=3 morphology cohort. Conditional close-size survivor advantage remains positive descriptively, not a reversal. Both positive and adverse findings in main/S2. No causal or actual response-diversity claim. Job-log aggregate archived; output ZIP bytes not independently verified. Next genus-conditioned reference registered before new effects; manuscript build pending. No new figures, submission, merge or island changes.
+
+## Genus-count reference
+
+All eight workflows at 68e364998f0f0e638a46bc8be37616f9f385de35 passed. Verified nested reference run 46843712411: F−Q .098576 [.052109,.146480] (96.3% arithmetic share), Q−O .003782 [−.005588,.013372]. Same 2,724 records; original absolute and risk means replayed. Archive job-log aggregate, output ZIP bytes not independently checked. Main/S2 and claim hierarchy updated; no new figures. Register one direct within-site exact-degree association contrast before outcome. No causal tradeoff, submission or merge. Fresh manuscript build pending.

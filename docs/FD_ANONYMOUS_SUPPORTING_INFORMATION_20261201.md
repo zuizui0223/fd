@@ -58,6 +58,19 @@ Primary 630 site-years, 571 plants, 285 genera, 33 studies, 15 components; all 9
 
 Conditional on losing one uniform original visitor, let m be the number of other original visitor species within a 1.20-fold ITD window and g_close be their number of distinct genera excluding the focal genus. At p=.50 close-survivor probability is 1−p^m or 1−p^g_close under the respective loss models. No-candidate cases contribute zero. Degree>=2 independent .366393/.312192 observed/reference and synchronous .102028/.087713; degree>=3 .483366/.423518 and .135595/.118873. These are descriptive probabilities, not validated functional tolerance. No tested reversal, association of gains within plants, observed extinction or pollination response. All source pins and parent pair/nearest-gap and independent loss means replayed.
 
+### Nested genus-count-conditioned reference
+
+Use identical original full-margin draw banks and separately seed independent within-genus Curveball banks, restricting each genus block to nonempty plant rows. Combine samples by draw index. Preserve every plant's genus-specific species counts and all species degrees, assert margins at every draw, and retain fixed blocks. The exact risk p^g is invariant under the nested reference. The registered primary at degree>=3 is F−Q, the original full reference minus the nested nearest-gap expectation, with original crossed and deletion gates. Residual Q−O and arithmetic ratio F−Q/(F−O) descriptive; neither mediation nor variance explained.
+
+| Panel | Records | O | F | Q | F−Q [crossed range] | Q−O [crossed range] |
+|---|---:|---:|---:|---:|---:|---:|
+| Validation | 2,724 | .363891 | .466249 | .367673 | .098576 [.052109,.146480] | .003782 [−.005588,.013372] |
+| Degree>=4 | 1,772 | .325548 | .409817 | .328899 | .080919 [.038870,.126287] | .003350 [−.006059,.012324] |
+| Exclude discovery-linked | 2,163 | .362235 | .444823 | .363388 | .081436 [.040983,.127699] | .001153 [−.008106,.011837] |
+| Discovery | 604 | .431387 | .511885 | .440567 | .071317 [.027653,.111000] | .009181 [−.006329,.025421] |
+
+Primary 602 site-years, 436 plants, 235 genera, 33 studies, 15 components; all 9,999 crossed draws valid, leave-component [.080192,.111642], leave-genus [.093113,.102424]. Validation 1,541 movable and 2,923 fixed genus blocks, 12 frozen sites among 603 with core rosters before exact focal-name screen. 2,559,075 changes, median nested split-half gap .003496, weighted changing-roster fraction .917588. Primary arithmetic allocation fraction .963051; Q−O uncertain, not equivalence. Risk O=Q=.237121, F=.204303. Both original positive gains occur together in 1,244/2,724 records, weighted .449440; no covariance inference. Source and parent replay exact. The loss scenario remains hypothetical and no observed function or response diversity is estimated.
+
 ## Appendix S3. Reciprocal plant identities
 
 Two plant species occurring at the same two sites within a study-year form a quartet of visitor rosters. Remove from all four the union of species shared between sites on either focal plant. Require all four residual rosters to be nonempty. Average absolute log2 ITD distances for A1–A2 and B1–B2 (same), then A1–B2 and B1–A2 (exchanged). Gain G is exchanged minus same; divide by exchanged distance for a relative reduction. Site pairs, plant pairs, years and surveys are averaged hierarchically. Component bootstrap intervals condition on sampled plants; the quartet records are not independent replicates.

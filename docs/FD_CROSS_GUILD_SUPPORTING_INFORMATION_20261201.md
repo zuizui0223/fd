@@ -45,3 +45,5 @@ The one eligible network is an illustration of a different estimand; 16/17 fail 
 - [Scale-normalized virtual-loss spacing](EXTERNAL_MACRO_TRAIT_LOSS_SHAPE_20261202.md): registered positive diagnostic unsupported, absolute gain retained; main Results and S2.
 
 - [Equal-marginal genus-synchronous loss](EXTERNAL_MACRO_GENUS_COLOSS_20261202.md): supported structural excess risk, same-support descriptive coexistence with absolute morphology benefit; main Results and S2.
+
+- [Nested genus-count allocation reference](EXTERNAL_MACRO_GENUS_CONDITIONED_BUFFERING_20261202.md): supported F−Q, residual uncertain, same-support risk invariant; substantive result in main and S2.
