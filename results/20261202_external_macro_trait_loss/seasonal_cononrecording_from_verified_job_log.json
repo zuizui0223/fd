@@ -1,0 +1,373 @@
+{
+  "receipt": {
+    "run_id": 46853045974,
+    "job_id": 143362412011,
+    "head_sha": "2c256fc77728ff517f6879952e5ff6c323aca5fb",
+    "artifact_id": 15590560275,
+    "artifact_reported_digest": "sha256:dbb774c039fe18a3ad653a939571f92fca8f6672b58bcbc8b2bdca81f57f31db",
+    "artifact_size_bytes": 2104,
+    "archive_bytes_independently_checked": false,
+    "result_source": "unique result JSON in successful workflow job log"
+  },
+  "result": {
+    "source_pins": {
+      "archive_sha256": "b6e6b2c0b9f4c348e11185382d3f604610d1aad4181b0088b18a146f6180f782",
+      "dwc_taxon_core_bees_hoverflies.csv": {
+        "sha256": "17e487ecfe775858b786ca0e4e0e60529d5b7adfc670d18bde00d8f2ee193a2c",
+        "encoding": "utf-8-sig"
+      },
+      "dwc_mof_bees_hoverflies.csv": {
+        "sha256": "4c8f13913775483d458ed5e4f7946e6518873ed3b455a209b775bfa9c1cc310d",
+        "encoding": "cp1252"
+      },
+      "trait_metadata.csv": {
+        "sha256": "fae52c364472e36958e49864d509fb3e8c7828aee8b795ae6a4c7ce470292378",
+        "encoding": "utf-8-sig"
+      }
+    },
+    "network_source_pins": {
+      "Interaction_data.csv.gz": {
+        "sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+        "expected_sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+        "bytes": 2374060,
+        "git_blob": "6e639d4af81feee76eefa6804622f8b901c39feb"
+      },
+      "Metadata.csv": {
+        "sha256": "adb396f31e7e7e3257425872b92d56c1051ca05849c6228a39675a71364d4833",
+        "expected_sha256": null,
+        "bytes": 28483,
+        "git_blob": "f9708e2f2b142ab2437a8be9d16e33aaefdef0ed"
+      }
+    },
+    "panels": {
+      "validation": {
+        "annual_carrier_adjacent_months": {
+          "flow": {
+            "linked_visits": 438950,
+            "linked_species": 501,
+            "annual_eligible_sites": 633,
+            "calendar_audit": {
+              "input_rows": 208981,
+              "calendar_day_rows": 208981,
+              "dropped_rows": 0,
+              "months": {
+                "1": 2635,
+                "3": 946,
+                "4": 4637,
+                "5": 9482,
+                "6": 79898,
+                "7": 99637,
+                "8": 10600,
+                "9": 948,
+                "10": 198
+              },
+              "day_of_month_counts": {
+                "1": 4740,
+                "2": 2095,
+                "3": 1662,
+                "4": 1931,
+                "5": 3122,
+                "6": 1563,
+                "7": 1609,
+                "8": 1204,
+                "9": 2937,
+                "10": 18213,
+                "11": 1932,
+                "12": 4058,
+                "13": 61415,
+                "14": 3704,
+                "15": 1535,
+                "16": 2262,
+                "17": 2592,
+                "18": 2763,
+                "19": 1832,
+                "20": 2084,
+                "21": 2007,
+                "22": 1898,
+                "23": 1841,
+                "24": 59719,
+                "25": 3103,
+                "26": 2502,
+                "27": 2731,
+                "28": 4867,
+                "29": 3744,
+                "30": 2683,
+                "31": 633
+              },
+              "year_month_study_cells": 147,
+              "first_day_fraction": 0.022681487790756096
+            },
+            "adjacent_recorded_month_pairs": 823,
+            "failed_record_day_proxy": 195,
+            "failed_month_carrier_minima": 569,
+            "eligible_month_transitions": 59,
+            "strata_with_two_sites_and_focal_genus": 7,
+            "rows_excluded_single_site_or_no_focal_genus": 8
+          },
+          "support": {
+            "linked_groups": 3,
+            "groups_with_movable_strata": 1,
+            "studies": 4,
+            "baseline_species": 159,
+            "focal_visitor_genera": 13,
+            "contributing_transitions": 50,
+            "focal_genus_transition_cells": 158,
+            "strata": 7,
+            "movable_strata": 2,
+            "transitions_in_movable_strata": 38,
+            "support_gate": false
+          },
+          "supported": false,
+          "status": "support_gate_failed_no_score_computed"
+        },
+        "common_recorded_plant_months_descriptive": {
+          "flow": {
+            "linked_visits": 438950,
+            "linked_species": 501,
+            "annual_eligible_sites": 633,
+            "calendar_audit": {
+              "input_rows": 208981,
+              "calendar_day_rows": 208981,
+              "dropped_rows": 0,
+              "months": {
+                "1": 2635,
+                "3": 946,
+                "4": 4637,
+                "5": 9482,
+                "6": 79898,
+                "7": 99637,
+                "8": 10600,
+                "9": 948,
+                "10": 198
+              },
+              "day_of_month_counts": {
+                "1": 4740,
+                "2": 2095,
+                "3": 1662,
+                "4": 1931,
+                "5": 3122,
+                "6": 1563,
+                "7": 1609,
+                "8": 1204,
+                "9": 2937,
+                "10": 18213,
+                "11": 1932,
+                "12": 4058,
+                "13": 61415,
+                "14": 3704,
+                "15": 1535,
+                "16": 2262,
+                "17": 2592,
+                "18": 2763,
+                "19": 1832,
+                "20": 2084,
+                "21": 2007,
+                "22": 1898,
+                "23": 1841,
+                "24": 59719,
+                "25": 3103,
+                "26": 2502,
+                "27": 2731,
+                "28": 4867,
+                "29": 3744,
+                "30": 2683,
+                "31": 633
+              },
+              "year_month_study_cells": 147,
+              "first_day_fraction": 0.022681487790756096
+            },
+            "adjacent_recorded_month_pairs": 823,
+            "failed_month_carrier_minima": 736,
+            "failed_record_day_proxy": 59,
+            "eligible_month_transitions": 28,
+            "strata_with_two_sites_and_focal_genus": 4,
+            "rows_excluded_single_site_or_no_focal_genus": 3
+          },
+          "support": {
+            "linked_groups": 3,
+            "groups_with_movable_strata": 1,
+            "studies": 4,
+            "baseline_species": 113,
+            "focal_visitor_genera": 11,
+            "contributing_transitions": 23,
+            "focal_genus_transition_cells": 71,
+            "strata": 4,
+            "movable_strata": 2,
+            "transitions_in_movable_strata": 19,
+            "support_gate": false
+          },
+          "supported": false,
+          "status": "support_gate_failed_no_score_computed"
+        }
+      },
+      "discovery": {
+        "annual_carrier_adjacent_months": {
+          "flow": {
+            "linked_visits": 45164,
+            "linked_species": 484,
+            "annual_eligible_sites": 126,
+            "calendar_audit": {
+              "input_rows": 44556,
+              "calendar_day_rows": 44556,
+              "dropped_rows": 0,
+              "months": {
+                "1": 1468,
+                "2": 2197,
+                "3": 14940,
+                "4": 6899,
+                "5": 6403,
+                "6": 5851,
+                "7": 2470,
+                "8": 1592,
+                "9": 262,
+                "10": 188,
+                "11": 399,
+                "12": 1887
+              },
+              "day_of_month_counts": {
+                "1": 406,
+                "2": 730,
+                "3": 877,
+                "4": 806,
+                "5": 701,
+                "6": 763,
+                "7": 881,
+                "8": 516,
+                "9": 2306,
+                "10": 1148,
+                "11": 1142,
+                "12": 1418,
+                "13": 2191,
+                "14": 1284,
+                "15": 2172,
+                "16": 2229,
+                "17": 2405,
+                "18": 5777,
+                "19": 452,
+                "20": 1664,
+                "21": 3944,
+                "22": 1675,
+                "23": 795,
+                "24": 499,
+                "25": 988,
+                "26": 956,
+                "27": 1485,
+                "28": 1841,
+                "29": 998,
+                "30": 811,
+                "31": 696
+              },
+              "year_month_study_cells": 84,
+              "first_day_fraction": 0.009112128557321124
+            },
+            "adjacent_recorded_month_pairs": 262,
+            "failed_record_day_proxy": 29,
+            "failed_month_carrier_minima": 190,
+            "eligible_month_transitions": 43,
+            "strata_with_two_sites_and_focal_genus": 10,
+            "rows_excluded_single_site_or_no_focal_genus": 10
+          },
+          "support": {
+            "linked_groups": 6,
+            "groups_with_movable_strata": 4,
+            "studies": 7,
+            "baseline_species": 134,
+            "focal_visitor_genera": 13,
+            "contributing_transitions": 32,
+            "focal_genus_transition_cells": 69,
+            "strata": 10,
+            "movable_strata": 6,
+            "transitions_in_movable_strata": 23,
+            "support_gate": false
+          },
+          "supported": false,
+          "status": "support_gate_failed_no_score_computed"
+        },
+        "common_recorded_plant_months_descriptive": {
+          "flow": {
+            "linked_visits": 45164,
+            "linked_species": 484,
+            "annual_eligible_sites": 126,
+            "calendar_audit": {
+              "input_rows": 44556,
+              "calendar_day_rows": 44556,
+              "dropped_rows": 0,
+              "months": {
+                "1": 1468,
+                "2": 2197,
+                "3": 14940,
+                "4": 6899,
+                "5": 6403,
+                "6": 5851,
+                "7": 2470,
+                "8": 1592,
+                "9": 262,
+                "10": 188,
+                "11": 399,
+                "12": 1887
+              },
+              "day_of_month_counts": {
+                "1": 406,
+                "2": 730,
+                "3": 877,
+                "4": 806,
+                "5": 701,
+                "6": 763,
+                "7": 881,
+                "8": 516,
+                "9": 2306,
+                "10": 1148,
+                "11": 1142,
+                "12": 1418,
+                "13": 2191,
+                "14": 1284,
+                "15": 2172,
+                "16": 2229,
+                "17": 2405,
+                "18": 5777,
+                "19": 452,
+                "20": 1664,
+                "21": 3944,
+                "22": 1675,
+                "23": 795,
+                "24": 499,
+                "25": 988,
+                "26": 956,
+                "27": 1485,
+                "28": 1841,
+                "29": 998,
+                "30": 811,
+                "31": 696
+              },
+              "year_month_study_cells": 84,
+              "first_day_fraction": 0.009112128557321124
+            },
+            "adjacent_recorded_month_pairs": 262,
+            "failed_month_carrier_minima": 247,
+            "eligible_month_transitions": 14,
+            "failed_record_day_proxy": 1,
+            "strata_with_two_sites_and_focal_genus": 1,
+            "rows_excluded_single_site_or_no_focal_genus": 12
+          },
+          "support": {
+            "linked_groups": 1,
+            "groups_with_movable_strata": 0,
+            "studies": 1,
+            "baseline_species": 19,
+            "focal_visitor_genera": 3,
+            "contributing_transitions": 2,
+            "focal_genus_transition_cells": 5,
+            "strata": 1,
+            "movable_strata": 0,
+            "transitions_in_movable_strata": 0,
+            "support_gate": false
+          },
+          "supported": false,
+          "status": "support_gate_failed_no_score_computed"
+        }
+      }
+    },
+    "primary_supported": false,
+    "scope": "Actual adjacent calendar-month nonrecording, baseline-masked fixed-margin reference; not observed extinction, abundance decline or environmental response. Scores gated on temporal support."
+  }
+}

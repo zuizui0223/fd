@@ -49,3 +49,5 @@ The one eligible network is an illustration of a different estimand; 16/17 fail 
 - [Nested genus-count allocation reference](EXTERNAL_MACRO_GENUS_CONDITIONED_BUFFERING_20261202.md): supported F−Q, residual uncertain, same-support risk invariant; substantive result in main and S2.
 
 - [Direct matched loss coupling](EXTERNAL_MACRO_WITHIN_SITE_TRADEOFF_20261202.md): registered excess coupling unsupported; original marginal and nested allocation results retained in main/S2.
+
+- [Observed seasonal co-nonrecording](EXTERNAL_MACRO_SEASONAL_CONONRECORDING_20261202.md): all registered temporal support gates failed before effect calculation (validation 50 transitions, three linked groups, one movable group); no empirical synchrony claim. Full support ledger retained.
