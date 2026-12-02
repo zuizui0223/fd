@@ -72,6 +72,7 @@
     ".github/workflows/external-macro-genus-coloss.yml",
     ".github/workflows/external-macro-genus-conditioned-buffering.yml",
     ".github/workflows/external-macro-roster-climate-space.yml",
+    ".github/workflows/external-macro-roster-genus-climate.yml",
     ".github/workflows/external-macro-seasonal-cononrecording.yml",
     ".github/workflows/external-macro-trait-loss-buffering.yml",
     ".github/workflows/external-macro-trait-loss-shape.yml",
@@ -170,6 +171,7 @@
     "docs/EXTERNAL_MACRO_GENUS_COLOSS_20261202.md",
     "docs/EXTERNAL_MACRO_GENUS_CONDITIONED_BUFFERING_20261202.md",
     "docs/EXTERNAL_MACRO_ROSTER_CLIMATE_SPACE_20261202.md",
+    "docs/EXTERNAL_MACRO_ROSTER_GENUS_CLIMATE_20261202.md",
     "docs/EXTERNAL_MACRO_SEASONAL_CONONRECORDING_20261202.md",
     "docs/EXTERNAL_MACRO_TRAIT_LOSS_BUFFERING_20261202.md",
     "docs/EXTERNAL_MACRO_TRAIT_LOSS_SHAPE_20261202.md",
@@ -307,6 +309,7 @@
     "results/20261202_external_macro_trait_loss/genus_coloss_from_verified_job_log.json",
     "results/20261202_external_macro_trait_loss/genus_conditioned_from_verified_job_log.json",
     "results/20261202_external_macro_trait_loss/macro_trait_loss_from_verified_job_log.json",
+    "results/20261202_external_macro_trait_loss/roster_climate_space_from_verified_job_log.json",
     "results/20261202_external_macro_trait_loss/seasonal_cononrecording_from_verified_job_log.json",
     "results/20261202_external_macro_trait_loss/shape_from_verified_job_log.json",
     "results/20261202_external_macro_trait_loss/within_site_tradeoff_from_verified_job_log.json",
@@ -392,6 +395,7 @@
     "scripts/external_macro_genus_coloss.py",
     "scripts/external_macro_genus_conditioned_buffering.py",
     "scripts/external_macro_roster_climate_space.py",
+    "scripts/external_macro_roster_genus_climate.py",
     "scripts/external_macro_seasonal_cononrecording.py",
     "scripts/external_macro_trait_loss_buffering.py",
     "scripts/external_macro_trait_loss_shape.py",
@@ -1480,7 +1484,16 @@
     "paths": [
       "scripts/external_macro_roster_climate_space.py",
       ".github/workflows/external-macro-roster-climate-space.yml",
-      "docs/EXTERNAL_MACRO_ROSTER_CLIMATE_SPACE_20261202.md"
+      "docs/EXTERNAL_MACRO_ROSTER_CLIMATE_SPACE_20261202.md",
+      "results/20261202_external_macro_trait_loss/roster_climate_space_from_verified_job_log.json"
+    ]
+  },
+  "external_macro_roster_genus_climate_20261202": {
+    "scope": "External-only nested genus-by-climate-coverage reference on matched whole-roster differential, source and parent replay, no causal response claim.",
+    "paths": [
+      "scripts/external_macro_roster_genus_climate.py",
+      ".github/workflows/external-macro-roster-genus-climate.yml",
+      "docs/EXTERNAL_MACRO_ROSTER_GENUS_CLIMATE_20261202.md"
     ]
   }
 }
