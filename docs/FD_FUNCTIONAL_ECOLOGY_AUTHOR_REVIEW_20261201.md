@@ -119,3 +119,7 @@ All eight workflows at 68e364998f0f0e638a46bc8be37616f9f385de35 passed. Verified
 ## Direct matched loss-coupling boundary
 
 Verified run 46851980276, job 143358741945: all parent replays, empirical execution and upload succeeded. Matched validation score .254473 vs .259078, difference −.004605 [−.163346,.154012]; no support for stronger coupling. Preserve all non-support panels and positive marginal effects. Main/S2 and claim freeze updated. Aggregate reconstructed from successful job log, ZIP bytes not independently checked. New branch separates the registered seasonal co-nonrecording study from the failed virtual-tradeoff test; no rescue, no changes to previous support or other repositories. New build pending; no submission or main merge.
+
+## Climatic affinity of morphology-selected candidates
+
+At 7c578a8876debe9680e2b78dd90a83c188188db2 both new workflows completed. Verified run 46856814732/job 143375394360: 1,492 complete original degree>=3 records/14 linked groups, STI gain .013748 [−.020373,.060621], unsupported. Original source pins and counts replayed, complete-roster selection retains 54.8% of validation records; no imputation. Same-roster uniform-survivor reference, not fixed-margin ecological contrast. Native SCI and cross-genus candidate results descriptive. Job-log aggregate saved, output ZIP bytes not independently checked. Main interpretation boundary and S2 updated, no positive claim of climate response, physiological equivalence or climate robustness. No new figures or submission; fresh editorial package pending.
