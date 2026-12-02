@@ -43,3 +43,5 @@ The one eligible network is an illustration of a different estimand; 16/17 fail 
 - Original macroanalysis: [hypothetical visitor loss and nearest morphology gap](EXTERNAL_MACRO_TRAIT_LOSS_BUFFERING_20261202.md). Supported absolute conditional gap, structural no-partner probability separate; result in main text and S2. Not a new field source or extinction forecast.
 
 - [Scale-normalized virtual-loss spacing](EXTERNAL_MACRO_TRAIT_LOSS_SHAPE_20261202.md): registered positive diagnostic unsupported, absolute gain retained; main Results and S2.
+
+- [Equal-marginal genus-synchronous loss](EXTERNAL_MACRO_GENUS_COLOSS_20261202.md): supported structural excess risk, same-support descriptive coexistence with absolute morphology benefit; main Results and S2.

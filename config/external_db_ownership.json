@@ -67,6 +67,7 @@
     ".github/workflows/external-hummingbird-v2-intake.yml",
     ".github/workflows/external-izu-figshare-intake.yml",
     ".github/workflows/external-macro-genus-coloss.yml",
+    ".github/workflows/external-macro-genus-conditioned-buffering.yml",
     ".github/workflows/external-macro-trait-loss-buffering.yml",
     ".github/workflows/external-macro-trait-loss-shape.yml",
     ".github/workflows/external-north-american-measured-intake.yml",
@@ -159,6 +160,7 @@
     "docs/EXTERNAL_HUMMINGBIRD_V2_INTAKE_20261201.md",
     "docs/EXTERNAL_IZU_MORPHOLOGY_BRIDGE_20261201.md",
     "docs/EXTERNAL_MACRO_GENUS_COLOSS_20261202.md",
+    "docs/EXTERNAL_MACRO_GENUS_CONDITIONED_BUFFERING_20261202.md",
     "docs/EXTERNAL_MACRO_TRAIT_LOSS_BUFFERING_20261202.md",
     "docs/EXTERNAL_MACRO_TRAIT_LOSS_SHAPE_20261202.md",
     "docs/EXTERNAL_NORMALIZED_PLANT_ALIGNMENT_20261201.md",
@@ -288,6 +290,7 @@
     "results/20261202_external_grass_dopi_readiness/dopi_counts_from_verified_job_log.json",
     "results/20261202_external_grass_dopi_readiness/grass_case_from_verified_job_log.json",
     "results/20261202_external_grass_dopi_readiness/grass_schema_from_verified_job_log.json",
+    "results/20261202_external_macro_trait_loss/genus_coloss_from_verified_job_log.json",
     "results/20261202_external_macro_trait_loss/macro_trait_loss_from_verified_job_log.json",
     "results/20261202_external_macro_trait_loss/shape_from_verified_job_log.json",
     "results/20261202_external_na_measured_intake/attempt1_from_verified_job_log.json",
@@ -367,6 +370,7 @@
     "scripts/external_hummingbird_v2_intake.py",
     "scripts/external_izu_figshare_intake.py",
     "scripts/external_macro_genus_coloss.py",
+    "scripts/external_macro_genus_conditioned_buffering.py",
     "scripts/external_macro_trait_loss_buffering.py",
     "scripts/external_macro_trait_loss_shape.py",
     "scripts/external_north_american_measured_intake.py",
@@ -1396,7 +1400,16 @@
     "paths": [
       "scripts/external_macro_genus_coloss.py",
       ".github/workflows/external-macro-genus-coloss.yml",
-      "docs/EXTERNAL_MACRO_GENUS_COLOSS_20261202.md"
+      "docs/EXTERNAL_MACRO_GENUS_COLOSS_20261202.md",
+      "results/20261202_external_macro_trait_loss/genus_coloss_from_verified_job_log.json"
+    ]
+  },
+  "external_macro_genus_conditioned_buffering_20261202": {
+    "scope": "Nested external fixed-margin genus-count reference, original morphology and genus-risk replay, arithmetic allocation contrast.",
+    "paths": [
+      "scripts/external_macro_genus_conditioned_buffering.py",
+      ".github/workflows/external-macro-genus-conditioned-buffering.yml",
+      "docs/EXTERNAL_MACRO_GENUS_CONDITIONED_BUFFERING_20261202.md"
     ]
   }
 }
