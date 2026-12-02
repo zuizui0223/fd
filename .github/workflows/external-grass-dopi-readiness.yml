@@ -1,0 +1,31 @@
+name: External Grass and DoPI readiness
+on:
+  pull_request:
+    paths:
+      - scripts/external_grass_dopi_readiness.py
+      - .github/workflows/external-grass-dopi-readiness.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  intake:
+    strategy:
+      fail-fast: false
+      matrix:
+        source: [grass, dopi]
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install numpy pandas scipy openpyxl xlrd
+      - run: python scripts/check_external_source_boundary.py
+      - run: python scripts/external_grass_dopi_readiness.py --self-test
+      - run: OPENBLAS_NUM_THREADS=1 python -u scripts/external_grass_dopi_readiness.py --source ${{ matrix.source }} --out /tmp/intake.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: external-readiness-${{ matrix.source }}
+          path: /tmp/intake.json
+          if-no-files-found: error
