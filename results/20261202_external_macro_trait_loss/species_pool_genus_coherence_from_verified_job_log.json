@@ -1,0 +1,365 @@
+{
+  "receipt": {
+    "run_id": 46880217058,
+    "job_id": 143456951276,
+    "head_sha": "58296104723a89590c1fa79e9c410775cad28966",
+    "artifact_id": 15601098567,
+    "artifact_reported_digest": "sha256:5e666a9f7a70f3f25d28022648d1912dbe778ac6befeea8c001d84a296975e3f",
+    "artifact_size_bytes": 3678,
+    "archive_bytes_independently_checked": false,
+    "result_source": "unique result JSON in successful workflow job log"
+  },
+  "result": {
+    "source_receipt": {
+      "doi": "10.5061/dryad.5tb2rbp8n",
+      "version_id": "229629",
+      "version": 4,
+      "publication_date": "2023-04-12",
+      "license": "https://spdx.org/licenses/CC0-1.0.html",
+      "metadata_sha256": "5618a73fe2d5d050d794a19c1ed0b33f86237398cc47609502c103148b99f0bd",
+      "files_metadata_sha256": "ff22e2f2daf9723a11a1b9812861481bb305f21122706cf80a0ab1bb488a0cee",
+      "files_metadata_page_sha256": [
+        "ff22e2f2daf9723a11a1b9812861481bb305f21122706cf80a0ab1bb488a0cee"
+      ],
+      "archive_bytes": 101473680,
+      "member_pins": {
+        "Aggregated_Data.csv": {
+          "sha256": "13db98622515f3db172cf429682f307ce6f7170916d2759f65131932feac8bb2",
+          "bytes": 26851198,
+          "publisher_digest_verified": true
+        },
+        "Aggregated_Data_GBIF.csv": {
+          "sha256": "9748c25cb6572cac5a2543c4600d304c5689086f2f330d3a229c3cc58d0e8005",
+          "bytes": 12725617,
+          "publisher_digest_verified": true
+        },
+        "Aggregated_Data_STEP.csv": {
+          "sha256": "e1036b895e11dc6abf27f06d21a53fd93b4be60759a808d953f6255ae8cd4d2f",
+          "bytes": 26013901,
+          "publisher_digest_verified": true
+        },
+        "Grid.dbf": {
+          "sha256": "780c3512665737a621720b7ac08c6b8d0b2d8b462fcc7c8f0f064ca8ebca8d6c",
+          "bytes": 3818001,
+          "publisher_digest_verified": true
+        },
+        "Grid.prj": {
+          "sha256": "da5ba59a3aab0d7f6ee209750f35a3642f308afee1f6313cee3707ef7a62c18b",
+          "bytes": 380,
+          "publisher_digest_verified": true
+        },
+        "centroid.dbf": {
+          "sha256": "01f1c19e23570d872b10ed6ef149d181642c45229df4e84912e800f0522539fc",
+          "bytes": 224641,
+          "publisher_digest_verified": true
+        },
+        "centroid.shp": {
+          "sha256": "efd667784f479d2d38e273cb4eedb71aeeaf294e885fc7fc607dd4a57db1d4ae",
+          "bytes": 251624,
+          "publisher_digest_verified": true
+        },
+        "centroid.shx": {
+          "sha256": "9fe55ee7e1377f8243ff7f4cd04518131725a03990ef3801fbe9f3087147c48f",
+          "bytes": 71964,
+          "publisher_digest_verified": true
+        },
+        "centroid.prj": {
+          "sha256": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4",
+          "bytes": 145,
+          "publisher_digest_verified": true
+        },
+        "Diversity_Env_All.csv": {
+          "sha256": "9c74b779bd11423494583417a17f86b2bb0d058bed41eb409d7dca8e4538d170",
+          "bytes": 10489138,
+          "publisher_digest_verified": true
+        },
+        "Diversity_Env_All_pred.csv": {
+          "sha256": "165992a89c5acb50f820dc7adfc27f197a7d44906641cdab38caf83dd53228c7",
+          "bytes": 1841900,
+          "publisher_digest_verified": true
+        },
+        "README.md": {
+          "sha256": "f01a442f9c99cc1a128a63544958ec78462f48e3689a0cf304470688066a98b5",
+          "bytes": 7917,
+          "publisher_digest_verified": true
+        },
+        "Data_Aggregation_Cleaning.R": {
+          "sha256": "0a77480d3ada12cee67f754c6ca78b919cf8b0ef170869c2d708484b3518a7e9",
+          "bytes": 12300,
+          "publisher_digest_verified": true
+        },
+        "Modelling_Script.R": {
+          "sha256": "fd2f410342ad6b77b91980a1adf89078a29c0ab516161741242259225b723a50",
+          "bytes": 48235,
+          "publisher_digest_verified": true
+        }
+      }
+    },
+    "trait_pins": {
+      "archive_sha256": "b6e6b2c0b9f4c348e11185382d3f604610d1aad4181b0088b18a146f6180f782",
+      "dwc_taxon_core_bees_hoverflies.csv": {
+        "sha256": "17e487ecfe775858b786ca0e4e0e60529d5b7adfc670d18bde00d8f2ee193a2c",
+        "encoding": "utf-8-sig"
+      },
+      "dwc_mof_bees_hoverflies.csv": {
+        "sha256": "4c8f13913775483d458ed5e4f7946e6518873ed3b455a209b775bfa9c1cc310d",
+        "encoding": "cp1252"
+      },
+      "trait_metadata.csv": {
+        "sha256": "fae52c364472e36958e49864d509fb3e8c7828aee8b795ae6a4c7ce470292378",
+        "encoding": "utf-8-sig"
+      }
+    },
+    "distribution_census": {
+      "matrix_rows": 8809,
+      "species_columns": 1515,
+      "grid_cells": 8983,
+      "positive_species_cell_pairs": 363054,
+      "total_reported_counts": 2974081,
+      "rows_with_equal_matrix_sum_and_source_abun": 8809,
+      "joint_climate_valid_cells": 8809,
+      "species_with_ge30_occupied_cells": 803,
+      "species_passing_joint_climate_support": 803,
+      "valid_cell_count_quantiles": [
+        30,
+        66.5,
+        166,
+        504,
+        4830
+      ],
+      "central90_temperature_width_quantiles": [
+        1.1455624569702128,
+        7.047424260676557,
+        8.587733699999998,
+        10.232585242074965,
+        17.448351069999994
+      ],
+      "period": "all-period published matrix; no species-by-year rows in source"
+    },
+    "family_support": {
+      "andrenidae": {
+        "matched_species": 261,
+        "genera": 5,
+        "multi_species_genera": 4,
+        "species_in_multi_species_genera": 260,
+        "eligible": true
+      },
+      "apidae": {
+        "matched_species": 168,
+        "genera": 17,
+        "multi_species_genera": 12,
+        "species_in_multi_species_genera": 163,
+        "eligible": true
+      },
+      "colletidae": {
+        "matched_species": 71,
+        "genera": 2,
+        "multi_species_genera": 2,
+        "species_in_multi_species_genera": 71,
+        "eligible": true
+      },
+      "halictidae": {
+        "matched_species": 139,
+        "genera": 11,
+        "multi_species_genera": 9,
+        "species_in_multi_species_genera": 137,
+        "eligible": true
+      },
+      "megachilidae": {
+        "matched_species": 116,
+        "genera": 15,
+        "multi_species_genera": 11,
+        "species_in_multi_species_genera": 112,
+        "eligible": true
+      },
+      "melittidae": {
+        "matched_species": 15,
+        "genera": 3,
+        "multi_species_genera": 3,
+        "species_in_multi_species_genera": 15,
+        "eligible": true
+      }
+    },
+    "support": {
+      "matched_species": 770,
+      "matched_families": 6,
+      "genus_family_conflicts": 0,
+      "eligible_families": 6,
+      "eligible_species": 770,
+      "eligible_multi_species_genera": 41,
+      "eligible_species_in_multi_species_genera": 758,
+      "gate": true
+    },
+    "status": "estimated",
+    "primary_supported": true,
+    "scope": "Recorded species-pool genus coherence, family-conditioned label randomization on jointly measured species; no visit-network selection, phylogenetic model, actual response, or causal inference.",
+    "primary": {
+      "family_equal_itd": 0.5077503554905222,
+      "family_equal_thermal": 0.8302671255424358,
+      "differential": 0.32251677005191354,
+      "conditional_permutation_p_one_sided": 0.0001,
+      "null_expectation_analytic": 0,
+      "null_mean": 0.00030445922515939843,
+      "null_reference_range": [
+        -0.16180237654208743,
+        0.1619651453596697
+      ],
+      "draws": 9999,
+      "leave_family_range": [
+        0.2588574321464573,
+        0.4098363645239084
+      ],
+      "leave_scored_genus_range": [
+        0.28984120312865175,
+        0.3584488294274782
+      ],
+      "families": {
+        "andrenidae": {
+          "species": 261,
+          "genera": 5,
+          "multi_species_genera": 4,
+          "species_in_multi_species_genera": 260,
+          "within_genus_unordered_pairs": 30407,
+          "largest_genus_species": 247,
+          "family_itd_scale": 0.4241876477948982,
+          "family_thermal_scale": 3.3370205824165335,
+          "normalized_within_genus_itd": 0.6890160037774413,
+          "normalized_within_genus_thermal": 1.3298294633566363,
+          "differential": 0.6408134595791949,
+          "mean_temperature_descriptive": {
+            "family_pair_mean": 3.2492191810304343,
+            "within_genus_pair_mean": 4.370800525808261,
+            "normalized_within_genus": 1.3451848835947522
+          },
+          "central90_width_descriptive": {
+            "family_pair_mean": 2.430049686359658,
+            "within_genus_pair_mean": 3.178288051004554,
+            "normalized_within_genus": 1.307910726618021
+          },
+          "null_mean": 0.0016253579001831396
+        },
+        "apidae": {
+          "species": 168,
+          "genera": 17,
+          "multi_species_genera": 12,
+          "species_in_multi_species_genera": 163,
+          "within_genus_unordered_pairs": 2890,
+          "largest_genus_species": 53,
+          "family_itd_scale": 0.8573411523736705,
+          "family_thermal_scale": 3.900168404182482,
+          "normalized_within_genus_itd": 0.30966543224777593,
+          "normalized_within_genus_thermal": 0.6325357042451676,
+          "differential": 0.3228702719973917,
+          "mean_temperature_descriptive": {
+            "family_pair_mean": 3.7727236023735,
+            "within_genus_pair_mean": 2.367056553334678,
+            "normalized_within_genus": 0.627413190790206
+          },
+          "central90_width_descriptive": {
+            "family_pair_mean": 3.015765711574957,
+            "within_genus_pair_mean": 2.5630916138526207,
+            "normalized_within_genus": 0.8498974585509391
+          },
+          "null_mean": 0.00007743456073639478
+        },
+        "colletidae": {
+          "species": 71,
+          "genera": 2,
+          "multi_species_genera": 2,
+          "species_in_multi_species_genera": 71,
+          "within_genus_unordered_pairs": 1381,
+          "largest_genus_species": 48,
+          "family_itd_scale": 0.6777018917685635,
+          "family_thermal_scale": 4.102316466037258,
+          "normalized_within_genus_itd": 0.3943632730374348,
+          "normalized_within_genus_thermal": 0.969893962962339,
+          "differential": 0.5755306899249042,
+          "mean_temperature_descriptive": {
+            "family_pair_mean": 3.9989569436889285,
+            "within_genus_pair_mean": 3.8785434869261155,
+            "normalized_within_genus": 0.9698887838857962
+          },
+          "central90_width_descriptive": {
+            "family_pair_mean": 2.9063167355883843,
+            "within_genus_pair_mean": 2.857713222714464,
+            "normalized_within_genus": 0.9832765946399574
+          },
+          "null_mean": 0.0005063794958219835
+        },
+        "halictidae": {
+          "species": 139,
+          "genera": 11,
+          "multi_species_genera": 9,
+          "species_in_multi_species_genera": 137,
+          "within_genus_unordered_pairs": 3243,
+          "largest_genus_species": 75,
+          "family_itd_scale": 0.459122094850312,
+          "family_thermal_scale": 2.765869388527022,
+          "normalized_within_genus_itd": 0.5776351017897933,
+          "normalized_within_genus_thermal": 0.7236374906066064,
+          "differential": 0.1460023888168132,
+          "mean_temperature_descriptive": {
+            "family_pair_mean": 2.6077615985619116,
+            "within_genus_pair_mean": 1.7321265872300142,
+            "normalized_within_genus": 0.6642196848765703
+          },
+          "central90_width_descriptive": {
+            "family_pair_mean": 2.7098025889833854,
+            "within_genus_pair_mean": 3.2299876599658237,
+            "normalized_within_genus": 1.1919641944019221
+          },
+          "null_mean": 0.003339957116303606
+        },
+        "megachilidae": {
+          "species": 116,
+          "genera": 15,
+          "multi_species_genera": 11,
+          "species_in_multi_species_genera": 112,
+          "within_genus_unordered_pairs": 1006,
+          "largest_genus_species": 29,
+          "family_itd_scale": 0.5329570347915161,
+          "family_thermal_scale": 3.6594470267204646,
+          "normalized_within_genus_itd": 0.5007518054147158,
+          "normalized_within_genus_thermal": 0.8647168177159535,
+          "differential": 0.3639650123012379,
+          "mean_temperature_descriptive": {
+            "family_pair_mean": 3.4927076012820377,
+            "within_genus_pair_mean": 3.008055571537269,
+            "normalized_within_genus": 0.8612388768052409
+          },
+          "central90_width_descriptive": {
+            "family_pair_mean": 3.092698510126719,
+            "within_genus_pair_mean": 3.2802973741332746,
+            "normalized_within_genus": 1.0606586330327004
+          },
+          "null_mean": -0.002666790356244086
+        },
+        "melittidae": {
+          "species": 15,
+          "genera": 3,
+          "multi_species_genera": 3,
+          "species_in_multi_species_genera": 15,
+          "within_genus_unordered_pairs": 39,
+          "largest_genus_species": 8,
+          "family_itd_scale": 0.3002890386086288,
+          "family_thermal_scale": 3.3878744093928694,
+          "normalized_within_genus_itd": 0.5750705166759722,
+          "normalized_within_genus_thermal": 0.46098931436791146,
+          "differential": -0.11408120230806078,
+          "mean_temperature_descriptive": {
+            "family_pair_mean": 3.252781284475286,
+            "within_genus_pair_mean": 1.3542076288439038,
+            "normalized_within_genus": 0.41632298959269076
+          },
+          "central90_width_descriptive": {
+            "family_pair_mean": 2.273269231692211,
+            "within_genus_pair_mean": 2.1496297031369305,
+            "normalized_within_genus": 0.9456115770047862
+          },
+          "null_mean": -0.0010555833658446464
+        }
+      },
+      "supported": true
+    }
+  }
+}

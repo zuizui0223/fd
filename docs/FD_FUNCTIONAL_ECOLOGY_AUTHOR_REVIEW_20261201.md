@@ -135,3 +135,7 @@ All six final #105 checks passed. Verified #106 run 46864724454 at 3fb3ac91a1ebf
 ## Nested whole-roster genus allocation
 
 All six workflows at 97bf2fa827045420cf8325cffc2bfd633fe02807 passed. Verified run 46877766024, A .154217 [.075558,.230864], 98.3% arithmetic share of D; R .002608 [−.034790,.039232], uncertain. All exact parent replays passed. Main/S2 and freeze updated; exact job-log aggregate saved, ZIP bytes not independently checked. No new figures, bibliography, merge or submission. Fresh builds pending. Distinct species-pool test can ask whether genus coherence is stronger for morphology than recorded climate without plant selection.
+
+## Broader species-pool genus coherence
+
+At 58296104723a89590c1fa79e9c410775cad28966 both new workflows passed. Verified run 46880217058, 770 exact matched species/6 families (41 scored genera/758 species), normalized within-genus ITD .507750 and thermal .830267, D .322517, conditional P=.0001, all leave-family and genus checks positive. Same trait and distribution inputs without network selection, not independent field replication. Archive exact job-log aggregate; output ZIP bytes not independently checked. Added main results, S2, concise abstract and discussion synthesis, all previous substantive positive/adverse results retained. No new figures, submission, merge or other repository change. Fresh editorial build pending.

@@ -140,6 +140,22 @@ Same two-axis pool scales and original coverage-fixed reference F; independent n
 
 Primary A supported, 15 linked groups, all crossed draws valid, leave-component [.127662,.173495], leave-genus [.149267,.159845]. Nested blocks 1,483 movable/2,873 fixed, 2,450,321 sample changes, 12 frozen sites, weighted changed fraction .914336, split-half gap .013922. ITD O/F/Q .771516/.946727/.776486, thermal .953359/.971746/.955722. A/D=.983371, not causal mediation or explained variance; residual uncertainty not equivalence. Synchronous risk p^g invariant O=Q=.237970, F=.205314; descriptive. Climate-bin coverage .884390/.897738/.887491 and scalar range coverage .515901/.628393/.517901. All prior results retained, no actual response, climate resilience or physiological claim.
 
+### Species-pool relative genus coherence
+
+Use the exact intersection of the 803 grid-supported climatic distributions and the 1,754 corrected ITD species, with published family and exact binomial. No selection by network membership. Quarantine whole conflicting genus-family names (none found). Each contributing family requires at least two genera with at least two matched species; primary gate four families, twenty multi-species genera and 100 species in scored genera. All family species, including singleton genera, enter the equal-species distinct-pair ITD and thermal W1 normalization. Compute exact empirical thermal W1 by step-CDF integration on union of observed temperatures, verified against direct Wasserstein calculations. Average distinct pairs within genus, genera equally within family, families equally. D=normalized within-genus thermal mean minus normalized within-genus ITD mean. Joint species-bundle permutation within each family across fixed genus slots preserves all sizes, family composition and trait covariance; expected normalized means each 1 and D=0. Conditional one-sided P with 9,999 permutations, seed 20261202+3811; require D>0, P<=.05 and positive leave-family/genus minima (fixed original scales).
+
+| Family | Matched species | Scored genera | Within-genus normalized ITD | Thermal W1 | D |
+|---|---:|---:|---:|---:|---:|
+| Andrenidae | 261 | 4 | .689016 | 1.329829 | .640813 |
+| Apidae | 168 | 12 | .309665 | .632536 | .322870 |
+| Colletidae | 71 | 2 | .394363 | .969894 | .575531 |
+| Halictidae | 139 | 9 | .577635 | .723637 | .146002 |
+| Megachilidae | 116 | 11 | .500752 | .864717 | .363965 |
+| Melittidae | 15 | 3 | .575071 | .460989 | −.114081 |
+| Equal-family mean | 770 | 41 | .507750 | .830267 | .322517 |
+
+758 species in scored genera, 12 singleton-genus species retained in pool/slots. All support gates pass, null mean .000304, central null reference range [−.161802,.161965], P=.0001 (zero exceedances). Leave-family [.258857,.409836], leave-scored-genus [.289841,.358449]. This is a conditional permutation test, not a sampling confidence interval, independent field replication, phylogenetic signal or rate estimate. Equal genus weighting differs from pair weighting, particularly in Andrenidae (largest genus 247/261 species) and small Melittidae. Leave-family and genus checks retain positive aggregate D; individual family estimates and central-climate/width distances descriptive. The exact covered species pool and all-period occurrence distributions have sampling and taxonomic limitations. No measured environmental response, physiology, actual extinction, causal sorting or pollination equivalence.
+
 ## Appendix S3. Reciprocal plant identities
 
 Two plant species occurring at the same two sites within a study-year form a quartet of visitor rosters. Remove from all four the union of species shared between sites on either focal plant. Require all four residual rosters to be nonempty. Average absolute log2 ITD distances for A1–A2 and B1–B2 (same), then A1–B2 and B1–A2 (exchanged). Gain G is exchanged minus same; divide by exchanged distance for a relative reduction. Site pairs, plant pairs, years and surveys are averaged hierarchically. Component bootstrap intervals condition on sampled plants; the quartet records are not independent replicates.
