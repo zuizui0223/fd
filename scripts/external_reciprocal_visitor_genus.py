@@ -104,10 +104,10 @@ def permute(rows,design,monthly=False):
     keys=["study","year",*PAIR]
     r=rows.copy()
     if monthly:
-        counts=r.groupby(keys+["month"]).observed.transform("size")
+        counts=r.groupby(keys+["month"])["observed"].transform("size")
         nm=r.groupby(keys).month.transform("nunique")
     else:
-        counts=r.groupby(keys).observed.transform("size");nm=1
+        counts=r.groupby(keys)["observed"].transform("size");nm=1
     pc=r[keys].drop_duplicates().groupby(["study","year"]).size().to_dict()
     ny=r[["study","year"]].drop_duplicates().groupby("study").size().to_dict()
     pairs=np.array([pc[(s,y)] for s,y in r[["study","year"]].itertuples(index=False,name=None)])
@@ -149,6 +149,15 @@ def self_test():
     vals=[np.sum(w*np.abs(np.array(t)[i,None]-np.array(t)[j][None,:])) for t in itertools.permutations(T)]
     assert abs(np.mean(vals))<1e-12
     i,j,w=coefficients({0,1},{0,1},{2},{3});assert np.allclose(w,0)
+    # Exercise full annual/month weighting and prevent pandas GroupBy.observed collision.
+    row={"study":"s","year":2016,"plant_a":"a x","plant_b":"b x","site_a":(1,2),"site_b":(2,3),"month":5,
+         "observed":1.,"expected":0.,"residual":1.,"coef_id":0}
+    i,j,w=coefficients({0},{1},{2},{3})
+    frame=pd.DataFrame([row])
+    dist=np.abs(T[:,None]-T[None,:]);expected=E[c[:,None],c[None,:]]
+    for monthly in (False,True):
+        ans=permute(frame,(T,dist,expected,g,m,[(i,j,w)]),monthly)
+        assert abs(ans["observed"]-1)<1e-12 and abs(ans["exact_expectation"])<1e-12
     print("FD_RECIPROCAL_VISITOR_GENUS_SELF_TEST_PASS",flush=True)
 
 def main():
