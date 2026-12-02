@@ -10,6 +10,8 @@
     ".github/workflows/external-bee-manuscript-bundle.yml",
     ".github/workflows/external-bee-reciprocal-identity.yml",
     ".github/workflows/external-db-boundary.yml",
+    ".github/workflows/external-dopi-registry-repair.yml",
+    ".github/workflows/external-dopi-source-audit.yml",
     ".github/workflows/external-emln-spatial-audit.yml",
     ".github/workflows/external-emln-trait-turnover.yml",
     ".github/workflows/external-eupolltrait-bee-genus-composition.yml",
@@ -93,6 +95,7 @@
     "README.md",
     "config/external_db_ownership.json",
     "config/external_emln_spatial_source_manifest_20261128.json",
+    "docs/DOPI_ORIGINAL_METHODS_REVIEW_20261202.md",
     "docs/DOPI_SOURCE_READINESS_RESULT_20261202.md",
     "docs/EXTERNAL_ABSOLUTE_ALIGNMENT_GEOMETRY_20261201.md",
     "docs/EXTERNAL_BEE_EVIDENCE_SYNTHESIS_20261130.md",
@@ -101,6 +104,8 @@
     "docs/EXTERNAL_BEE_RECIPROCAL_ALIGNMENT_IDENTITY_20261201.md",
     "docs/EXTERNAL_BEE_SIZE_MANUSCRIPT_EVIDENCE_20261128.md",
     "docs/EXTERNAL_BEE_SIZE_MANUSCRIPT_RESULTS_20261129.md",
+    "docs/EXTERNAL_DOPI_REGISTRY_REPAIR_20261202.md",
+    "docs/EXTERNAL_DOPI_SOURCE_AUDIT_20261202.md",
     "docs/EXTERNAL_EMLN_SPATIAL_AUDIT_20261128.md",
     "docs/EXTERNAL_EMLN_TRAIT_TURNOVER_20261128.md",
     "docs/EXTERNAL_EUPOLLTRAIT_BEE_GENUS_COMPOSITION_20261129.md",
@@ -270,6 +275,8 @@
     "results/20261201_external_zurich/normalized_alignment_from_verified_job_log.json",
     "results/20261201_external_zurich/normalized_allometry_from_verified_job_log.json",
     "results/20261201_external_zurich/proboscis_allometry_from_verified_job_log.json",
+    "results/20261202_external_dopi_source_audit/registry_repair_from_verified_job_log.json",
+    "results/20261202_external_dopi_source_audit/source_audit_from_verified_job_log.json",
     "results/20261202_external_grass_dopi_readiness/dopi_counts_from_verified_job_log.json",
     "results/20261202_external_grass_dopi_readiness/grass_case_from_verified_job_log.json",
     "results/20261202_external_grass_dopi_readiness/grass_schema_from_verified_job_log.json",
@@ -292,6 +299,8 @@
     "scripts/euppollnet_hoverfly_holdout.py",
     "scripts/export_mdd_bat_ranges.R",
     "scripts/external_absolute_alignment_geometry.py",
+    "scripts/external_dopi_registry_repair.py",
+    "scripts/external_dopi_source_audit.py",
     "scripts/external_emln_spatial_audit.py",
     "scripts/external_emln_trait_turnover.py",
     "scripts/external_eupolltrait_bee_genus_composition.py",
@@ -1317,6 +1326,25 @@
       "docs/EXTERNAL_GRASS_MEASURED_CASE_20261202.md",
       "results/20261202_external_grass_dopi_readiness/grass_schema_from_verified_job_log.json",
       "results/20261202_external_grass_dopi_readiness/grass_case_from_verified_job_log.json"
+    ]
+  },
+  "external_dopi_source_audit_20261202": {
+    "scope": "Outcome-blind DoPI v2 publisher-method code, original bibliography and spatial proximity counts. No outcome or own biological data.",
+    "paths": [
+      "scripts/external_dopi_source_audit.py",
+      ".github/workflows/external-dopi-source-audit.yml",
+      "docs/EXTERNAL_DOPI_SOURCE_AUDIT_20261202.md",
+      "results/20261202_external_dopi_source_audit/source_audit_from_verified_job_log.json",
+      "docs/DOPI_ORIGINAL_METHODS_REVIEW_20261202.md"
+    ]
+  },
+  "external_dopi_registry_repair_20261202": {
+    "scope": "External bibliographic repair using frozen candidate aggregates; original Olympus publisher schema check only.",
+    "paths": [
+      "scripts/external_dopi_registry_repair.py",
+      ".github/workflows/external-dopi-registry-repair.yml",
+      "docs/EXTERNAL_DOPI_REGISTRY_REPAIR_20261202.md",
+      "results/20261202_external_dopi_source_audit/registry_repair_from_verified_job_log.json"
     ]
   }
 }

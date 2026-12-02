@@ -1,0 +1,1475 @@
+{
+  "receipt": {
+    "run_id": 46818122893,
+    "job_id": 143244779084,
+    "head_sha": "79a894071d382d5dc02ac37552e1e86013c748c1",
+    "artifact_id": 15574645232,
+    "artifact_reported_digest": "sha256:e086d7fe83822ae6adc8e8ddf4f34262ac91d66bfbd6538ed48140b5d5dd764e",
+    "artifact_size_bytes": 8594,
+    "archive_bytes_independently_checked": false,
+    "result_source": "unique result JSON in successful workflow job log"
+  },
+  "result": {
+    "parent_metadata_pin": {
+      "sha256": "adb396f31e7e7e3257425872b92d56c1051ca05849c6228a39675a71364d4833",
+      "expected_sha256": null,
+      "bytes": 28483,
+      "git_blob": "f9708e2f2b142ab2437a8be9d16e33aaefdef0ed"
+    },
+    "old_audit_sha256": "f1996f3273fa387b1f41e00fb514d28bb70fe5187ad914d4fa61922855209376",
+    "olympus_original_schema": {
+      "doi": "10.5061/dryad.8pk0p2nq9",
+      "status": "archive_schema_audited",
+      "title": "High species turnover and unique plant–pollinator interactions make a hyperdiverse mountain",
+      "metadata_sha256": "6c3c6649d45a5a15f361d93a8a10bbc8ce1a8060872f6d79492516fc726a936d",
+      "version": 7,
+      "license": "https://spdx.org/licenses/CC0-1.0.html",
+      "version_id": "219480",
+      "files_metadata_sha256": "a10dc0ca0ef912c95418496f55d7989c7aebebf490a791f21171e4b0f1a0c4bb",
+      "files": [
+        {
+          "path": "Decoding_Plants.xlsx",
+          "size": 16790,
+          "digest": "699f01f96c09cdc986bb6bcb2d524b523073ef212d5ac4ca9021ccd9328679ad",
+          "digestType": "sha-256",
+          "status": "copied",
+          "sha256": "699f01f96c09cdc986bb6bcb2d524b523073ef212d5ac4ca9021ccd9328679ad",
+          "publisher_digest_verified": true
+        },
+        {
+          "path": "Decoding_Pollinators.xlsx",
+          "size": 25628,
+          "digest": "f440e04d3b6b2962f92ed732e6cb72eccc8d7d3be59d9d0c846c0218ad8d1f79",
+          "digestType": "sha-256",
+          "status": "copied",
+          "sha256": "f440e04d3b6b2962f92ed732e6cb72eccc8d7d3be59d9d0c846c0218ad8d1f79",
+          "publisher_digest_verified": true
+        },
+        {
+          "path": "Raw_network_data.xlsx",
+          "size": 88718,
+          "digest": "16a4b0d6cf8a1103fbcd8f94c395261b364f40e2d79cfe78e2fc73788e2460ca",
+          "digestType": "sha-256",
+          "status": "copied",
+          "sha256": "16a4b0d6cf8a1103fbcd8f94c395261b364f40e2d79cfe78e2fc73788e2460ca",
+          "publisher_digest_verified": true
+        },
+        {
+          "path": "README_Dataset_Olympus_Pollinators.txt",
+          "size": 6905,
+          "digest": "2a76b1732e998eb15555c20075d243c99de9e87531472dafa528d9fc7678195a",
+          "digestType": "sha-256",
+          "status": "copied",
+          "sha256": "2a76b1732e998eb15555c20075d243c99de9e87531472dafa528d9fc7678195a",
+          "publisher_digest_verified": true
+        },
+        {
+          "path": "Site_info.xlsx",
+          "size": 9538,
+          "digest": "ec3da7e00628a3c1f9a61115ad21cfd480b453ce5d5e9a755a87b98862eedf05",
+          "digestType": "sha-256",
+          "status": "copied",
+          "sha256": "ec3da7e00628a3c1f9a61115ad21cfd480b453ce5d5e9a755a87b98862eedf05",
+          "publisher_digest_verified": true
+        }
+      ],
+      "archive_sha256": "ce9312da43a3cce767265763bcde4eb9926b34b33be97bd39b55a6c8ce56ca51",
+      "tables": [
+        {
+          "file": "Decoding_Plants.xlsx",
+          "sheet": "Sheet2",
+          "rows": 163,
+          "columns": 5,
+          "headers": [
+            "Species code",
+            "Family",
+            "Plant Species",
+            "Plants in flower",
+            "Plants visited"
+          ]
+        },
+        {
+          "file": "Decoding_Pollinators.xlsx",
+          "sheet": "Sheet1",
+          "rows": 333,
+          "columns": 4,
+          "headers": [
+            "Species code",
+            "Order",
+            "Family",
+            "Pollinator Species"
+          ]
+        },
+        {
+          "file": "Raw_network_data.xlsx",
+          "sheet": "Network Analysis Data",
+          "rows": 2779,
+          "columns": 6,
+          "headers": [
+            "Insect Species code",
+            "abundance of insects",
+            "Plant Species code",
+            "site",
+            "year",
+            "altitude (m a.s.l.)"
+          ]
+        },
+        {
+          "file": "Site_info.xlsx",
+          "sheet": "sites",
+          "rows": 10,
+          "columns": 4,
+          "headers": [
+            "siteID",
+            "altitude (m a.s.l.)",
+            "Latitude",
+            "Longitude"
+          ]
+        }
+      ],
+      "documentation_excerpt": [
+        "* Dataset Title: Data for the article \"High species turnover and unique plant–pollinator interactions make a hyperdiverse mountain\"",
+        "> Konstantinos Minachilis, Aphrodite Kantsa, Jelle Devalez, Ante Vujic, Alain Pauly, Theodora Petanidou. 2023. Data for the article \"High species turnover and unique plant–pollinator interactions make a hyperdiverse mountain\", Dryad, Dataset, https://doi.org/10.5061/dryad.8pk0p2nq9",
+        "> Minachilis, K., Kantsa, A., Devalez, J., Vujic, A., Pauly, A. & Petanidou, T. (2023). High species turnover and unique plant–pollinator interactions make a hyperdiverse mountain. Journal of Animal Ecology.DOI:10.1111/1365-2656.13898",
+        "* Raw_network_data.xlsx",
+        "* Dimensions: 10 rows x 4 columns",
+        "Details for: Raw_network_data.xlsx",
+        "* Dimensions: 2780 rows x 6 columns",
+        "* Insect Species code: the code of insect species as described in file \"Decoding_Pollinators.xlsx\"",
+        "* Plant Species code: the code of plant species as described in file \"Decoding_Plants.xlsx\"",
+        "* year: the year of sampling",
+        "* Dimensions: 164 rows x 5 columns",
+        "* Species code: plant species code",
+        "* Dimensions: 334 rows x 4 columns",
+        "* Species code: insect pollinator species code"
+      ]
+    },
+    "registry_repair": {
+      "candidate_records": [
+        {
+          "doi": "10.1007/s00442-021-04952-5",
+          "status": "retrieved",
+          "registry": "crossref",
+          "title": "Within-day dynamics of plant–pollinator networks are dominated by early flower closure: an experimental test of network plasticity",
+          "type": "journal-article",
+          "publication_year": 2021,
+          "metadata_sha256": "6df0aa1b5bfe6250c6554ac3e4c1f6844f6feea08753df84b0c16e9b82eeb94e",
+          "attempt_log": [
+            {
+              "registry": "crossref",
+              "attempts": [
+                {
+                  "status": "ok"
+                }
+              ]
+            }
+          ],
+          "complete_author_tokens": 4,
+          "valid_orcid_tokens": 4,
+          "related_doi_count": 0,
+          "quartets": 1,
+          "title_related_parent_risk": false,
+          "shared_parent_author_risk": false,
+          "provisional_component": "C01"
+        },
+        {
+          "doi": "10.1007/s00442-023-05324-x",
+          "status": "retrieved",
+          "registry": "crossref",
+          "title": "Native and exotic plants play different roles in urban pollination networks across seasons",
+          "type": "journal-article",
+          "publication_year": 2023,
+          "metadata_sha256": "1b353e98b8d3ff1ea908f389f4323f5a84ae37b15a9ce5b1920255c4a6f7eafb",
+          "attempt_log": [
+            {
+              "registry": "crossref",
+              "attempts": [
+                {
+                  "status": "ok"
+                }
+              ]
+            }
+          ],
+          "complete_author_tokens": 3,
+          "valid_orcid_tokens": 3,
+          "related_doi_count": 1,
+          "quartets": 53,
+          "title_related_parent_risk": false,
+          "shared_parent_author_risk": false,
+          "provisional_component": "C02"
+        },
+        {
+          "doi": "10.1007/s11829-025-10179-5",
+          "status": "retrieved",
+          "registry": "crossref",
+          "title": "Seasonal and habitat variations of floral visitor networks in a Mediterranean maquis",
+          "type": "journal-article",
+          "publication_year": 2025,
+          "metadata_sha256": "eb18bb3797dd51e9381bf27fb173e8f11c1ada6fb5be379ef92c0f616f83af26",
+          "attempt_log": [
+            {
+              "registry": "crossref",
+              "attempts": [
+                {
+                  "status": "ok"
+                }
+              ]
+            }
+          ],
+          "complete_author_tokens": 4,
+          "valid_orcid_tokens": 2,
+          "related_doi_count": 0,
+          "quartets": 144,
+          "title_related_parent_risk": false,
+          "shared_parent_author_risk": false,
+          "provisional_component": "C03"
+        },
+        {
+          "doi": "10.1016/j.baae.2026.02.001",
+          "status": "retrieved",
+          "registry": "crossref",
+          "title": "Insect pollinators profit from moderate diversification of intensively used grasslands",
+          "type": "journal-article",
+          "publication_year": 2026,
+          "metadata_sha256": "88577f9d83d4bcdcb4b6a73f00b180816167f897d04c8b4cf900179c153f3cb3",
+          "attempt_log": [
+            {
+              "registry": "crossref",
+              "attempts": [
+                {
+                  "status": "ok"
+                }
+              ]
+            }
+          ],
+          "complete_author_tokens": 2,
+          "valid_orcid_tokens": 1,
+          "related_doi_count": 0,
+          "quartets": 4,
+          "title_related_parent_risk": false,
+          "shared_parent_author_risk": false,
+          "provisional_component": "C04"
+        },
+        {
+          "doi": "10.1016/j.dib.2025.111672",
+          "status": "retrieved",
+          "registry": "crossref",
+          "title": "Data on visitation records from wild bees and plants along a land use gradient in Germany and Belgium: laboratory work and protocol description for barcoding",
+          "type": "journal-article",
+          "publication_year": 2025,
+          "metadata_sha256": "ce5b2d856593319b90bd7bb29324b5f6eeacdb6247b6c9293a74c3f7520dff1e",
+          "attempt_log": [
+            {
+              "registry": "crossref",
+              "attempts": [
+                {
+                  "status": "ok"
+                }
+              ]
+            }
+          ],
+          "complete_author_tokens": 40,
+          "valid_orcid_tokens": 18,
+          "related_doi_count": 0,
+          "quartets": 1241,
+          "title_related_parent_risk": false,
+          "shared_parent_author_risk": true,
+          "provisional_component": "C05"
+        },
+        {
+          "doi": "10.1016/j.gecco.2024.e02808",
+          "status": "retrieved",
+          "registry": "crossref",
+          "title": "Beware of trees: Pine afforestation of a naturally treeless habitat reduces flower and pollinator diversity",
+          "type": "journal-article",
+          "publication_year": 2024,
+          "metadata_sha256": "b5745db7d4fa5d976c2102ead7e2cddf2e467ef9ccb1bfbbf86572abe23495d8",
+          "attempt_log": [
+            {
+              "registry": "crossref",
+              "attempts": [
+                {
+                  "status": "ok"
+                }
+              ]
+            }
+          ],
+          "complete_author_tokens": 3,
+          "valid_orcid_tokens": 0,
+          "related_doi_count": 0,
+          "quartets": 3,
+          "title_related_parent_risk": false,
+          "shared_parent_author_risk": false,
+          "provisional_component": "C06"
+        },
+        {
+          "doi": "10.1046/j.0021-8790.2001.00572.x",
+          "status": "retrieved",
+          "registry": "crossref",
+          "title": "Compartmentalization in plant–insect flower visitor webs",
+          "type": "journal-article",
+          "publication_year": 2002,
+          "metadata_sha256": "5cfac186fe915893a1dc75bc3fd0fca480c02fea4873149379f90596cdc92994",
+          "attempt_log": [
+            {
+              "registry": "crossref",
+              "attempts": [
+                {
+                  "status": "ok"
+                }
+              ]
+            }
+          ],
+          "complete_author_tokens": 3,
+          "valid_orcid_tokens": 0,
+          "related_doi_count": 0,
+          "quartets": 3,
+          "title_related_parent_risk": false,
+          "shared_parent_author_risk": false,
+          "provisional_component": "C07"
+        },
+        {
+          "doi": "10.1098/rspb.2014.2925",
+          "status": "retrieved",
+          "registry": "crossref",
+          "title": "Geographical variation in mutualistic networks: similarity, turnover and partner fidelity",
+          "type": "journal-article",
+          "publication_year": 2015,
+          "metadata_sha256": "e45c1eb64a3f32dec8af1f0bb60652ce1abc23385bd7fc2a0b49276b0c1e56ce",
+          "attempt_log": [
+            {
+              "registry": "crossref",
+              "attempts": [
+                {
+                  "status": "ok"
+                }
+              ]
+            }
+          ],
+          "complete_author_tokens": 4,
+          "valid_orcid_tokens": 1,
+          "related_doi_count": 0,
+          "quartets": 15,
+          "title_related_parent_risk": false,
+          "shared_parent_author_risk": true,
+          "provisional_component": "C08"
+        },
+        {
+          "doi": "10.1111/1365-2435.14718",
+          "status": "retrieved",
+          "registry": "crossref",
+          "title": "Dense afforestation reduces plant–pollinator network diversity and persistence",
+          "type": "journal-article",
+          "publication_year": 2024,
+          "metadata_sha256": "4526bbd30e4887dec3d2dee35580867c650a9d189c57893cc7e743ac03f60515",
+          "attempt_log": [
+            {
+              "registry": "crossref",
+              "attempts": [
+                {
+                  "status": "ok"
+                }
+              ]
+            }
+          ],
+          "complete_author_tokens": 6,
+          "valid_orcid_tokens": 6,
+          "related_doi_count": 0,
+          "quartets": 6,
+          "title_related_parent_risk": false,
+          "shared_parent_author_risk": false,
+          "provisional_component": "C06"
+        },
+        {
+          "doi": "10.1111/1365-2656.13898",
+          "status": "retrieved",
+          "registry": "crossref",
+          "title": "High species turnover and unique plant–pollinator interactions make a hyperdiverse mountain",
+          "type": "journal-article",
+          "publication_year": 2023,
+          "metadata_sha256": "656eb3668e6992c19290d6fd7a0d6fe532afc2a9a145637bec2aca4d9c74c4da",
+          "attempt_log": [
+            {
+              "registry": "crossref",
+              "attempts": [
+                {
+                  "status": "ok"
+                }
+              ]
+            }
+          ],
+          "complete_author_tokens": 6,
+          "valid_orcid_tokens": 6,
+          "related_doi_count": 0,
+          "quartets": 349,
+          "title_related_parent_risk": false,
+          "shared_parent_author_risk": true,
+          "provisional_component": "C09"
+        },
+        {
+          "doi": "10.1111/1365-2664.14592",
+          "status": "retrieved",
+          "registry": "crossref",
+          "title": "Effect of green infrastructure on restoration of pollination networks and plant performance in semi‐natural dry grasslands across Europe",
+          "type": "journal-article",
+          "publication_year": 2024,
+          "metadata_sha256": "933cfd4bb48aca0417a9f3cbc37ac91b863a68286c2bda0b791c7ffaa8172fba",
+          "attempt_log": [
+            {
+              "registry": "crossref",
+              "attempts": [
+                {
+                  "status": "ok"
+                }
+              ]
+            }
+          ],
+          "complete_author_tokens": 12,
+          "valid_orcid_tokens": 9,
+          "related_doi_count": 0,
+          "quartets": 19,
+          "title_related_parent_risk": false,
+          "shared_parent_author_risk": true,
+          "provisional_component": "C10"
+        },
+        {
+          "doi": "10.1111/boj.12134",
+          "status": "retrieved",
+          "registry": "crossref",
+          "title": "Differences in flower visitation networks between an oceanic and a continental island",
+          "type": "journal-article",
+          "publication_year": 2014,
+          "metadata_sha256": "7082b8990e1cd5391c166864821d2676188e1027e7ea835424c0c3813e5762ba",
+          "attempt_log": [
+            {
+              "registry": "crossref",
+              "attempts": [
+                {
+                  "status": "ok"
+                }
+              ]
+            }
+          ],
+          "complete_author_tokens": 2,
+          "valid_orcid_tokens": 0,
+          "related_doi_count": 0,
+          "quartets": 7,
+          "title_related_parent_risk": false,
+          "shared_parent_author_risk": true,
+          "provisional_component": "C10"
+        },
+        {
+          "doi": "10.1111/icad.70057",
+          "status": "retrieved",
+          "registry": "crossref",
+          "title": "Year‐round pollinator visitation of ornamental plants in Mediterranean urban parks",
+          "type": "journal-article",
+          "publication_year": 2026,
+          "metadata_sha256": "0d78d2fd9662935abc5cf8f4997d3d1a6a9654b680d9360c87a0dff230e56ebe",
+          "attempt_log": [
+            {
+              "registry": "crossref",
+              "attempts": [
+                {
+                  "status": "ok"
+                }
+              ]
+            }
+          ],
+          "complete_author_tokens": 4,
+          "valid_orcid_tokens": 3,
+          "related_doi_count": 0,
+          "quartets": 106,
+          "title_related_parent_risk": false,
+          "shared_parent_author_risk": true,
+          "provisional_component": "C11"
+        },
+        {
+          "doi": "10.1111/jbi.13615",
+          "status": "retrieved",
+          "registry": "crossref",
+          "title": "Beta diversity and specialization in plant–pollinator networks along an elevational gradient",
+          "type": "journal-article",
+          "publication_year": 2019,
+          "metadata_sha256": "1fde7db0779115d870e3f17745e53dc21eebd460fd1ce8cd77b9cf4b0fb1f10f",
+          "attempt_log": [
+            {
+              "registry": "crossref",
+              "attempts": [
+                {
+                  "status": "ok"
+                }
+              ]
+            }
+          ],
+          "complete_author_tokens": 5,
+          "valid_orcid_tokens": 4,
+          "related_doi_count": 0,
+          "quartets": 4,
+          "title_related_parent_risk": false,
+          "shared_parent_author_risk": true,
+          "provisional_component": "C10"
+        },
+        {
+          "doi": "10.26786/1920-7603(2022)695",
+          "status": "retrieved",
+          "registry": "crossref",
+          "title": "Pollinator-flower interactions in gardens during the COVID-19 pandemic lockdown of 2020",
+          "type": "journal-article",
+          "publication_year": 2022,
+          "metadata_sha256": "d82133489014d89ebac8bf51550dfbaee30d13d95f2bb619c3a9a5045f2c685a",
+          "attempt_log": [
+            {
+              "registry": "crossref",
+              "attempts": [
+                {
+                  "status": "ok"
+                }
+              ]
+            }
+          ],
+          "complete_author_tokens": 70,
+          "valid_orcid_tokens": 42,
+          "related_doi_count": 0,
+          "quartets": 356,
+          "title_related_parent_risk": false,
+          "shared_parent_author_risk": true,
+          "provisional_component": "C05"
+        },
+        {
+          "doi": "10.26786/1920-7603(2023)747",
+          "status": "retrieved",
+          "registry": "crossref",
+          "title": "“Three-strip management”: introducing a novel mowing method in perennial flower strips and grass margins to increase habitat complexity and attractiveness for pollinators",
+          "type": "journal-article",
+          "publication_year": 2023,
+          "metadata_sha256": "0de030d06d8bb14890b6b464a532d566eb5d7602e2c05817361b862560230e4b",
+          "attempt_log": [
+            {
+              "registry": "crossref",
+              "attempts": [
+                {
+                  "status": "ok"
+                }
+              ]
+            }
+          ],
+          "complete_author_tokens": 1,
+          "valid_orcid_tokens": 1,
+          "related_doi_count": 0,
+          "quartets": 6,
+          "title_related_parent_risk": false,
+          "shared_parent_author_risk": false,
+          "provisional_component": "C12"
+        },
+        {
+          "doi": "10.3897/bdj.13.e144560",
+          "status": "retrieved",
+          "registry": "crossref",
+          "title": "Anthophilous insects' seasonal variation in Corsican thermo-Mediterranean shrubland maquis",
+          "type": "journal-article",
+          "publication_year": 2025,
+          "metadata_sha256": "980df7f3efa7975d5540ea80017635335ca1c75b7bb545f02a3fed05effdc717",
+          "attempt_log": [
+            {
+              "registry": "crossref",
+              "attempts": [
+                {
+                  "status": "ok"
+                }
+              ]
+            }
+          ],
+          "complete_author_tokens": 3,
+          "valid_orcid_tokens": 2,
+          "related_doi_count": 11,
+          "quartets": 82,
+          "title_related_parent_risk": false,
+          "shared_parent_author_risk": false,
+          "provisional_component": "C03"
+        },
+        {
+          "doi": "10.5281/zenodo.20513041",
+          "status": "retrieved",
+          "registry": "datacite",
+          "title": "Edinburgh Pollinator and Habitat Surveys Report (2025)",
+          "type": "Report",
+          "publication_year": 2026,
+          "metadata_sha256": "3c02cd86a7a5f139db6dfdecde3cf045307c66b9cce67f736829e4a441f05050",
+          "attempt_log": [
+            {
+              "registry": "datacite",
+              "attempts": [
+                {
+                  "status": "ok"
+                }
+              ]
+            }
+          ],
+          "complete_author_tokens": 3,
+          "valid_orcid_tokens": 2,
+          "related_doi_count": 1,
+          "quartets": 19,
+          "title_related_parent_risk": false,
+          "shared_parent_author_risk": false,
+          "provisional_component": "C13"
+        },
+        {
+          "doi": "10.5519/0062900",
+          "status": "retrieved",
+          "registry": "datacite",
+          "title": "Insect Pollinators Archive",
+          "type": "Dataset",
+          "publication_year": 2017,
+          "metadata_sha256": "2a19d783467322a27dd7d55b0678b47bcfefad94c7ae35f656b4688024fcd64e",
+          "attempt_log": [
+            {
+              "registry": "datacite",
+              "attempts": [
+                {
+                  "status": "ok"
+                }
+              ]
+            }
+          ],
+          "complete_author_tokens": 4,
+          "valid_orcid_tokens": 3,
+          "related_doi_count": 0,
+          "quartets": 28,
+          "title_related_parent_risk": false,
+          "shared_parent_author_risk": true,
+          "provisional_component": "C05"
+        }
+      ],
+      "parent_records": [
+        {
+          "doi": "10.1002/ece3.8325",
+          "status": "retrieved",
+          "registry": "crossref",
+          "title": "Effects of different types of low‐intensity management on plant‐pollinator interactions in Estonian grasslands",
+          "type": "journal-article",
+          "publication_year": 2021,
+          "metadata_sha256": "bbca94b04e2101c82bebe5c3b5f382f32452191d4fb5ac3e04831b7d91fb8457",
+          "attempt_log": [
+            {
+              "registry": "crossref",
+              "attempts": [
+                {
+                  "status": "ok"
+                }
+              ]
+            }
+          ],
+          "complete_author_tokens": 14,
+          "valid_orcid_tokens": 2,
+          "related_doi_count": 0
+        },
+        {
+          "doi": "10.1002/ecy.2569",
+          "status": "retrieved",
+          "registry": "crossref",
+          "title": "Partitioning wild bee and hoverfly contributions to plant–pollinator network structure in fragmented habitats",
+          "type": "journal-article",
+          "publication_year": 2019,
+          "metadata_sha256": "d0fd91d691f79a6755bce8dd2e1e0962fe6c744adad9963a3bc3e7a7c349ccf6",
+          "attempt_log": [
+            {
+              "registry": "crossref",
+              "attempts": [
+                {
+                  "status": "ok"
+                }
+              ]
+            }
+          ],
+          "complete_author_tokens": 5,
+          "valid_orcid_tokens": 0,
+          "related_doi_count": 0
+        },
+        {
+          "doi": "10.1002/ecy.3712",
+          "status": "retrieved",
+          "registry": "crossref",
+          "title": "Contrasting patterns of richness, abundance, and turnover in mountain bumble bees and their floral hosts",
+          "type": "journal-article",
+          "publication_year": 2022,
+          "metadata_sha256": "65cce92c30a02b7011e92205eb047566371ef0c2f123f747e7f783383f3890b9",
+          "attempt_log": [
+            {
+              "registry": "crossref",
+              "attempts": [
+                {
+                  "status": "ok"
+                }
+              ]
+            }
+          ],
+          "complete_author_tokens": 7,
+          "valid_orcid_tokens": 2,
+          "related_doi_count": 0
+        },
+        {
+          "doi": "10.1007/s00442-007-0946-1",
+          "status": "retrieved",
+          "registry": "crossref",
+          "title": "Contrasting effects of invasive plants in plant–pollinator networks",
+          "type": "journal-article",
+          "publication_year": 2008,
+          "metadata_sha256": "103af482e414730191d3c5b5c8f3edd7af3ff5a3954af3f268e095cf625f52e4",
+          "attempt_log": [
+            {
+              "registry": "crossref",
+              "attempts": [
+                {
+                  "status": "ok"
+                }
+              ]
+            }
+          ],
+          "complete_author_tokens": 3,
+          "valid_orcid_tokens": 0,
+          "related_doi_count": 0
+        },
+        {
+          "doi": "10.1007/s00442-018-4281-5",
+          "status": "retrieved",
+          "registry": "crossref",
+          "title": "Pollination networks from natural and anthropogenic-novel communities show high structural similarity",
+          "type": "journal-article",
+          "publication_year": 2018,
+          "metadata_sha256": "c82db417e968e372353c4f0d0f9ddf250ab50b12044bc289c88b78d73ba1046e",
+          "attempt_log": [
+            {
+              "registry": "crossref",
+              "attempts": [
+                {
+                  "status": "ok"
+                }
+              ]
+            }
+          ],
+          "complete_author_tokens": 6,
+          "valid_orcid_tokens": 1,
+          "related_doi_count": 0
+        },
+        {
+          "doi": "10.1007/s00442-022-05151-6",
+          "status": "retrieved",
+          "registry": "crossref",
+          "title": "Functional traits of plants and pollinators explain resource overlap between honeybees and wild pollinators",
+          "type": "journal-article",
+          "publication_year": 2022,
+          "metadata_sha256": "f2644320d611291ba7858e10135c2de8ad8c30021bdc92cdc0a88c89ec8cf347",
+          "attempt_log": [
+            {
+              "registry": "crossref",
+              "attempts": [
+                {
+                  "status": "ok"
+                }
+              ]
+            }
+          ],
+          "complete_author_tokens": 6,
+          "valid_orcid_tokens": 1,
+          "related_doi_count": 0
+        },
+        {
+          "doi": "10.1007/s10530-013-0457-4",
+          "status": "retrieved",
+          "registry": "crossref",
+          "title": "Effect of invader removal: pollinators stay but some native plants miss their new friend",
+          "type": "journal-article",
+          "publication_year": 2013,
+          "metadata_sha256": "6550511c1a8e3034f185dca32dba17d48cb31f84fa3708bc1afb66e1d6803e9a",
+          "attempt_log": [
+            {
+              "registry": "crossref",
+              "attempts": [
+                {
+                  "status": "ok"
+                }
+              ]
+            }
+          ],
+          "complete_author_tokens": 6,
+          "valid_orcid_tokens": 0,
+          "related_doi_count": 0
+        },
+        {
+          "doi": "10.1016/j.actao.2020.103551",
+          "status": "retrieved",
+          "registry": "crossref",
+          "title": "How biased is our perception of plant-pollinator networks? A comparison of visit- and pollen-based representations of the same networks",
+          "type": "journal-article",
+          "publication_year": 2020,
+          "metadata_sha256": "1495298e97267b7f5c00c45203f06533ecafca0f14fae5ff3e1e602a87495ab7",
+          "attempt_log": [
+            {
+              "registry": "crossref",
+              "attempts": [
+                {
+                  "status": "ok"
+                }
+              ]
+            }
+          ],
+          "complete_author_tokens": 9,
+          "valid_orcid_tokens": 5,
+          "related_doi_count": 0
+        },
+        {
+          "doi": "10.1016/j.agee.2025.109514",
+          "status": "retrieved",
+          "registry": "crossref",
+          "title": "Diversity in insect responses to landscape composition drives flower visitation across semi-natural grassland plants",
+          "type": "journal-article",
+          "publication_year": 2025,
+          "metadata_sha256": "baefbb3078700ffa32a6515607682af26cbc2f7f05283c35122529c6c83bc80f",
+          "attempt_log": [
+            {
+              "registry": "crossref",
+              "attempts": [
+                {
+                  "status": "ok"
+                }
+              ]
+            }
+          ],
+          "complete_author_tokens": 11,
+          "valid_orcid_tokens": 7,
+          "related_doi_count": 0
+        },
+        {
+          "doi": "10.1038/s41559-017-0249-9",
+          "status": "retrieved",
+          "registry": "crossref",
+          "title": "Honeybee spillover reshuffles pollinator diets and affects plant reproductive success",
+          "type": "journal-article",
+          "publication_year": 2017,
+          "metadata_sha256": "c4070da35741eb3976b0ef10d56819edf0f296d472bbf303bbdacfc3450688f9",
+          "attempt_log": [
+            {
+              "registry": "crossref",
+              "attempts": [
+                {
+                  "status": "ok"
+                }
+              ]
+            }
+          ],
+          "complete_author_tokens": 5,
+          "valid_orcid_tokens": 0,
+          "related_doi_count": 0
+        },
+        {
+          "doi": "10.1038/s41559-022-01928-3",
+          "status": "retrieved",
+          "registry": "crossref",
+          "title": "Plant–pollinator network change across a century in the subarctic",
+          "type": "journal-article",
+          "publication_year": 2023,
+          "metadata_sha256": "df2901e623802fa4a59824db1e5d09befbe3fd1b59b866028fe84096832ba892",
+          "attempt_log": [
+            {
+              "registry": "crossref",
+              "attempts": [
+                {
+                  "status": "ok"
+                }
+              ]
+            }
+          ],
+          "complete_author_tokens": 3,
+          "valid_orcid_tokens": 3,
+          "related_doi_count": 0
+        },
+        {
+          "doi": "10.1038/s41598-019-51912-4",
+          "status": "retrieved",
+          "registry": "crossref",
+          "title": "Pollinator foraging flexibility mediates rapid plant-pollinator network restoration in semi-natural grasslands",
+          "type": "journal-article",
+          "publication_year": 2019,
+          "metadata_sha256": "e40c72cdd17614e7cdb20da799350173080fdcf83a8d90ca95e25c1b0d900791",
+          "attempt_log": [
+            {
+              "registry": "crossref",
+              "attempts": [
+                {
+                  "status": "ok"
+                }
+              ]
+            }
+          ],
+          "complete_author_tokens": 5,
+          "valid_orcid_tokens": 4,
+          "related_doi_count": 0
+        },
+        {
+          "doi": "10.1093/aobpla/ply068",
+          "status": "retrieved",
+          "registry": "crossref",
+          "title": "A review of European studies on pollination networks and pollen limitation, and a case study designed to fill in a gap",
+          "type": "journal-article",
+          "publication_year": 2018,
+          "metadata_sha256": "5baf77733b2565d8047f5769c2ac0cbcedd40c8b1ebb9d2da11a4b6343b6cfef",
+          "attempt_log": [
+            {
+              "registry": "crossref",
+              "attempts": [
+                {
+                  "status": "ok"
+                }
+              ]
+            }
+          ],
+          "complete_author_tokens": 17,
+          "valid_orcid_tokens": 0,
+          "related_doi_count": 0
+        },
+        {
+          "doi": "10.1101/2023.07.02.547400",
+          "status": "retrieved",
+          "registry": "crossref",
+          "title": "The architecture of multifunctional ecological networks",
+          "type": "posted-content",
+          "publication_year": 2023,
+          "metadata_sha256": "1e05f30b70e1ffec43fa2908d81a19cbd9dd1b6c0e137441243330b830aaff7f",
+          "attempt_log": [
+            {
+              "registry": "crossref",
+              "attempts": [
+                {
+                  "status": "ok"
+                }
+              ]
+            }
+          ],
+          "complete_author_tokens": 10,
+          "valid_orcid_tokens": 7,
+          "related_doi_count": 0
+        },
+        {
+          "doi": "10.1111/1365-2435.14160",
+          "status": "retrieved",
+          "registry": "crossref",
+          "title": "Habitat loss increases seasonal interaction rewiring in plant–pollinator networks",
+          "type": "journal-article",
+          "publication_year": 2022,
+          "metadata_sha256": "a18853b71e737233b668b66d809d257dca6e7f89c4ecd74751247935756350ab",
+          "attempt_log": [
+            {
+              "registry": "crossref",
+              "attempts": [
+                {
+                  "status": "ok"
+                }
+              ]
+            }
+          ],
+          "complete_author_tokens": 2,
+          "valid_orcid_tokens": 2,
+          "related_doi_count": 0
+        },
+        {
+          "doi": "10.1111/1365-2656.12158",
+          "status": "retrieved",
+          "registry": "crossref",
+          "title": "Specialization and phenological synchrony of plant–pollinator interactions along an altitudinal gradient",
+          "type": "journal-article",
+          "publication_year": 2013,
+          "metadata_sha256": "e50c6653c9a2d0a73cb0e17f171e344824d62642b93fabffdbef18040549ccc4",
+          "attempt_log": [
+            {
+              "registry": "crossref",
+              "attempts": [
+                {
+                  "status": "ok"
+                }
+              ]
+            }
+          ],
+          "complete_author_tokens": 4,
+          "valid_orcid_tokens": 0,
+          "related_doi_count": 0
+        },
+        {
+          "doi": "10.1111/1365-2664.12060",
+          "status": "retrieved",
+          "registry": "crossref",
+          "title": "Quantifying the impacts of bioenergy crops on pollinating insect abundance and diversity: a field‐scale evaluation reveals taxon‐specific responses",
+          "type": "journal-article",
+          "publication_year": 2013,
+          "metadata_sha256": "bd519b825d1a45a668d2d5c5131ab8e020e76f206e4ce3f725c39419839dd9df",
+          "attempt_log": [
+            {
+              "registry": "crossref",
+              "attempts": [
+                {
+                  "status": "ok"
+                }
+              ]
+            }
+          ],
+          "complete_author_tokens": 2,
+          "valid_orcid_tokens": 0,
+          "related_doi_count": 0
+        },
+        {
+          "doi": "10.1111/1365-2664.12907",
+          "status": "retrieved",
+          "registry": "crossref",
+          "title": "Enhancing plant diversity in agricultural landscapes promotes both rare bees and dominant crop‐pollinating bees through complementary increase in key floral resources",
+          "type": "journal-article",
+          "publication_year": 2017,
+          "metadata_sha256": "ab52b6a1d9374d62a82bc4d754f6e7f5fe0334a91df0c86c114a29702a802684",
+          "attempt_log": [
+            {
+              "registry": "crossref",
+              "attempts": [
+                {
+                  "status": "ok"
+                }
+              ]
+            }
+          ],
+          "complete_author_tokens": 5,
+          "valid_orcid_tokens": 1,
+          "related_doi_count": 0
+        },
+        {
+          "doi": "10.1111/1365-2664.13658",
+          "status": "retrieved",
+          "registry": "crossref",
+          "title": "The relative importance of green infrastructure as refuge habitat for pollinators increases with local land‐use intensity",
+          "type": "journal-article",
+          "publication_year": 2020,
+          "metadata_sha256": "2a716a72723e41ee797a0037e00668692f1352ffffaed00c6bd7c30871eb2632",
+          "attempt_log": [
+            {
+              "registry": "crossref",
+              "attempts": [
+                {
+                  "status": "ok"
+                }
+              ]
+            }
+          ],
+          "complete_author_tokens": 7,
+          "valid_orcid_tokens": 4,
+          "related_doi_count": 0
+        },
+        {
+          "doi": "10.1111/1365-2664.13990",
+          "status": "retrieved",
+          "registry": "crossref",
+          "title": "Impacts of management at a local and landscape scale on pollinators in semi‐natural grasslands",
+          "type": "journal-article",
+          "publication_year": 2021,
+          "metadata_sha256": "10c80f2fe8a1948bf27d6786f065b6009aca1d6fefb2fea4586191582fcacbbc",
+          "attempt_log": [
+            {
+              "registry": "crossref",
+              "attempts": [
+                {
+                  "status": "ok"
+                }
+              ]
+            }
+          ],
+          "complete_author_tokens": 2,
+          "valid_orcid_tokens": 2,
+          "related_doi_count": 0
+        },
+        {
+          "doi": "10.1111/ddi.13132",
+          "status": "retrieved",
+          "registry": "crossref",
+          "title": "Contrasting effects of exotic plant invasions and managed honeybees on plant–flower visitor interactions",
+          "type": "journal-article",
+          "publication_year": 2020,
+          "metadata_sha256": "b75965a760aba54436e67822d9e5706249e5c192437fc971def231d6a27d0fee",
+          "attempt_log": [
+            {
+              "registry": "crossref",
+              "attempts": [
+                {
+                  "status": "ok"
+                }
+              ]
+            }
+          ],
+          "complete_author_tokens": 6,
+          "valid_orcid_tokens": 4,
+          "related_doi_count": 0
+        },
+        {
+          "doi": "10.1111/ele.12657",
+          "status": "retrieved",
+          "registry": "crossref",
+          "title": "Mass‐flowering crops dilute pollinator abundance in agricultural landscapes across Europe",
+          "type": "journal-article",
+          "publication_year": 2016,
+          "metadata_sha256": "12e366d58baab964a002f2c273b3aa23a0f95f3ac595e155f79c48918a2bc132",
+          "attempt_log": [
+            {
+              "registry": "crossref",
+              "attempts": [
+                {
+                  "status": "ok"
+                }
+              ]
+            }
+          ],
+          "complete_author_tokens": 17,
+          "valid_orcid_tokens": 0,
+          "related_doi_count": 0
+        },
+        {
+          "doi": "10.1111/ele.13892",
+          "status": "retrieved",
+          "registry": "crossref",
+          "title": "A plant–pollinator metanetwork along a habitat fragmentation gradient",
+          "type": "journal-article",
+          "publication_year": 2021,
+          "metadata_sha256": "db0f903fe8a602c7b47ad632b869bd744945d1ac7a1134cfe7bd4c6462be57e6",
+          "attempt_log": [
+            {
+              "registry": "crossref",
+              "attempts": [
+                {
+                  "status": "ok"
+                }
+              ]
+            }
+          ],
+          "complete_author_tokens": 5,
+          "valid_orcid_tokens": 2,
+          "related_doi_count": 12
+        },
+        {
+          "doi": "10.1111/gcb.12968",
+          "status": "retrieved",
+          "registry": "crossref",
+          "title": "Interactive effects of elevation, species richness and extreme climatic events on plant–pollinator networks",
+          "type": "journal-article",
+          "publication_year": 2015,
+          "metadata_sha256": "1042389c3db95e944476c151d43372feb38cad0b75082fd843fa37b272afa047",
+          "attempt_log": [
+            {
+              "registry": "crossref",
+              "attempts": [
+                {
+                  "status": "ok"
+                }
+              ]
+            }
+          ],
+          "complete_author_tokens": 3,
+          "valid_orcid_tokens": 0,
+          "related_doi_count": 0
+        },
+        {
+          "doi": "10.1111/j.1365-2656.2008.01501.x",
+          "status": "retrieved",
+          "registry": "crossref",
+          "title": "Ecological modules and roles of species in heathland plant–insect flower visitor networks",
+          "type": "journal-article",
+          "publication_year": 2009,
+          "metadata_sha256": "a99b10476e53d83d75d14eae3e8c3a4bd8c8bc4aa95a09ed16850733cfe67e52",
+          "attempt_log": [
+            {
+              "registry": "crossref",
+              "attempts": [
+                {
+                  "status": "ok"
+                }
+              ]
+            }
+          ],
+          "complete_author_tokens": 2,
+          "valid_orcid_tokens": 0,
+          "related_doi_count": 0
+        },
+        {
+          "doi": "10.1111/j.1365-2664.2010.01949.x",
+          "status": "retrieved",
+          "registry": "crossref",
+          "title": "Organic dairy farming: impacts on insect-flower interaction networks and pollination",
+          "type": "journal-article",
+          "publication_year": 2011,
+          "metadata_sha256": "990af97eb69022027fc1d3e81780e2fe36d04f8317d8bff24b4bea0061861045",
+          "attempt_log": [
+            {
+              "registry": "crossref",
+              "attempts": [
+                {
+                  "status": "ok"
+                }
+              ]
+            }
+          ],
+          "complete_author_tokens": 2,
+          "valid_orcid_tokens": 0,
+          "related_doi_count": 0
+        },
+        {
+          "doi": "10.1111/oik.07259",
+          "status": "retrieved",
+          "registry": "crossref",
+          "title": "Does phenology explain plant–pollinator interactions at different latitudes? An assessment of its explanatory power in plant–hoverfly networks in French calcareous grasslands",
+          "type": "journal-article",
+          "publication_year": 2020,
+          "metadata_sha256": "fb69a45e3d592a7857013915e9f90c8f11461ee9e149f2d7ccb7ca5f143e4fc1",
+          "attempt_log": [
+            {
+              "registry": "crossref",
+              "attempts": [
+                {
+                  "status": "ok"
+                }
+              ]
+            }
+          ],
+          "complete_author_tokens": 6,
+          "valid_orcid_tokens": 1,
+          "related_doi_count": 0
+        },
+        {
+          "doi": "10.1111/oik.08902",
+          "status": "retrieved",
+          "registry": "crossref",
+          "title": "Floral preferences of mountain bumble bees are constrained by functional traits but flexible through elevation and season",
+          "type": "journal-article",
+          "publication_year": 2021,
+          "metadata_sha256": "53d845403e4b14048aee64df250613abbf3ce7fa0b7f6cd391efab8e593887b1",
+          "attempt_log": [
+            {
+              "registry": "crossref",
+              "attempts": [
+                {
+                  "status": "ok"
+                }
+              ]
+            }
+          ],
+          "complete_author_tokens": 7,
+          "valid_orcid_tokens": 1,
+          "related_doi_count": 0
+        },
+        {
+          "doi": "10.1111/oik.09818",
+          "status": "retrieved",
+          "registry": "crossref",
+          "title": "Spatio‐temporal variation in plant–pollinator interactions: a multilayer network approach",
+          "type": "journal-article",
+          "publication_year": 2023,
+          "metadata_sha256": "9835c3e6dd6cce0af8bbbad6a9b637aff4bac6d4cdd1d090dc2e88d326430e4e",
+          "attempt_log": [
+            {
+              "registry": "crossref",
+              "attempts": [
+                {
+                  "status": "ok"
+                }
+              ]
+            }
+          ],
+          "complete_author_tokens": 7,
+          "valid_orcid_tokens": 3,
+          "related_doi_count": 0
+        },
+        {
+          "doi": "10.1371/journal.pone.0104439",
+          "status": "retrieved",
+          "registry": "crossref",
+          "title": "Trait-Specific Responses of Wild Bee Communities to Landscape Composition, Configuration and Local Factors",
+          "type": "journal-article",
+          "publication_year": 2014,
+          "metadata_sha256": "ccf1f804c690a8dde4869eedfa04e1886887a7fc7744b1b19e9cf88565786160",
+          "attempt_log": [
+            {
+              "registry": "crossref",
+              "attempts": [
+                {
+                  "status": "ok"
+                }
+              ]
+            }
+          ],
+          "complete_author_tokens": 3,
+          "valid_orcid_tokens": 0,
+          "related_doi_count": 7
+        },
+        {
+          "doi": "10.1371/journal.pone.0263576",
+          "status": "retrieved",
+          "registry": "crossref",
+          "title": "Intensive grazing alters the diversity, composition and structure of plant-pollinator interaction networks in Central European grasslands",
+          "type": "journal-article",
+          "publication_year": 2022,
+          "metadata_sha256": "225e8b4f72401b14da0e9e88c6483a323fa1ebf9a1ac209212e378a05cf4f5a3",
+          "attempt_log": [
+            {
+              "registry": "crossref",
+              "attempts": [
+                {
+                  "status": "ok"
+                }
+              ]
+            }
+          ],
+          "complete_author_tokens": 17,
+          "valid_orcid_tokens": 4,
+          "related_doi_count": 15
+        },
+        {
+          "doi": "10.1556/168.2017.18.1.1",
+          "status": "incomplete_metadata",
+          "registry": "crossref",
+          "title": "Network analysis of phenological units to detect important species in plant-pollinator assemblages: can it inform conservation strategies?",
+          "type": "journal-article",
+          "publication_year": 2017,
+          "metadata_sha256": "b6c8abdb4d5e5208202fe52cf516828d698613ccaf33578c7caefee59186aa88",
+          "attempt_log": [
+            {
+              "registry": "crossref",
+              "attempts": [
+                {
+                  "status": "ok"
+                }
+              ]
+            }
+          ],
+          "complete_author_tokens": 0,
+          "valid_orcid_tokens": 0,
+          "related_doi_count": 0
+        },
+        {
+          "doi": "10.24072/pcjournal.1",
+          "status": "retrieved",
+          "registry": "crossref",
+          "title": "Niche complementarity among pollinators increases community-level plant reproductive success",
+          "type": "journal-article",
+          "publication_year": 2021,
+          "metadata_sha256": "d1fd44d216aecf2b71bc941dc84743792aa7438ef3033660c88634b5aa659674",
+          "attempt_log": [
+            {
+              "registry": "crossref",
+              "attempts": [
+                {
+                  "status": "ok"
+                }
+              ]
+            }
+          ],
+          "complete_author_tokens": 3,
+          "valid_orcid_tokens": 1,
+          "related_doi_count": 2
+        },
+        {
+          "doi": "10.26786/1920-7603(2014)14",
+          "status": "retrieved",
+          "registry": "crossref",
+          "title": "Spring foraging resources and the behaviour of pollinating insects in fixed dune ecosystems",
+          "type": "journal-article",
+          "publication_year": 2014,
+          "metadata_sha256": "bed7467f45d23aa95ea61d40b6853fcf9d83eebe2fd971b2b2ae7be8f743269b",
+          "attempt_log": [
+            {
+              "registry": "crossref",
+              "attempts": [
+                {
+                  "status": "ok"
+                }
+              ]
+            }
+          ],
+          "complete_author_tokens": 3,
+          "valid_orcid_tokens": 0,
+          "related_doi_count": 0
+        },
+        {
+          "doi": "10.3389/fevo.2022.806615",
+          "status": "retrieved",
+          "registry": "crossref",
+          "title": "Anthropogenic Induced Beta Diversity in Plant–Pollinator Networks: Dissimilarity, Turnover, and Predictive Power",
+          "type": "journal-article",
+          "publication_year": 2022,
+          "metadata_sha256": "a5363387d5dceac9f1c8a9d5fd8193c98f5151def54986e488a207a84cc6c2c8",
+          "attempt_log": [
+            {
+              "registry": "crossref",
+              "attempts": [
+                {
+                  "status": "ok"
+                }
+              ]
+            }
+          ],
+          "complete_author_tokens": 3,
+          "valid_orcid_tokens": 0,
+          "related_doi_count": 1
+        },
+        {
+          "doi": "10.5061/dryad.p869n",
+          "status": "retrieved",
+          "registry": "datacite",
+          "title": "Data from: Direct and indirect effects of shrub encroachment on alpine grasslands mediated by plant-flower visitor interactions",
+          "type": "Dataset",
+          "publication_year": 2016,
+          "metadata_sha256": "01fad3d6542ee674d4d5cb41af827ec117d03af55561260386d1c147233e1e07",
+          "attempt_log": [
+            {
+              "registry": "datacite",
+              "attempts": [
+                {
+                  "status": "ok"
+                }
+              ]
+            }
+          ],
+          "complete_author_tokens": 4,
+          "valid_orcid_tokens": 0,
+          "related_doi_count": 1
+        }
+      ],
+      "parent_resolved": 35,
+      "candidate_resolved": 19,
+      "candidate_title_related_excluded": 0,
+      "candidate_parent_author_risk": 9,
+      "component_edges": {
+        "shared_author": 7,
+        "manual_project_link": 2
+      },
+      "resolved_metadata_only_ceiling": {
+        "doi_sources": 19,
+        "max_bibliographic_groups_before_spatial_and_method_review": 13,
+        "quartet_sum_before_method_review": 2446,
+        "plant_union_upper_bound": 366,
+        "genus_union_upper_bound": 315,
+        "site_pairs_sum": 757
+      },
+      "exclude_parent_author_ceiling": {
+        "doi_sources": 10,
+        "max_bibliographic_groups_before_spatial_and_method_review": 8,
+        "quartet_sum_before_method_review": 321,
+        "plant_union_upper_bound": 112,
+        "genus_union_upper_bound": 102,
+        "site_pairs_sum": 75
+      },
+      "manual_project_pairs": [
+        [
+          "10.1007/s11829-025-10179-5",
+          "10.3897/bdj.13.e144560"
+        ],
+        [
+          "10.1016/j.gecco.2024.e02808",
+          "10.1111/1365-2435.14718"
+        ]
+      ],
+      "scope": "Bibliographic-only ceiling. No exact union support, within-DoPI proximity grouping, study-method admission, ecological effect or independence certification."
+    }
+  }
+}

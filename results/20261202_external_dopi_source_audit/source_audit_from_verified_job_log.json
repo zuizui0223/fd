@@ -1,0 +1,895 @@
+{
+  "receipt": {
+    "run_id": 46813079033,
+    "job_id": 143227902306,
+    "head_sha": "7a9df0414242b744b29fe5bb48d077cfd3fa7f0d",
+    "artifact_id": 15572250721,
+    "artifact_reported_digest": "sha256:5e321ea16c88cc8c0df92bf731e723cbf71f93f79b2a1cbdcca3d71e0da4443e",
+    "artifact_size_bytes": 3922,
+    "archive_bytes_independently_checked": false,
+    "result_source": "unique result JSON in successful workflow job log"
+  },
+  "result": {
+    "dictionary": {
+      "status": "verified",
+      "sha256": "c5d8a16cbffc0ee85855f1deb3ece86dd5dd42e4aa4cbc5433d637c05936ad55",
+      "dictionary_lines": [
+        "For each record we collated the following metadata, where available: plant and flower-visitor species/genus, National Biodiversity Network code, Catalogue of Life code, family, pollinator order, verbatim plant and pollinator name, pollinator sex/caste, date, location, country, habitat and methodology (Table 1). We also recorded whether the visitor was reported to be collecting nectar or pollen. Ea",
+        "| methodology              | Methodology used in data collection                                                                                                                                    | `dwc:samplingProtocol`             | http://rs.tdwg.org/dwc/iri/samplingProtocol                                         | Text      | DO                                                           |"
+      ]
+    },
+    "pins": {
+      "dopi": {
+        "url": "https://zenodo.org/records/22876365/files/DoPI_dataset_2.0.csv?download=1",
+        "md5": "d1c76fc0fd4df6a6828550c5866e4af1",
+        "sha256": "b95d3084399ed2c0978af2485801108a27d14e843b9fed2611934ea582b745c8",
+        "bytes": 384896230
+      },
+      "parent": {
+        "Interaction_data.csv.gz": {
+          "sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+          "expected_sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+          "bytes": 2374060,
+          "git_blob": "6e639d4af81feee76eefa6804622f8b901c39feb"
+        },
+        "Metadata.csv": {
+          "sha256": "adb396f31e7e7e3257425872b92d56c1051ca05849c6228a39675a71364d4833",
+          "expected_sha256": null,
+          "bytes": 28483,
+          "git_blob": "f9708e2f2b142ab2437a8be9d16e33aaefdef0ed"
+        }
+      },
+      "traits": {
+        "archive_sha256": "b6e6b2c0b9f4c348e11185382d3f604610d1aad4181b0088b18a146f6180f782",
+        "dwc_taxon_core_bees_hoverflies.csv": {
+          "sha256": "17e487ecfe775858b786ca0e4e0e60529d5b7adfc670d18bde00d8f2ee193a2c",
+          "encoding": "utf-8-sig"
+        },
+        "dwc_mof_bees_hoverflies.csv": {
+          "sha256": "4c8f13913775483d458ed5e4f7946e6518873ed3b455a209b775bfa9c1cc310d",
+          "encoding": "cp1252"
+        },
+        "trait_metadata.csv": {
+          "sha256": "fae52c364472e36958e49864d509fb3e8c7828aee8b795ae6a4c7ce470292378",
+          "encoding": "utf-8-sig"
+        }
+      },
+      "parent_replay": {
+        "carrier_coordinate_years": 301,
+        "source_years_with_at_least_two_carrier_sites": 35,
+        "same_plant_two_sided_candidates": 3459,
+        "reciprocal_quartets": 10744,
+        "reciprocal_source_year_site_pairs": 768,
+        "reciprocal_doi_sources": 21,
+        "reciprocal_plant_species": 352,
+        "reciprocal_plant_genera": 226,
+        "skipped_source_years_over_site_cap": 0,
+        "skipped_carrier_sites": 0,
+        "largest_source_quartets": 8271,
+        "necessary_doi_count_gate": true,
+        "interpretation": "Necessary geometry only; DOI count is not independent group count, coordinates are not certified sampled sites."
+      }
+    },
+    "audit": {
+      "DO_all_all_method_code_screen": {
+        "carrier_coordinate_years": 292,
+        "source_years_with_at_least_two_carrier_sites": 33,
+        "same_plant_two_sided_candidates": 3041,
+        "reciprocal_quartets": 2446,
+        "reciprocal_source_year_site_pairs": 757,
+        "reciprocal_doi_sources": 19,
+        "reciprocal_plant_species": 270,
+        "reciprocal_plant_genera": 181,
+        "skipped_source_years_over_site_cap": 0,
+        "skipped_carrier_sites": 0,
+        "largest_source_quartets": 1241,
+        "necessary_doi_count_gate": true,
+        "interpretation": "Necessary geometry only; DOI count is not independent group count, coordinates are not certified sampled sites."
+      },
+      "strict_carrier_rows": 36192,
+      "strict_carrier_sources": 57,
+      "candidate_sources": [
+        {
+          "doi": "10.1007/s00442-021-04952-5",
+          "title": "Within-day dynamics of plant–pollinator networks are dominated by early flower closure: an experimental test of network plasticity",
+          "publication_year": 2021,
+          "publication_type": "journal-article",
+          "metadata_status": "retrieved",
+          "metadata_sha256": "6df0aa1b5bfe6250c6554ac3e4c1f6844f6feea08753df84b0c16e9b82eeb94e",
+          "parent_title_or_related_doi_risk": false,
+          "parent_author_risk": false,
+          "unresolved_bibliography": false,
+          "component": "C01",
+          "original_methods_review": "pending",
+          "support": {
+            "carrier_coordinate_years": 3,
+            "source_years_with_at_least_two_carrier_sites": 1,
+            "same_plant_two_sided_candidates": 5,
+            "reciprocal_quartets": 1,
+            "reciprocal_source_year_site_pairs": 1,
+            "reciprocal_doi_sources": 1,
+            "reciprocal_plant_species": 2,
+            "reciprocal_plant_genera": 2,
+            "skipped_source_years_over_site_cap": 0,
+            "skipped_carrier_sites": 0,
+            "largest_source_quartets": 1,
+            "necessary_doi_count_gate": false,
+            "interpretation": "Necessary geometry only; DOI count is not independent group count, coordinates are not certified sampled sites."
+          },
+          "rows": 727,
+          "valid_full_dates": 727,
+          "valid_month": 727,
+          "valid_full_date_site_years": 3,
+          "grid_code_present": 0,
+          "countries": [
+            "Germany"
+          ],
+          "years": [
+            2018,
+            2018
+          ]
+        },
+        {
+          "doi": "10.1007/s00442-023-05324-x",
+          "title": null,
+          "publication_year": null,
+          "publication_type": null,
+          "metadata_status": "unresolved",
+          "metadata_sha256": null,
+          "parent_title_or_related_doi_risk": false,
+          "parent_author_risk": false,
+          "unresolved_bibliography": true,
+          "component": null,
+          "original_methods_review": "pending",
+          "support": {
+            "carrier_coordinate_years": 22,
+            "source_years_with_at_least_two_carrier_sites": 2,
+            "same_plant_two_sided_candidates": 130,
+            "reciprocal_quartets": 53,
+            "reciprocal_source_year_site_pairs": 31,
+            "reciprocal_doi_sources": 1,
+            "reciprocal_plant_species": 35,
+            "reciprocal_plant_genera": 32,
+            "skipped_source_years_over_site_cap": 0,
+            "skipped_carrier_sites": 0,
+            "largest_source_quartets": 53,
+            "necessary_doi_count_gate": false,
+            "interpretation": "Necessary geometry only; DOI count is not independent group count, coordinates are not certified sampled sites."
+          },
+          "rows": 2894,
+          "valid_full_dates": 2894,
+          "valid_month": 2894,
+          "valid_full_date_site_years": 22,
+          "grid_code_present": 0,
+          "countries": [
+            "France"
+          ],
+          "years": [
+            2019,
+            2020
+          ]
+        },
+        {
+          "doi": "10.1007/s11829-025-10179-5",
+          "title": "Seasonal and habitat variations of floral visitor networks in a Mediterranean maquis",
+          "publication_year": 2025,
+          "publication_type": "journal-article",
+          "metadata_status": "retrieved",
+          "metadata_sha256": "eb18bb3797dd51e9381bf27fb173e8f11c1ada6fb5be379ef92c0f616f83af26",
+          "parent_title_or_related_doi_risk": false,
+          "parent_author_risk": false,
+          "unresolved_bibliography": false,
+          "component": "C02",
+          "original_methods_review": "pending",
+          "support": {
+            "carrier_coordinate_years": 9,
+            "source_years_with_at_least_two_carrier_sites": 3,
+            "same_plant_two_sided_candidates": 56,
+            "reciprocal_quartets": 144,
+            "reciprocal_source_year_site_pairs": 9,
+            "reciprocal_doi_sources": 1,
+            "reciprocal_plant_species": 22,
+            "reciprocal_plant_genera": 21,
+            "skipped_source_years_over_site_cap": 0,
+            "skipped_carrier_sites": 0,
+            "largest_source_quartets": 144,
+            "necessary_doi_count_gate": false,
+            "interpretation": "Necessary geometry only; DOI count is not independent group count, coordinates are not certified sampled sites."
+          },
+          "rows": 1783,
+          "valid_full_dates": 1783,
+          "valid_month": 1783,
+          "valid_full_date_site_years": 9,
+          "grid_code_present": 0,
+          "countries": [
+            "France"
+          ],
+          "years": [
+            2021,
+            2024
+          ]
+        },
+        {
+          "doi": "10.1016/j.baae.2026.02.001",
+          "title": null,
+          "publication_year": null,
+          "publication_type": null,
+          "metadata_status": "unresolved",
+          "metadata_sha256": null,
+          "parent_title_or_related_doi_risk": false,
+          "parent_author_risk": false,
+          "unresolved_bibliography": true,
+          "component": null,
+          "original_methods_review": "pending",
+          "support": {
+            "carrier_coordinate_years": 6,
+            "source_years_with_at_least_two_carrier_sites": 1,
+            "same_plant_two_sided_candidates": 15,
+            "reciprocal_quartets": 4,
+            "reciprocal_source_year_site_pairs": 4,
+            "reciprocal_doi_sources": 1,
+            "reciprocal_plant_species": 4,
+            "reciprocal_plant_genera": 2,
+            "skipped_source_years_over_site_cap": 0,
+            "skipped_carrier_sites": 0,
+            "largest_source_quartets": 4,
+            "necessary_doi_count_gate": false,
+            "interpretation": "Necessary geometry only; DOI count is not independent group count, coordinates are not certified sampled sites."
+          },
+          "rows": 473,
+          "valid_full_dates": 473,
+          "valid_month": 473,
+          "valid_full_date_site_years": 15,
+          "grid_code_present": 0,
+          "countries": [
+            "Germany"
+          ],
+          "years": [
+            2020,
+            2022
+          ]
+        },
+        {
+          "doi": "10.1016/j.dib.2025.111672",
+          "title": null,
+          "publication_year": null,
+          "publication_type": null,
+          "metadata_status": "unresolved",
+          "metadata_sha256": null,
+          "parent_title_or_related_doi_risk": false,
+          "parent_author_risk": false,
+          "unresolved_bibliography": true,
+          "component": null,
+          "original_methods_review": "pending",
+          "support": {
+            "carrier_coordinate_years": 71,
+            "source_years_with_at_least_two_carrier_sites": 2,
+            "same_plant_two_sided_candidates": 1880,
+            "reciprocal_quartets": 1241,
+            "reciprocal_source_year_site_pairs": 517,
+            "reciprocal_doi_sources": 1,
+            "reciprocal_plant_species": 64,
+            "reciprocal_plant_genera": 48,
+            "skipped_source_years_over_site_cap": 0,
+            "skipped_carrier_sites": 0,
+            "largest_source_quartets": 1241,
+            "necessary_doi_count_gate": false,
+            "interpretation": "Necessary geometry only; DOI count is not independent group count, coordinates are not certified sampled sites."
+          },
+          "rows": 4282,
+          "valid_full_dates": 4282,
+          "valid_month": 4282,
+          "valid_full_date_site_years": 103,
+          "grid_code_present": 0,
+          "countries": [
+            "Germany, Belgium"
+          ],
+          "years": [
+            2020,
+            2021
+          ]
+        },
+        {
+          "doi": "10.1016/j.gecco.2024.e02808",
+          "title": "Beware of trees: Pine afforestation of a naturally treeless habitat reduces flower and pollinator diversity",
+          "publication_year": 2024,
+          "publication_type": "journal-article",
+          "metadata_status": "retrieved",
+          "metadata_sha256": "b5745db7d4fa5d976c2102ead7e2cddf2e467ef9ccb1bfbbf86572abe23495d8",
+          "parent_title_or_related_doi_risk": false,
+          "parent_author_risk": false,
+          "unresolved_bibliography": false,
+          "component": "C03",
+          "original_methods_review": "pending",
+          "support": {
+            "carrier_coordinate_years": 6,
+            "source_years_with_at_least_two_carrier_sites": 2,
+            "same_plant_two_sided_candidates": 8,
+            "reciprocal_quartets": 3,
+            "reciprocal_source_year_site_pairs": 2,
+            "reciprocal_doi_sources": 1,
+            "reciprocal_plant_species": 4,
+            "reciprocal_plant_genera": 3,
+            "skipped_source_years_over_site_cap": 0,
+            "skipped_carrier_sites": 0,
+            "largest_source_quartets": 3,
+            "necessary_doi_count_gate": false,
+            "interpretation": "Necessary geometry only; DOI count is not independent group count, coordinates are not certified sampled sites."
+          },
+          "rows": 175,
+          "valid_full_dates": 175,
+          "valid_month": 175,
+          "valid_full_date_site_years": 20,
+          "grid_code_present": 0,
+          "countries": [
+            "Spain"
+          ],
+          "years": [
+            2020,
+            2022
+          ]
+        },
+        {
+          "doi": "10.1046/j.0021-8790.2001.00572.x",
+          "title": null,
+          "publication_year": null,
+          "publication_type": null,
+          "metadata_status": "unresolved",
+          "metadata_sha256": null,
+          "parent_title_or_related_doi_risk": false,
+          "parent_author_risk": false,
+          "unresolved_bibliography": true,
+          "component": null,
+          "original_methods_review": "pending",
+          "support": {
+            "carrier_coordinate_years": 2,
+            "source_years_with_at_least_two_carrier_sites": 1,
+            "same_plant_two_sided_candidates": 3,
+            "reciprocal_quartets": 3,
+            "reciprocal_source_year_site_pairs": 1,
+            "reciprocal_doi_sources": 1,
+            "reciprocal_plant_species": 3,
+            "reciprocal_plant_genera": 3,
+            "skipped_source_years_over_site_cap": 0,
+            "skipped_carrier_sites": 0,
+            "largest_source_quartets": 3,
+            "necessary_doi_count_gate": false,
+            "interpretation": "Necessary geometry only; DOI count is not independent group count, coordinates are not certified sampled sites."
+          },
+          "rows": 65,
+          "valid_full_dates": 0,
+          "valid_month": 0,
+          "valid_full_date_site_years": 0,
+          "grid_code_present": 65,
+          "countries": [
+            "United Kingdom"
+          ],
+          "years": [
+            2002,
+            2002
+          ]
+        },
+        {
+          "doi": "10.1098/rspb.2014.2925",
+          "title": null,
+          "publication_year": null,
+          "publication_type": null,
+          "metadata_status": "unresolved",
+          "metadata_sha256": null,
+          "parent_title_or_related_doi_risk": false,
+          "parent_author_risk": false,
+          "unresolved_bibliography": true,
+          "component": null,
+          "original_methods_review": "pending",
+          "support": {
+            "carrier_coordinate_years": 4,
+            "source_years_with_at_least_two_carrier_sites": 1,
+            "same_plant_two_sided_candidates": 19,
+            "reciprocal_quartets": 15,
+            "reciprocal_source_year_site_pairs": 4,
+            "reciprocal_doi_sources": 1,
+            "reciprocal_plant_species": 9,
+            "reciprocal_plant_genera": 8,
+            "skipped_source_years_over_site_cap": 0,
+            "skipped_carrier_sites": 0,
+            "largest_source_quartets": 15,
+            "necessary_doi_count_gate": false,
+            "interpretation": "Necessary geometry only; DOI count is not independent group count, coordinates are not certified sampled sites."
+          },
+          "rows": 152,
+          "valid_full_dates": 0,
+          "valid_month": 0,
+          "valid_full_date_site_years": 0,
+          "grid_code_present": 0,
+          "countries": [
+            "Spain"
+          ],
+          "years": [
+            2010,
+            2010
+          ]
+        },
+        {
+          "doi": "10.1111/1365-2435.14718",
+          "title": null,
+          "publication_year": null,
+          "publication_type": null,
+          "metadata_status": "unresolved",
+          "metadata_sha256": null,
+          "parent_title_or_related_doi_risk": false,
+          "parent_author_risk": false,
+          "unresolved_bibliography": true,
+          "component": null,
+          "original_methods_review": "pending",
+          "support": {
+            "carrier_coordinate_years": 7,
+            "source_years_with_at_least_two_carrier_sites": 2,
+            "same_plant_two_sided_candidates": 13,
+            "reciprocal_quartets": 6,
+            "reciprocal_source_year_site_pairs": 4,
+            "reciprocal_doi_sources": 1,
+            "reciprocal_plant_species": 5,
+            "reciprocal_plant_genera": 4,
+            "skipped_source_years_over_site_cap": 0,
+            "skipped_carrier_sites": 0,
+            "largest_source_quartets": 6,
+            "necessary_doi_count_gate": false,
+            "interpretation": "Necessary geometry only; DOI count is not independent group count, coordinates are not certified sampled sites."
+          },
+          "rows": 175,
+          "valid_full_dates": 175,
+          "valid_month": 175,
+          "valid_full_date_site_years": 15,
+          "grid_code_present": 0,
+          "countries": [
+            "Spain"
+          ],
+          "years": [
+            2020,
+            2022
+          ]
+        },
+        {
+          "doi": "10.1111/1365-2656.13898",
+          "title": null,
+          "publication_year": null,
+          "publication_type": null,
+          "metadata_status": "unresolved",
+          "metadata_sha256": null,
+          "parent_title_or_related_doi_risk": false,
+          "parent_author_risk": false,
+          "unresolved_bibliography": true,
+          "component": null,
+          "original_methods_review": "pending",
+          "support": {
+            "carrier_coordinate_years": 24,
+            "source_years_with_at_least_two_carrier_sites": 3,
+            "same_plant_two_sided_candidates": 209,
+            "reciprocal_quartets": 349,
+            "reciprocal_source_year_site_pairs": 49,
+            "reciprocal_doi_sources": 1,
+            "reciprocal_plant_species": 45,
+            "reciprocal_plant_genera": 37,
+            "skipped_source_years_over_site_cap": 0,
+            "skipped_carrier_sites": 0,
+            "largest_source_quartets": 349,
+            "necessary_doi_count_gate": false,
+            "interpretation": "Necessary geometry only; DOI count is not independent group count, coordinates are not certified sampled sites."
+          },
+          "rows": 1419,
+          "valid_full_dates": 0,
+          "valid_month": 0,
+          "valid_full_date_site_years": 0,
+          "grid_code_present": 0,
+          "countries": [
+            "Greece"
+          ],
+          "years": [
+            2013,
+            2016
+          ]
+        },
+        {
+          "doi": "10.1111/1365-2664.14592",
+          "title": null,
+          "publication_year": null,
+          "publication_type": null,
+          "metadata_status": "unresolved",
+          "metadata_sha256": null,
+          "parent_title_or_related_doi_risk": false,
+          "parent_author_risk": false,
+          "unresolved_bibliography": true,
+          "component": null,
+          "original_methods_review": "pending",
+          "support": {
+            "carrier_coordinate_years": 3,
+            "source_years_with_at_least_two_carrier_sites": 1,
+            "same_plant_two_sided_candidates": 11,
+            "reciprocal_quartets": 19,
+            "reciprocal_source_year_site_pairs": 3,
+            "reciprocal_doi_sources": 1,
+            "reciprocal_plant_species": 8,
+            "reciprocal_plant_genera": 8,
+            "skipped_source_years_over_site_cap": 0,
+            "skipped_carrier_sites": 0,
+            "largest_source_quartets": 19,
+            "necessary_doi_count_gate": false,
+            "interpretation": "Necessary geometry only; DOI count is not independent group count, coordinates are not certified sampled sites."
+          },
+          "rows": 531,
+          "valid_full_dates": 0,
+          "valid_month": 0,
+          "valid_full_date_site_years": 0,
+          "grid_code_present": 0,
+          "countries": [
+            "Belgium, Germany, Sweden"
+          ],
+          "years": [
+            2018,
+            2018
+          ]
+        },
+        {
+          "doi": "10.1111/boj.12134",
+          "title": null,
+          "publication_year": null,
+          "publication_type": null,
+          "metadata_status": "unresolved",
+          "metadata_sha256": null,
+          "parent_title_or_related_doi_risk": false,
+          "parent_author_risk": false,
+          "unresolved_bibliography": true,
+          "component": null,
+          "original_methods_review": "pending",
+          "support": {
+            "carrier_coordinate_years": 2,
+            "source_years_with_at_least_two_carrier_sites": 1,
+            "same_plant_two_sided_candidates": 5,
+            "reciprocal_quartets": 7,
+            "reciprocal_source_year_site_pairs": 1,
+            "reciprocal_doi_sources": 1,
+            "reciprocal_plant_species": 5,
+            "reciprocal_plant_genera": 5,
+            "skipped_source_years_over_site_cap": 0,
+            "skipped_carrier_sites": 0,
+            "largest_source_quartets": 7,
+            "necessary_doi_count_gate": false,
+            "interpretation": "Necessary geometry only; DOI count is not independent group count, coordinates are not certified sampled sites."
+          },
+          "rows": 236,
+          "valid_full_dates": 236,
+          "valid_month": 236,
+          "valid_full_date_site_years": 2,
+          "grid_code_present": 0,
+          "countries": [
+            "Spain"
+          ],
+          "years": [
+            2011,
+            2011
+          ]
+        },
+        {
+          "doi": "10.1111/icad.70057",
+          "title": null,
+          "publication_year": null,
+          "publication_type": null,
+          "metadata_status": "unresolved",
+          "metadata_sha256": null,
+          "parent_title_or_related_doi_risk": false,
+          "parent_author_risk": false,
+          "unresolved_bibliography": true,
+          "component": null,
+          "original_methods_review": "pending",
+          "support": {
+            "carrier_coordinate_years": 11,
+            "source_years_with_at_least_two_carrier_sites": 1,
+            "same_plant_two_sided_candidates": 127,
+            "reciprocal_quartets": 106,
+            "reciprocal_source_year_site_pairs": 27,
+            "reciprocal_doi_sources": 1,
+            "reciprocal_plant_species": 20,
+            "reciprocal_plant_genera": 19,
+            "skipped_source_years_over_site_cap": 0,
+            "skipped_carrier_sites": 0,
+            "largest_source_quartets": 106,
+            "necessary_doi_count_gate": false,
+            "interpretation": "Necessary geometry only; DOI count is not independent group count, coordinates are not certified sampled sites."
+          },
+          "rows": 1253,
+          "valid_full_dates": 1253,
+          "valid_month": 1253,
+          "valid_full_date_site_years": 26,
+          "grid_code_present": 0,
+          "countries": [
+            "Spain"
+          ],
+          "years": [
+            2021,
+            2022
+          ]
+        },
+        {
+          "doi": "10.1111/jbi.13615",
+          "title": null,
+          "publication_year": null,
+          "publication_type": null,
+          "metadata_status": "unresolved",
+          "metadata_sha256": null,
+          "parent_title_or_related_doi_risk": false,
+          "parent_author_risk": false,
+          "unresolved_bibliography": true,
+          "component": null,
+          "original_methods_review": "pending",
+          "support": {
+            "carrier_coordinate_years": 4,
+            "source_years_with_at_least_two_carrier_sites": 2,
+            "same_plant_two_sided_candidates": 6,
+            "reciprocal_quartets": 4,
+            "reciprocal_source_year_site_pairs": 1,
+            "reciprocal_doi_sources": 1,
+            "reciprocal_plant_species": 4,
+            "reciprocal_plant_genera": 4,
+            "skipped_source_years_over_site_cap": 0,
+            "skipped_carrier_sites": 0,
+            "largest_source_quartets": 4,
+            "necessary_doi_count_gate": false,
+            "interpretation": "Necessary geometry only; DOI count is not independent group count, coordinates are not certified sampled sites."
+          },
+          "rows": 1679,
+          "valid_full_dates": 1679,
+          "valid_month": 1679,
+          "valid_full_date_site_years": 8,
+          "grid_code_present": 0,
+          "countries": [
+            "Spain"
+          ],
+          "years": [
+            2014,
+            2015
+          ]
+        },
+        {
+          "doi": "10.26786/1920-7603(2022)695",
+          "title": null,
+          "publication_year": null,
+          "publication_type": null,
+          "metadata_status": "unresolved",
+          "metadata_sha256": null,
+          "parent_title_or_related_doi_risk": false,
+          "parent_author_risk": false,
+          "unresolved_bibliography": true,
+          "component": null,
+          "original_methods_review": "pending",
+          "support": {
+            "carrier_coordinate_years": 19,
+            "source_years_with_at_least_two_carrier_sites": 1,
+            "same_plant_two_sided_candidates": 280,
+            "reciprocal_quartets": 356,
+            "reciprocal_source_year_site_pairs": 59,
+            "reciprocal_doi_sources": 1,
+            "reciprocal_plant_species": 81,
+            "reciprocal_plant_genera": 67,
+            "skipped_source_years_over_site_cap": 0,
+            "skipped_carrier_sites": 0,
+            "largest_source_quartets": 356,
+            "necessary_doi_count_gate": false,
+            "interpretation": "Necessary geometry only; DOI count is not independent group count, coordinates are not certified sampled sites."
+          },
+          "rows": 3360,
+          "valid_full_dates": 3360,
+          "valid_month": 3360,
+          "valid_full_date_site_years": 40,
+          "grid_code_present": 0,
+          "countries": [],
+          "years": [
+            2020,
+            2020
+          ]
+        },
+        {
+          "doi": "10.26786/1920-7603(2023)747",
+          "title": null,
+          "publication_year": null,
+          "publication_type": null,
+          "metadata_status": "unresolved",
+          "metadata_sha256": null,
+          "parent_title_or_related_doi_risk": false,
+          "parent_author_risk": false,
+          "unresolved_bibliography": true,
+          "component": null,
+          "original_methods_review": "pending",
+          "support": {
+            "carrier_coordinate_years": 7,
+            "source_years_with_at_least_two_carrier_sites": 2,
+            "same_plant_two_sided_candidates": 12,
+            "reciprocal_quartets": 6,
+            "reciprocal_source_year_site_pairs": 4,
+            "reciprocal_doi_sources": 1,
+            "reciprocal_plant_species": 3,
+            "reciprocal_plant_genera": 3,
+            "skipped_source_years_over_site_cap": 0,
+            "skipped_carrier_sites": 0,
+            "largest_source_quartets": 6,
+            "necessary_doi_count_gate": false,
+            "interpretation": "Necessary geometry only; DOI count is not independent group count, coordinates are not certified sampled sites."
+          },
+          "rows": 306,
+          "valid_full_dates": 0,
+          "valid_month": 0,
+          "valid_full_date_site_years": 0,
+          "grid_code_present": 0,
+          "countries": [
+            "Germany"
+          ],
+          "years": [
+            2020,
+            2022
+          ]
+        },
+        {
+          "doi": "10.3897/bdj.13.e144560",
+          "title": null,
+          "publication_year": null,
+          "publication_type": null,
+          "metadata_status": "unresolved",
+          "metadata_sha256": null,
+          "parent_title_or_related_doi_risk": false,
+          "parent_author_risk": false,
+          "unresolved_bibliography": true,
+          "component": null,
+          "original_methods_review": "pending",
+          "support": {
+            "carrier_coordinate_years": 3,
+            "source_years_with_at_least_two_carrier_sites": 1,
+            "same_plant_two_sided_candidates": 27,
+            "reciprocal_quartets": 82,
+            "reciprocal_source_year_site_pairs": 3,
+            "reciprocal_doi_sources": 1,
+            "reciprocal_plant_species": 15,
+            "reciprocal_plant_genera": 15,
+            "skipped_source_years_over_site_cap": 0,
+            "skipped_carrier_sites": 0,
+            "largest_source_quartets": 82,
+            "necessary_doi_count_gate": false,
+            "interpretation": "Necessary geometry only; DOI count is not independent group count, coordinates are not certified sampled sites."
+          },
+          "rows": 809,
+          "valid_full_dates": 809,
+          "valid_month": 809,
+          "valid_full_date_site_years": 3,
+          "grid_code_present": 0,
+          "countries": [
+            "France"
+          ],
+          "years": [
+            2023,
+            2023
+          ]
+        },
+        {
+          "doi": "10.5281/zenodo.20513041",
+          "title": null,
+          "publication_year": null,
+          "publication_type": null,
+          "metadata_status": "unresolved",
+          "metadata_sha256": null,
+          "parent_title_or_related_doi_risk": false,
+          "parent_author_risk": false,
+          "unresolved_bibliography": true,
+          "component": null,
+          "original_methods_review": "pending",
+          "support": {
+            "carrier_coordinate_years": 24,
+            "source_years_with_at_least_two_carrier_sites": 1,
+            "same_plant_two_sided_candidates": 127,
+            "reciprocal_quartets": 19,
+            "reciprocal_source_year_site_pairs": 16,
+            "reciprocal_doi_sources": 1,
+            "reciprocal_plant_species": 19,
+            "reciprocal_plant_genera": 17,
+            "skipped_source_years_over_site_cap": 0,
+            "skipped_carrier_sites": 0,
+            "largest_source_quartets": 19,
+            "necessary_doi_count_gate": false,
+            "interpretation": "Necessary geometry only; DOI count is not independent group count, coordinates are not certified sampled sites."
+          },
+          "rows": 1008,
+          "valid_full_dates": 1008,
+          "valid_month": 1008,
+          "valid_full_date_site_years": 30,
+          "grid_code_present": 0,
+          "countries": [
+            "United Kingdom"
+          ],
+          "years": [
+            2025,
+            2025
+          ]
+        },
+        {
+          "doi": "10.5519/0062900",
+          "title": null,
+          "publication_year": null,
+          "publication_type": null,
+          "metadata_status": "unresolved",
+          "metadata_sha256": null,
+          "parent_title_or_related_doi_risk": false,
+          "parent_author_risk": false,
+          "unresolved_bibliography": true,
+          "component": null,
+          "original_methods_review": "pending",
+          "support": {
+            "carrier_coordinate_years": 15,
+            "source_years_with_at_least_two_carrier_sites": 1,
+            "same_plant_two_sided_candidates": 108,
+            "reciprocal_quartets": 28,
+            "reciprocal_source_year_site_pairs": 21,
+            "reciprocal_doi_sources": 1,
+            "reciprocal_plant_species": 18,
+            "reciprocal_plant_genera": 17,
+            "skipped_source_years_over_site_cap": 0,
+            "skipped_carrier_sites": 0,
+            "largest_source_quartets": 28,
+            "necessary_doi_count_gate": false,
+            "interpretation": "Necessary geometry only; DOI count is not independent group count, coordinates are not certified sampled sites."
+          },
+          "rows": 1227,
+          "valid_full_dates": 1227,
+          "valid_month": 1227,
+          "valid_full_date_site_years": 33,
+          "grid_code_present": 1227,
+          "countries": [
+            "United Kingdom"
+          ],
+          "years": [
+            2011,
+            2011
+          ]
+        }
+      ],
+      "parent_registry_dois": 36,
+      "parent_registry_resolved": 10,
+      "candidate_title_related_risk_sources": 0,
+      "candidate_shared_author_risk_sources": 0,
+      "candidate_unresolved_registry_sources": 16,
+      "component_edge_counts": {},
+      "additional_strict_edge_counts": {},
+      "bibliographic_risk_screen": {
+        "carrier_coordinate_years": 18,
+        "source_years_with_at_least_two_carrier_sites": 6,
+        "same_plant_two_sided_candidates": 69,
+        "reciprocal_quartets": 148,
+        "reciprocal_source_year_site_pairs": 12,
+        "reciprocal_doi_sources": 3,
+        "reciprocal_plant_species": 27,
+        "reciprocal_plant_genera": 24,
+        "skipped_source_years_over_site_cap": 0,
+        "skipped_carrier_sites": 0,
+        "largest_source_quartets": 144,
+        "necessary_doi_count_gate": false,
+        "interpretation": "Necessary geometry only; DOI count is not independent group count, coordinates are not certified sampled sites.",
+        "bibliographic_spatial_groups": 3,
+        "necessary_group_gate": false
+      },
+      "exclude_parent_author_sensitivity": {
+        "carrier_coordinate_years": 18,
+        "source_years_with_at_least_two_carrier_sites": 6,
+        "same_plant_two_sided_candidates": 69,
+        "reciprocal_quartets": 148,
+        "reciprocal_source_year_site_pairs": 12,
+        "reciprocal_doi_sources": 3,
+        "reciprocal_plant_species": 27,
+        "reciprocal_plant_genera": 24,
+        "skipped_source_years_over_site_cap": 0,
+        "skipped_carrier_sites": 0,
+        "largest_source_quartets": 144,
+        "necessary_doi_count_gate": false,
+        "interpretation": "Necessary geometry only; DOI count is not independent group count, coordinates are not certified sampled sites.",
+        "bibliographic_spatial_groups": 3,
+        "necessary_group_gate": false
+      },
+      "scope": "Method code DO is counted, not interpreted until dictionary verification. No original-method certification, ecological outcome, or independent replication."
+    }
+  }
+}
