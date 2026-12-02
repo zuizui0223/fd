@@ -1,0 +1,30 @@
+name: External common-rank bidirectional alignment null
+on:
+  pull_request:
+    paths:
+      - scripts/external_bidirectional_common_rank_null.py
+      - .github/workflows/external-bidirectional-common-rank-null.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  rank-null:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install "numpy==2.3.5" "pandas==2.2.3" "scipy==1.16.3"
+      - run: python scripts/check_external_source_boundary.py
+      - run: python scripts/external_bidirectional_common_rank_null.py --self-test
+      - run: python -u scripts/external_bidirectional_common_rank_null.py --out /tmp/bidirectional_rank_null.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: external-bidirectional-common-rank-null
+          path: /tmp/bidirectional_rank_null.json
+          if-no-files-found: error
