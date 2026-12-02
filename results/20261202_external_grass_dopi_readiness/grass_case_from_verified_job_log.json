@@ -1,0 +1,625 @@
+{
+  "receipt": {
+    "run_id": 46811070470,
+    "job_id": 143221119370,
+    "head_sha": "896157429550a981678a86d107bb7102e6c732ce",
+    "artifact_id": 15571646232,
+    "artifact_reported_digest": "sha256:2a65e5533fef6ee39c4b4b8c88b54bbb528a20d9794108212172f4b1b9eb5878",
+    "artifact_size_bytes": 3127,
+    "archive_bytes_independently_checked": false,
+    "result_source": "unique result JSON in successful workflow log"
+  },
+  "result": {
+    "intake": {
+      "archive_version": 15227,
+      "nested_zip_sha256": "d70593c18646eefbdf55b0aecc7b4329414980d09895f2a24bbb1b899c81c0dd",
+      "member_sha256": {
+        "Pollinator_traits.csv": "f5af554a7bb60dcd9473574611eec773a78af541c427f4bc99b74fa266a9b0df",
+        "Plant_visitor_networks.xls": "e5143b14f34f850412798fdf601a0db9095d0215eee2036a1f18e34bc121118f"
+      },
+      "plant_codes": 70,
+      "visitor_codes": 139,
+      "complete_measured_taxa": 129,
+      "site_count": 17,
+      "all_positive_links": 572,
+      "all_visits": 1470,
+      "all_measured_visits": 1431,
+      "carrier_eligible_sites": 16,
+      "matrix_shapes_and_counts": [
+        {
+          "header_row": 2,
+          "visitor_code_column": 0,
+          "plant_columns": 7,
+          "visitor_rows": 19,
+          "positive_links": 24,
+          "visits": 35,
+          "measured_positive_links": 23,
+          "measured_visits": 34,
+          "carrier_plants": 7,
+          "carrier_visitors": 18,
+          "carrier_eligible": true
+        },
+        {
+          "header_row": 2,
+          "visitor_code_column": 0,
+          "plant_columns": 6,
+          "visitor_rows": 16,
+          "positive_links": 17,
+          "visits": 39,
+          "measured_positive_links": 16,
+          "measured_visits": 38,
+          "carrier_plants": 6,
+          "carrier_visitors": 15,
+          "carrier_eligible": true
+        },
+        {
+          "header_row": 2,
+          "visitor_code_column": 0,
+          "plant_columns": 6,
+          "visitor_rows": 36,
+          "positive_links": 53,
+          "visits": 105,
+          "measured_positive_links": 52,
+          "measured_visits": 104,
+          "carrier_plants": 6,
+          "carrier_visitors": 35,
+          "carrier_eligible": true
+        },
+        {
+          "header_row": 2,
+          "visitor_code_column": 0,
+          "plant_columns": 10,
+          "visitor_rows": 30,
+          "positive_links": 48,
+          "visits": 110,
+          "measured_positive_links": 42,
+          "measured_visits": 104,
+          "carrier_plants": 10,
+          "carrier_visitors": 26,
+          "carrier_eligible": true
+        },
+        {
+          "header_row": 2,
+          "visitor_code_column": 0,
+          "plant_columns": 14,
+          "visitor_rows": 45,
+          "positive_links": 77,
+          "visits": 156,
+          "measured_positive_links": 70,
+          "measured_visits": 149,
+          "carrier_plants": 14,
+          "carrier_visitors": 40,
+          "carrier_eligible": true
+        },
+        {
+          "header_row": 2,
+          "visitor_code_column": 0,
+          "plant_columns": 8,
+          "visitor_rows": 24,
+          "positive_links": 33,
+          "visits": 108,
+          "measured_positive_links": 31,
+          "measured_visits": 106,
+          "carrier_plants": 8,
+          "carrier_visitors": 22,
+          "carrier_eligible": true
+        },
+        {
+          "header_row": 2,
+          "visitor_code_column": 0,
+          "plant_columns": 6,
+          "visitor_rows": 19,
+          "positive_links": 22,
+          "visits": 26,
+          "measured_positive_links": 21,
+          "measured_visits": 25,
+          "carrier_plants": 6,
+          "carrier_visitors": 18,
+          "carrier_eligible": true
+        },
+        {
+          "header_row": 2,
+          "visitor_code_column": 0,
+          "plant_columns": 9,
+          "visitor_rows": 21,
+          "positive_links": 27,
+          "visits": 53,
+          "measured_positive_links": 25,
+          "measured_visits": 51,
+          "carrier_plants": 9,
+          "carrier_visitors": 20,
+          "carrier_eligible": true
+        },
+        {
+          "header_row": 2,
+          "visitor_code_column": 0,
+          "plant_columns": 5,
+          "visitor_rows": 20,
+          "positive_links": 23,
+          "visits": 47,
+          "measured_positive_links": 22,
+          "measured_visits": 46,
+          "carrier_plants": 5,
+          "carrier_visitors": 19,
+          "carrier_eligible": true
+        },
+        {
+          "header_row": 2,
+          "visitor_code_column": 0,
+          "plant_columns": 5,
+          "visitor_rows": 10,
+          "positive_links": 15,
+          "visits": 66,
+          "measured_positive_links": 15,
+          "measured_visits": 66,
+          "carrier_plants": 5,
+          "carrier_visitors": 10,
+          "carrier_eligible": true
+        },
+        {
+          "header_row": 2,
+          "visitor_code_column": 0,
+          "plant_columns": 4,
+          "visitor_rows": 17,
+          "positive_links": 18,
+          "visits": 39,
+          "measured_positive_links": 17,
+          "measured_visits": 38,
+          "carrier_plants": 4,
+          "carrier_visitors": 16,
+          "carrier_eligible": false
+        },
+        {
+          "header_row": 2,
+          "visitor_code_column": 0,
+          "plant_columns": 6,
+          "visitor_rows": 16,
+          "positive_links": 19,
+          "visits": 94,
+          "measured_positive_links": 18,
+          "measured_visits": 93,
+          "carrier_plants": 6,
+          "carrier_visitors": 15,
+          "carrier_eligible": true
+        },
+        {
+          "header_row": 2,
+          "visitor_code_column": 0,
+          "plant_columns": 11,
+          "visitor_rows": 31,
+          "positive_links": 52,
+          "visits": 127,
+          "measured_positive_links": 50,
+          "measured_visits": 125,
+          "carrier_plants": 11,
+          "carrier_visitors": 29,
+          "carrier_eligible": true
+        },
+        {
+          "header_row": 2,
+          "visitor_code_column": 0,
+          "plant_columns": 10,
+          "visitor_rows": 21,
+          "positive_links": 28,
+          "visits": 69,
+          "measured_positive_links": 27,
+          "measured_visits": 68,
+          "carrier_plants": 10,
+          "carrier_visitors": 20,
+          "carrier_eligible": true
+        },
+        {
+          "header_row": 2,
+          "visitor_code_column": 0,
+          "plant_columns": 10,
+          "visitor_rows": 43,
+          "positive_links": 65,
+          "visits": 161,
+          "measured_positive_links": 58,
+          "measured_visits": 151,
+          "carrier_plants": 10,
+          "carrier_visitors": 39,
+          "carrier_eligible": true
+        },
+        {
+          "header_row": 2,
+          "visitor_code_column": 0,
+          "plant_columns": 5,
+          "visitor_rows": 15,
+          "positive_links": 22,
+          "visits": 123,
+          "measured_positive_links": 21,
+          "measured_visits": 122,
+          "carrier_plants": 5,
+          "carrier_visitors": 14,
+          "carrier_eligible": true
+        },
+        {
+          "header_row": 2,
+          "visitor_code_column": 0,
+          "plant_columns": 11,
+          "visitor_rows": 20,
+          "positive_links": 29,
+          "visits": 112,
+          "measured_positive_links": 28,
+          "measured_visits": 111,
+          "carrier_plants": 11,
+          "carrier_visitors": 19,
+          "carrier_eligible": true
+        }
+      ]
+    },
+    "analysis": {
+      "candidate_support": {
+        "comparisons": 215,
+        "plants": 19,
+        "site_pairs": 87,
+        "sites": 15
+      },
+      "reciprocal_counts_only": {
+        "candidate_quartets": 198,
+        "candidate_pair_types": 55,
+        "fixed_qualified_quartets": 0,
+        "fixed_qualified_pair_types": 0,
+        "qualified_plants": 0,
+        "qualified_site_pairs": 0,
+        "qualified_sites": 0,
+        "zurich_style_gate": false
+      },
+      "primary": {
+        "comparisons": 207,
+        "focal_plant_taxa": 18,
+        "site_pairs": 87,
+        "sites": 15,
+        "observed_mean_abs_log2_distance": [
+          1.5121080026356646,
+          0.5897191403877957
+        ],
+        "null_mean_abs_log2_distance": [
+          1.7114215059058238,
+          0.5949703150081408
+        ],
+        "null_minus_observed_by_trait": [
+          0.19931350327015926,
+          0.005251174620345061
+        ],
+        "joint_gain": 0.10228233894525215
+      },
+      "supported_descriptive": true,
+      "accepted_support": {
+        "comparisons": 207,
+        "plants": 18,
+        "site_pairs": 87,
+        "sites": 15
+      },
+      "site_changed_trades": [
+        10335,
+        10127,
+        11902,
+        13699,
+        21969,
+        13703,
+        10700,
+        13679,
+        8706,
+        7318,
+        9643,
+        17291,
+        15326,
+        16304,
+        6875,
+        11441
+      ],
+      "draws": 999,
+      "rejected": 8,
+      "status": "estimated_descriptive",
+      "leave_one_site": [
+        {
+          "comparisons": 179,
+          "focal_plant_taxa": 18,
+          "site_pairs": 75,
+          "sites": 14,
+          "observed_mean_abs_log2_distance": [
+            1.54896550452396,
+            0.5955775213254244
+          ],
+          "null_mean_abs_log2_distance": [
+            1.6834357582816821,
+            0.5987047256564052
+          ],
+          "null_minus_observed_by_trait": [
+            0.134470253757722,
+            0.0031272043309808284
+          ],
+          "joint_gain": 0.06879872904435141
+        },
+        {
+          "comparisons": 185,
+          "focal_plant_taxa": 17,
+          "site_pairs": 75,
+          "sites": 14,
+          "observed_mean_abs_log2_distance": [
+            1.5680592490475063,
+            0.5750437372757201
+          ],
+          "null_mean_abs_log2_distance": [
+            1.7182519437942323,
+            0.593914939584562
+          ],
+          "null_minus_observed_by_trait": [
+            0.1501926947467259,
+            0.018871202308841952
+          ],
+          "joint_gain": 0.08453194852778392
+        },
+        {
+          "comparisons": 176,
+          "focal_plant_taxa": 18,
+          "site_pairs": 75,
+          "sites": 14,
+          "observed_mean_abs_log2_distance": [
+            1.5217728652727345,
+            0.5839807412799747
+          ],
+          "null_mean_abs_log2_distance": [
+            1.7144211999097867,
+            0.5911202804667076
+          ],
+          "null_minus_observed_by_trait": [
+            0.19264833463705214,
+            0.007139539186732872
+          ],
+          "joint_gain": 0.09989393691189251
+        },
+        {
+          "comparisons": 158,
+          "focal_plant_taxa": 17,
+          "site_pairs": 74,
+          "sites": 14,
+          "observed_mean_abs_log2_distance": [
+            1.5887082376194666,
+            0.5734444145974755
+          ],
+          "null_mean_abs_log2_distance": [
+            1.7356741675199476,
+            0.6014569002636344
+          ],
+          "null_minus_observed_by_trait": [
+            0.14696592990048116,
+            0.02801248566615894
+          ],
+          "joint_gain": 0.08748920778332005
+        },
+        {
+          "comparisons": 175,
+          "focal_plant_taxa": 17,
+          "site_pairs": 75,
+          "sites": 14,
+          "observed_mean_abs_log2_distance": [
+            1.5610573310467153,
+            0.5758000423806933
+          ],
+          "null_mean_abs_log2_distance": [
+            1.7514103779630719,
+            0.5960720057551743
+          ],
+          "null_minus_observed_by_trait": [
+            0.19035304691635666,
+            0.020271963374481023
+          ],
+          "joint_gain": 0.10531250514541884
+        },
+        {
+          "comparisons": 169,
+          "focal_plant_taxa": 17,
+          "site_pairs": 73,
+          "sites": 14,
+          "observed_mean_abs_log2_distance": [
+            1.5428200102606109,
+            0.606838213667187
+          ],
+          "null_mean_abs_log2_distance": [
+            1.6995699834076472,
+            0.6097509302949089
+          ],
+          "null_minus_observed_by_trait": [
+            0.1567499731470362,
+            0.0029127166277218386
+          ],
+          "joint_gain": 0.07983134488737902
+        },
+        {
+          "comparisons": 192,
+          "focal_plant_taxa": 18,
+          "site_pairs": 78,
+          "sites": 14,
+          "observed_mean_abs_log2_distance": [
+            1.4130767495362067,
+            0.5829711914833772
+          ],
+          "null_mean_abs_log2_distance": [
+            1.7184672240686991,
+            0.587786237011835
+          ],
+          "null_minus_observed_by_trait": [
+            0.30539047453249224,
+            0.004815045528457803
+          ],
+          "joint_gain": 0.15510276003047502
+        },
+        {
+          "comparisons": 183,
+          "focal_plant_taxa": 17,
+          "site_pairs": 73,
+          "sites": 14,
+          "observed_mean_abs_log2_distance": [
+            1.5450622202688649,
+            0.591051522886483
+          ],
+          "null_mean_abs_log2_distance": [
+            1.6473705896411974,
+            0.5940838977390716
+          ],
+          "null_minus_observed_by_trait": [
+            0.10230836937233279,
+            0.0030323748525884634
+          ],
+          "joint_gain": 0.052670372112460624
+        },
+        {
+          "comparisons": 193,
+          "focal_plant_taxa": 17,
+          "site_pairs": 78,
+          "sites": 14,
+          "observed_mean_abs_log2_distance": [
+            1.4461527990283702,
+            0.5997905532892238
+          ],
+          "null_mean_abs_log2_distance": [
+            1.7002498010984868,
+            0.5933267301730673
+          ],
+          "null_minus_observed_by_trait": [
+            0.25409700207011654,
+            -0.006463823116156577
+          ],
+          "joint_gain": 0.12381658947697999
+        },
+        {
+          "comparisons": 200,
+          "focal_plant_taxa": 15,
+          "site_pairs": 81,
+          "sites": 14,
+          "observed_mean_abs_log2_distance": [
+            1.4893985611069092,
+            0.6064450135850481
+          ],
+          "null_mean_abs_log2_distance": [
+            1.648011810468384,
+            0.5981969612026
+          ],
+          "null_minus_observed_by_trait": [
+            0.1586132493614753,
+            -0.008248052382448027
+          ],
+          "joint_gain": 0.07518259848951364
+        },
+        {
+          "comparisons": 177,
+          "focal_plant_taxa": 17,
+          "site_pairs": 74,
+          "sites": 14,
+          "observed_mean_abs_log2_distance": [
+            1.567158644829112,
+            0.5979223994577874
+          ],
+          "null_mean_abs_log2_distance": [
+            1.7410995969023508,
+            0.5881607035856887
+          ],
+          "null_minus_observed_by_trait": [
+            0.17394095207323895,
+            -0.009761695872098788
+          ],
+          "joint_gain": 0.08208962810057008
+        },
+        {
+          "comparisons": 174,
+          "focal_plant_taxa": 16,
+          "site_pairs": 74,
+          "sites": 14,
+          "observed_mean_abs_log2_distance": [
+            1.4571507457387871,
+            0.6041935231047555
+          ],
+          "null_mean_abs_log2_distance": [
+            1.7318662691491944,
+            0.5797152154616483
+          ],
+          "null_minus_observed_by_trait": [
+            0.27471552341040767,
+            -0.024478307643107065
+          ],
+          "joint_gain": 0.1251186078836503
+        },
+        {
+          "comparisons": 166,
+          "focal_plant_taxa": 17,
+          "site_pairs": 74,
+          "sites": 14,
+          "observed_mean_abs_log2_distance": [
+            1.5436649301467842,
+            0.5415921391651091
+          ],
+          "null_mean_abs_log2_distance": [
+            1.7319166472841512,
+            0.5878868622259383
+          ],
+          "null_minus_observed_by_trait": [
+            0.18825171713736727,
+            0.046294723060829185
+          ],
+          "joint_gain": 0.11727322009909823
+        },
+        {
+          "comparisons": 183,
+          "focal_plant_taxa": 18,
+          "site_pairs": 77,
+          "sites": 14,
+          "observed_mean_abs_log2_distance": [
+            1.5011338341999108,
+            0.5855099186611894
+          ],
+          "null_mean_abs_log2_distance": [
+            1.7002150381771965,
+            0.599173353046702
+          ],
+          "null_minus_observed_by_trait": [
+            0.1990812039772859,
+            0.013663434385512707
+          ],
+          "joint_gain": 0.1063723191813993
+        },
+        {
+          "comparisons": 181,
+          "focal_plant_taxa": 18,
+          "site_pairs": 75,
+          "sites": 14,
+          "observed_mean_abs_log2_distance": [
+            1.5226409085517592,
+            0.591095534378604
+          ],
+          "null_mean_abs_log2_distance": [
+            1.7108789577350454,
+            0.5912469566451698
+          ],
+          "null_minus_observed_by_trait": [
+            0.18823804918328685,
+            0.00015142226656591115
+          ],
+          "joint_gain": 0.09419473572492638
+        }
+      ],
+      "both_exclusive_ge2_descriptive": {
+        "comparisons": 112,
+        "focal_plant_taxa": 16,
+        "site_pairs": 67,
+        "sites": 15,
+        "observed_mean_abs_log2_distance": [
+          1.602814762530384,
+          0.579314206232779
+        ],
+        "null_mean_abs_log2_distance": [
+          1.750251841788867,
+          0.5944513234862503
+        ],
+        "null_minus_observed_by_trait": [
+          0.14743707925848332,
+          0.015137117253471333
+        ],
+        "joint_gain": 0.08128709825597732
+      }
+    },
+    "scope": "One independent measured-taxon field campaign; Chacoff-style joint same-plant conditional distance, reciprocal geometry counts only, no population or causal inference."
+  }
+}

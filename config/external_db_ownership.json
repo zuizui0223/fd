@@ -93,6 +93,7 @@
     "README.md",
     "config/external_db_ownership.json",
     "config/external_emln_spatial_source_manifest_20261128.json",
+    "docs/DOPI_SOURCE_READINESS_RESULT_20261202.md",
     "docs/EXTERNAL_ABSOLUTE_ALIGNMENT_GEOMETRY_20261201.md",
     "docs/EXTERNAL_BEE_EVIDENCE_SYNTHESIS_20261130.md",
     "docs/EXTERNAL_BEE_INTEGRATED_MANUSCRIPT_20261201.md",
@@ -269,6 +270,8 @@
     "results/20261201_external_zurich/normalized_alignment_from_verified_job_log.json",
     "results/20261201_external_zurich/normalized_allometry_from_verified_job_log.json",
     "results/20261201_external_zurich/proboscis_allometry_from_verified_job_log.json",
+    "results/20261202_external_grass_dopi_readiness/dopi_counts_from_verified_job_log.json",
+    "results/20261202_external_grass_dopi_readiness/grass_case_from_verified_job_log.json",
     "results/20261202_external_grass_dopi_readiness/grass_schema_from_verified_job_log.json",
     "results/20261202_external_na_measured_intake/attempt1_from_verified_job_log.json",
     "results/20261202_external_na_measured_intake/attempt2_from_verified_job_log.json",
@@ -1301,7 +1304,9 @@
     "paths": [
       "scripts/external_grass_dopi_readiness.py",
       ".github/workflows/external-grass-dopi-readiness.yml",
-      "docs/EXTERNAL_GRASS_DOPI_READINESS_20261202.md"
+      "docs/EXTERNAL_GRASS_DOPI_READINESS_20261202.md",
+      "results/20261202_external_grass_dopi_readiness/dopi_counts_from_verified_job_log.json",
+      "docs/DOPI_SOURCE_READINESS_RESULT_20261202.md"
     ]
   },
   "external_grass_measured_case_20261202": {
@@ -1310,7 +1315,8 @@
       "scripts/external_grass_measured_case.py",
       ".github/workflows/external-grass-measured-case.yml",
       "docs/EXTERNAL_GRASS_MEASURED_CASE_20261202.md",
-      "results/20261202_external_grass_dopi_readiness/grass_schema_from_verified_job_log.json"
+      "results/20261202_external_grass_dopi_readiness/grass_schema_from_verified_job_log.json",
+      "results/20261202_external_grass_dopi_readiness/grass_case_from_verified_job_log.json"
     ]
   }
 }
