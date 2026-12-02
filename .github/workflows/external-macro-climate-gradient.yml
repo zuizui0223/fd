@@ -1,0 +1,27 @@
+name: External macro climatic gradient of roster concentration
+on:
+  pull_request:
+    paths:
+      - scripts/external_macro_climate_gradient.py
+      - .github/workflows/external-macro-climate-gradient.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  macro:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install numpy pandas scipy pyshp pyproj "shapely>=2,<3"
+      - run: python scripts/check_external_source_boundary.py
+      - run: python scripts/external_macro_climate_gradient.py --self-test
+      - run: OPENBLAS_NUM_THREADS=1 python -u scripts/external_macro_climate_gradient.py --out /tmp/climate_gradient.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: external-macro-climate-gradient
+          path: /tmp/climate_gradient.json
+          if-no-files-found: error
