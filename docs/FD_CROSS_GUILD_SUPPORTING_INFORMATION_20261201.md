@@ -59,3 +59,5 @@ The one eligible network is an illustration of a different estimand; 16/17 fail 
 - [Whole-roster morphology versus climate concentration](EXTERNAL_MACRO_ROSTER_CLIMATE_SPACE_20261202.md): supported paired differential .156824, same coverage margins and both axes; descriptive joint-bin coverage, no climate equivalence. Main and S2.
 
 - [Nested genus-by-coverage morphology-climate allocation](EXTERNAL_MACRO_ROSTER_GENUS_CLIMATE_20261202.md): supported direct A, residual uncertain; main/S2, no causal or equivalence claim.
+
+- [Species-pool relative genus coherence](EXTERNAL_MACRO_SPECIES_POOL_GENUS_COHERENCE_20261202.md): supported family-conditioned D .322517, 770 species, five of six family means positive; main/S2, no evolutionary or measured-response claim.

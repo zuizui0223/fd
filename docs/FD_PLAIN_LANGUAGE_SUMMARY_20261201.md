@@ -6,6 +6,8 @@ Using published European records, we found that different bee species visiting t
 
 In hypothetical losses of recorded bee species, remaining partners tended to be closer in size than expected from rearranging links. When species within a genus were instead assumed to disappear together, plants were more likely to lose all recorded visitors than under the rearranged reference. This illustrates why similar-looking visitors need not provide independent backups; we did not measure actual correlated losses.
 
+Across the broader pool of European bee species for which size and distribution data were available, members of the same genus were more similar in body size than in the annual temperatures of their recorded ranges, relative to their families. This helps explain the difference between size and climatic concentration in flower visitor groups. It does not establish how species actually respond to environmental change.
+
 A separate measured study in South Africa showed smaller joint body and mouthpart distances among different visitors to the same plant, particularly for mouthpart length. The same comparison in an Argentine study gave the opposite result, so this pattern is not universal.
 
 We found a related pattern in hummingbirds, for which earlier work has shown that bills and flowers often match in length. In larger recorded communities, birds visiting the same plant tended to have more similar bill lengths than expected from rearranging links.
