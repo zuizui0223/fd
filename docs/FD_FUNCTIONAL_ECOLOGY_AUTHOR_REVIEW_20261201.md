@@ -115,3 +115,7 @@ At f4dad632481682c1e02526c443779d6e72543958 all seven listed CI runs passed. Abs
 ## Genus-count reference
 
 All eight workflows at 68e364998f0f0e638a46bc8be37616f9f385de35 passed. Verified nested reference run 46843712411: F−Q .098576 [.052109,.146480] (96.3% arithmetic share), Q−O .003782 [−.005588,.013372]. Same 2,724 records; original absolute and risk means replayed. Archive job-log aggregate, output ZIP bytes not independently checked. Main/S2 and claim hierarchy updated; no new figures. Register one direct within-site exact-degree association contrast before outcome. No causal tradeoff, submission or merge. Fresh manuscript build pending.
+
+## Direct matched loss-coupling boundary
+
+Verified run 46851980276, job 143358741945: all parent replays, empirical execution and upload succeeded. Matched validation score .254473 vs .259078, difference −.004605 [−.163346,.154012]; no support for stronger coupling. Preserve all non-support panels and positive marginal effects. Main/S2 and claim freeze updated. Aggregate reconstructed from successful job log, ZIP bytes not independently checked. New branch separates the registered seasonal co-nonrecording study from the failed virtual-tradeoff test; no rescue, no changes to previous support or other repositories. New build pending; no submission or main merge.

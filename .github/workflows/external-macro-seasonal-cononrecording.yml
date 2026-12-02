@@ -1,0 +1,27 @@
+name: External macro observed seasonal co-nonrecording
+on:
+  pull_request:
+    paths:
+      - scripts/external_macro_seasonal_cononrecording.py
+      - .github/workflows/external-macro-seasonal-cononrecording.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  macro:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install numpy pandas
+      - run: python scripts/check_external_source_boundary.py
+      - run: python scripts/external_macro_seasonal_cononrecording.py --self-test
+      - run: OPENBLAS_NUM_THREADS=1 python -u scripts/external_macro_seasonal_cononrecording.py --out /tmp/seasonal_cononrecording.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: external-macro-seasonal-cononrecording
+          path: /tmp/seasonal_cononrecording.json
+          if-no-files-found: error

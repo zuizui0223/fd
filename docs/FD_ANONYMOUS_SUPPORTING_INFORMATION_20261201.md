@@ -71,6 +71,19 @@ Use identical original full-margin draw banks and separately seed independent wi
 
 Primary 602 site-years, 436 plants, 235 genera, 33 studies, 15 components; all 9,999 crossed draws valid, leave-component [.080192,.111642], leave-genus [.093113,.102424]. Validation 1,541 movable and 2,923 fixed genus blocks, 12 frozen sites among 603 with core rosters before exact focal-name screen. 2,559,075 changes, median nested split-half gap .003496, weighted changing-roster fraction .917588. Primary arithmetic allocation fraction .963051; Q−O uncertain, not equivalence. Risk O=Q=.237121, F=.204303. Both original positive gains occur together in 1,244/2,724 records, weighted .449440; no covariance inference. Source and parent replay exact. The loss scenario remains hypothetical and no observed function or response diversity is estimated.
 
+### Direct site- and degree-matched loss coupling
+
+Within each study/year/site/exact-degree stratum with at least two eligible plants (degree>=3), define the unordered pair score as sign(B_j−B_i) sign(R_i−R_j), where B is the independent-loss conditional nearest gap and R the genus-synchronous complete loss probability at p=.50. Ties within 10⁻¹² contribute zero, not excluded. The focal plant score averages all other plants of the stratum; compare observed score to mean scores of the same matched plants computed jointly within each of the original 399 full-margin draws. Hierarchical weights and original 9,999 crossed component × focal genus sensitivity; shared counterpart genera may remain a dependence limitation. The score is not a tau-b or an unweighted pair count. Primary positive observed-minus-reference with original support/deletion gates.
+
+| Panel | Records | Observed | Reference | Difference [crossed range] |
+|---|---:|---:|---:|---:|
+| Validation | 1,597 | .254473 | .259078 | −.004605 [−.163346,.154012] |
+| Degree>=4 | 858 | .315317 | .192267 | .123051 [−.023482,.289398] |
+| Exclude discovery-linked groups | 1,301 | .229782 | .273985 | −.044203 [−.203515,.159884] |
+| Discovery | 357 | .170921 | .116892 | .054029 [−.108353,.268629] |
+
+Validation 599 strata, 1,710 unordered pairs, 157 all-risk-tied strata; 1,127 unmatched parent records; 366 site-years, 372 plants, 204 genera, 30 studies/15 linked groups. All crossed draws valid; leave-group [−.034289,.046765], leave-genus [−.012255,.015535], median split-half gap .040892. All source and parent replay checks passed. Matched absolute gap gain .112226 and synchronous risk excess .033129 are descriptive means. No stronger-than-reference coupling supported, no inference of equivalence. The positive observed score is descriptive, not a test versus zero.
+
 ## Appendix S3. Reciprocal plant identities
 
 Two plant species occurring at the same two sites within a study-year form a quartet of visitor rosters. Remove from all four the union of species shared between sites on either focal plant. Require all four residual rosters to be nonempty. Average absolute log2 ITD distances for A1–A2 and B1–B2 (same), then A1–B2 and B1–A2 (exchanged). Gain G is exchanged minus same; divide by exchanged distance for a relative reduction. Site pairs, plant pairs, years and surveys are averaged hierarchically. Component bootstrap intervals condition on sampled plants; the quartet records are not independent replicates.
