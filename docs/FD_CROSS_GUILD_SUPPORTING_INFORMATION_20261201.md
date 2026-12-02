@@ -41,3 +41,5 @@ The one eligible network is an illustration of a different estimand; 16/17 fail 
 - Natural-community measured cases: [Grass protocol and result](EXTERNAL_GRASS_MEASURED_CASE_20261202.md), [Chacoff adverse result](EXTERNAL_EMLN_TRAIT_TURNOVER_20261128.md). Both in article Results; source and conditional support details in S6. [DoPI source readiness](EXTERNAL_GRASS_DOPI_READINESS_20261202.md), [verified counts](../results/20261202_external_grass_dopi_readiness/dopi_counts_from_verified_job_log.json): not an ecological effect, pending original-study and direct-method audit.
 
 - Original macroanalysis: [hypothetical visitor loss and nearest morphology gap](EXTERNAL_MACRO_TRAIT_LOSS_BUFFERING_20261202.md). Supported absolute conditional gap, structural no-partner probability separate; result in main text and S2. Not a new field source or extinction forecast.
+
+- [Scale-normalized virtual-loss spacing](EXTERNAL_MACRO_TRAIT_LOSS_SHAPE_20261202.md): registered positive diagnostic unsupported, absolute gain retained; main Results and S2.
