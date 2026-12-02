@@ -62,6 +62,7 @@
     ".github/workflows/external-hummingbird-two-bird-orientation.yml",
     ".github/workflows/external-hummingbird-v2-intake.yml",
     ".github/workflows/external-izu-figshare-intake.yml",
+    ".github/workflows/external-north-american-measured-intake.yml",
     ".github/workflows/external-nz-plant-label-audit.yml",
     ".github/workflows/external-nz-seed-alignment.yml",
     ".github/workflows/external-nz-zenodo-intake.yml",
@@ -144,6 +145,7 @@
     "docs/EXTERNAL_HUMMINGBIRD_V2_INTAKE_20261201.md",
     "docs/EXTERNAL_IZU_MORPHOLOGY_BRIDGE_20261201.md",
     "docs/EXTERNAL_NORMALIZED_PLANT_ALIGNMENT_20261201.md",
+    "docs/EXTERNAL_NORTH_AMERICAN_MEASURED_INTAKE_20261202.md",
     "docs/EXTERNAL_NZ_SEED_CASE_20261130.md",
     "docs/EXTERNAL_RECIPROCAL_VISITOR_GENUS_20261202.md",
     "docs/EXTERNAL_SOURCE_RESEARCH_INDEX.md",
@@ -331,6 +333,7 @@
     "scripts/external_hummingbird_two_bird_orientation.py",
     "scripts/external_hummingbird_v2_intake.py",
     "scripts/external_izu_figshare_intake.py",
+    "scripts/external_north_american_measured_intake.py",
     "scripts/external_nz_plant_label_audit.py",
     "scripts/external_nz_seed_alignment.py",
     "scripts/external_nz_zenodo_intake.py",
@@ -1272,6 +1275,14 @@
       ".github/workflows/external-reciprocal-visitor-genus.yml",
       "docs/EXTERNAL_RECIPROCAL_VISITOR_GENUS_20261202.md",
       "results/20261202_external_reciprocal_visitor_genus/reciprocal_visitor_genus_from_verified_job_log.json"
+    ]
+  },
+  "external_north_american_measured_intake_20261202": {
+    "scope": "Public original North American measured visitor dataset source and necessary support audit only; no ecological outcome or own flora.",
+    "paths": [
+      "scripts/external_north_american_measured_intake.py",
+      ".github/workflows/external-north-american-measured-intake.yml",
+      "docs/EXTERNAL_NORTH_AMERICAN_MEASURED_INTAKE_20261202.md"
     ]
   }
 }
