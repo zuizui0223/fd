@@ -53,3 +53,5 @@ The one eligible network is an illustration of a different estimand; 16/17 fail 
 - [Observed seasonal co-nonrecording](EXTERNAL_MACRO_SEASONAL_CONONRECORDING_20261202.md): all registered temporal support gates failed before effect calculation (validation 50 transitions, three linked groups, one movable group); no empirical synchrony claim. Full support ledger retained.
 
 - [Climatic affinity of morphology-selected candidates](EXTERNAL_MACRO_CLIMATIC_BACKUP_20261202.md): executed STI primary unsupported; sample gate passed, original coverage and native SCI descriptive results retained. Main interpretation boundary and S2; occurrence summaries, not measured responses.
+
+- [Recorded climate distributions of morphological backups](EXTERNAL_MACRO_CLIMATE_DISTRIBUTION_20261202.md): modest supported thermal W1 contrast (2.06%); source and support, unchanged width difference, discovery uncertainty and prior STI non-support retained. Main text and S2.

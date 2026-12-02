@@ -14,7 +14,7 @@ from urllib.error import HTTPError,URLError
 
 ROOT=Path(__file__).resolve().parents[1]
 MAN=ROOT/"docs/EXTERNAL_BEE_INTEGRATED_MANUSCRIPT_20261201.md"
-DATA_DOIS=["10.5281/zenodo.15183272","10.5281/zenodo.18032357","10.16904/envidat.676","10.5281/zenodo.16760450","10.5061/dryad.5qfttdz9q","10.5061/dryad.fb96h"]
+DATA_DOIS=["10.5281/zenodo.15183272","10.5281/zenodo.18032357","10.16904/envidat.676","10.5281/zenodo.16760450","10.5061/dryad.5qfttdz9q","10.5061/dryad.fb96h","10.5061/dryad.5tb2rbp8n"]
 DOI=re.compile(r"https://doi.org/(10\.\d{4,9}/[^\s;]+)")
 def clean(x):
     return html.unescape(re.sub(r"<[^>]+>","",str(x))).strip()
@@ -57,12 +57,12 @@ def parse_refs(text):
         if not year:raise ValueError("Reference year unresolved")
         title=(line[:year.start()].rstrip(". ") if doi=="10.1111/geb.70054" else line[year.end():].split(" *",1)[0].rstrip(". "))
         rows.append({"doi":doi,"draft_year":int(year[1]),"draft_title":title,"draft_author_label":line[:year.start()].strip()})
-    assert len(rows)==len({r["doi"] for r in rows})==25
+    assert len(rows)==len({r["doi"] for r in rows})==26
     return rows
 def self_test():
     assert norm("plant–pollinator") == norm("plant-pollinator")
     assert norm("A &amp; B")==norm("A & B")
-    assert len(parse_refs(MAN.read_text()))==25
+    assert len(parse_refs(MAN.read_text()))==26
     print("FD_EDITORIAL_REFERENCE_SELF_TEST_PASS",flush=True)
 def main():
     p=argparse.ArgumentParser();p.add_argument("--self-test",action="store_true");p.add_argument("--out",type=Path);a=p.parse_args()

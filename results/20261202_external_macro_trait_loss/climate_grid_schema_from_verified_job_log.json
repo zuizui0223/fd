@@ -1,0 +1,177 @@
+{
+  "receipt": {
+    "run_id": 46861425048,
+    "job_id": 143391433125,
+    "head_sha": "23d8b18e3b464387675f1453e6ec1eeb994ebd13",
+    "artifact_id": 15593931045,
+    "artifact_reported_digest": "sha256:53095baac5036e93beb5ae9a5520f304507d8479dfe67f2fa73d6ae2918ff9c5",
+    "artifact_size_bytes": 50525,
+    "archive_bytes_independently_checked": false,
+    "result_source": "successful job log, compact aggregate selection; full schema inventory in original workflow artifact"
+  },
+  "result": {
+    "status": "schema_audited",
+    "source": {
+      "doi": "10.5061/dryad.5tb2rbp8n",
+      "version_id": "229629",
+      "version": 4,
+      "publication_date": "2023-04-12",
+      "license": "https://spdx.org/licenses/CC0-1.0.html",
+      "metadata_sha256": "5618a73fe2d5d050d794a19c1ed0b33f86237398cc47609502c103148b99f0bd",
+      "files_metadata_sha256": "ff22e2f2daf9723a11a1b9812861481bb305f21122706cf80a0ab1bb488a0cee",
+      "files_metadata_page_sha256": [
+        "ff22e2f2daf9723a11a1b9812861481bb305f21122706cf80a0ab1bb488a0cee"
+      ],
+      "archive_bytes": 101473625,
+      "member_pins": {
+        "Aggregated_Data.csv": {
+          "sha256": "13db98622515f3db172cf429682f307ce6f7170916d2759f65131932feac8bb2",
+          "bytes": 26851198,
+          "publisher_digest_verified": true
+        },
+        "Aggregated_Data_GBIF.csv": {
+          "sha256": "9748c25cb6572cac5a2543c4600d304c5689086f2f330d3a229c3cc58d0e8005",
+          "bytes": 12725617,
+          "publisher_digest_verified": true
+        },
+        "Aggregated_Data_STEP.csv": {
+          "sha256": "e1036b895e11dc6abf27f06d21a53fd93b4be60759a808d953f6255ae8cd4d2f",
+          "bytes": 26013901,
+          "publisher_digest_verified": true
+        },
+        "Grid.dbf": {
+          "sha256": "780c3512665737a621720b7ac08c6b8d0b2d8b462fcc7c8f0f064ca8ebca8d6c",
+          "bytes": 3818001,
+          "publisher_digest_verified": true
+        },
+        "Grid.prj": {
+          "sha256": "da5ba59a3aab0d7f6ee209750f35a3642f308afee1f6313cee3707ef7a62c18b",
+          "bytes": 380,
+          "publisher_digest_verified": true
+        },
+        "centroid.dbf": {
+          "sha256": "01f1c19e23570d872b10ed6ef149d181642c45229df4e84912e800f0522539fc",
+          "bytes": 224641,
+          "publisher_digest_verified": true
+        },
+        "centroid.shp": {
+          "sha256": "efd667784f479d2d38e273cb4eedb71aeeaf294e885fc7fc607dd4a57db1d4ae",
+          "bytes": 251624,
+          "publisher_digest_verified": true
+        },
+        "centroid.shx": {
+          "sha256": "9fe55ee7e1377f8243ff7f4cd04518131725a03990ef3801fbe9f3087147c48f",
+          "bytes": 71964,
+          "publisher_digest_verified": true
+        },
+        "centroid.prj": {
+          "sha256": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4",
+          "bytes": 145,
+          "publisher_digest_verified": true
+        },
+        "Diversity_Env_All.csv": {
+          "sha256": "9c74b779bd11423494583417a17f86b2bb0d058bed41eb409d7dca8e4538d170",
+          "bytes": 10489138,
+          "publisher_digest_verified": true
+        },
+        "Diversity_Env_All_pred.csv": {
+          "sha256": "165992a89c5acb50f820dc7adfc27f197a7d44906641cdab38caf83dd53228c7",
+          "bytes": 1841900,
+          "publisher_digest_verified": true
+        },
+        "README.md": {
+          "sha256": "f01a442f9c99cc1a128a63544958ec78462f48e3689a0cf304470688066a98b5",
+          "bytes": 7917,
+          "publisher_digest_verified": true
+        },
+        "Data_Aggregation_Cleaning.R": {
+          "sha256": "0a77480d3ada12cee67f754c6ca78b919cf8b0ef170869c2d708484b3518a7e9",
+          "bytes": 12300,
+          "publisher_digest_verified": true
+        },
+        "Modelling_Script.R": {
+          "sha256": "fd2f410342ad6b77b91980a1adf89078a29c0ab516161741242259225b723a50",
+          "bytes": 48235,
+          "publisher_digest_verified": true
+        }
+      }
+    },
+    "combined_matrix": {
+      "rows": 8809,
+      "species_columns": 1515,
+      "layer": {
+        "nonmissing": 8809,
+        "distinct": 8809,
+        "numeric_finite": 8809,
+        "numeric_range": [
+          11235,
+          42905
+        ]
+      },
+      "all_species_numeric_complete": true,
+      "min_count": 0,
+      "max_count": 20814
+    },
+    "gbif_rows": 6016,
+    "step_rows": 8755,
+    "grid_rows": 8983,
+    "climate_rows": 8809,
+    "climate_columns": {
+      "layer": {
+        "nonmissing": 8809,
+        "distinct": 8809,
+        "numeric_finite": 8809,
+        "numeric_range": [
+          11235,
+          42905
+        ]
+      },
+      "Bio1_ME": {
+        "nonmissing": 8809,
+        "distinct": 8803,
+        "numeric_finite": 8809,
+        "numeric_range": [
+          -3.90197110176086,
+          19.02464
+        ]
+      },
+      "Bi12_ME": {
+        "nonmissing": 8809,
+        "distinct": 8804,
+        "numeric_finite": 8809,
+        "numeric_range": [
+          210.0089,
+          3444.76831054688
+        ]
+      },
+      "NYears": {
+        "nonmissing": 8809,
+        "distinct": 129,
+        "numeric_finite": 8809,
+        "numeric_range": [
+          1,
+          155
+        ]
+      },
+      "Abun": {
+        "nonmissing": 8809,
+        "distinct": 1199,
+        "numeric_finite": 8809,
+        "numeric_range": [
+          1,
+          43056
+        ]
+      }
+    },
+    "readme_climate_definitions": [
+      "1. Aggregated_Data.csv – full community matrix used in analysis",
+      "3. Synonyms and corrections version 3 - 2022-09-30 – IslandSpecies.csv – list of endemic island species not included in mainland analysis to remove from raw data sources",
+      "Layer – GRID reference number",
+      "NYears – number of years sampled",
+      "Sources: http://worldclim.org/version2; https://land.copernicus.vgt.vito.be/PDF/datapool/Vegetation/Indicators/NDVI_1km_V2/; http://envirem.github.io/; https://cgiarcsi.community/data/global-aridity-and-pet-database/; https://cgiarcsi.community/data/global-aridity-and-pet-database/; https://figshare.com/articles/Global_High-Resolution_Soil-Water_Balance/7707605/3",
+      "Bio1 – Annual Mean Temperature (°C)",
+      "Bi12 – Annual Precipitation (mm)"
+    ],
+    "scope": "No ecological effects. No species-level table or raw coordinates exported."
+  }
+}
