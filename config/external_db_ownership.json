@@ -76,6 +76,7 @@
     ".github/workflows/external-nz-zenodo-intake.yml",
     ".github/workflows/external-nz-zenodo-seed.yml",
     ".github/workflows/external-olympus-original-overlap.yml",
+    ".github/workflows/external-reciprocal-lineage-shock.yml",
     ".github/workflows/external-reciprocal-visitor-genus.yml",
     ".github/workflows/external-wang-nhm-trait-bridge.yml",
     ".github/workflows/external-zurich-envidat-intake.yml",
@@ -167,6 +168,7 @@
     "docs/EXTERNAL_NORTH_AMERICAN_MEASURED_INTAKE_20261202.md",
     "docs/EXTERNAL_NZ_SEED_CASE_20261130.md",
     "docs/EXTERNAL_OLYMPUS_ORIGINAL_OVERLAP_20261202.md",
+    "docs/EXTERNAL_RECIPROCAL_LINEAGE_SHOCK_20261203.md",
     "docs/EXTERNAL_RECIPROCAL_VISITOR_GENUS_20261202.md",
     "docs/EXTERNAL_SOURCE_RESEARCH_INDEX.md",
     "docs/EXTERNAL_ZURICH_EUROPEAN_PROVENANCE_20261201.md",
@@ -296,6 +298,7 @@
     "results/20261202_external_olympus_overlap/attempt1_from_verified_job_log.json",
     "results/20261202_external_olympus_overlap/attempt2_from_verified_job_log.json",
     "results/20261202_external_reciprocal_visitor_genus/reciprocal_visitor_genus_from_verified_job_log.json",
+    "results/20261203_external_reciprocal_lineage_shock/verified_job_log.json",
     "scripts/audit_mdd_bat_diet_metadata.py",
     "scripts/bat_mdd_synonym_audit.py",
     "scripts/build_external_fd_review_package.py",
@@ -377,6 +380,7 @@
     "scripts/external_nz_zenodo_intake.py",
     "scripts/external_nz_zenodo_seed_run.py",
     "scripts/external_olympus_original_overlap.py",
+    "scripts/external_reciprocal_lineage_shock.py",
     "scripts/external_reciprocal_visitor_genus.py",
     "scripts/external_wang_nhm_trait_bridge.py",
     "scripts/external_zurich_envidat_intake.py",
@@ -1406,6 +1410,15 @@
       "scripts/external_bidirectional_common_rank_null.py",
       ".github/workflows/external-bidirectional-common-rank-null.yml",
       "docs/EXTERNAL_BIDIRECTIONAL_COMMON_RANK_NULL_20261202.md"
+    ]
+  },
+  "external_reciprocal_lineage_shock_20261203": {
+    "scope": "Pinned external common plant–bee carrier only; exact hypothetical genus-shock retention and within-roster placement expectation; no own inputs, actual loss or manuscript edit.",
+    "paths": [
+      "scripts/external_reciprocal_lineage_shock.py",
+      ".github/workflows/external-reciprocal-lineage-shock.yml",
+      "docs/EXTERNAL_RECIPROCAL_LINEAGE_SHOCK_20261203.md",
+      "results/20261203_external_reciprocal_lineage_shock/verified_job_log.json"
     ]
   }
 }
