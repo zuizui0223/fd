@@ -1,0 +1,115 @@
+{
+  "receipt": {
+    "run_id": 46818697319,
+    "job_id": 143246692882,
+    "head_sha": "3293e3b93df0593d1674fcecb6d91d966b4eafb6",
+    "artifact_id": 15574029748,
+    "artifact_reported_digest": "sha256:1af961f99343cc311bd32938760df91d70abcc4886cf8370edceb8e6bf803025",
+    "archive_bytes_independently_checked": false
+  },
+  "result": {
+    "original_member_pins": {
+      "Decoding_Plants.xlsx": "699f01f96c09cdc986bb6bcb2d524b523073ef212d5ac4ca9021ccd9328679ad",
+      "Decoding_Pollinators.xlsx": "f440e04d3b6b2962f92ed732e6cb72eccc8d7d3be59d9d0c846c0218ad8d1f79",
+      "Raw_network_data.xlsx": "16a4b0d6cf8a1103fbcd8f94c395261b364f40e2d79cfe78e2fc73788e2460ca",
+      "README_Dataset_Olympus_Pollinators.txt": "2a76b1732e998eb15555c20075d243c99de9e87531472dafa528d9fc7678195a",
+      "Site_info.xlsx": "ec3da7e00628a3c1f9a61115ad21cfd480b453ce5d5e9a755a87b98862eedf05"
+    },
+    "original_counts": {
+      "raw_rows": 2779,
+      "plant_decoder_rows": 163,
+      "visitor_decoder_rows": 333,
+      "site_rows": 10,
+      "unmatched_plant_code_rows": 0,
+      "unmatched_visitor_code_rows": 0,
+      "unmatched_site_code_rows": 0,
+      "positive_abundance_rows": 2779,
+      "sum_positive_reported_abundance": 6970,
+      "all_site_years": 30,
+      "exact_plant_rows": 0,
+      "exact_visitor_rows": 0,
+      "exact_both_rows": 0,
+      "ambiguous_bombus_exact_names_rows": 0,
+      "honeybee_exact_rows": 0,
+      "exact_unambiguous_links": 0
+    },
+    "status": "counts_only",
+    "parent_pins": {
+      "Interaction_data.csv.gz": {
+        "sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+        "expected_sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+        "bytes": 2374060,
+        "git_blob": "6e639d4af81feee76eefa6804622f8b901c39feb"
+      },
+      "Metadata.csv": {
+        "sha256": "adb396f31e7e7e3257425872b92d56c1051ca05849c6228a39675a71364d4833",
+        "expected_sha256": null,
+        "bytes": 28483,
+        "git_blob": "f9708e2f2b142ab2437a8be9d16e33aaefdef0ed"
+      }
+    },
+    "trait_pins": {
+      "archive_sha256": "b6e6b2c0b9f4c348e11185382d3f604610d1aad4181b0088b18a146f6180f782",
+      "dwc_taxon_core_bees_hoverflies.csv": {
+        "sha256": "17e487ecfe775858b786ca0e4e0e60529d5b7adfc670d18bde00d8f2ee193a2c",
+        "encoding": "utf-8-sig"
+      },
+      "dwc_mof_bees_hoverflies.csv": {
+        "sha256": "4c8f13913775483d458ed5e4f7946e6518873ed3b455a209b775bfa9c1cc310d",
+        "encoding": "cp1252"
+      },
+      "trait_metadata.csv": {
+        "sha256": "fae52c364472e36958e49864d509fb3e8c7828aee8b795ae6a4c7ce470292378",
+        "encoding": "utf-8-sig"
+      }
+    },
+    "overlap": [
+      {
+        "radius_km": 2,
+        "original_site_years": 30,
+        "original_site_years_near_parent": 0,
+        "parent_study_coordinate_years_near_original": 0,
+        "parent_studies_near_original": 0,
+        "site_year_candidate_pairs": 0,
+        "pairs_with_at_least_one_exact_link": 0,
+        "sum_exact_link_intersections": 0,
+        "distinct_original_binary_links_matched": 0,
+        "distinct_parent_binary_links_matched": 0
+      },
+      {
+        "radius_km": 20,
+        "original_site_years": 30,
+        "original_site_years_near_parent": 0,
+        "parent_study_coordinate_years_near_original": 0,
+        "parent_studies_near_original": 0,
+        "site_year_candidate_pairs": 0,
+        "pairs_with_at_least_one_exact_link": 0,
+        "sum_exact_link_intersections": 0,
+        "distinct_original_binary_links_matched": 0,
+        "distinct_parent_binary_links_matched": 0
+      }
+    ],
+    "carrier": {
+      "carrier_rows": 0,
+      "carrier_visitors": 0,
+      "carrier_plants": 0,
+      "carrier_site_years": 0,
+      "geometry": {
+        "carrier_coordinate_years": 0,
+        "source_years_with_at_least_two_carrier_sites": 0,
+        "same_plant_two_sided_candidates": 0,
+        "reciprocal_quartets": 0,
+        "reciprocal_source_year_site_pairs": 0,
+        "reciprocal_doi_sources": 0,
+        "reciprocal_plant_species": 0,
+        "reciprocal_plant_genera": 0,
+        "skipped_source_years_over_site_cap": 0,
+        "skipped_carrier_sites": 0,
+        "largest_source_quartets": 0,
+        "necessary_doi_count_gate": false,
+        "interpretation": "Necessary geometry only; DOI count is not independent group count, coordinates are not certified sampled sites."
+      }
+    },
+    "scope": "Original site-year and exact species link overlap risk; counts only, no DoPI row-level equivalence or independent ecological effect."
+  }
+}
