@@ -66,6 +66,7 @@
     ".github/workflows/external-nz-seed-alignment.yml",
     ".github/workflows/external-nz-zenodo-intake.yml",
     ".github/workflows/external-nz-zenodo-seed.yml",
+    ".github/workflows/external-reciprocal-visitor-genus.yml",
     ".github/workflows/external-wang-nhm-trait-bridge.yml",
     ".github/workflows/external-zurich-envidat-intake.yml",
     ".github/workflows/external-zurich-european-provenance.yml",
@@ -144,6 +145,7 @@
     "docs/EXTERNAL_IZU_MORPHOLOGY_BRIDGE_20261201.md",
     "docs/EXTERNAL_NORMALIZED_PLANT_ALIGNMENT_20261201.md",
     "docs/EXTERNAL_NZ_SEED_CASE_20261130.md",
+    "docs/EXTERNAL_RECIPROCAL_VISITOR_GENUS_20261202.md",
     "docs/EXTERNAL_SOURCE_RESEARCH_INDEX.md",
     "docs/EXTERNAL_ZURICH_EUROPEAN_PROVENANCE_20261201.md",
     "docs/EXTERNAL_ZURICH_MEASURED_PLANT_IDENTITY_20261201.md",
@@ -332,6 +334,7 @@
     "scripts/external_nz_seed_alignment.py",
     "scripts/external_nz_zenodo_intake.py",
     "scripts/external_nz_zenodo_seed_run.py",
+    "scripts/external_reciprocal_visitor_genus.py",
     "scripts/external_wang_nhm_trait_bridge.py",
     "scripts/external_zurich_envidat_intake.py",
     "scripts/external_zurich_european_provenance.py",
@@ -1259,6 +1262,14 @@
       ".github/workflows/external-absolute-alignment-geometry.yml",
       "docs/EXTERNAL_ABSOLUTE_ALIGNMENT_GEOMETRY_20261201.md",
       "results/20261201_external_absolute_alignment/absolute_alignment_from_verified_job_log.json"
+    ]
+  },
+  "external_reciprocal_visitor_genus_20261202": {
+    "scope": "Pinned external reciprocal quartets, coherent within-family/genus visitor ITD label reference; post-result exact signed gain accounting; no own inputs or causal inference.",
+    "paths": [
+      "scripts/external_reciprocal_visitor_genus.py",
+      ".github/workflows/external-reciprocal-visitor-genus.yml",
+      "docs/EXTERNAL_RECIPROCAL_VISITOR_GENUS_20261202.md"
     ]
   }
 }
