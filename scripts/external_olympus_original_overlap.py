@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Original Olympus network reconstruction and parent overlap, counts only."""
-import argparse,hashlib,io,json,zipfile
+import argparse,hashlib,io,json,zipfile,re
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from urllib.error import HTTPError,URLError
@@ -22,14 +22,29 @@ def key(x):
     if pd.isna(x):return ""
     if isinstance(x,(float,np.floating)) and float(x).is_integer():return str(int(x))
     return str(x).strip()
+def format_name(s):
+    # Only documented lexical-equivalent transformations: whitespace or
+    # one underscore separating two complete alphabetic tokens, letter case.
+    # No author stripping, spelling correction, abbreviation expansion or
+    # inference from another column. Reject unresolved-rank labels.
+    s=key(s)
+    if not re.fullmatch(r"[A-Za-z][A-Za-z-]+(?:\s+|_)[A-Za-z][A-Za-z-]+",s):return None
+    a,b=re.split(r"\s+|_",s)
+    if b.casefold() in {"sp","spp","spec","species","unknown","indet","morph","group","complex","unidentified","cf","aff"}:return None
+    return name(a.capitalize()+" "+b.lower())
+def shape(s):
+    return re.sub(r"[a-z]","a",re.sub(r"[A-Z]","A",re.sub(r"[0-9]","0",key(s))))[:100]
 def decoder(q,idcol,label):
     assert idcol in q and label in q
     q=q.copy();q["code"]=q[idcol].map(key)
     assert q.code.ne("").all() and q.code.is_unique
-    q["canonical"]=q[label].map(lambda x:name(key(x)))
+    q["strict_canonical"]=q[label].map(lambda x:name(key(x)))
+    q["canonical"]=q[label].map(format_name)
     # Multiple source codes for an exact binomial are not silently merged.
     bad=q.loc[q.canonical.notna()&q.canonical.duplicated(keep=False),"canonical"]
     q.loc[q.canonical.isin(set(bad)),"canonical"]=None
+    bad0=q.loc[q.strict_canonical.notna()&q.strict_canonical.duplicated(keep=False),"strict_canonical"]
+    q.loc[q.strict_canonical.isin(set(bad0)),"strict_canonical"]=None
     return q
 def original():
     b=get(URL)
@@ -58,12 +73,22 @@ def original():
             "unmatched_site_code_rows":int((~r.site.isin(s.site)).sum())}
     if any(counts[k] for k in ("unmatched_plant_code_rows","unmatched_visitor_code_rows","unmatched_site_code_rows")):
         return None,counts
+    r["strict_plant"]=r.pcode.map(p.set_index("code").strict_canonical)
+    r["strict_visitor"]=r.vcode.map(v.set_index("code").strict_canonical)
     r["plant"]=r.pcode.map(p.set_index("code").canonical);r["visitor"]=r.vcode.map(v.set_index("code").canonical)
     r["family"]=r.vcode.map(v.set_index("code").Family).map(lambda x:key(x).casefold())
     r["order"]=r.vcode.map(v.set_index("code").Order).map(lambda x:key(x).casefold())
     r=r.merge(s[["site","latitude","longitude"]],on="site",validate="many_to_one")
     num=pd.to_numeric(r["abundance of insects"],errors="coerce")
     positive=num.gt(0)&np.isfinite(num)
+    def shape_counts(q,col):
+        return {str(k):int(n) for k,n in q[col].map(shape).value_counts().head(15).items()}
+    counts["name_format_diagnostic"]={"plant_label_shapes":shape_counts(p,"Plant Species"),"visitor_label_shapes":shape_counts(v,"Pollinator Species"),
+        "strict_plant_rows":int((positive&r.strict_plant.notna()).sum()),
+        "strict_visitor_rows":int((positive&r.strict_visitor.notna()).sum()),
+        "strict_both_rows":int((positive&r.strict_plant.notna()&r.strict_visitor.notna()).sum()),
+        "format_normalized_plant_codes":int(p.canonical.notna().sum()),
+        "format_normalized_visitor_codes":int(v.canonical.notna().sum())}
     counts.update(positive_abundance_rows=int(positive.sum()),sum_positive_reported_abundance=float(num.loc[positive].sum()),
         all_site_years=int(r[["site","year"]].drop_duplicates().shape[0]),
         exact_plant_rows=int((positive&r.plant.notna()).sum()),exact_visitor_rows=int((positive&r.visitor.notna()).sum()),
@@ -120,6 +145,10 @@ def geometry(exact,traits,families):
             "carrier_site_years":len(d[["latitude","year"]].drop_duplicates()),
             "geometry":support(d[["source",*SITE,"plant","visitor"]])}
 def self_test():
+    assert format_name("bombus_lapidarius")=="bombus lapidarius"
+    assert format_name("BOMBUS LAPIDARIUS")=="bombus lapidarius"
+    assert format_name("B. lapidarius") is None and format_name("Bombus sp") is None
+    assert format_name("Bombus lapidarius Linnaeus") is None
     a=pd.DataFrame([("s",2013,1.,1.,"rosa alba","bee alba")],columns=["site",*SITE,"plant","visitor"])
     p=a.drop(columns=["site"]).assign(Study_id="x",exact_rank=True)
     out=overlap(a,a,p,2);assert out["original_site_years_near_parent"]==1 and out["distinct_original_binary_links_matched"]==1
