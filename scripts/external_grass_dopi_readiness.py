@@ -219,7 +219,7 @@ def grass():
                         if Path(item.filename).suffix.lower() in (".csv",".tsv",".txt"):
                             q.update(csv_inventory(v))
                         elif Path(item.filename).suffix.lower() in (".xls",".xlsx"):
-                            book=pd.ExcelFile(io.BytesIO(v))
+                            book=pd.ExcelFile(io.BytesIO(v),engine="xlrd" if Path(item.filename).suffix.lower()==".xls" else "openpyxl")
                             q["sheets"]=[]
                             for sh in book.sheet_names:
                                 a=pd.read_excel(book,sheet_name=sh,dtype=object)
