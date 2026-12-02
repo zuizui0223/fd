@@ -1,0 +1,258 @@
+{
+  "receipt": {
+    "run_id": 46808924700,
+    "job_id": 143213901036,
+    "head_sha": "0f06772fb700aeb4c7c858ce25e935ebf8c134f2",
+    "artifact_id": 15570247378,
+    "artifact_reported_digest": "sha256:8b62e3bf8e7f7178c2e1f4c8cab1b018b8a446c9b8df943448256374e819d94d",
+    "archive_bytes_independently_checked": false
+  },
+  "result": {
+    "sources": {
+      "alberta": {
+        "doi": "10.5061/dryad.1vhhmgqzg",
+        "metadata_endpoint": "https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.1vhhmgqzg",
+        "status": "workbook_audited",
+        "metadata_sha256": "428b71d812777530d09f5afd401e79bb3b2c4d6349d4423803165631996e6646",
+        "title": "Data from: Honey bees (Apis mellifera) modify plant-pollinator network structure, but do not alter wild species’ interactions",
+        "identifier": "doi:10.5061/dryad.1vhhmgqzg",
+        "version": 7,
+        "publication_date": "2025-05-02",
+        "license": "https://spdx.org/licenses/CC0-1.0.html",
+        "version_id": "362263",
+        "files_metadata_sha256": "46c51f7be60dad54883a8ab028f0db9cfd19288c1dc400b88bf68affed1709d5",
+        "files": [
+          {
+            "path": "Dryad_Worthy.xlsx",
+            "size": 387286,
+            "digest": "398e5997c573e83365ca07b3c9ae5449ec72d8567edb969a0bcf5455c12858aa",
+            "digestType": "sha-256",
+            "status": "copied"
+          },
+          {
+            "path": "README.md",
+            "size": 10917,
+            "digest": "26c03fcf2e7fc32c4e87db3726b980aa8498d5c3228b2af25694b24e021b9c32",
+            "digestType": "sha-256",
+            "status": "created"
+          }
+        ],
+        "archive_endpoint": "https://datadryad.org/api/v2/versions/362263/download",
+        "archive_sha256": "923d1a3a337e52989b18cb654161c7e323a177b74c0a895c6a0aacbcbbbf3a64",
+        "archive_bytes": 398597,
+        "members": [
+          {
+            "name": "Dryad_Worthy.xlsx",
+            "bytes": 387286
+          },
+          {
+            "name": "README.md",
+            "bytes": 10917
+          }
+        ],
+        "workbook_sha256": "398e5997c573e83365ca07b3c9ae5449ec72d8567edb969a0bcf5455c12858aa",
+        "publisher_workbook_digest_verified": true,
+        "workbook": {
+          "sheets": [
+            {
+              "sheet": "Transect Locations 2019",
+              "rows": 22,
+              "headers": [
+                "Longitude",
+                "Latitude",
+                "Transect",
+                "Total Hand-Caught Collections"
+              ]
+            },
+            {
+              "sheet": "Transect Flower Counts 2019",
+              "rows": 6879,
+              "headers": [
+                "Date_DMY",
+                "Collection",
+                "Season",
+                "Transect_ID",
+                "Treatment",
+                "Plant_ID",
+                "Flower_count"
+              ]
+            },
+            {
+              "sheet": "Interaction Data 2019",
+              "rows": 1860,
+              "headers": [
+                "Date_DMY",
+                "Collection",
+                "Coll_round",
+                "Season",
+                "Transect_ID",
+                "Treatment",
+                "Temp_C",
+                "Wind_km",
+                "Pressure_kPa",
+                "Insect_ID",
+                "Plant_ID",
+                "Species_Comm",
+                "Species_ID",
+                "Order.group",
+                "Plant_no",
+                "Species_no"
+              ]
+            },
+            {
+              "sheet": "Measurements",
+              "rows": 331,
+              "headers": [
+                "Insect_ID",
+                "Species_ID",
+                "Included in Peralta et al 2024",
+                "Thorax Width (mm)",
+                "Thorax Length (mm)",
+                "Head Width (mm)",
+                "Head Length (mm)",
+                "Abdomen Length (mm)",
+                "Body length (mm)"
+              ]
+            }
+          ],
+          "join_audit": {
+            "status": "counts_only",
+            "interaction_key_valid": 1814,
+            "measurement_key_valid": 331,
+            "interaction_duplicate_key_rows": 386,
+            "measurement_duplicate_key_rows": 16,
+            "unique_joined": 252,
+            "included_flag_counts": {
+              "No": 128,
+              "Yes": 124
+            },
+            "yes_with_positive_measurement": 124,
+            "yes_positive_exact_2019": 0,
+            "yes_positive_group_counts": {
+              "Anthophila": 124
+            },
+            "carrier_sites": 0,
+            "carrier_plants": 0,
+            "carrier_visitor_species": 0,
+            "binary_geometry_support_upper_bound": {
+              "carrier_site_networks": 0,
+              "quartets_before_pair_gate": 0,
+              "plant_pair_types_before_gate": 0,
+              "qualified_pair_types": 0,
+              "qualified_quartets": 0,
+              "qualified_sites": 0,
+              "qualified_site_pairs": 0,
+              "qualified_plants": 0,
+              "case_gate": false
+            }
+          }
+        }
+      },
+      "colorado": {
+        "doi": "10.5061/dryad.rfj6q579h",
+        "metadata_endpoint": "https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.rfj6q579h",
+        "status": "metadata_only",
+        "metadata_sha256": "c4c48177b686b3a5ab7f80f165a1fb6cf4b5f598053e8017da0854c44be04fba",
+        "title": "Plant-pollinator interactions between generalists persist over time and space",
+        "identifier": "doi:10.5061/dryad.rfj6q579h",
+        "version": 5,
+        "publication_date": "2021-04-01",
+        "license": "https://spdx.org/licenses/CC0-1.0.html",
+        "version_id": "112795",
+        "files_metadata_sha256": "6e27b58a1be6b5100b730daaae0d27dada783509570957d593ca8f1e1daf80f4",
+        "files": [
+          {
+            "path": "elkmplotabiotic.csv",
+            "size": 3843,
+            "digest": "770ee5a413a90caa4c95c2349ca7637e66f1aa953e54937e4154fc02b06a1370",
+            "digestType": "sha-256",
+            "status": "created"
+          },
+          {
+            "path": "matrixdays.csv",
+            "size": 28543,
+            "digest": "a325c3176da9740df39786b234ff001521b1f7c75902f87367ca421ce14991f9",
+            "digestType": "sha-256",
+            "status": "created"
+          },
+          {
+            "path": "matrixplots.csv",
+            "size": 28505,
+            "digest": "113f12472bae23fc2ccb0dc22af3a287e49f727ebb723a1d8f8a358752b46ebd",
+            "digestType": "sha-256",
+            "status": "created"
+          },
+          {
+            "path": "matrixyears.csv",
+            "size": 28505,
+            "digest": "5f91f7a656beeb7e7146d59749317f5a6df828b26b59b820354e11529e88a8d5",
+            "digestType": "sha-256",
+            "status": "created"
+          },
+          {
+            "path": "README.txt",
+            "size": 6868,
+            "digest": "eed3cbaa397f2c632552cdd07554f880f1a0e5e5e8efc259dcd0a9fe425fcde7",
+            "digestType": "sha-256",
+            "status": "created"
+          },
+          {
+            "path": "temp2015_19.csv",
+            "size": 1399685,
+            "digest": "056d1777b30770b98fe2653ebb228c36e7f9dee1c189abd187a8615fd7e7dd48",
+            "digestType": "sha-256",
+            "status": "created"
+          }
+        ]
+      },
+      "montana": {
+        "doi": "10.5061/dryad.stqjq2c4m",
+        "metadata_endpoint": "https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.stqjq2c4m",
+        "status": "metadata_only",
+        "metadata_sha256": "09e582e5faa235da76dcc562de81eb399c6c1bfe3f4e9865e7e863f68420cf29",
+        "title": "Wildfire severity alters drivers of interaction beta-diversity in plant-bee networks",
+        "identifier": "doi:10.5061/dryad.stqjq2c4m",
+        "version": 2,
+        "publication_date": "2022-01-13",
+        "license": "https://spdx.org/licenses/CC0-1.0.html",
+        "version_id": "157514",
+        "files_metadata_sha256": "3917a68efafbfa569dcb2a9a37871e25a863e0109a528a48817eb6c0a59b5075",
+        "files": [
+          {
+            "path": "burkle_ecography_data_for_dryad.csv",
+            "size": 247397,
+            "digest": "bca279c040119f7fd5020ec187fd9afafdaf775979150fb2b9aef652082cb270",
+            "digestType": "sha-256",
+            "status": "copied"
+          },
+          {
+            "path": "README_Burkle_Ecography_2021.txt",
+            "size": 1670,
+            "digest": "a02be880ec532aa52db1e1dc96acc603f0ae2606fdeee27e8f6245ca0b89b80d",
+            "digestType": "sha-256",
+            "status": "created"
+          }
+        ]
+      },
+      "montana_traits": {
+        "endpoint": "https://api.figshare.com/v2/articles/25008425/versions/1",
+        "status": "metadata_only",
+        "metadata_sha256": "0b9fce8c5503a05ce83c7b5d574703fca4aebea858ca69da3fc5bd1db9fedf04",
+        "title": "Pollinator intertegular distance",
+        "version": 1,
+        "doi": "10.6084/m9.figshare.25008425.v1",
+        "license": "CC BY 4.0",
+        "files": [
+          {
+            "id": 44112836,
+            "name": "TdataLB_ITV.csv",
+            "size": 13777,
+            "computed_md5": "b1a64e23f0c28102a2b444128b8f8cbd",
+            "supplied_md5": "b1a64e23f0c28102a2b444128b8f8cbd"
+          }
+        ]
+      }
+    },
+    "scope": "Outcome-blind public source, identifier and necessary support intake only. No morphology effect, independent replication or threshold change."
+  }
+}

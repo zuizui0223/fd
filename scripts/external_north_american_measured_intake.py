@@ -64,6 +64,7 @@ def dryad(label,doi):
                 ans["status"]="unexpected_workbook";return ans
             data=z.read(books[0])
         ans["workbook_sha256"]=hashlib.sha256(data).hexdigest()
+        assert version=="362263" and ans["workbook_sha256"]=="398e5997c573e83365ca07b3c9ae5449ec72d8567edb969a0bcf5455c12858aa"
         # Check published byte digest if supplied.
         candidates=[x for x in ans["files"] if Path(str(x["path"])).name=="Dryad_Worthy.xlsx"]
         if len(candidates)==1 and candidates[0].get("digest") and candidates[0].get("digestType"):
@@ -137,6 +138,28 @@ def audit_tables(v,m):
             "yes_positive_group_counts":{str(k):int(n) for k,n in q.loc[yes&valid,"Order.group"].value_counts(dropna=False).items()},
             "carrier_sites":int(carrier.Transect_ID.nunique()),"carrier_plants":int(carrier.Plant_ID.nunique()),
             "carrier_visitor_species":int(carrier.Species_ID.nunique())}
+    # Diagnostic only: preserve the originally registered exact/date filter,
+    # while isolating which prerequisite caused zero eligible rows. No
+    # replacement dates, names, or newly eligible empirical comparisons.
+    positive=yes&valid
+    bee=exact_binomial(q.Species_ID);plant=exact_binomial(q.Plant_ID)
+    nonempty=q.Transect_ID.notna()&q.Transect_ID.ne("")
+    def n(mask):return int((positive&mask).sum())
+    dates=pd.to_datetime(q.Date_DMY,errors="coerce",dayfirst=True)
+    def shapes(x):
+        return {str(k):int(v) for k,v in x.fillna("").str.replace(r"[A-Z]","A",regex=True).str.replace(r"[a-z]","a",regex=True).str.replace(r"[0-9]","0",regex=True).value_counts().head(10).items()}
+    counts["predicate_diagnostics"]={"positive_yes":int(positive.sum()),
+          "exact_visitor":n(bee),"exact_plant":n(plant),"both_exact":n(bee&plant),
+          "date_parseable":n(dates.notna()),"year_2019":n(dated),"site_nonempty":n(nonempty),
+          "parsed_year_counts":{str(k):int(v) for k,v in dates.loc[positive].dt.year.value_counts(dropna=False).items()},
+          "date_shapes":shapes(q.loc[positive,"Date_DMY"]),
+          "visitor_name_shapes":shapes(q.loc[positive,"Species_ID"]),
+          "plant_name_shapes":shapes(q.loc[positive,"Plant_ID"])}
+    # Necessary upper-bound screen on all unambiguous measured Yes records,
+    # with source labels unchanged, ignoring name/date gates for diagnostics
+    # only. Source label identity is not certified species identity here.
+    optimistic=q.loc[positive&nonempty&q.Species_ID.notna()&q.Plant_ID.notna()&q.Plant_ID.ne("")]
+    counts["optimistic_original_label_geometry_not_an_eligible_analysis"]=support(optimistic)
     counts["binary_geometry_support_upper_bound"]=support(carrier)
     # This is a necessary support screen only, not a final cell-level
     # measured-coverage gate. No ecological test is permitted here.
