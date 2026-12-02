@@ -1,0 +1,99 @@
+{
+  "run": 46993553607,
+  "job": 143866738173,
+  "head": "8aac15fb849d1973a91d2d29b529497209204a02",
+  "artifact_digest_reported": "9dd63c56279f9beceeee7c5e988a3f1982cfb434e98e58e84607311b216574c1",
+  "result": {
+    "source_pins": {
+      "archive_sha256": "b6e6b2c0b9f4c348e11185382d3f604610d1aad4181b0088b18a146f6180f782",
+      "dwc_taxon_core_bees_hoverflies.csv": {
+        "sha256": "17e487ecfe775858b786ca0e4e0e60529d5b7adfc670d18bde00d8f2ee193a2c",
+        "encoding": "utf-8-sig"
+      },
+      "dwc_mof_bees_hoverflies.csv": {
+        "sha256": "4c8f13913775483d458ed5e4f7946e6518873ed3b455a209b775bfa9c1cc310d",
+        "encoding": "cp1252"
+      },
+      "trait_metadata.csv": {
+        "sha256": "fae52c364472e36958e49864d509fb3e8c7828aee8b795ae6a4c7ce470292378",
+        "encoding": "utf-8-sig"
+      }
+    },
+    "network_pins": {
+      "Interaction_data.csv.gz": {
+        "sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+        "expected_sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+        "bytes": 2374060,
+        "git_blob": "6e639d4af81feee76eefa6804622f8b901c39feb"
+      },
+      "Metadata.csv": {
+        "sha256": "adb396f31e7e7e3257425872b92d56c1051ca05849c6228a39675a71364d4833",
+        "expected_sha256": null,
+        "bytes": 28483,
+        "git_blob": "f9708e2f2b142ab2437a8be9d16e33aaefdef0ed"
+      }
+    },
+    "tube_source": {
+      "pin": {
+        "sha256": "7548836b788ad5c9a3a6eaf382c05646ac2b0be73d889092228a3fba9dea5e0b",
+        "expected_sha256": null,
+        "bytes": 17279412,
+        "git_blob": "e1cfd2d5c518c2061ec91d1a9e8b64fc7ca69389"
+      },
+      "original_rows": 59369,
+      "numeric_tube_labels": 11252,
+      "strict_unique_tube_species": 11252,
+      "name_collisions_quarantined": 0
+    },
+    "original_PR101_carrier_replayed": true,
+    "common_sites": 340,
+    "loss_probability": 0.5,
+    "placement_reference_is_descriptive_not_inferential": true,
+    "no_actual_extinction_or_function_claim": true,
+    "rank4_site_degree_richness_matched": {
+      "matched_sites": 97,
+      "matched_site_strata": 135,
+      "components": 10,
+      "studies": 16,
+      "focal_species": [
+        62,
+        42
+      ],
+      "focal_genera": [
+        47,
+        13
+      ],
+      "status": "insufficient_support"
+    },
+    "rank4_exact_partitions_sensitivity": {
+      "matched_sites": 54,
+      "matched_site_strata": 60,
+      "components": 8,
+      "studies": 11,
+      "focal_species": [
+        34,
+        29
+      ],
+      "focal_genera": [
+        27,
+        11
+      ],
+      "status": "insufficient_support"
+    },
+    "rank8_site_degree_richness_matched": {
+      "matched_sites": 107,
+      "matched_site_strata": 145,
+      "components": 12,
+      "studies": 19,
+      "focal_species": [
+        71,
+        43
+      ],
+      "focal_genera": [
+        49,
+        14
+      ],
+      "status": "insufficient_support"
+    }
+  }
+}
