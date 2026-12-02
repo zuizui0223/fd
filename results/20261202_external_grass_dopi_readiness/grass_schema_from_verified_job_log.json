@@ -1,0 +1,468 @@
+{
+  "receipt": {
+    "run_id": 46810465414,
+    "job_id": 143219079825,
+    "head_sha": "1491536744cffeea4e73545b30110c2ed7584b67",
+    "artifact_id": 15569824520,
+    "artifact_reported_digest": "sha256:b4b8eb586b4e82bb64ae92a4b5af2f04b6004db1d38ef05ffda5f6a14db764ed",
+    "archive_bytes_independently_checked": false
+  },
+  "result": {
+    "source": "grass",
+    "result": {
+      "doi": "10.5061/dryad.fb96h",
+      "metadata_sha256": "b6444d0709f299ac4eeccad5a434515501e2d2d6ddd5260cb9580e89e5377e9e",
+      "title": "Data from: Natural habitat loss and exotic plants reduce the functional diversity of flower visitors in a heterogeneous subtropical landscape",
+      "identifier": "doi:10.5061/dryad.fb96h",
+      "version": 1,
+      "publication_date": "2015-03-25",
+      "license": "https://spdx.org/licenses/CC0-1.0.html",
+      "version_id": "15227",
+      "files_metadata_sha256": "23ffe78f12d3f9c09340bd780c8ba8f97f3405f15d7f3826d530218b25572e47",
+      "files": [
+        {
+          "path": "Grass_data.zip",
+          "size": 25661,
+          "digest": "153206b0232c15e33431e38fb78468d1",
+          "digestType": "md5",
+          "status": "created",
+          "verified_digest": true,
+          "sha256": "d70593c18646eefbdf55b0aecc7b4329414980d09895f2a24bbb1b899c81c0dd"
+        },
+        {
+          "path": "README_for_Grass_data.txt",
+          "size": 5719,
+          "digest": "4e87f941d212eab3b741142cad68772a",
+          "digestType": "md5",
+          "status": "created",
+          "verified_digest": true,
+          "sha256": "d32e83bd2bc4fdeadd97b0488b7da290a1a91094756c302dbca075ef42e116c2"
+        }
+      ],
+      "archive_sha256": "35225348d65eac03770a3a2ef6238ee71b73f1c172f0b82c8d39fa783d1334be",
+      "archive_members": [
+        {
+          "name": "Grass_data.zip",
+          "bytes": 25661
+        },
+        {
+          "name": "README_for_Grass_data.txt",
+          "bytes": 5719
+        }
+      ],
+      "nested_inventory": [
+        {
+          "name": "Grass data - read me.txt",
+          "bytes": 5719,
+          "sha256": "d32e83bd2bc4fdeadd97b0488b7da290a1a91094756c302dbca075ef42e116c2",
+          "status": "table_schema",
+          "rows": 25,
+          "columns_count": 83,
+          "headers": [
+            "Unnamed: 0",
+            "Unnamed: 1",
+            "Unnamed: 2",
+            "Unnamed: 3",
+            "Unnamed: 4",
+            "Unnamed: 5",
+            "Unnamed: 6",
+            "Unnamed: 7",
+            "Unnamed: 8",
+            "Unnamed: 9",
+            "Unnamed: 10",
+            "Unnamed: 11",
+            "Unnamed: 12",
+            "Unnamed: 13",
+            "Unnamed: 14",
+            "Unnamed: 15",
+            "Unnamed: 16",
+            "Unnamed: 17",
+            "Unnamed: 18",
+            "Unnamed: 19",
+            "Unnamed: 20",
+            "Unnamed: 21",
+            "Unnamed: 22",
+            "Unnamed: 23",
+            "Unnamed: 24",
+            "Unnamed: 25",
+            "Unnamed: 26",
+            "Unnamed: 27",
+            "Unnamed: 28",
+            "Unnamed: 29",
+            "Unnamed: 30",
+            "Unnamed: 31",
+            "Unnamed: 32",
+            "Unnamed: 33",
+            "Unnamed: 34",
+            "Unnamed: 35",
+            "Unnamed: 36",
+            "Unnamed: 37",
+            "Unnamed: 38",
+            "Unnamed: 39"
+          ],
+          "encoding": "cp1252"
+        },
+        {
+          "name": "Pollinator_traits.csv",
+          "bytes": 6234,
+          "sha256": "f5af554a7bb60dcd9473574611eec773a78af541c427f4bc99b74fa266a9b0df",
+          "status": "table_schema",
+          "rows": 131,
+          "columns_count": 11,
+          "headers": [
+            "Animal Code",
+            "Order",
+            "Family",
+            "Subfamily",
+            "Genus",
+            "Species",
+            "Proboscis length [mm]",
+            "Proboscis diameter [mm]",
+            "Body length [mm]",
+            "NoIM",
+            "NoRM"
+          ],
+          "encoding": "utf-8-sig"
+        },
+        {
+          "name": "Plant_visitor_networks.xls",
+          "bytes": 85504,
+          "sha256": "e5143b14f34f850412798fdf601a0db9095d0215eee2036a1f18e34bc121118f",
+          "sheets": [
+            {
+              "sheet": "Plant sp",
+              "rows": 70,
+              "columns_count": 4,
+              "headers": [
+                "Plant code",
+                "Species",
+                "Family",
+                "Origin"
+              ]
+            },
+            {
+              "sheet": "Pollinator sp",
+              "rows": 139,
+              "columns_count": 7,
+              "headers": [
+                "Animal Code",
+                "Order",
+                "Family",
+                "Subfamily",
+                "Genus",
+                "Species",
+                "Abundance"
+              ]
+            },
+            {
+              "sheet": "Site 1",
+              "rows": 21,
+              "columns_count": 8,
+              "headers": [
+                "Study site 1",
+                "Unnamed: 1",
+                "Unnamed: 2",
+                "Unnamed: 3",
+                "Unnamed: 4",
+                "Unnamed: 5",
+                "Unnamed: 6",
+                "Unnamed: 7"
+              ]
+            },
+            {
+              "sheet": "Site 2",
+              "rows": 18,
+              "columns_count": 7,
+              "headers": [
+                "Study site 2",
+                "Unnamed: 1",
+                "Unnamed: 2",
+                "Unnamed: 3",
+                "Unnamed: 4",
+                "Unnamed: 5",
+                "Unnamed: 6"
+              ]
+            },
+            {
+              "sheet": "Site 3",
+              "rows": 38,
+              "columns_count": 7,
+              "headers": [
+                "Study site 3",
+                "Unnamed: 1",
+                "Unnamed: 2",
+                "Unnamed: 3",
+                "Unnamed: 4",
+                "Unnamed: 5",
+                "Unnamed: 6"
+              ]
+            },
+            {
+              "sheet": "Site 4",
+              "rows": 32,
+              "columns_count": 11,
+              "headers": [
+                "Study site 4",
+                "Unnamed: 1",
+                "Unnamed: 2",
+                "Unnamed: 3",
+                "Unnamed: 4",
+                "Unnamed: 5",
+                "Unnamed: 6",
+                "Unnamed: 7",
+                "Unnamed: 8",
+                "Unnamed: 9",
+                "Unnamed: 10"
+              ]
+            },
+            {
+              "sheet": "Site 5",
+              "rows": 47,
+              "columns_count": 15,
+              "headers": [
+                "Study site 5",
+                "Unnamed: 1",
+                "Unnamed: 2",
+                "Unnamed: 3",
+                "Unnamed: 4",
+                "Unnamed: 5",
+                "Unnamed: 6",
+                "Unnamed: 7",
+                "Unnamed: 8",
+                "Unnamed: 9",
+                "Unnamed: 10",
+                "Unnamed: 11",
+                "Unnamed: 12",
+                "Unnamed: 13",
+                "Unnamed: 14"
+              ]
+            },
+            {
+              "sheet": "Site  6",
+              "rows": 26,
+              "columns_count": 9,
+              "headers": [
+                "Study site 6",
+                "Unnamed: 1",
+                "Unnamed: 2",
+                "Unnamed: 3",
+                "Unnamed: 4",
+                "Unnamed: 5",
+                "Unnamed: 6",
+                "Unnamed: 7",
+                "Unnamed: 8"
+              ]
+            },
+            {
+              "sheet": "Site 7",
+              "rows": 21,
+              "columns_count": 7,
+              "headers": [
+                "Study site 7",
+                "Unnamed: 1",
+                "Unnamed: 2",
+                "Unnamed: 3",
+                "Unnamed: 4",
+                "Unnamed: 5",
+                "Unnamed: 6"
+              ]
+            },
+            {
+              "sheet": "Site 8",
+              "rows": 23,
+              "columns_count": 10,
+              "headers": [
+                "Study site 8",
+                "Unnamed: 1",
+                "Unnamed: 2",
+                "Unnamed: 3",
+                "Unnamed: 4",
+                "Unnamed: 5",
+                "Unnamed: 6",
+                "Unnamed: 7",
+                "Unnamed: 8",
+                "Unnamed: 9"
+              ]
+            },
+            {
+              "sheet": "Site 9",
+              "rows": 22,
+              "columns_count": 6,
+              "headers": [
+                "Study site 9",
+                "Unnamed: 1",
+                "Unnamed: 2",
+                "Unnamed: 3",
+                "Unnamed: 4",
+                "Unnamed: 5"
+              ]
+            },
+            {
+              "sheet": "Site 10",
+              "rows": 12,
+              "columns_count": 6,
+              "headers": [
+                "Study site 10",
+                "Unnamed: 1",
+                "Unnamed: 2",
+                "Unnamed: 3",
+                "Unnamed: 4",
+                "Unnamed: 5"
+              ]
+            },
+            {
+              "sheet": "Site 11",
+              "rows": 19,
+              "columns_count": 5,
+              "headers": [
+                "Study site 11",
+                "Unnamed: 1",
+                "Unnamed: 2",
+                "Unnamed: 3",
+                "Unnamed: 4"
+              ]
+            },
+            {
+              "sheet": "Site 12",
+              "rows": 18,
+              "columns_count": 7,
+              "headers": [
+                "Study site 12",
+                "Unnamed: 1",
+                "Unnamed: 2",
+                "Unnamed: 3",
+                "Unnamed: 4",
+                "Unnamed: 5",
+                "Unnamed: 6"
+              ]
+            },
+            {
+              "sheet": "Site 13",
+              "rows": 33,
+              "columns_count": 12,
+              "headers": [
+                "Study site 13",
+                "Unnamed: 1",
+                "Unnamed: 2",
+                "Unnamed: 3",
+                "Unnamed: 4",
+                "Unnamed: 5",
+                "Unnamed: 6",
+                "Unnamed: 7",
+                "Unnamed: 8",
+                "Unnamed: 9",
+                "Unnamed: 10",
+                "Unnamed: 11"
+              ]
+            },
+            {
+              "sheet": "Site 14",
+              "rows": 23,
+              "columns_count": 11,
+              "headers": [
+                "Study site 14",
+                "Unnamed: 1",
+                "Unnamed: 2",
+                "Unnamed: 3",
+                "Unnamed: 4",
+                "Unnamed: 5",
+                "Unnamed: 6",
+                "Unnamed: 7",
+                "Unnamed: 8",
+                "Unnamed: 9",
+                "Unnamed: 10"
+              ]
+            },
+            {
+              "sheet": "Site 15",
+              "rows": 45,
+              "columns_count": 11,
+              "headers": [
+                "Study site 15",
+                "Unnamed: 1",
+                "Unnamed: 2",
+                "Unnamed: 3",
+                "Unnamed: 4",
+                "Unnamed: 5",
+                "Unnamed: 6",
+                "Unnamed: 7",
+                "Unnamed: 8",
+                "Unnamed: 9",
+                "Unnamed: 10"
+              ]
+            },
+            {
+              "sheet": "Site 16",
+              "rows": 17,
+              "columns_count": 6,
+              "headers": [
+                "Study site 16",
+                "Unnamed: 1",
+                "Unnamed: 2",
+                "Unnamed: 3",
+                "Unnamed: 4",
+                "Unnamed: 5"
+              ]
+            },
+            {
+              "sheet": "Site 17",
+              "rows": 22,
+              "columns_count": 12,
+              "headers": [
+                "Study site 17",
+                "Unnamed: 1",
+                "Unnamed: 2",
+                "Unnamed: 3",
+                "Unnamed: 4",
+                "Unnamed: 5",
+                "Unnamed: 6",
+                "Unnamed: 7",
+                "Unnamed: 8",
+                "Unnamed: 9",
+                "Unnamed: 10",
+                "Unnamed: 11"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Plant_traits.csv",
+          "bytes": 24689,
+          "sha256": "7fafb21f0c04c84f0b53d01fbaffff9bfafa6b46efa960b45bd6faceda5dd03b",
+          "status": "table_schema",
+          "rows": 553,
+          "columns_count": 6,
+          "headers": [
+            "Species",
+            "Abbreviation",
+            "Status",
+            "NH Depth",
+            "NH Width",
+            "Alighting Place"
+          ],
+          "encoding": "utf-8-sig"
+        },
+        {
+          "name": "Environment.csv",
+          "bytes": 1028,
+          "sha256": "6cddad83c1932eb27c07e953600b303a0bfd1132802662c04a0342c4db954246",
+          "status": "table_schema",
+          "rows": 17,
+          "columns_count": 7,
+          "headers": [
+            "No of study site",
+            "UTM coordinates",
+            "Natural habitat loss",
+            "Relative exotic abundance",
+            "Altitude [m]",
+            "Exotic floral abundance [FU]",
+            "Total floral abundance [FU]"
+          ],
+          "encoding": "utf-8-sig"
+        }
+      ],
+      "status": "archive_schema_audited"
+    },
+    "scope": "Outcome-blind public source inventory and necessary support only; no ecological effect or certification of independence."
+  }
+}

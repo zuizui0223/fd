@@ -1,0 +1,254 @@
+{
+  "receipt": {
+    "run_id": 46810465414,
+    "job_id": 143219079522,
+    "head_sha": "1491536744cffeea4e73545b30110c2ed7584b67",
+    "artifact_id": 15570866522,
+    "artifact_reported_digest": "sha256:dbdd211e660c8a1add0bdac7c9b80da781f49c9cf227d63d280a038e6292da03",
+    "artifact_size_bytes": 2127,
+    "archive_bytes_independently_checked": false,
+    "result_source": "unique result JSON in successful workflow log"
+  },
+  "result": {
+    "source": "dopi",
+    "result": {
+      "status": "counts_only",
+      "source": {
+        "url": "https://zenodo.org/records/22876365/files/DoPI_dataset_2.0.csv?download=1",
+        "md5": "d1c76fc0fd4df6a6828550c5866e4af1",
+        "sha256": "b95d3084399ed2c0978af2485801108a27d14e843b9fed2611934ea582b745c8",
+        "bytes": 384896230
+      },
+      "headers": [
+        "publication",
+        "doi",
+        "methodology",
+        "pollinator_survey",
+        "plant_survey",
+        "nbn_pollinator_code",
+        "col_pollinator_code",
+        "pollinator_species",
+        "pollinator_family",
+        "pollinator_order",
+        "pollinator_verbatim_name",
+        "pollinator_sex",
+        "nbn_plant_code",
+        "col_plant_code",
+        "plant_species",
+        "plant_family",
+        "plant_verbatim_name",
+        "interactions",
+        "date",
+        "month",
+        "year",
+        "grid_letter",
+        "grid_code",
+        "latitude",
+        "longitude",
+        "country",
+        "habitat",
+        "pollination",
+        "resource_collected",
+        "record",
+        "article_url"
+      ],
+      "parent_pins": {
+        "Interaction_data.csv.gz": {
+          "sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+          "expected_sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+          "bytes": 2374060,
+          "git_blob": "6e639d4af81feee76eefa6804622f8b901c39feb"
+        },
+        "Metadata.csv": {
+          "sha256": "adb396f31e7e7e3257425872b92d56c1051ca05849c6228a39675a71364d4833",
+          "expected_sha256": null,
+          "bytes": 28483,
+          "git_blob": "f9708e2f2b142ab2437a8be9d16e33aaefdef0ed"
+        }
+      },
+      "trait_pins": {
+        "archive_sha256": "b6e6b2c0b9f4c348e11185382d3f604610d1aad4181b0088b18a146f6180f782",
+        "dwc_taxon_core_bees_hoverflies.csv": {
+          "sha256": "17e487ecfe775858b786ca0e4e0e60529d5b7adfc670d18bde00d8f2ee193a2c",
+          "encoding": "utf-8-sig"
+        },
+        "dwc_mof_bees_hoverflies.csv": {
+          "sha256": "4c8f13913775483d458ed5e4f7946e6518873ed3b455a209b775bfa9c1cc310d",
+          "encoding": "cp1252"
+        },
+        "trait_metadata.csv": {
+          "sha256": "fae52c364472e36958e49864d509fb3e8c7828aee8b795ae6a4c7ce470292378",
+          "encoding": "utf-8-sig"
+        }
+      },
+      "counts": {
+        "all_rows": 676900,
+        "publication_labels": 814,
+        "single_doi_rows": 587853,
+        "single_doi_sources": 513,
+        "methodology": {
+          "distinct": 4,
+          "counts": {
+            "DO": 631088,
+            "PA": 41158,
+            "NA": 4646,
+            "PP": 8
+          },
+          "other_rows": 0
+        },
+        "pollinator_survey": {
+          "distinct": 6,
+          "counts": {
+            "All": 387151,
+            "Group": 259180,
+            "NA": 17873,
+            "Single Species": 7560,
+            "group": 3249,
+            "Single species": 1887
+          },
+          "other_rows": 0
+        },
+        "plant_survey": {
+          "distinct": 6,
+          "counts": {
+            "All": 580908,
+            "NA": 58207,
+            "Group": 31718,
+            "Single Species": 3244,
+            "Single species": 2769,
+            "ALL": 54
+          },
+          "other_rows": 0
+        },
+        "pollination": {
+          "distinct": 1540,
+          "counts": {
+            "1": 7513,
+            "2": 57142,
+            "3": 595076,
+            "4": 125,
+            "5": 3,
+            "6": 3,
+            "7": 3,
+            "8": 3,
+            "9": 3,
+            "10": 3,
+            "12": 3,
+            "13": 3,
+            "14": 3,
+            "15": 3,
+            "17": 3,
+            "18": 3,
+            "19": 3,
+            "20": 3,
+            "21": 3,
+            "22": 3,
+            "23": 3,
+            "24": 3,
+            "25": 3,
+            "26": 3,
+            "NA": 14867
+          },
+          "other_rows": 2117
+        },
+        "parent_metadata_studies": 54,
+        "parent_metadata_dois": 36,
+        "exact_parent_doi_sources": 30,
+        "exact_parent_doi_rows": 167800,
+        "doi_disjoint_with_valid_year_coordinates": 308022,
+        "doi_disjoint_coordinate_year_sources": 269,
+        "near_parent_same_year_doi_sources": 7,
+        "near_parent_coordinate_year_keys": 563,
+        "after_doi_and_proximity_exclusion_rows": 247260,
+        "after_doi_and_proximity_exclusion_sources": 262,
+        "remaining_methodology": {
+          "distinct": 3,
+          "counts": {
+            "DO": 212097,
+            "PA": 35155,
+            "PP": 8
+          },
+          "other_rows": 0
+        },
+        "remaining_survey_scope": {
+          "distinct": 6,
+          "counts": {
+            "All": 135373,
+            "Group": 96568,
+            "Single Species": 6970,
+            "NA": 3739,
+            "group": 3249,
+            "Single species": 1361
+          },
+          "other_rows": 0
+        },
+        "positive_exact_measured_trait_carrier_rows": 102822,
+        "carrier_visitor_species": 673,
+        "carrier_plant_species": 1723,
+        "carrier_sources": 166,
+        "carrier_methodology": {
+          "distinct": 2,
+          "counts": {
+            "DO": 97605,
+            "PA": 5217
+          },
+          "other_rows": 0
+        },
+        "carrier_pollinator_survey": {
+          "distinct": 6,
+          "counts": {
+            "Group": 52586,
+            "All": 48254,
+            "NA": 1433,
+            "Single Species": 248,
+            "Single species": 247,
+            "group": 54
+          },
+          "other_rows": 0
+        },
+        "carrier_plant_survey": {
+          "distinct": 5,
+          "counts": {
+            "All": 90530,
+            "Group": 8792,
+            "NA": 1567,
+            "Single Species": 1533,
+            "Single species": 400
+          },
+          "other_rows": 0
+        },
+        "all_methods_all_scopes_optimistic": {
+          "carrier_coordinate_years": 1019,
+          "source_years_with_at_least_two_carrier_sites": 66,
+          "same_plant_two_sided_candidates": 19450,
+          "reciprocal_quartets": 15742,
+          "reciprocal_source_year_site_pairs": 2996,
+          "reciprocal_doi_sources": 36,
+          "reciprocal_plant_species": 495,
+          "reciprocal_plant_genera": 284,
+          "skipped_source_years_over_site_cap": 0,
+          "skipped_carrier_sites": 0,
+          "largest_source_quartets": 8271,
+          "necessary_doi_count_gate": true,
+          "interpretation": "Necessary geometry only; DOI count is not independent group count, coordinates are not certified sampled sites."
+        },
+        "all_all_survey_scope_method_unverified": {
+          "carrier_coordinate_years": 301,
+          "source_years_with_at_least_two_carrier_sites": 35,
+          "same_plant_two_sided_candidates": 3459,
+          "reciprocal_quartets": 10744,
+          "reciprocal_source_year_site_pairs": 768,
+          "reciprocal_doi_sources": 21,
+          "reciprocal_plant_species": 352,
+          "reciprocal_plant_genera": 226,
+          "skipped_source_years_over_site_cap": 0,
+          "skipped_carrier_sites": 0,
+          "largest_source_quartets": 8271,
+          "necessary_doi_count_gate": true,
+          "interpretation": "Necessary geometry only; DOI count is not independent group count, coordinates are not certified sampled sites."
+        }
+      }
+    },
+    "scope": "Outcome-blind public source inventory and necessary support only; no ecological effect or certification of independence."
+  }
+}
