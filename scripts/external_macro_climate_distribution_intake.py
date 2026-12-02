@@ -25,23 +25,36 @@ def acquire():
         ver=v["_links"]["self"]["href"]
     assert re.fullmatch(r"/api/v2/versions/\d+",ver)
     version=ver.rsplit("/",1)[-1]
-    f,fh=metadata(API+"versions/"+version+"/files")
+    f,fh=metadata(API+"versions/"+version+"/files?per_page=100")
     files=public_file_list(f)
+    page_hashes=[fh]
+    # Follow only publisher pagination within the exact version file endpoint.
+    seen=set()
+    while f.get("_links",{}).get("next",{}).get("href"):
+        href=f["_links"]["next"]["href"]
+        assert re.fullmatch(r"(?:https://datadryad\.org)?/api/v2/versions/"+version+r"/files\?[^\s#]+",href) and href not in seen
+        seen.add(href)
+        f,h=metadata(href if href.startswith("https://") else "https://datadryad.org"+href)
+        page_hashes.append(h);files.extend(public_file_list(f))
+        assert len(seen)<10
+    print("FD_CLIMATE_GRID_PUBLISHER_FILES",json.dumps({"version_id":version,"files":files,"page_hashes":page_hashes},allow_nan=False),flush=True)
     # Publisher lists 101.46 MB. Download official version archive once.
     b=get(API+"versions/"+version+"/download",MAX)
     data={};pins={}
     with zipfile.ZipFile(io.BytesIO(b)) as z:
+        print("FD_CLIMATE_GRID_ARCHIVE_FILES",json.dumps([{"name":x.filename,"bytes":x.file_size} for x in z.infolist() if not x.is_dir()]),flush=True)
         for name in WANTED:
             matches=[x for x in z.infolist() if not x.is_dir() and Path(x.filename).name==name]
             pub=[x for x in files if Path(str(x["path"])).name==name]
-            assert len(matches)==len(pub)==1 and matches[0].file_size<=60_000_000
+            if len(matches)!=1 or len(pub)!=1 or matches[0].file_size>60_000_000:
+                raise ValueError(f"File identity or bounded size mismatch: {name}: archive={len(matches)} publisher={len(pub)}")
             raw=z.read(matches[0]);f=pub[0]
             kind=str(f.get("digestType","")).lower().replace("-","")
             assert kind in ("md5","sha1","sha256","sha512") and hashlib.new(kind,raw).hexdigest().lower()==str(f["digest"]).lower()
             pins[name]={"sha256":hashlib.sha256(raw).hexdigest(),"bytes":len(raw),"publisher_digest_verified":True}
             data[name]=raw
     return data,{"doi":DOI,"version_id":version,"version":obj.get("versionNumber"),"publication_date":obj.get("publicationDate"),
-                 "license":obj.get("license"),"metadata_sha256":mh,"files_metadata_sha256":fh,
+                 "license":obj.get("license"),"metadata_sha256":mh,"files_metadata_sha256":fh,"files_metadata_page_sha256":page_hashes,
                  "archive_bytes":len(b),"member_pins":pins}
 
 def csv(raw):
