@@ -1,0 +1,27 @@
+name: External macro full-roster climate space
+on:
+  pull_request:
+    paths:
+      - scripts/external_macro_roster_climate_space.py
+      - .github/workflows/external-macro-roster-climate-space.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  macro:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install numpy pandas scipy pyshp
+      - run: python scripts/check_external_source_boundary.py
+      - run: python scripts/external_macro_roster_climate_space.py --self-test
+      - run: OPENBLAS_NUM_THREADS=1 python -u scripts/external_macro_roster_climate_space.py --out /tmp/roster_climate_space.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: external-macro-roster-climate-space
+          path: /tmp/roster_climate_space.json
+          if-no-files-found: error
