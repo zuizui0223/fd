@@ -139,3 +139,7 @@ All six workflows at 97bf2fa827045420cf8325cffc2bfd633fe02807 passed. Verified r
 ## Broader species-pool genus coherence
 
 At 58296104723a89590c1fa79e9c410775cad28966 both new workflows passed. Verified run 46880217058, 770 exact matched species/6 families (41 scored genera/758 species), normalized within-genus ITD .507750 and thermal .830267, D .322517, conditional P=.0001, all leave-family and genus checks positive. Same trait and distribution inputs without network selection, not independent field replication. Archive exact job-log aggregate; output ZIP bytes not independently checked. Added main results, S2, concise abstract and discussion synthesis, all previous substantive positive/adverse results retained. No new figures, submission, merge or other repository change. Fresh editorial build pending.
+
+## Geographic moderation support boundary
+
+All five final #107 CI passed. #108 run 46890233691 succeeded, original parent and spatial matches verified, both validation and discovery climate slopes fail registered support before estimation. Descriptive bands retained, no inferred regional moderation or relaxed threshold. Exact aggregate from successful job log archived; output ZIP bytes not independently checked. Main limitation and S2 updated. No new figures, no merge/submission or island changes. Fresh builds pending.
