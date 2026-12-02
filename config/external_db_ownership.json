@@ -71,6 +71,7 @@
     ".github/workflows/external-nz-seed-alignment.yml",
     ".github/workflows/external-nz-zenodo-intake.yml",
     ".github/workflows/external-nz-zenodo-seed.yml",
+    ".github/workflows/external-olympus-original-overlap.yml",
     ".github/workflows/external-reciprocal-visitor-genus.yml",
     ".github/workflows/external-wang-nhm-trait-bridge.yml",
     ".github/workflows/external-zurich-envidat-intake.yml",
@@ -157,6 +158,7 @@
     "docs/EXTERNAL_NORMALIZED_PLANT_ALIGNMENT_20261201.md",
     "docs/EXTERNAL_NORTH_AMERICAN_MEASURED_INTAKE_20261202.md",
     "docs/EXTERNAL_NZ_SEED_CASE_20261130.md",
+    "docs/EXTERNAL_OLYMPUS_ORIGINAL_OVERLAP_20261202.md",
     "docs/EXTERNAL_RECIPROCAL_VISITOR_GENUS_20261202.md",
     "docs/EXTERNAL_SOURCE_RESEARCH_INDEX.md",
     "docs/EXTERNAL_ZURICH_EUROPEAN_PROVENANCE_20261201.md",
@@ -359,6 +361,7 @@
     "scripts/external_nz_seed_alignment.py",
     "scripts/external_nz_zenodo_intake.py",
     "scripts/external_nz_zenodo_seed_run.py",
+    "scripts/external_olympus_original_overlap.py",
     "scripts/external_reciprocal_visitor_genus.py",
     "scripts/external_wang_nhm_trait_bridge.py",
     "scripts/external_zurich_envidat_intake.py",
@@ -1345,6 +1348,14 @@
       ".github/workflows/external-dopi-registry-repair.yml",
       "docs/EXTERNAL_DOPI_REGISTRY_REPAIR_20261202.md",
       "results/20261202_external_dopi_source_audit/registry_repair_from_verified_job_log.json"
+    ]
+  },
+  "external_olympus_original_overlap_20261202": {
+    "scope": "Original public Olympus site-year and parent network overlap counts only.",
+    "paths": [
+      "scripts/external_olympus_original_overlap.py",
+      ".github/workflows/external-olympus-original-overlap.yml",
+      "docs/EXTERNAL_OLYMPUS_ORIGINAL_OVERLAP_20261202.md"
     ]
   }
 }
