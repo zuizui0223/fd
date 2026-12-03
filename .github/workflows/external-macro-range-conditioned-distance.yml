@@ -1,0 +1,30 @@
+name: Range-conditioned bee trait distance
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - scripts/range_conditioned_trait_distance.py
+      - scripts/external_macro_range_conditioned_distance.py
+      - .github/workflows/external-macro-range-conditioned-distance.yml
+permissions:
+  contents: read
+jobs:
+  regional:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install numpy pandas scipy pyshp pyproj "shapely>=2,<3"
+      - run: python scripts/check_external_source_boundary.py
+      - run: python scripts/external_macro_range_conditioned_distance.py --self-test
+      - run: python -u scripts/external_macro_range_conditioned_distance.py --out /tmp/range_conditioned_distance.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: range-conditioned-bee-distance
+          path: /tmp/range_conditioned_distance.json
+          if-no-files-found: error
