@@ -1,0 +1,78 @@
+{
+  "run": 47198270150,
+  "job": 144582402756,
+  "head": "44f7f982391c6a4ddeba5b19e8a51a548247cf2f",
+  "artifact_digest_reported": "422954d51b5f875cde16ce502d68692b31a5b756636e420fbb51d2f35db1e880",
+  "result": {
+    "source_receipt": {
+      "version_id": "229629",
+      "archive_bytes": 101473585,
+      "verified_member_sha256": {
+        "Aggregated_Data.csv": "13db98622515f3db172cf429682f307ce6f7170916d2759f65131932feac8bb2",
+        "Diversity_Env_All.csv": "9c74b779bd11423494583417a17f86b2bb0d058bed41eb409d7dca8e4538d170",
+        "Grid.dbf": "780c3512665737a621720b7ac08c6b8d0b2d8b462fcc7c8f0f064ca8ebca8d6c",
+        "Grid.prj": "da5ba59a3aab0d7f6ee209750f35a3642f308afee1f6313cee3707ef7a62c18b",
+        "Grid.shp": "19a15db3c50fa41e86dd34d40bea8f27dd477595a912bfd1cd25fc8318028f83",
+        "Grid.shx": "63ac00af0d9e8b8bbf3f7c9a98813738ce969c06cf5009760ce4b2af2513e3de"
+      },
+      "extra_pin_source": "publisher file-list job 143391433125, run 46861425048"
+    },
+    "trait_pins": {
+      "archive_sha256": "b6e6b2c0b9f4c348e11185382d3f604610d1aad4181b0088b18a146f6180f782",
+      "dwc_taxon_core_bees_hoverflies.csv": {
+        "sha256": "17e487ecfe775858b786ca0e4e0e60529d5b7adfc670d18bde00d8f2ee193a2c",
+        "encoding": "utf-8-sig"
+      },
+      "dwc_mof_bees_hoverflies.csv": {
+        "sha256": "4c8f13913775483d458ed5e4f7946e6518873ed3b455a209b775bfa9c1cc310d",
+        "encoding": "cp1252"
+      },
+      "trait_metadata.csv": {
+        "sha256": "fae52c364472e36958e49864d509fb3e8c7828aee8b795ae6a4c7ce470292378",
+        "encoding": "utf-8-sig"
+      }
+    },
+    "primary": {
+      "parent_pairs": 415,
+      "sampled_targets": 13280,
+      "matched_targets": 1856,
+      "pairs_with_min_targets": 164,
+      "focal_units": 17,
+      "retained_pairs": 157,
+      "retained_matched_targets": 1509,
+      "status": "descriptive",
+      "means": {
+        "near_same": 0.3723921097687261,
+        "near_other": 0.37495843482070285,
+        "far_same": 0.34971454720229406,
+        "far_other": 0.4085680832971791,
+        "near_gain": 0.0025663250519767874,
+        "far_gain": 0.05885353609488512,
+        "near_minus_far_gain": -0.05628721104290831,
+        "near_same_gap": 0.04542871392747844,
+        "near_other_gap": 0.04450543374777695,
+        "far_same_gap": 0.14511964416136708,
+        "far_other_gap": 0.14515027586058024,
+        "outside_breadth": 15.059246404576978,
+        "matched_strata": 1.500490326734563
+      },
+      "near_gain_positive_focals": 10,
+      "near_gain_leave_focal_range": [
+        -0.009376454235449267,
+        0.013396363224868193
+      ],
+      "far_gain_positive_focals": 15,
+      "far_gain_leave_focal_range": [
+        0.05067503235334069,
+        0.06950236821192654
+      ],
+      "near_minus_far_gain_positive_focals": 6,
+      "near_minus_far_gain_leave_focal_range": [
+        -0.06334051526844363,
+        -0.04100555855848692
+      ]
+    },
+    "outside_breadth_frame": "35 eligible blocks excluding focal and donor",
+    "no_actual_loss_absence_or_function_claim": true
+  }
+}
