@@ -46,8 +46,21 @@ def source(label):
     pins={Path(f["path"]).name:f["digest"] for f in old["files"]}
     assert set(d)==set(pins)
     assert all(hashlib.sha256(d[k]).hexdigest()==v for k,v in pins.items())
-    return {k:pd.read_csv(io.BytesIO(v),sep=None,engine="python",dtype=str,keep_default_na=False)
-            for k,v in d.items() if k.endswith(".csv")},{"version_id":vid,"member_sha256":pins}
+    tables={};encodings={};schema={x["name"]:x["table"] for x in old["inventory"] if "table" in x}
+    for k,v in d.items():
+        if not k.endswith(".csv"):continue
+        # Original intake decoded strictly as utf-8-sig or cp932 before
+        # schema checking. European Foldesi table also contains legacy
+        # 0xa0 (nonbreaking space in Windows-1252). Use strict cp1252
+        # for that source if UTF-8 fails, record decoder and verify schema.
+        try:txt=v.decode("utf-8-sig");enc="utf-8-sig"
+        except UnicodeDecodeError:
+            enc="cp1252" if label=="foldesi_svd" else "cp932"
+            txt=v.decode(enc,errors="strict")
+        q=pd.read_csv(io.StringIO(txt),sep=None,engine="python",dtype=str,keep_default_na=False)
+        assert list(q.columns)==schema[k]["headers"] and len(q)==schema[k]["rows"], "publisher inventory replay failed"
+        tables[k]=q;encodings[k]=enc
+    return tables,{"version_id":vid,"member_sha256":pins,"strict_csv_decoder":encodings,"original_inventory_replayed":True}
 def fblock(q):
     # Other-genus alternatives only, matched within source, plant,
     # measurement approach and visitor order. Anchor is held fixed.
@@ -217,9 +230,14 @@ def self_test():
 if __name__=="__main__":
     p=argparse.ArgumentParser();p.add_argument("--self-test",action="store_true");p.add_argument("--out",type=Path);a=p.parse_args();self_test()
     if not a.self_test:
-        f,fr=source("foldesi_svd");z,zr=source("zhao_elevation")
-        out={"foldesi_svd":{"source":fr,"result":foldesi(f["Metadata.csv"])},
-             "zhao_elevation":{"source":zr,"result":zhao(z)},
-             "raw_rows_exported":False,"new_endpoints_exploratory":True}
+        out={"raw_rows_exported":False,"new_endpoints_exploratory":True}
+        for name in ("foldesi_svd","zhao_elevation"):
+            try:
+                tables,receipt=source(name)
+                v=foldesi(tables["Metadata.csv"]) if name=="foldesi_svd" else zhao(tables)
+                out[name]={"source":receipt,"result":v}
+            except Exception as e:
+                out[name]={"result":{"status":"technical_failure","error_type":type(e).__name__,"detail":str(e)[:400]}}
+            print("MEASURED_PANEL_STATUS",name,out[name]["result"]["status"],flush=True)
         a.out.parent.mkdir(parents=True,exist_ok=True);a.out.write_text(json.dumps(out,indent=2,allow_nan=False)+"\n")
         print("FD_MEASURED_FUNCTIONAL_COMPLEMENTARITY_RESULT",json.dumps(out,allow_nan=False),flush=True)
