@@ -91,7 +91,7 @@ def source():
            "bee_labels":q.bee.nunique(),"plant_counts_after":{str(k):int(v) for k,v in q.plant.value_counts().items()},
            "bee_counts_after":{str(k):int(v) for k,v in q.bee.value_counts().items()},
            "literal_format_only":True,"all_published_10_plant_years":len(k),"member_pins":PINS,
-           "replays_published_1150":rules_agree and len(q)==1150 and q.plant.nunique()==10 and q.bee.nunique()==8 and q.year.nunique()==5 and q.plant.value_counts().min()>=20,
+           "replays_published_1150":bool(rules_agree and len(q)==1150 and q.plant.nunique()==10 and q.bee.nunique()==8 and q.year.nunique()==5 and q.plant.value_counts().min()>=20),
            "measured_ITD_only_primary":True,"estimated_prementum_not_used_as_predictor":True}
     return q,audit
 def traits(train):
@@ -210,6 +210,7 @@ def self_test():
     a=[z for z in tr if z[0]=="a"];assert len(a)==1 and a[0][1]==("c",) and a[0][2]==("b",)
     assert np.isclose(coverage("a",["c"],[{"a","c"},{"a","c"},{"b"},{"b"}])[0]-
                       coverage("a",["b"],[{"a","c"},{"a","c"},{"b"},{"b"}])[0],-.5)
+    assert json.loads(json.dumps({"gate":bool(np.bool_(True))},allow_nan=False))["gate"] is True
     print("CANTWELL_TEMPORAL_BACKUP_SELF_TEST_PASS",flush=True)
 if __name__=="__main__":
     p=argparse.ArgumentParser();p.add_argument("--self-test",action="store_true");p.add_argument("--out",type=Path);a=p.parse_args();self_test()
