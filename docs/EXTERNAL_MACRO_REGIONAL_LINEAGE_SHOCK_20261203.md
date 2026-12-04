@@ -58,3 +58,6 @@ Single integrated draft v0.6, Functional Ecology first choice, JBI fallback. Pre
 
 ## Functional Ecology route verification
 AG receiver-specific diagnostic run 47252970727 completed: zero supported focal regions for both all and disjoint source labels, no effect; original NHM compact exact-byte replay and numeric carrier join succeeded. Integrated v0.7 preserves all prior results/gates and adds the failure and citation provenance. No new ecological effect, no claim of functional equivalence. See https://github.com/zuizui0223/adaptive-gain/blob/ec9d54a51dea1c72cb0f1818511a4198e4fe5f90/results/20261203_regional_lineage_shock/receiver_link_backup_verified_job_log.json. Main and existing manuscripts unchanged.
+
+## Independent measured-case boundary
+Cantwell original study aggregate cohort replays (1,150 visits, 8 bee labels, 10 plant labels, 5 years), but train-matched temporal backup support fails in all five folds. Full receipt results/20261203_regional_lineage_shock/cantwell_temporal_backup_verified_job_log.json; source and design audit in docs/EXTERNAL_FUNCTIONAL_BACKUP_SOURCE_INTAKE_20261204.md. Integrated v0.8 documents this and Hiraiwa source limitations. No temporal or pollen-effect estimate, no new result added to primary figures. Preserve original geographic effects and failed gates.
