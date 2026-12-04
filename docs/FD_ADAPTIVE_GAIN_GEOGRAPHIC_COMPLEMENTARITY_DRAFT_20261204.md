@@ -1,16 +1,30 @@
-# Geographic complementarity among morphologically similar species: separating marginal availability and joint nonrecording
+# Taxonomic composition shapes the geographic coverage of morphologically similar species
 
-**Exploratory integrated research draft v0.2, 4 December 2026 — for internal author review, not a submission.** FD owns this single integrated draft; adaptive-gain owns the floral source processing, computation and result receipts. This document does not supersede either existing manuscript, does not establish independent replication, and does not authorize duplicate publication. No project-owned flora is used.
+Running title: Geographic trait complementarity
+
+**Exploratory integrated research draft v0.3 — JBI Research Article working format, 4 December 2026 — for internal author review, not a submission.** FD owns this single integrated draft; adaptive-gain owns the floral source processing, computation and result receipts. This document does not supersede either existing manuscript, does not establish independent replication, and does not authorize duplicate publication. No project-owned flora is used.
 
 ## Abstract
 
-Redundancy in morphological traits does not necessarily imply that the species carrying those traits are available in the same places. We ask whether geographically dispersed taxonomic membership increases the coverage of portfolios of morphology-close candidate species, beyond differences in individual record probabilities. We use documented regional species pools of European bees and native flowering plants worldwide, with intertegular distance and maximum documented corolla-tube length as separate morphological proxies. For focal taxa not recorded in comparison regions, we compare candidate species from the focal genus and other genera, matching morphology and geographic breadth outside the scored regions. Fixed two-candidate portfolios containing a congeneric and a noncongeneric species covered more comparison regions than portfolios containing two congeneric species (bees, +8.55 percentage points across 34 focal blocks; plants, +4.09 points across 31 focal regions). An exact pair-product decomposition attributed 3.16 and 1.20 points, respectively, to differences in pair-specific geographic nonrecording covariance. In a stricter retrospective diagnostic with equal realized candidate record probabilities and a common anchor species, the bee contrast remained positive (+1.46 points); plant support was insufficient. A morphology-distant control did not establish that the genus advantage was specific to close morphology. These results distinguish the number of morphology-close alternatives from their geographic complementarity, without establishing actual functional equivalence, temporal insurance, or pollination-service maintenance.
+**Aim:** Determine whether taxonomic composition changes the geographic coverage of equal-sized, morphology-matched candidate portfolios beyond individual record probabilities.
+
+**Location:** Europe (bees) and worldwide native plant regions.
+
+**Taxon:** Bees and flowering plants, analysed separately.
+
+**Methods:** We matched candidate taxa on morphology and documented geographic breadth outside scored regions. For focal taxa unrecorded in comparison regions, we compared two congeneric candidates with one congeneric and one other-genus candidate. We decomposed coverage differences into exact pair-product and geographic nonrecording-covariance terms and assessed a retrospective equal-realized-rate diagnostic.
+
+**Results:** Mixed-genus pairs covered more comparison regions in both source frames: +8.55 percentage points across 34 bee blocks and +4.09 points across 31 native plant regions. Differences in pair-specific geographic nonrecording covariance contributed +3.16 and +1.20 points, respectively. With equal realized rates and a common anchor, the bee difference remained positive (+1.46 points across 22 blocks); the plant comparison failed its support threshold. A near-versus-far morphology control did not support a near-specific advantage in bees and lacked support in plants.
+
+**Main conclusions:** Morphologically similar candidate species differ in how their documented geographic distributions complement one another. Taxonomic allocation matters for geographic coverage beyond marginal record probabilities, but these retrospective data do not demonstrate functional equivalence, dispersal, temporal insurance or pollination-service maintenance. The distinct study frames do not justify direct comparison of effect magnitudes.
+
+**Keywords:** biogeography, geographic complementarity, morphological traits, pollinators, species distributions, taxonomic composition, trait redundancy
 
 ## Introduction
 
 Biodiversity insurance theory concerns compensatory responses under environmental variability (Yachi & Loreau 1999), including spatial exchanges and complementarity among local systems (Loreau et al. 2003). Response diversity distinguishes the ways in which species contributing to a common function respond to changes in their environment (Elmqvist et al. 2003). In pollination, turnover can increase the number of species needed to deliver services across landscapes (Winfree et al. 2018). These studies motivate attention to the composition of a set of substitutes, rather than its richness alone.
 
-Mouquet et al. (2025) have already proposed a spatial insurance framework for functionally distinct species across communities. Our contribution is narrower: an explicit focal-taxon, fixed-candidate comparison of taxonomic allocation within morphology-close sets, with exact separation of the pair-level marginal and joint-record terms. We do not propose the insurance hypothesis as new, nor equate a trait proxy with a measured ecological function. The central question is whether regional occurrence patterns furnish complementary candidate combinations under a specified morphological constraint.
+Mouquet et al. (2025) have already proposed a spatial insurance framework that links functional sources and sinks across communities. They explicitly separate spatial trait redundancy from temporal asynchrony and identify effect–response trait relationships as a next question. Our contribution is narrower: an explicit focal-taxon, fixed-candidate comparison of taxonomic allocation within morphology-close sets, with exact separation of the pair-level marginal and joint-record terms. We do not propose the insurance hypothesis as new, nor equate a trait proxy with a measured ecological function. The central question is whether regional occurrence patterns furnish complementary candidate combinations under a specified morphological constraint.
 
 ## Materials and methods
 
@@ -78,7 +92,7 @@ Two morphology-close species need not form an equally useful geographic candidat
 
 The finding is consistent with a potential spatial prerequisite of insurance: morphologically similar alternatives may have complementary recorded geographic distributions. It does not demonstrate temporal compensatory dynamics, colonization, effective pollination, or shared physiological sensitivity. The near/far result is particularly informative: geographic complementarity need not be specific to morphology to be useful when assembling a morphology-constrained portfolio. A mechanism of trait-mediated selection is not supported here.
 
-Unlike existing spatial-insurance work emphasizing the location of functional sources and sinks, this analysis asks how two candidate allocations with fixed morphological constraints and equal candidate count differ in documented geographic coverage. Its exact pair-product/covariance decomposition is a useful diagnostic, not a replacement for measuring functions. The dependence on taxonomy, source coverage and geographic unit size is a substantive limitation; genus membership is a coarse taxonomic label, not a phylogenetic-distance model. An important next validation would use independent occurrence or repeat-survey data with explicit detection, candidate dispersal and measured functional performance. Prospective transfer would require candidate selection on training geography and evaluation in held-out geography, without using held-out rates.
+Unlike existing spatial-insurance work emphasizing the location of functional sources and sinks, this analysis asks how two candidate allocations with fixed morphological constraints and equal candidate count differ in documented geographic coverage. Its exact pair-product/covariance decomposition is a useful diagnostic, not a new general mathematical theorem or a replacement for measuring functions. The positive contrasts apply to matched candidate sets, not every species in the original pools. In particular, only 31 of 316 plant focal regions met the fixed-portfolio gate; the strict host-candidate filter yielded no supported focal region. Taxonomic filtering and the different geographical sampling grains constrain extrapolation. The dependence on taxonomy, source coverage and geographic unit size is a substantive limitation; genus membership is a coarse taxonomic label, not a phylogenetic-distance model. An important next validation would use independent occurrence or repeat-survey data with explicit detection, candidate dispersal and measured functional performance. Prospective transfer would require candidate selection on training geography and evaluation in held-out geography, without using held-out rates.
 
 ## Figures and supporting material
 
@@ -99,7 +113,7 @@ Bee exact run: https://github.com/zuizui0223/fd/actions/runs/47201361275 (job 14
 - Winfree R et al. 2018. Species turnover promotes the importance of bee diversity for crop pollination at regional scales. Science 359:791–793. https://doi.org/10.1126/science.aao2117
 - Mouquet N et al. 2025. Spatial Insurance of Distinct Ecological Functions. Ecology Letters 28:e70266. https://doi.org/10.1111/ele.70266
 
-## Draft figures and audit (v0.2)
+## Draft figures and audit (v0.3)
 
 ![Figure 1 — design, synthetic example](../results/20261203_regional_lineage_shock/integrated_figures/fig1_design.svg)
 
@@ -108,3 +122,7 @@ Bee exact run: https://github.com/zuizui0223/fd/actions/runs/47201361275 (job 14
 ![Figure 3 — diagnostic contrasts and failed gates](../results/20261203_regional_lineage_shock/integrated_figures/fig3_diagnostics.svg)
 
 [Full figure captions and reproducibility](../results/20261203_regional_lineage_shock/integrated_figures/README.md) · [Numerical source table](../results/20261203_regional_lineage_shock/integrated_figures/figure_source.csv) · [Preliminary data citation/reuse audit](FD_ADAPTIVE_GAIN_SOURCE_AUDIT_20261204.md). All source summaries are from archived successful logs; no new empirical effect or raw redistribution. Journal-specific sizing and final visual review remain.
+
+## Author-review boundary and pending validation
+
+The existing FD plant-visitor manuscript uses overlapping bee source inputs and asks a different network-level question. The present paper's unique primary endpoints are matched regional candidate coverage and pair covariance; do not reuse earlier hypothetical-loss or species-pool genus-coherence results as independent evidence or duplicate primary findings. The adaptive-gain decision-routeability theorem paper remains separate. [Editorial and overlap audit](FD_ADAPTIVE_GAIN_EDITORIAL_OVERLAP_AUDIT_20261204.md). A region-record masking diagnostic is specified before new outcomes in the analysis notes. Its result is pending and is not included as evidence in this draft. This internal draft still contains identifiable repository links; a separate anonymized submission package and author-approved declarations are required.
