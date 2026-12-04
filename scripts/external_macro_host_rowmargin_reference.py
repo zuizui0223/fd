@@ -171,7 +171,7 @@ def main():
         panels[label]=panel(cells,flow,sup,parent[label])
     out={"source_receipt":receipt,"trait_pins":pins,"network_source_pins":npins,
       "geo_blocks":35,"geo_species":770,"geo_variable_species":int(((mat.sum(0)>0)&(mat.sum(0)<len(mat))).sum()),
-      "panels":panels,"support_gates":{"groups":MIN_GROUPS,"plants":MIN_PLANTS,"visitor_genera":MIN_GENERA,"cells":MIN_CELLS,"unique_pairs":MIN_PAIRS},
+      "panels":panels,"support_gates":{"groups":prior.MIN_GROUPS,"plants":prior.MIN_PLANTS,"visitor_genera":prior.MIN_GENERA,"cells":prior.MIN_CELLS,"unique_pairs":prior.MIN_PAIRS},
       "reference":{"chains":CHAINS,"draws_per_chain":DRAWS,"burn_proposals":"max(128,32*n_windows)","thin_proposals":"max(8,2*n_windows)","seed":SEED,"min_movable_cells":MIN_MOVABLE_CELLS,"min_movable_groups":MIN_MOVABLE_GROUPS,"min_variable_pair_weight":MIN_VARIABLE_PAIR_WEIGHT,"max_chain_beta_diff":MAX_CHAIN_BETA_DIFF,"max_chain_coverage_diff":MAX_CHAIN_COVERAGE_DIFF,"reachable_class_not_certified_global_uniform":True},"no_effective_pollination_or_causal_transfer_claim":True,"raw_rows_exported":False}
     a.out.parent.mkdir(parents=True,exist_ok=True);a.out.write_text(json.dumps(out,indent=2,allow_nan=False)+"\n")
     print("FD_HOST_ROWMARGIN_REFERENCE_RESULT",json.dumps(out,allow_nan=False),flush=True)

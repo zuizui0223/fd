@@ -35,3 +35,6 @@ Verified same-window other-plant background slope +0.25467 (13 provenance groups
 
 ## Conditional-reference synthesis — v0.12
 Verified analytic reference accounts for 67.5–78.8% of original local coefficient; residual under background richness crosses zero in both original-weight panels, remains positive under recurrence downweighting. Mean observed coverage 57.73% vs 59.75/59.42% references. Do not claim species-pair mechanism or generic compensation. Main abstract/results/discussion now incorporate scale contrast and reference accounting, Figure 4 added and source-receipt replay built into renderer. Further row-margin heat-bath sensitivity has fixed diagnostic gates and reachable-class caveat, pending. Functional Ecology remains author preference; functional efficacy and independent replication remain unverified, old manuscript overlap and source attribution review pending.
+
+## AG integration boundary
+AG #223 reciprocal floral receiver covariance is implemented at 0b56d2c0014a1df6c1c9ebee9a92e3e3b08e1419, pending validation. Same data source and statistical framework, transposed carriers/receivers, not an independent dataset or demonstrated reciprocal result. FD remains manuscript owner. No functional claim or mathematical-theory merger. FD row-margin run failed at output metadata NameError; corrected only constant qualification.
