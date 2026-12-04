@@ -47,7 +47,7 @@ def source():
     assert np.isfinite(day).all() and day.between(1,366).all() and np.equal(day,np.floor(day)).all()
     q["window"]=(day//14).astype(int)
     q["plot"]=q.Sub_Transect.astype(str).str.strip()
-    assert q.plot.ne("").all() and q.bee.ne("").all() and q.caste.isin(["W","Q","D"]).all()
+    assert q["plot"].ne("").all() and q.bee.ne("").all() and q.caste.isin(["W","Q","D"]).all()
     for c in ("ITD_mm","Head_width_mm","Wing_length_mm"):
         q[c]=pd.to_numeric(q[c],errors="raise")
         assert np.isfinite(q[c]).all() and q[c].gt(0).all()
