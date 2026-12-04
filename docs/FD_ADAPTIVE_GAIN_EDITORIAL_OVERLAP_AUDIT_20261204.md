@@ -14,3 +14,6 @@ Major reviewer concerns: (1) two incompatible geographic frames and single trait
 
 ## Validation outcome
 The attempted internal region-record masking failed both unique-focal gates. Do not present it as external validation, a zero effect, or a success. Draft v0.4 includes the support flow and Figure 3C. JBI first-choice remains provisional; descriptive retrospective scope and restricted matched cohorts limit editorial competitiveness. Do not submit until author overlap decision, source audit and final review are complete.
+
+## Source-version closure update
+WCVP v16 exact byte identity, EuPollTrait and Noori record licences, and Dryad dataset-metadata CC0 now verified. Figure 3C reproduction passed (47252069482). Remaining: NHM compact-to-original provenance and reuse, underlying provider citations, author overlap decision, visual review and submission approval. Integrated draft v0.5; no new biological result.
