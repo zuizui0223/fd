@@ -17,7 +17,7 @@ def scalar(x):
 def tab(q,header=True):
     # Headers and column completeness only. Never export records or effect estimates.
     return {"rows":len(q),"columns":len(q.columns),"headers":[str(k) for k in q.columns] if header else None,
-            "nonempty":[int(q[c].map(scalar).ne("").sum()) for c in q.columns]}
+            "nonempty":[int(q.iloc[:,i].map(scalar).ne("").sum()) for i in range(len(q.columns))]}
 def inspect(name,b,depth=0):
     out={"name":name,**hashes(b)};ext=Path(name).suffix.lower()
     try:
@@ -45,7 +45,7 @@ def inspect(name,b,depth=0):
                 cmd=["Rscript","--vanilla","-e",'''
 args <- commandArgs(TRUE)
 env <- new.env()
-if (grepl("\\.rds$", args[1], ignore.case=TRUE)) assign("rds",readRDS(args[1]),env) else load(args[1], envir=env)
+if (grepl("[.]rds$", args[1], ignore.case=TRUE)) assign("rds",readRDS(args[1]),env) else load(args[1], envir=env)
 for (nm in ls(env)) {
   x <- get(nm,env)
   cat("OBJECT",nm,paste(class(x),collapse=","),paste(dim(x),collapse="x"),"\n",sep="\t")
@@ -59,7 +59,7 @@ for (nm in ls(env)) {
             # Do not run original analysis scripts. Inspect only data loading
             # statements, without exporting source records or author contacts.
             txt=b.decode("utf-8-sig",errors="replace")
-            out["data_read_statements"]=[l.strip()[:300] for l in txt.splitlines() if re.search(r"read\\.csv|read\\.table|read_excel|readRDS|load\\(",l,re.I) and "@" not in l][:80]
+            out["data_read_statements"]=[l.strip()[:300] for l in txt.splitlines() if re.search(r"read[.]csv|read[.]table|read_excel|readRDS|load[(]",l,re.I) and "@" not in l][:80]
         elif ext==".md":
             out["readme_available"]=True
         else:out["status"]="unparsed_type"
