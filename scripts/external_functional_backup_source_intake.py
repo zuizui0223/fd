@@ -74,12 +74,17 @@ def figshare():
     try:
         j,h=metadata(FIG);assert j["version"]==1 and "25025000" in j["doi"]
         out.update(title=j.get("title"),version=j["version"],license=(j.get("license") or {}).get("name"),metadata_sha256=h,
-            files=[{k:f.get(k) for k in ("id","name","size","computed_md5","supplied_md5","downloadUrl")} for f in j["files"]])
+            files=[{k:f.get(k) for k in ("id","name","size","computed_md5","supplied_md5","download_url")} for f in j["files"]])
+        expected={44120978:("code.R","de20726bd7899b2c1a0bcc66f1543a71"),44120981:("data_main.csv","63415103b856323ff4d9c8ce4d3ab835"),44120984:("data_pollen.csv","308d29e434afd392924300da7aa9db42"),44120987:("data_sp_plant.csv","66eaacdc0af918fb181ebdfaf3dfec42"),44120990:("data_sp_pollinator.csv","a044cffeb31b128c96d7f88dfd72c852")}
+        assert {int(f["id"]):(f["name"],f.get("computed_md5") or f.get("supplied_md5")) for f in j["files"]}==expected
         rows=[]
         for f in j["files"]:
             if f.get("size",MAX+1)>MAX:rows.append({"name":f["name"],"status":"over_bound"});continue
             # Retrieve only the published file URL, once; no alternative access routes.
-            url=f["downloadUrl"]
+            url=f.get("download_url") or f.get("downloadUrl")
+            if not url:
+                # Documented public-file endpoint; only the exact listed file ID.
+                url=f"https://api.figshare.com/v2/file/download/{int(f['id'])}"
             if urlparse(url).scheme!="https":raise ValueError("non HTTPS publisher link")
             b=get(url,MAX)
             assert len(b)==f["size"]
@@ -108,10 +113,20 @@ def cantwell_support(book,files):
         v=pd.to_numeric(q[k],errors="coerce");good&=np.isfinite(v)&v.gt(0)
     z=q[good].copy();z["week"]=(pd.to_numeric(z.DOY,errors="coerce")//14).astype("Int64")
     counts=z.groupby(["Year","Sub_Transect","week"],dropna=False).agg(rows=("Sample_No","size"),visitors=("Bombus_Species","nunique"),plants=("Corrected_Flower_Species_ID2","nunique"))
+    ph=pd.read_csv(io.BytesIO(files["Different_phenology_ranges_using_phenology_data.csv"]),dtype=str,keep_default_na=False)
+    el=pd.read_csv(io.BytesIO(files["Different_elevation_ranges_using_phenology_data.csv"]),dtype=str,keep_default_na=False)
+    for p in (ph,el):
+        p["Year"]=p.Year.map(scalar);p["Species"]=p.Species.map(scalar)
+        assert not p.duplicated(["Year","Species"]).any()
+    pk=set(zip(ph.Year,ph.Species));ek=set(zip(el.Year,el.Species));assert pk==ek
+    matched=z.loc[[ (y,s) in pk for y,s in zip(z.Year,z.Corrected_Flower_Species_ID2) ]]
+    mf=matched.groupby(["Year","Sub_Transect","week"]).agg(rows=("Sample_No","size"),visitors=("Bombus_Species","nunique"),plants=("Corrected_Flower_Species_ID2","nunique"))
+    cats={c:{str(k):int(v) for k,v in z[c].map(scalar).value_counts(dropna=False).items()} for c in ("Activity_Flying_Foraging","Catch_Y_N","Bombus_Species_Certainty","Social_parasitic","SD3_outliers","Caste_Assigned_CT")}
+    support={"phenology_elevation_join_keys":len(pk),"plant_labels_in_phenology":int(ph.Species.nunique()),"exact_focal_plant_year_rows":len(matched),"exact_focal_plant_labels":int(matched.Corrected_Flower_Species_ID2.nunique()),"observed_categories":cats,"focal_plant_windows":len(mf),"focal_windows_ge5_rows_ge2_visitor_labels":int(((mf.rows>=5)&(mf.visitors>=2)).sum()),"no_guessed_taxon_mapping":True}
     return {"status":"counts_only","sheet":s,"rows":len(q),"complete_unique_measured_rows":len(z),"years":z.Year.nunique(),
       "plots":z.Sub_Transect.nunique(),"visitor_labels":z.Bombus_Species.nunique(),"plant_labels":z.Corrected_Flower_Species_ID2.nunique(),
       "plot_year_fortnights":len(counts),"windows_ge5_rows_ge2_visitor_labels":int(((counts.rows>=5)&(counts.visitors>=2)).sum()),
-      "single_genus_Bombus_by_study_design":True,"no_cross_genus_backup_test":True,"tongue_length_estimated_not_measured":True}
+      "article_focal_plant_support":support,"single_genus_Bombus_by_study_design":True,"no_cross_genus_backup_test":True,"tongue_length_estimated_not_measured":True}
 def dryad():
     url=API+"datasets/"+quote("doi:"+DRY,safe="")
     out={"doi":DRY,"endpoint":url}
