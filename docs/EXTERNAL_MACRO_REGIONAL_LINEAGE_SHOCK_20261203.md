@@ -55,3 +55,6 @@ Run 47242875348, job 144737723091, head afb7fe337708bfed0b03920403face2a9e55cba4
 
 ## Functional Ecology target (author preference)
 Single integrated draft v0.6, Functional Ecology first choice, JBI fallback. Preserve all original geographic results and failed tests. AG receiver-specific backup and original NHM extraction replay committed at a48ee6a528a2b5c5d388dd71e456dd76bd4f4e91; not yet verified. This is a distinct plant–receiver link endpoint, not an effect already demonstrated by the geographical analyses. No main, old manuscript or submission changes.
+
+## Functional Ecology route verification
+AG receiver-specific diagnostic run 47252970727 completed: zero supported focal regions for both all and disjoint source labels, no effect; original NHM compact exact-byte replay and numeric carrier join succeeded. Integrated v0.7 preserves all prior results/gates and adds the failure and citation provenance. No new ecological effect, no claim of functional equivalence. See https://github.com/zuizui0223/adaptive-gain/blob/ec9d54a51dea1c72cb0f1818511a4198e4fe5f90/results/20261203_regional_lineage_shock/receiver_link_backup_verified_job_log.json. Main and existing manuscripts unchanged.
