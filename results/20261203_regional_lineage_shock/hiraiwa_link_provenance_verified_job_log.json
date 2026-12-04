@@ -1,0 +1,454 @@
+{
+  "run": 47255461266,
+  "job": 144781483620,
+  "head": "995fdbf2e4d96d190273d021d7bb8de8298a24ff",
+  "artifact_digest_reported": "db306185dc59ce2f6c58530ef3ffb0512f71b6582e9a943dabb7f174ef969804",
+  "result": {
+    "scope": "source keys and workbook inventory only; no fitted outcomes or raw rows",
+    "hiraiwa_2024": {
+      "receipt": {
+        "metadata_sha256": "c1a06aeb36ddc14ae7b45f15d87cc5d8079ccdc26b3aea1adb9e8bbfa9d7d54a",
+        "files": {
+          "data_main.csv": {
+            "id": 44120981,
+            "md5": "63415103b856323ff4d9c8ce4d3ab835"
+          },
+          "data_pollen.csv": {
+            "id": 44120984,
+            "md5": "308d29e434afd392924300da7aa9db42"
+          },
+          "data_sp_plant.csv": {
+            "id": 44120987,
+            "md5": "66eaacdc0af918fb181ebdfaf3dfec42"
+          },
+          "data_sp_pollinator.csv": {
+            "id": 44120990,
+            "md5": "a044cffeb31b128c96d7f88dfd72c852"
+          }
+        }
+      },
+      "keys": {
+        "network": {
+          "rows": 40,
+          "complete": 40,
+          "duplicate_complete_rows": 0,
+          "unique_keys": 40
+        },
+        "pollen": {
+          "rows": 572,
+          "complete": 572,
+          "duplicate_complete_rows": 569,
+          "unique_keys": 124
+        },
+        "plant": {
+          "rows": 322,
+          "complete": 322,
+          "duplicate_complete_rows": 0,
+          "unique_keys": 322
+        },
+        "insect": {
+          "rows": 920,
+          "complete": 920,
+          "duplicate_complete_rows": 4,
+          "unique_keys": 918
+        },
+        "pollen_network_exact_overlap": 19,
+        "pollen_plant_exact_overlap": 0,
+        "network_plant_exact_overlap": 0,
+        "network_insect_exact_overlap": 0,
+        "site_labels": {
+          "main": [
+            "hachijo",
+            "hitachi",
+            "hitachinaka",
+            "kozu",
+            "miyake",
+            "niijima",
+            "oshima",
+            "tateyama"
+          ],
+          "pollen": [
+            "chiba",
+            "hachijo",
+            "ibaraki",
+            "ishihama",
+            "kozu",
+            "miyake",
+            "nii",
+            "oshima"
+          ],
+          "plant": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "insect": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+          ]
+        },
+        "season_labels": {
+          "main": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "pollen": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "plant": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "insect": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ]
+        },
+        "pollen_plant_labels": [
+          "Ampelopsis glandulosa var. hancei",
+          "Calystegia soldanella",
+          "Farfugium japonicum",
+          "Glehnia littoralis",
+          "Lonicera japonica",
+          "Lysimachia mauritiana",
+          "Melanthera prostrata",
+          "Oxalis corniculata var. trichocaulon",
+          "Persicaria senticosa",
+          "Vitex rotundifolia"
+        ],
+        "no_original_interaction_edges_in_h24_tables": true
+      }
+    },
+    "hiraiwa_2017": {
+      "doi": "10.5061/dryad.pm29d",
+      "title": "Data from: Low functional diversity promotes niche changes in natural island pollinator communities",
+      "license": "https://spdx.org/licenses/CC0-1.0.html",
+      "version_id": "11003",
+      "version": 1,
+      "metadata_sha256": "72161b88c5aa6e5b01066beb3f66c83ea90ceccd9fbac1315aaab7185593b133",
+      "versions_metadata_sha256": "faaae54f017a098fecac9c9fc42a03d4bbf61f8bffafb7a47115fade9d97ec93",
+      "files_metadata_sha256": "8ec3cf4ec3b7ec282513d3da1753acf9b642e66b113d0236e54f081b91de1578",
+      "files": [
+        {
+          "path": "primary_data.xlsx",
+          "size": 93457,
+          "digest": "bec80ba4f3929517af0ca711bd5b1cb0",
+          "digestType": "md5",
+          "status": "created"
+        }
+      ],
+      "status": "publisher_workbook_audited",
+      "archive_sha256": "93ecb845a9f101f30684497d42792fc9f0b44814172cfcea1e18749bd82d0c01",
+      "workbook_sha256": "3c763e295484d440c3cc80bea55b303a592e440365b1f32d898cc9422c2a8126",
+      "inventory": {
+        "name": "primary_data.xlsx",
+        "bytes": 93457,
+        "sha256": "3c763e295484d440c3cc80bea55b303a592e440365b1f32d898cc9422c2a8126",
+        "md5": "bec80ba4f3929517af0ca711bd5b1cb0",
+        "sheets": [
+          {
+            "name": "Fig.2, Fig.3, Fig.S2",
+            "rows": 43,
+            "columns": 25,
+            "headers": [
+              "Primary data (Fig. 2, Fig. 3)",
+              "Unnamed: 1",
+              "Unnamed: 2",
+              "Unnamed: 3",
+              "Unnamed: 4",
+              "Unnamed: 5",
+              "Unnamed: 6",
+              "Unnamed: 7",
+              "Unnamed: 8",
+              "Unnamed: 9",
+              "Unnamed: 10",
+              "Unnamed: 11",
+              "Unnamed: 12",
+              "Unnamed: 13",
+              "Unnamed: 14",
+              "Unnamed: 15",
+              "Unnamed: 16",
+              "Unnamed: 17",
+              "Unnamed: 18",
+              "Unnamed: 19",
+              "Unnamed: 20",
+              "Unnamed: 21",
+              "Unnamed: 22",
+              "Unnamed: 23",
+              "Unnamed: 24"
+            ],
+            "nonempty": [
+              41,
+              41,
+              41,
+              41,
+              41,
+              41,
+              41,
+              42,
+              41,
+              41,
+              41,
+              0,
+              42,
+              41,
+              41,
+              0,
+              42,
+              41,
+              41,
+              41,
+              41,
+              41,
+              41,
+              41,
+              41
+            ]
+          },
+          {
+            "name": "Fig.4",
+            "rows": 169,
+            "columns": 13,
+            "headers": [
+              "Primary data (Fig. 4)",
+              "Unnamed: 1",
+              "Unnamed: 2",
+              "Unnamed: 3",
+              "Unnamed: 4",
+              "Unnamed: 5",
+              "Unnamed: 6",
+              "Unnamed: 7",
+              "Unnamed: 8",
+              "Unnamed: 9",
+              "Unnamed: 10",
+              "Unnamed: 11",
+              "Unnamed: 12"
+            ],
+            "nonempty": [
+              168,
+              168,
+              168,
+              168,
+              168,
+              168,
+              168,
+              168,
+              168,
+              168,
+              168,
+              168,
+              168
+            ]
+          },
+          {
+            "name": "Fig.5",
+            "rows": 475,
+            "columns": 18,
+            "headers": [
+              "Primary data (Fig. 5)",
+              "Unnamed: 1",
+              "Unnamed: 2",
+              "Unnamed: 3",
+              "Unnamed: 4",
+              "Unnamed: 5",
+              "Unnamed: 6",
+              "Unnamed: 7",
+              "Unnamed: 8",
+              "Unnamed: 9",
+              "Unnamed: 10",
+              "Unnamed: 11",
+              "Unnamed: 12",
+              "Unnamed: 13",
+              "Unnamed: 14",
+              "Unnamed: 15",
+              "Unnamed: 16",
+              "Unnamed: 17"
+            ],
+            "nonempty": [
+              474,
+              474,
+              474,
+              474,
+              474,
+              474,
+              474,
+              474,
+              474,
+              474,
+              474,
+              474,
+              474,
+              474,
+              474,
+              474,
+              474,
+              474
+            ]
+          }
+        ]
+      },
+      "sheet_names": [
+        "Fig.2, Fig.3, Fig.S2",
+        "Fig.4",
+        "Fig.5"
+      ],
+      "layouts": [
+        {
+          "sheet": "Fig.2, Fig.3, Fig.S2",
+          "rows": 44,
+          "columns": 25,
+          "first5_row_cell_types": [
+            {
+              "text": 1,
+              "blank": 24
+            },
+            {
+              "blank": 25
+            },
+            {
+              "blank": 22,
+              "text": 3
+            },
+            {
+              "text": 23,
+              "blank": 2
+            },
+            {
+              "numeric": 21,
+              "text": 2,
+              "blank": 2
+            }
+          ]
+        },
+        {
+          "sheet": "Fig.4",
+          "rows": 170,
+          "columns": 13,
+          "first5_row_cell_types": [
+            {
+              "text": 1,
+              "blank": 12
+            },
+            {
+              "blank": 13
+            },
+            {
+              "text": 13
+            },
+            {
+              "numeric": 9,
+              "text": 4
+            },
+            {
+              "numeric": 9,
+              "text": 4
+            }
+          ]
+        },
+        {
+          "sheet": "Fig.5",
+          "rows": 476,
+          "columns": 18,
+          "first5_row_cell_types": [
+            {
+              "text": 1,
+              "blank": 17
+            },
+            {
+              "blank": 18
+            },
+            {
+              "text": 18
+            },
+            {
+              "numeric": 14,
+              "text": 4
+            },
+            {
+              "numeric": 14,
+              "text": 4
+            }
+          ]
+        }
+      ]
+    },
+    "cantwell_taxon_label_audit": {
+      "workbook_plant_labels": [
+        "Andromeda_polifolia",
+        "Arabis_alpina",
+        "Arctostaphylos_alpina",
+        "Astragalus_alpinus",
+        "Bartsia_alpina",
+        "Cassiope_tetragona",
+        "Diapensia_lapponica",
+        "Epilobium_alsinifolium",
+        "Epilobium_angustifolium",
+        "Euphrasia",
+        "Geranium_sylvaticum",
+        "Linnaea_borealis",
+        "Melampyrum_pratense",
+        "Melampyrum_sylvaticum",
+        "Myosotis",
+        "Pedicularis_lapponica",
+        "Phyllodoce_caerulea",
+        "Potentilla_crantzii",
+        "Pyrola_minor",
+        "Rhinanthus_minor",
+        "Rhododendron_lapponicum",
+        "Rubus_saxatilis",
+        "Salix",
+        "Saussurea_alpina",
+        "Saxifraga_aizoides",
+        "Silene_acaulis",
+        "Silene_dioica",
+        "Solidago_virgaurea",
+        "Taraxacum",
+        "Trollius_europaeus",
+        "Vaccinium_myrtillus",
+        "Vaccinium_uliginosum",
+        "Vaccinium_vitis-idaea",
+        "Viola_biflora"
+      ],
+      "range_plant_labels": [
+        "Astragalus alpinus",
+        "Geranium sylvaticum",
+        "Melampyrum pratense",
+        "Pedicularis lapponica",
+        "Salix",
+        "Solidago virgaurea",
+        "Trollius europaeus",
+        "Vaccinium myrtillus",
+        "Vaccinium uliginosum",
+        "Vaccinium vitis-idaea"
+      ],
+      "exact_overlap": [
+        "Salix"
+      ],
+      "no_mapping_or_effect_inferred": true
+    }
+  }
+}
