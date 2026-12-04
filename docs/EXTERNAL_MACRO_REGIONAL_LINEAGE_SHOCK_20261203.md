@@ -61,3 +61,6 @@ AG receiver-specific diagnostic run 47252970727 completed: zero supported focal 
 
 ## Independent measured-case boundary
 Cantwell original study aggregate cohort replays (1,150 visits, 8 bee labels, 10 plant labels, 5 years), but train-matched temporal backup support fails in all five folds. Full receipt results/20261203_regional_lineage_shock/cantwell_temporal_backup_verified_job_log.json; source and design audit in docs/EXTERNAL_FUNCTIONAL_BACKUP_SOURCE_INTAKE_20261204.md. Integrated v0.8 documents this and Hiraiwa source limitations. No temporal or pollen-effect estimate, no new result added to primary figures. Preserve original geographic effects and failed gates.
+
+## Measured bridge outcome
+Foldesi/Zhao run 47276765918 completed with both fixed support gates failed; no biological contrast computed. Integrated v0.9 and complete case audit now record this. Archive results/20261203_regional_lineage_shock/measured_functional_complementarity_verified_job_log.json. Primary retrospective geographic results and figures unchanged; no effective pollination or temporal transfer claim.
