@@ -55,10 +55,28 @@ def source():
     assert pd.to_numeric(q.Bombus_Species_Certainty,errors="raise").ge(2).all()
     assert q.SD3_outliers.eq("N").all()
     q=q.loc[[(y,s) in k for y,s in zip(q.year,q.plant)]].copy()
-    audit={"original_rows":1246,"focal_rows":len(q),"focal_plant_labels":q.plant.nunique(),"years":q.year.nunique(),
+    # Published Methods 2.3 requires completeness on all four original
+    # traits; the prementum is estimated, not directly measured. Use only
+    # its completeness for cohort admission, never for the new predictor.
+    # Do not infer that social parasites must be excluded to match 1150.
+    n_before=len(q)
+    plant_counts_before={str(k):int(v) for k,v in q.plant.value_counts().items()}
+    bee_counts_before={str(k):int(v) for k,v in q.bee.value_counts().items()}
+    p4=pd.to_numeric(q.Estimated_prementum_length_mm,errors="coerce")
+    complete=np.isfinite(p4)&p4.gt(0)
+    excluded=q.loc[~complete]
+    q=q.loc[complete].copy()
+    audit={"original_rows":1246,"focal_rows_before_four_trait_gate":n_before,
+           "plant_counts_before":plant_counts_before,"bee_counts_before":bee_counts_before,
+           "excluded_missing_or_nonpositive_estimated_prementum":int((~complete).sum()),
+           "excluded_visitor_label_counts":{str(k):int(v) for k,v in excluded.bee.value_counts().items()},
+           "excluded_social_category_counts":{str(k):int(v) for k,v in excluded.Social_parasitic.value_counts().items()},
+           "focal_rows":len(q),"focal_plant_labels":q.plant.nunique(),"years":q.year.nunique(),
+           "bee_labels":q.bee.nunique(),"plant_counts_after":{str(k):int(v) for k,v in q.plant.value_counts().items()},
+           "bee_counts_after":{str(k):int(v) for k,v in q.bee.value_counts().items()},
            "literal_format_only":True,"all_published_10_plant_years":len(k),"member_pins":PINS,
-           "replays_published_1150":len(q)==1150 and q.plant.nunique()==10 and q.year.nunique()==5,
-           "measured_ITD_only_primary":True,"estimated_prementum_not_used":True}
+           "replays_published_1150":len(q)==1150 and q.plant.nunique()==10 and q.bee.nunique()==8 and q.year.nunique()==5 and q.plant.value_counts().min()>=20,
+           "measured_ITD_only_primary":True,"estimated_prementum_not_used_as_predictor":True}
     return q,audit
 def traits(train):
     # Remove training caste medians from log ITD; one species-label proxy.
