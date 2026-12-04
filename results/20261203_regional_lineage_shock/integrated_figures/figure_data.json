@@ -1,0 +1,223 @@
+{
+  "schema": "integrated geographic complementarity figure data v1",
+  "single": [
+    {
+      "name": "Bees",
+      "focals": 35,
+      "targets": 10054,
+      "same": 0.4157130194644671,
+      "mixed": 0.46712189249190084,
+      "gain": 0.0514088730274338,
+      "positive": 32,
+      "range": [
+        0.048754987576282396,
+        0.053313518561671436
+      ],
+      "source": {
+        "run": 47025419567,
+        "job": 143976999278,
+        "blob": "c2c93d31566968bf802ff589c1b8a5ed506f17d6",
+        "url": "https://github.com/zuizui0223/fd/blob/b2cb6536d1b9c57c9d7cfc8b0cbad944b1ff7fca/results/20261203_regional_lineage_shock/matched_geographic_backup_verified_job_log.json"
+      }
+    },
+    {
+      "name": "Native plants",
+      "focals": 173,
+      "targets": 22437,
+      "same": 0.3339165156217732,
+      "mixed": 0.35093870003690797,
+      "gain": 0.017022184415134704,
+      "positive": 101,
+      "range": [
+        0.015610533436831438,
+        0.018447026157304643
+      ],
+      "source": {
+        "run": 47025414087,
+        "job": 143976981848,
+        "blob": "ce234bc234d0b8dc2371237ffb3f114be0711b1f",
+        "url": "https://github.com/zuizui0223/adaptive-gain/blob/9ee393aea85e6f1112d50fd9d7c12f6608929bb0/results/20261203_regional_lineage_shock/matched_geographic_backup_verified_job_log.json"
+      }
+    },
+    {
+      "name": "Host candidates",
+      "focals": 55,
+      "targets": 4091,
+      "same": 0.38000393424716666,
+      "mixed": 0.4316845116342911,
+      "gain": 0.05168057738712439,
+      "positive": 42,
+      "range": [
+        0.04577034116589829,
+        0.05646478561034273
+      ],
+      "source": {
+        "run": 47025414087,
+        "job": 143976981848,
+        "blob": "ce234bc234d0b8dc2371237ffb3f114be0711b1f",
+        "url": "https://github.com/zuizui0223/adaptive-gain/blob/9ee393aea85e6f1112d50fd9d7c12f6608929bb0/results/20261203_regional_lineage_shock/matched_geographic_backup_verified_job_log.json"
+      }
+    }
+  ],
+  "portfolios": [
+    {
+      "name": "Bees",
+      "focals": 34,
+      "targets": 447,
+      "same": 0.561440494483205,
+      "mixed": 0.6469325904220034,
+      "gain": 0.0854920959387983,
+      "marginal": 0.05389538252565689,
+      "covariance": 0.03159671341314141,
+      "positive": 33,
+      "covpositive": 31,
+      "range": [
+        0.08144418453699909,
+        0.08876530944650783
+      ],
+      "covrange": [
+        0.028966231583226264,
+        0.03303336403783194
+      ],
+      "source": {
+        "run": 47201361275,
+        "job": 144593590464,
+        "blob": "017308030135adede381cf161ba6ac689ba4cdc1",
+        "url": "https://github.com/zuizui0223/fd/blob/b2cb6536d1b9c57c9d7cfc8b0cbad944b1ff7fca/results/20261203_regional_lineage_shock/pair_covariance_verified_job_log.json"
+      }
+    },
+    {
+      "name": "Native plants",
+      "focals": 31,
+      "targets": 324,
+      "same": 0.2772974106477856,
+      "mixed": 0.3182009310731113,
+      "gain": 0.04090352042532567,
+      "marginal": 0.02891635966549243,
+      "covariance": 0.011987160759833242,
+      "positive": 27,
+      "covpositive": 25,
+      "range": [
+        0.03615433782895325,
+        0.043673496679362094
+      ],
+      "covrange": [
+        0.008526738340149737,
+        0.013110250201386765
+      ],
+      "source": {
+        "run": 47201351703,
+        "job": 144593554259,
+        "blob": "fd8e1f9f449ea8fc965087adfb3f162802dc56c0",
+        "url": "https://github.com/zuizui0223/adaptive-gain/blob/9ee393aea85e6f1112d50fd9d7c12f6608929bb0/results/20261203_regional_lineage_shock/pair_covariance_verified_job_log.json"
+      }
+    }
+  ],
+  "equalRate": {
+    "bee": {
+      "focal_units": 22,
+      "retained_targets": 214,
+      "status": "descriptive",
+      "means": {
+        "same_coverage": 0.5320385089606373,
+        "mixed_coverage": 0.5466864949281734,
+        "mixed_minus_same": 0.014647985967536139,
+        "anchor_absence": 0.6224521543210472,
+        "second_absence": 0.6337237466445204,
+        "matched_anchors": 1.4527384630255444
+      },
+      "mixed_minus_same_positive_focals": 18,
+      "mixed_minus_same_leave_focal_range": [
+        0.012468524981863257,
+        0.018784662548000822
+      ],
+      "source": {
+        "run": 47201361275,
+        "job": 144593590464,
+        "blob": "017308030135adede381cf161ba6ac689ba4cdc1",
+        "url": "https://github.com/zuizui0223/fd/blob/b2cb6536d1b9c57c9d7cfc8b0cbad944b1ff7fca/results/20261203_regional_lineage_shock/pair_covariance_verified_job_log.json"
+      }
+    },
+    "plant": {
+      "focal_units": 28,
+      "retained_targets": 296,
+      "status": "insufficient_support",
+      "source": {
+        "run": 47201351703,
+        "job": 144593554259,
+        "blob": "fd8e1f9f449ea8fc965087adfb3f162802dc56c0",
+        "url": "https://github.com/zuizui0223/adaptive-gain/blob/9ee393aea85e6f1112d50fd9d7c12f6608929bb0/results/20261203_regional_lineage_shock/pair_covariance_verified_job_log.json"
+      }
+    },
+    "candidate": {
+      "focal_units": 0,
+      "retained_targets": 0,
+      "status": "insufficient_support",
+      "source": {
+        "run": 47201351703,
+        "job": 144593554259,
+        "blob": "fd8e1f9f449ea8fc965087adfb3f162802dc56c0",
+        "url": "https://github.com/zuizui0223/adaptive-gain/blob/9ee393aea85e6f1112d50fd9d7c12f6608929bb0/results/20261203_regional_lineage_shock/pair_covariance_verified_job_log.json"
+      }
+    }
+  },
+  "specificity": {
+    "bee": {
+      "focals": 17,
+      "targets": 1509,
+      "near": 0.0025663250519767874,
+      "far": 0.05885353609488512,
+      "difference": -0.05628721104290831,
+      "nearRange": [
+        -0.009376454235449267,
+        0.013396363224868193
+      ],
+      "farRange": [
+        0.05067503235334069,
+        0.06950236821192654
+      ],
+      "differenceRange": [
+        -0.06334051526844363,
+        -0.04100555855848692
+      ],
+      "source": {
+        "run": 47198270150,
+        "job": 144582402756,
+        "blob": "be38aaa79df0eff5a2815a8cb17d476922ad3465",
+        "url": "https://github.com/zuizui0223/fd/blob/b2cb6536d1b9c57c9d7cfc8b0cbad944b1ff7fca/results/20261203_regional_lineage_shock/backup_trait_specificity_verified_job_log.json"
+      }
+    },
+    "plant": {
+      "parent_pairs": 3747,
+      "sampled_targets": 113424,
+      "matched_targets": 2215,
+      "pairs_with_min_targets": 173,
+      "focal_units": 19,
+      "retained_pairs": 147,
+      "retained_matched_targets": 1289,
+      "status": "insufficient_support",
+      "source": {
+        "run": 47198277992,
+        "job": 144582428667,
+        "blob": "9606a509b7bf3a55c748eff6c7477b08f7899a07",
+        "url": "https://github.com/zuizui0223/adaptive-gain/blob/9ee393aea85e6f1112d50fd9d7c12f6608929bb0/results/20261203_regional_lineage_shock/backup_trait_specificity_verified_job_log.json"
+      }
+    },
+    "candidate": {
+      "parent_pairs": 1826,
+      "sampled_targets": 49308,
+      "matched_targets": 11,
+      "pairs_with_min_targets": 0,
+      "focal_units": 0,
+      "retained_pairs": 0,
+      "retained_matched_targets": 0,
+      "status": "insufficient_support",
+      "source": {
+        "run": 47198277992,
+        "job": 144582428667,
+        "blob": "9606a509b7bf3a55c748eff6c7477b08f7899a07",
+        "url": "https://github.com/zuizui0223/adaptive-gain/blob/9ee393aea85e6f1112d50fd9d7c12f6608929bb0/results/20261203_regional_lineage_shock/backup_trait_specificity_verified_job_log.json"
+      }
+    }
+  }
+}

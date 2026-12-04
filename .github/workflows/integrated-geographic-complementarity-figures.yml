@@ -1,0 +1,21 @@
+name: Integrated geographic complementarity figure verification
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - "scripts/render_integrated_geographic_complementarity.mjs"
+      - "results/20261203_regional_lineage_shock/integrated_figures/**"
+      - ".github/workflows/integrated-geographic-complementarity-figures.yml"
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python scripts/check_external_source_boundary.py
+      - run: node scripts/render_integrated_geographic_complementarity.mjs --check
+      - run: python -c "import pathlib,xml.etree.ElementTree as E; p=pathlib.Path('results/20261203_regional_lineage_shock/integrated_figures/'); fs=list(p.glob('fig*.svg')); assert len(fs)==3; [E.parse(f) for f in fs]; print('Three valid SVG documents')"

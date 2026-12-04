@@ -1,6 +1,6 @@
 # Geographic complementarity among morphologically similar species: separating marginal availability and joint nonrecording
 
-**Exploratory integrated research draft v0.1, 4 December 2026 — for internal author review, not a submission.** FD owns this single integrated draft; adaptive-gain owns the floral source processing, computation and result receipts. This document does not supersede either existing manuscript, does not establish independent replication, and does not authorize duplicate publication. No project-owned flora is used.
+**Exploratory integrated research draft v0.2, 4 December 2026 — for internal author review, not a submission.** FD owns this single integrated draft; adaptive-gain owns the floral source processing, computation and result receipts. This document does not supersede either existing manuscript, does not establish independent replication, and does not authorize duplicate publication. No project-owned flora is used.
 
 ## Abstract
 
@@ -85,7 +85,7 @@ Unlike existing spatial-insurance work emphasizing the location of functional so
 - Fig. 1: focal-target and matched candidate portfolio design; precise estimand and pair covariance identity.
 - Fig. 2: single-candidate record-rate contrasts; paired total coverage, exact pair-marginal and covariance components for each frame, with focal-level sign counts and deletion ranges clearly labelled as descriptive.
 - Fig. 3: equal-realized-rate common-anchor bee diagnostic; plant support failure explicitly shown; near/far negative control.
-- Supplement: all support flows, source identities, region definitions and frozen thresholds; complete coarse-state, continuous, genus×range, candidate subset and hypothetical-loss results; synthetic exact enumeration checks; no omitted failed gates. Figure source tables and final original-source data citation audit remain to be completed before submission.
+- Supplement: all support flows, source identities, region definitions and frozen thresholds; complete coarse-state, continuous, genus×range, candidate subset and hypothetical-loss results; synthetic exact enumeration checks; no omitted failed gates. Figure source tables and draft SVGs are now linked below; final data licence, citation and visual review remain before submission.
 
 ## Reproducibility and boundaries
 
@@ -98,3 +98,13 @@ Bee exact run: https://github.com/zuizui0223/fd/actions/runs/47201361275 (job 14
 - Elmqvist T et al. 2003. Response diversity, ecosystem change, and resilience. Frontiers in Ecology and the Environment 1:488–494. https://doi.org/10.1890/1540-9295(2003)001%5B0488:RDECAR%5D2.0.CO;2
 - Winfree R et al. 2018. Species turnover promotes the importance of bee diversity for crop pollination at regional scales. Science 359:791–793. https://doi.org/10.1126/science.aao2117
 - Mouquet N et al. 2025. Spatial Insurance of Distinct Ecological Functions. Ecology Letters 28:e70266. https://doi.org/10.1111/ele.70266
+
+## Draft figures and audit (v0.2)
+
+![Figure 1 — design, synthetic example](../results/20261203_regional_lineage_shock/integrated_figures/fig1_design.svg)
+
+![Figure 2 — observed coverage and decomposition](../results/20261203_regional_lineage_shock/integrated_figures/fig2_coverage.svg)
+
+![Figure 3 — diagnostic contrasts and failed gates](../results/20261203_regional_lineage_shock/integrated_figures/fig3_diagnostics.svg)
+
+[Full figure captions and reproducibility](../results/20261203_regional_lineage_shock/integrated_figures/README.md) · [Numerical source table](../results/20261203_regional_lineage_shock/integrated_figures/figure_source.csv) · [Preliminary data citation/reuse audit](FD_ADAPTIVE_GAIN_SOURCE_AUDIT_20261204.md). All source summaries are from archived successful logs; no new empirical effect or raw redistribution. Journal-specific sizing and final visual review remain.
