@@ -52,3 +52,6 @@ The retrospective equal-realized-rate comparison uses the same donor records to 
 
 ## Masked-region diagnostic verified; integrated draft v0.4
 Run 47242875348, job 144737723091, head afb7fe337708bfed0b03920403face2a9e55cba4: original source and synthetic tests passed; 4 unique focal blocks, 5 focal-fold units, 26 retained target-fold rows, zero qualifying folds. Gate >=12 unique focals and >=3 qualifying folds failed; no effect. AG run 47243220190, job 144738967132: 17 unique focal regions, 59 focal-fold units, 564 retained target-fold rows, 5 qualifying folds; gate >=30 unique focals failed. No threshold rescue or reopened host panel. Archived receipts; Figure 3C, long-form source table, draft abstract/methods/results/discussion updated. No transfer or temporal insurance claim. Publisher source-version audit launched on AG separately; licence decisions pending actual receipts.
+
+## Functional Ecology target (author preference)
+Single integrated draft v0.6, Functional Ecology first choice, JBI fallback. Preserve all original geographic results and failed tests. AG receiver-specific backup and original NHM extraction replay committed at a48ee6a528a2b5c5d388dd71e456dd76bd4f4e91; not yet verified. This is a distinct plant–receiver link endpoint, not an effect already demonstrated by the geographical analyses. No main, old manuscript or submission changes.
