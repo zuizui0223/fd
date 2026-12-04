@@ -76,7 +76,7 @@ def conditional_pair(fi,fj,bi,bj,richness=None):
     # E[P(at least one recorded)] = E[Fi]+E[Fj]-E[Fi Fj].
     coverage=float(ai+aj-np.mean(pi*pj))
     return e,coverage,mi,mj
-def build(net,itd,tax,geo,mp,allowed_studies=None,background=False):
+def build(net,itd,tax,geo,mp,allowed_studies=None,background=False,retain_matrices=False):
     fm=tax.set_index("name").family.to_dict()
     q=net.loc[net.group.eq("bee")&net.name.isin(itd)&net.name.map(fm).eq(net.family)].copy()
     flow=collections.Counter(linked_visits=len(q),linked_species=int(q.name.nunique()))
@@ -162,6 +162,8 @@ def build(net,itd,tax,geo,mp,allowed_studies=None,background=False):
           "X":X,"Y":Y,"raw":raw.mean(0),"pairs":len(Y),"pair_ids":pair_ids,
           "conditional":np.array(cond,float) if background else None,
           "same_genus":int(X[:,4].sum()),"same_family":int(X[:,5].sum())})
+        if retain_matrices and background:
+            cells[-1].update(focal_matrix=arr.astype(np.int64),background_matrix=ba.astype(bool))
         species.update(ns);plant_genera.add(plant.split()[0]);windows.update((study,*k) for k in rs)
     support={"cells":len(cells),"studies":len({r["study"] for r in cells}),
        "groups":len({r["group"] for r in cells}),"plants":len({r["plant"] for r in cells}),

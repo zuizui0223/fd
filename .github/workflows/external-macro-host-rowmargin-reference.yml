@@ -1,0 +1,31 @@
+name: Macro host row-margin conditional reference
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - "scripts/external_macro_host_rowmargin_reference.py"
+      - ".github/workflows/external-macro-host-rowmargin-reference.yml"
+      - "results/20261203_regional_lineage_shock/host_conditional_covariance_verified_job_log.json"
+      - "scripts/external_macro_host_conditional_covariance.py"
+permissions:
+  contents: read
+jobs:
+  macro:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy pandas scipy pyshp pyproj "shapely>=2,<3"
+      - run: python scripts/check_external_source_boundary.py
+      - run: python scripts/external_macro_host_rowmargin_reference.py --self-test
+      - run: python -u scripts/external_macro_host_rowmargin_reference.py --out /tmp/host_rowmargin_reference.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: host-rowmargin-reference
+          path: /tmp/host_rowmargin_reference.json
+          if-no-files-found: error

@@ -2,6 +2,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import {hostFigureData,renderHost} from "./render_host_covariance_figure.mjs";
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),"..");
 const dir=path.join(root,"results/20261203_regional_lineage_shock/integrated_figures/");
 function render(d){
@@ -57,6 +58,9 @@ function render(d){
   a.push(line(30,638,970,638,light),tx(30,669,"C  Masked-region transfer: support only",{size:19,bold:true}));
   a.push(tx(30,699,`Bees: ${m.bee.focals}/${m.bee.min_focals} required unique focals; ${m.bee.qualifying_folds}/5 folds qualify.`,{size:15,color:muted}),tx(30,723,`Plants: ${m.plant.focals}/${m.plant.min_focals} required unique focals; ${m.plant.qualifying_folds}/5 folds qualify.`,{size:15,color:muted}),tx(30,750,"Both failed the fixed support gate; no held-out effect estimated.",{size:15,bold:true}));
   out["fig3_diagnostics.svg"]=doc(1000,774,"Retrospective rate matching, morphology specificity and masked-region support",a);
+  const readHost=x=>JSON.parse(fs.readFileSync(path.join(root,x.receipt),"utf8"));
+  assert(JSON.stringify(hostFigureData(readHost(d.host.source.conditional),readHost(d.host.source.local)))===JSON.stringify(d.host),"host figure receipt drift");
+  out["fig4_host_covariance.svg"]=renderHost(d.host);
   return out;
 }
 const d=JSON.parse(fs.readFileSync(path.join(dir,"figure_data.json"),"utf8"));

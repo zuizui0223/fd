@@ -254,5 +254,203 @@
         "head": "ec9638b45d3ad159e624d0c098ea1e511e1c3a06"
       }
     }
+  },
+  "host": {
+    "source": {
+      "conditional": {
+        "run": 47302382955,
+        "job": 144936889180,
+        "head": "3f06bbc4144e4b902a503c449980625fcb7da72d",
+        "receipt": "results/20261203_regional_lineage_shock/host_conditional_covariance_verified_job_log.json"
+      },
+      "local": {
+        "run": 47290156958,
+        "job": 144896346395,
+        "head": "9134fdeed9c1e75880c65bb09353c03523723333",
+        "receipt": "results/20261203_regional_lineage_shock/local_host_covariance_verified_job_log.json"
+      }
+    },
+    "support": {
+      "cells": 218,
+      "studies": 24,
+      "groups": 13,
+      "plants": 109,
+      "plant_genera": 78,
+      "visitor_species": 176,
+      "visitor_genera": 29,
+      "unique_pairs": 2023,
+      "pair_rows": 4634,
+      "same_genus_pair_rows": 1228,
+      "same_family_pair_rows": 2248,
+      "site_year_windows": 591
+    },
+    "coefficients": [
+      {
+        "label": "Original weights",
+        "geo": 0.014916601470524777,
+        "local": 0.2546708157406816,
+        "geoRange": [
+          -0.12862864320203912,
+          0.13873317519588635
+        ],
+        "localRange": [
+          0.16029541463749558,
+          0.32037230010655043
+        ]
+      },
+      {
+        "label": "Recurrence downweight",
+        "geo": 0.08888819987554542,
+        "local": 0.29910942052239103,
+        "geoRange": [
+          -0.07163051040644854,
+          0.1946475007597749
+        ],
+        "localRange": [
+          0.2118409306196361,
+          0.3461072757525388
+        ]
+      },
+      {
+        "label": "Discovery-linked excluded",
+        "geo": -0.011806688206195046,
+        "local": 0.2536456603405216,
+        "geoRange": [
+          -0.1864752365085173,
+          0.13248662137074885
+        ],
+        "localRange": [
+          0.1526127490695233,
+          0.31654287234728234
+        ]
+      },
+      {
+        "label": "Both sensitivities",
+        "geo": 0.05560073509152263,
+        "local": 0.30790852512364886,
+        "geoRange": [
+          -0.13995681286483053,
+          0.17925753205399905
+        ],
+        "localRange": [
+          0.20161886129341167,
+          0.35145582461777886
+        ]
+      }
+    ],
+    "decompositions": [
+      {
+        "label": "Original weights",
+        "mode": "background_only",
+        "observed": 0.2546708157406816,
+        "expected": 0.17187083208117743,
+        "residual": 0.08279998365950426,
+        "residualRange": [
+          0.015216626940861833,
+          0.16354138886588757
+        ],
+        "observedCoverage": 0.5772890650794538,
+        "referenceCoverage": 0.5974565091045984,
+        "coverageResidual": -0.02016744402514393
+      },
+      {
+        "label": "Original weights",
+        "mode": "background_and_other_bee_richness",
+        "observed": 0.2546708157406816,
+        "expected": 0.20057253588480944,
+        "residual": 0.05409827985587221,
+        "residualRange": [
+          -0.01831505507870464,
+          0.12488556228116118
+        ],
+        "observedCoverage": 0.5772890650794538,
+        "referenceCoverage": 0.5942149191121827,
+        "coverageResidual": -0.016925854032728654
+      },
+      {
+        "label": "Recurrence downweight",
+        "mode": "background_only",
+        "observed": 0.29910942052239103,
+        "expected": 0.16778894616384296,
+        "residual": 0.13132047435854782,
+        "residualRange": [
+          0.046737356634441556,
+          0.19060330985169324
+        ],
+        "observedCoverage": 0.5613217069612786,
+        "referenceCoverage": 0.5809884885108241,
+        "coverageResidual": -0.019666781549545716
+      },
+      {
+        "label": "Recurrence downweight",
+        "mode": "background_and_other_bee_richness",
+        "observed": 0.29910942052239103,
+        "expected": 0.1840134695610111,
+        "residual": 0.11509595096138014,
+        "residualRange": [
+          0.025710182148289795,
+          0.16454221509401623
+        ],
+        "observedCoverage": 0.5613217069612786,
+        "referenceCoverage": 0.5785256429593769,
+        "coverageResidual": -0.017203935998098194
+      },
+      {
+        "label": "Discovery-linked excluded",
+        "mode": "background_only",
+        "observed": 0.2536456603405216,
+        "expected": 0.1767643112855764,
+        "residual": 0.07688134905494552,
+        "residualRange": [
+          0.00517894954379512,
+          0.1692028528536273
+        ],
+        "observedCoverage": 0.5994035790478769,
+        "referenceCoverage": 0.6215251937295573,
+        "coverageResidual": -0.022121614681679756
+      },
+      {
+        "label": "Discovery-linked excluded",
+        "mode": "background_and_other_bee_richness",
+        "observed": 0.2536456603405216,
+        "expected": 0.2027073179670852,
+        "residual": 0.05093834237343672,
+        "residualRange": [
+          -0.027121077771819088,
+          0.13114288833492077
+        ],
+        "observedCoverage": 0.5994035790478769,
+        "referenceCoverage": 0.6178842224708652,
+        "coverageResidual": -0.018480643422987362
+      },
+      {
+        "label": "Both sensitivities",
+        "mode": "background_only",
+        "observed": 0.30790852512364886,
+        "expected": 0.17899354345697505,
+        "residual": 0.12891498166667412,
+        "residualRange": [
+          0.03948586229993712,
+          0.19823421947764852
+        ],
+        "observedCoverage": 0.5840836036513679,
+        "referenceCoverage": 0.605460643996819,
+        "coverageResidual": -0.021377040345450633
+      },
+      {
+        "label": "Both sensitivities",
+        "mode": "background_and_other_bee_richness",
+        "observed": 0.30790852512364886,
+        "expected": 0.1964582273781482,
+        "residual": 0.11145029774550086,
+        "residualRange": [
+          0.016166817181068088,
+          0.16805474956480262
+        ],
+        "observedCoverage": 0.5840836036513679,
+        "referenceCoverage": 0.6025082277662065,
+        "coverageResidual": -0.018424624114838195
+      }
+    ]
   }
 }

@@ -4,6 +4,7 @@ on:
   pull_request:
     paths:
       - "scripts/render_integrated_geographic_complementarity.mjs"
+      - "scripts/render_host_covariance_figure.mjs"
       - "results/20261203_regional_lineage_shock/integrated_figures/**"
       - ".github/workflows/integrated-geographic-complementarity-figures.yml"
 permissions:
@@ -18,4 +19,4 @@ jobs:
           node-version: '22'
       - run: python scripts/check_external_source_boundary.py
       - run: node scripts/render_integrated_geographic_complementarity.mjs --check
-      - run: python -c "import pathlib,xml.etree.ElementTree as E; p=pathlib.Path('results/20261203_regional_lineage_shock/integrated_figures/'); fs=list(p.glob('fig*.svg')); assert len(fs)==3; [E.parse(f) for f in fs]; print('Three valid SVG documents')"
+      - run: python -c "import pathlib,xml.etree.ElementTree as E; p=pathlib.Path('results/20261203_regional_lineage_shock/integrated_figures/'); fs=list(p.glob('fig*.svg')); assert len(fs)==4; [E.parse(f) for f in fs]; print('Four valid SVG documents')"
