@@ -52,7 +52,11 @@ function render(d){
   for(let t=-8;t<=8;t+=2){let x=scale(t,-8,8,L,R);a.push(line(x,376,x,541,t===0?muted:light,t===0?1.5:1,t===0?"5 4":""),tx(x,562,t,{anchor:"middle",size:13,color:muted}))}
   const z=d.specificity.bee;dotrow(400,"Near: other − same",z.near,z.nearRange,-8,8,L,R,blue);dotrow(453,"Far: other − same",z.far,z.farRange,-8,8,L,R,teal);dotrow(506,"Near − far",z.difference,z.differenceRange,-8,8,L,R,orange);
   a.push(tx(30,594,"Plants: 19/30 focal regions; no estimate. Host-candidate controls: 0 eligible focal regions.",{size:15,color:muted}),tx(30,619,"The near-specific advantage is not supported. Geographic nonrecording is not temporal extinction.",{size:14,color:muted}));
-  out["fig3_diagnostics.svg"]=doc(1000,642,"Retrospective rate matching and morphology specificity control",a);
+  const m=d.maskedRegion;
+  assert(m.bee.status==="insufficient_support"&&m.plant.status==="insufficient_support","masked support gate");
+  a.push(line(30,638,970,638,light),tx(30,669,"C  Masked-region transfer: support only",{size:19,bold:true}));
+  a.push(tx(30,699,`Bees: ${m.bee.focals}/${m.bee.min_focals} required unique focals; ${m.bee.qualifying_folds}/5 folds qualify.`,{size:15,color:muted}),tx(30,723,`Plants: ${m.plant.focals}/${m.plant.min_focals} required unique focals; ${m.plant.qualifying_folds}/5 folds qualify.`,{size:15,color:muted}),tx(30,750,"Both failed the fixed support gate; no held-out effect estimated.",{size:15,bold:true}));
+  out["fig3_diagnostics.svg"]=doc(1000,774,"Retrospective rate matching, morphology specificity and masked-region support",a);
   return out;
 }
 const d=JSON.parse(fs.readFileSync(path.join(dir,"figure_data.json"),"utf8"));
