@@ -107,7 +107,7 @@ def assign(tree,codes,lonlat):
     a=tree.query(shapely.points(np.asarray(lonlat,float)),predicate="within")
     hits=collections.defaultdict(set)
     for i,j in zip(a[0],a[1]):hits[int(i)].add(codes[int(j)])
-    return [next(iter(hits[i])) if len(hits[i])==1 else None for i in range(len(lonlat))],{
+    return [next(iter(hits[i])) if len(hits.get(i,()))==1 else None for i in range(len(lonlat))],{
        "unique_region_centres":sum(len(v)==1 for v in hits.values()),
        "multiple_region_codes":sum(len(v)>1 for v in hits.values()),
        "no_region_match":len(lonlat)-len(hits)}
