@@ -452,5 +452,63 @@
         "coverageResidual": -0.018424624114838195
       }
     ]
+  },
+  "hostRowMargin": {
+    "source": {
+      "run": 47307555530,
+      "job": 144954320576,
+      "head": "825da39aed24ded43ab07a45418b58e37d9f7aaf",
+      "receipt": "results/20261203_regional_lineage_shock/host_rowmargin_reference_verified_job_log.json"
+    },
+    "rows": [
+      {
+        "label": "Original weights",
+        "observed": 0.2546708157406816,
+        "expected": 0.28228129145362313,
+        "residual": -0.02761047571294151,
+        "range": [
+          -0.04954934326279796,
+          0.04743385036255326
+        ],
+        "cells": 218,
+        "pairs": 4634
+      },
+      {
+        "label": "Recurrence downweight",
+        "observed": 0.29910942052239103,
+        "expected": 0.28690582318074587,
+        "residual": 0.01220359734164486,
+        "range": [
+          -0.004255341771546283,
+          0.0595121428282918
+        ],
+        "cells": 218,
+        "pairs": 4634
+      },
+      {
+        "label": "Discovery-linked excluded",
+        "observed": 0.2536456603405216,
+        "expected": 0.2880864464990054,
+        "residual": -0.03444078615848404,
+        "range": [
+          -0.05640088513224404,
+          0.04663125200595557
+        ],
+        "cells": 166,
+        "pairs": 3947
+      },
+      {
+        "label": "Both sensitivities",
+        "observed": 0.30790852512364886,
+        "expected": 0.30149887679700244,
+        "residual": 0.006409648326646632,
+        "range": [
+          -0.011116808526023212,
+          0.05676471388100078
+        ],
+        "cells": 166,
+        "pairs": 3947
+      }
+    ]
   }
 }

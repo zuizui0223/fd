@@ -2,7 +2,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import {hostFigureData,renderHost} from "./render_host_covariance_figure.mjs";
+import {hostFigureData,renderHost,rowMarginData,extendHostSVG} from "./render_host_covariance_figure.mjs";
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),"..");
 const dir=path.join(root,"results/20261203_regional_lineage_shock/integrated_figures/");
 function render(d){
@@ -60,7 +60,8 @@ function render(d){
   out["fig3_diagnostics.svg"]=doc(1000,774,"Retrospective rate matching, morphology specificity and masked-region support",a);
   const readHost=x=>JSON.parse(fs.readFileSync(path.join(root,x.receipt),"utf8"));
   assert(JSON.stringify(hostFigureData(readHost(d.host.source.conditional),readHost(d.host.source.local)))===JSON.stringify(d.host),"host figure receipt drift");
-  out["fig4_host_covariance.svg"]=renderHost(d.host);
+  assert(JSON.stringify(rowMarginData(readHost(d.hostRowMargin.source)))===JSON.stringify(d.hostRowMargin),"row-margin figure receipt drift");
+  out["fig4_host_covariance.svg"]=extendHostSVG(renderHost(d.host),d.hostRowMargin);
   return out;
 }
 const d=JSON.parse(fs.readFileSync(path.join(dir,"figure_data.json"),"utf8"));
