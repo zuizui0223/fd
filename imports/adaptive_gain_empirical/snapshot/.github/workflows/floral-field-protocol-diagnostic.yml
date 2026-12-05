@@ -1,0 +1,27 @@
+name: Field protocol diagnostic
+on:
+  pull_request:
+    paths:
+      - 'research/floral_macro_stage136/protocol_diagnostic.py'
+      - '.github/workflows/floral-field-protocol-diagnostic.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  diagnosis:
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        source: [heathland, aride]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy==2.3.5 pandas==2.2.3 openpyxl==3.1.5
+      - run: python -u research/floral_macro_stage136/protocol_diagnostic.py ${{ matrix.source }} derived/diagnostic.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: field-protocol-${{ matrix.source }}
+          path: derived/

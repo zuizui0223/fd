@@ -1,0 +1,1948 @@
+{
+  "run": 47000471903,
+  "job": 143891388623,
+  "head": "9b4c61e651922d25479a5e38a540ccbeac70564a",
+  "artifact_digest_reported": "4b036f939d5e80a81ad99be3f121e73cbdea2b446a051dd6702d1fb768805f2b",
+  "result": {
+    "panels": {
+      "NHM_tube": {
+        "native_regions": 318,
+        "states": 4,
+        "comparisons": {
+          "leave_region": {
+            "regions": 228,
+            "status": "descriptive",
+            "native": {
+              "absolute": {
+                "initial": 3.9682023237295057,
+                "independent": 3.6664704073956083,
+                "partly_shared": 3.6523739018588643,
+                "genus_shared": 3.6377306216847796
+              },
+              "ratio_of_expected_breadth": {
+                "initial": 1,
+                "independent": 0.9239625675007631,
+                "partly_shared": 0.9204102018735247,
+                "genus_shared": 0.9167200472444326
+              },
+              "absolute_shared_loss_penalty": 0.02873978571082869,
+              "states": {
+                "0": {
+                  "initial": 0.9974409246003344,
+                  "independent": 0.9415660095074591,
+                  "partly_shared": 0.9376208760902528,
+                  "genus_shared": 0.9334328117493609
+                },
+                "1": {
+                  "initial": 0.9976924206235904,
+                  "independent": 0.942414218521499,
+                  "partly_shared": 0.940239083269822,
+                  "genus_shared": 0.93798065804301
+                },
+                "2": {
+                  "initial": 0.9944351193567353,
+                  "independent": 0.9253431611254381,
+                  "partly_shared": 0.9222197510602798,
+                  "genus_shared": 0.9189900796944738
+                },
+                "3": {
+                  "initial": 0.9786338591488452,
+                  "independent": 0.857147018241212,
+                  "partly_shared": 0.8522941914385096,
+                  "genus_shared": 0.8473270721979349
+                }
+              },
+              "exact_minus_previous_MC_absolute": {
+                "initial": 0.00024042679968117042,
+                "independent": 0.0009257375164981596,
+                "genus_shared": 0.0009427585306194253
+              }
+            },
+            "candidate": {
+              "absolute": {
+                "initial": 3.977051819211592,
+                "independent": 3.67946992927431,
+                "partly_shared": 3.6638861754203984,
+                "genus_shared": 3.647864090028292
+              },
+              "ratio_of_expected_breadth": {
+                "initial": 1,
+                "independent": 0.9251752545692818,
+                "partly_shared": 0.9212568359611479,
+                "genus_shared": 0.9172282021589154
+              },
+              "absolute_shared_loss_penalty": 0.0316058392460179,
+              "states": {
+                "0": {
+                  "initial": 0.9940130459966116,
+                  "independent": 0.9072839323803226,
+                  "partly_shared": 0.9024967556609742,
+                  "genus_shared": 0.8975227798593545
+                },
+                "1": {
+                  "initial": 0.9990192286197346,
+                  "independent": 0.9512969841326754,
+                  "partly_shared": 0.9482537647884434,
+                  "genus_shared": 0.9450800882444699
+                },
+                "2": {
+                  "initial": 0.9982157187580067,
+                  "independent": 0.9528248576991117,
+                  "partly_shared": 0.9498878168563767,
+                  "genus_shared": 0.9468635505295014
+                },
+                "3": {
+                  "initial": 0.9858038258372388,
+                  "independent": 0.8680641550622006,
+                  "partly_shared": 0.8632478381146044,
+                  "genus_shared": 0.8583976713949664
+                }
+              },
+              "exact_minus_previous_MC_absolute": {
+                "initial": -0.00009319175332045404,
+                "independent": 0.0003307083506016717,
+                "genus_shared": 0.00025865100114152995
+              }
+            },
+            "candidate_minus_native": {
+              "absolute_gap": {
+                "initial": 0.008849495482086356,
+                "independent": 0.012999521878702125,
+                "partly_shared": 0.011512273561534503,
+                "genus_shared": 0.010133468343512586
+              },
+              "change_in_loss_from_initial_to_genus": -0.0012839728614262302,
+              "change_in_shared_loss_penalty": 0.002866053535189539,
+              "statewise": {
+                "0": {
+                  "initial": -0.003427878603722845,
+                  "independent": -0.03428207712713649,
+                  "partly_shared": -0.035124120429278594,
+                  "genus_shared": -0.03591003189000641
+                },
+                "1": {
+                  "initial": 0.0013268079961441526,
+                  "independent": 0.008882765611176402,
+                  "partly_shared": 0.008014681518621392,
+                  "genus_shared": 0.0070994302014598665
+                },
+                "2": {
+                  "initial": 0.0037805994012714006,
+                  "independent": 0.02748169657367361,
+                  "partly_shared": 0.02766806579609693,
+                  "genus_shared": 0.02787347083502767
+                },
+                "3": {
+                  "initial": 0.0071699666883936475,
+                  "independent": 0.010917136820988604,
+                  "partly_shared": 0.010953646676094775,
+                  "genus_shared": 0.011070599197031461
+                }
+              }
+            }
+          },
+          "leave_region_and_all_local_source_labels": {
+            "regions": 213,
+            "status": "descriptive",
+            "native": {
+              "absolute": {
+                "initial": 3.9675417423119557,
+                "independent": 3.665016540556524,
+                "partly_shared": 3.650710866267508,
+                "genus_shared": 3.6358462550637505
+              },
+              "ratio_of_expected_breadth": {
+                "initial": 1,
+                "independent": 0.9237499637296456,
+                "partly_shared": 0.920144286658513,
+                "genus_shared": 0.9163977322000598
+              },
+              "absolute_shared_loss_penalty": 0.029170285492773562,
+              "states": {
+                "0": {
+                  "initial": 0.9974373064783872,
+                  "independent": 0.9415607275747102,
+                  "partly_shared": 0.9374781474777624,
+                  "genus_shared": 0.9331414262734276
+                },
+                "1": {
+                  "initial": 0.9976362873642889,
+                  "independent": 0.9418551150231763,
+                  "partly_shared": 0.9396318893931933,
+                  "genus_shared": 0.9373256471767119
+                },
+                "2": {
+                  "initial": 0.9948595580423033,
+                  "independent": 0.928496995824286,
+                  "partly_shared": 0.925337666628314,
+                  "genus_shared": 0.9220678060111637
+                },
+                "3": {
+                  "initial": 0.9776085904269765,
+                  "independent": 0.8531037021343514,
+                  "partly_shared": 0.8482631627682387,
+                  "genus_shared": 0.8433113756024474
+                }
+              },
+              "exact_minus_previous_MC_absolute": {
+                "initial": 0.00018552165467866644,
+                "independent": 0.001149500137281212,
+                "genus_shared": 0.0012269261664266118
+              }
+            },
+            "candidate": {
+              "absolute": {
+                "initial": 3.979323190109949,
+                "independent": 3.676552618319968,
+                "partly_shared": 3.6622587850356147,
+                "genus_shared": 3.6478061249328397
+              },
+              "ratio_of_expected_breadth": {
+                "initial": 1,
+                "independent": 0.9239140533891606,
+                "partly_shared": 0.9203220271571926,
+                "genus_shared": 0.9166900879021215
+              },
+              "absolute_shared_loss_penalty": 0.028746493387128425,
+              "states": {
+                "0": {
+                  "initial": 0.9921471504259703,
+                  "independent": 0.890938820728724,
+                  "partly_shared": 0.884735855795226,
+                  "genus_shared": 0.8784767912208483
+                },
+                "1": {
+                  "initial": 0.9990491177532771,
+                  "independent": 0.9500604337056039,
+                  "partly_shared": 0.947794100616112,
+                  "genus_shared": 0.9454973468559694
+                },
+                "2": {
+                  "initial": 0.9996816806549889,
+                  "independent": 0.9738863299767544,
+                  "partly_shared": 0.9725363273890566,
+                  "genus_shared": 0.9711301638039664
+                },
+                "3": {
+                  "initial": 0.9884452412757129,
+                  "independent": 0.8616670339088855,
+                  "partly_shared": 0.8571925012352198,
+                  "genus_shared": 0.8527018230520554
+                }
+              },
+              "exact_minus_previous_MC_absolute": {
+                "initial": -0.000540366228078959,
+                "independent": 0.00048519410770486715,
+                "genus_shared": 0.000579335185234342
+              }
+            },
+            "candidate_minus_native": {
+              "absolute_gap": {
+                "initial": 0.011781447797993283,
+                "independent": 0.011536077763443897,
+                "partly_shared": 0.011547918768106125,
+                "genus_shared": 0.011959869869089146
+              },
+              "change_in_loss_from_initial_to_genus": -0.00017842207109586283,
+              "change_in_shared_loss_penalty": -0.0004237921056452487,
+              "statewise": {
+                "0": {
+                  "initial": -0.0052901560524168945,
+                  "independent": -0.05062190684598622,
+                  "partly_shared": -0.05274229168253641,
+                  "genus_shared": -0.054664635052579236
+                },
+                "1": {
+                  "initial": 0.0014128303889882066,
+                  "independent": 0.008205318682427576,
+                  "partly_shared": 0.008162211222918714,
+                  "genus_shared": 0.008171699679257571
+                },
+                "2": {
+                  "initial": 0.004822122612685553,
+                  "independent": 0.045389334152468375,
+                  "partly_shared": 0.04719866076074264,
+                  "genus_shared": 0.04906235779280277
+                },
+                "3": {
+                  "initial": 0.010836650848736418,
+                  "independent": 0.008563331774534166,
+                  "partly_shared": 0.008929338466981185,
+                  "genus_shared": 0.009390447449608041
+                }
+              }
+            }
+          },
+          "recorded": {
+            "regions": 48,
+            "status": "descriptive",
+            "native": {
+              "absolute": {
+                "initial": 3.961724976590451,
+                "independent": 3.6428877602991143,
+                "partly_shared": 3.6261487164895576,
+                "genus_shared": 3.608659572814963
+              },
+              "ratio_of_expected_breadth": {
+                "initial": 1,
+                "independent": 0.9195206082766162,
+                "partly_shared": 0.9152954175053065,
+                "genus_shared": 0.9108808900512463
+              },
+              "absolute_shared_loss_penalty": 0.03422818748415146,
+              "states": {
+                "0": {
+                  "initial": 0.9977306107370051,
+                  "independent": 0.9498209646573089,
+                  "partly_shared": 0.9447746198371517,
+                  "genus_shared": 0.9393042324718422
+                },
+                "1": {
+                  "initial": 0.9986312834776999,
+                  "independent": 0.9537439977285214,
+                  "partly_shared": 0.9509293127666888,
+                  "genus_shared": 0.9479694828245181
+                },
+                "2": {
+                  "initial": 0.9940776388126508,
+                  "independent": 0.9207938980775346,
+                  "partly_shared": 0.9161372256159921,
+                  "genus_shared": 0.9113701333025156
+                },
+                "3": {
+                  "initial": 0.9712854435630952,
+                  "independent": 0.8185288998357491,
+                  "partly_shared": 0.8143075582697249,
+                  "genus_shared": 0.810015724216087
+                }
+              },
+              "exact_minus_previous_MC_absolute": {
+                "initial": 0.0020895599237844564,
+                "independent": 0.0017525246716219023,
+                "genus_shared": 0.0008572612355766118
+              }
+            },
+            "candidate": {
+              "absolute": {
+                "initial": 3.9733972678598675,
+                "independent": 3.655685742954954,
+                "partly_shared": 3.625700399460226,
+                "genus_shared": 3.5942281999270813
+              },
+              "ratio_of_expected_breadth": {
+                "initial": 1,
+                "independent": 0.9200403323687697,
+                "partly_shared": 0.9124938069464883,
+                "genus_shared": 0.9045730788109662
+              },
+              "absolute_shared_loss_penalty": 0.06145754302787276,
+              "states": {
+                "0": {
+                  "initial": 0.9929538749049115,
+                  "independent": 0.8904192100863376,
+                  "partly_shared": 0.8820810433692353,
+                  "genus_shared": 0.8734524323454554
+                },
+                "1": {
+                  "initial": 0.9986629767831282,
+                  "independent": 0.9480267526592924,
+                  "partly_shared": 0.9420133816862549,
+                  "genus_shared": 0.9352188912712779
+                },
+                "2": {
+                  "initial": 0.9856183824219032,
+                  "independent": 0.9023047107711655,
+                  "partly_shared": 0.8919609307670239,
+                  "genus_shared": 0.8814623856081637
+                },
+                "3": {
+                  "initial": 0.9961620337499245,
+                  "independent": 0.9149350694381587,
+                  "partly_shared": 0.9096450436377118,
+                  "genus_shared": 0.9040944907021844
+                }
+              },
+              "exact_minus_previous_MC_absolute": {
+                "initial": 0.0036707053598674655,
+                "independent": 0.003049140434011388,
+                "genus_shared": 0.0039453623772360835
+              }
+            },
+            "candidate_minus_native": {
+              "absolute_gap": {
+                "initial": 0.01167229126941649,
+                "independent": 0.012797982655840201,
+                "partly_shared": -0.0004483170293315686,
+                "genus_shared": -0.014431372887881544
+              },
+              "change_in_loss_from_initial_to_genus": 0.026103664157298034,
+              "change_in_shared_loss_penalty": 0.027229355543721745,
+              "statewise": {
+                "0": {
+                  "initial": -0.004776735832093593,
+                  "independent": -0.0594017545709713,
+                  "partly_shared": -0.0626935764679164,
+                  "genus_shared": -0.0658518001263868
+                },
+                "1": {
+                  "initial": 0.00003169330542829307,
+                  "independent": -0.005717245069228993,
+                  "partly_shared": -0.00891593108043387,
+                  "genus_shared": -0.01275059155324021
+                },
+                "2": {
+                  "initial": -0.008459256390747516,
+                  "independent": -0.01848918730636917,
+                  "partly_shared": -0.024176294848968216,
+                  "genus_shared": -0.029907747694351894
+                },
+                "3": {
+                  "initial": 0.024876590186829306,
+                  "independent": 0.09640616960240966,
+                  "partly_shared": 0.09533748536798692,
+                  "genus_shared": 0.09407876648609736
+                }
+              }
+            }
+          }
+        },
+        "native": {
+          "absolute": {
+            "initial": 3.973191594918023,
+            "independent": 3.6709466955163133,
+            "partly_shared": 3.6561450300585765,
+            "genus_shared": 3.640869890966372
+          },
+          "ratio_of_expected_breadth": {
+            "initial": 1,
+            "independent": 0.9239289391963122,
+            "partly_shared": 0.9202035549292488,
+            "genus_shared": 0.9163590035837405
+          },
+          "absolute_shared_loss_penalty": 0.030076804549941105,
+          "states": {
+            "0": {
+              "initial": 0.9972580857201223,
+              "independent": 0.9366290851774828,
+              "partly_shared": 0.9333024671982536,
+              "genus_shared": 0.929789838340705
+            },
+            "1": {
+              "initial": 0.9979238944284906,
+              "independent": 0.9402348225237349,
+              "partly_shared": 0.9380239675728559,
+              "genus_shared": 0.9357448505287534
+            },
+            "2": {
+              "initial": 0.994792858798387,
+              "independent": 0.9175315684974149,
+              "partly_shared": 0.9148017314452995,
+              "genus_shared": 0.9119904448025049
+            },
+            "3": {
+              "initial": 0.9832167559710233,
+              "independent": 0.8765512193176807,
+              "partly_shared": 0.8700168638421675,
+              "genus_shared": 0.8633447572944088
+            }
+          }
+        }
+      },
+      "NHM_hue": {
+        "native_regions": 331,
+        "states": 11,
+        "comparisons": {
+          "leave_region": {
+            "regions": 195,
+            "status": "descriptive",
+            "native": {
+              "absolute": {
+                "initial": 5.953367407166746,
+                "independent": 4.5011333638434925,
+                "partly_shared": 4.484838671165719,
+                "genus_shared": 4.4682253232536215
+              },
+              "ratio_of_expected_breadth": {
+                "initial": 1,
+                "independent": 0.7560651066865058,
+                "partly_shared": 0.753328051913411,
+                "genus_shared": 0.750537471931383
+              },
+              "absolute_shared_loss_penalty": 0.03290804058987096,
+              "states": {
+                "black": {
+                  "initial": 0.0904250992970384,
+                  "independent": 0.04599349830455404,
+                  "partly_shared": 0.045968782456875065,
+                  "genus_shared": 0.04594406652660449
+                },
+                "blue": {
+                  "initial": 0.5018485829206157,
+                  "independent": 0.3023979273497524,
+                  "partly_shared": 0.30078792206137256,
+                  "genus_shared": 0.2991732931466953
+                },
+                "brown": {
+                  "initial": 0.6591930917828671,
+                  "independent": 0.43152133957333244,
+                  "partly_shared": 0.42633689325526025,
+                  "genus_shared": 0.4210568206563139
+                },
+                "gray": {
+                  "initial": 0.020722886956287184,
+                  "independent": 0.01041770651514639,
+                  "partly_shared": 0.01041770651514639,
+                  "genus_shared": 0.01041770651514639
+                },
+                "green": {
+                  "initial": 0.7518361709945985,
+                  "independent": 0.5063946944010441,
+                  "partly_shared": 0.5039854939279029,
+                  "genus_shared": 0.5015653167955852
+                },
+                "orange": {
+                  "initial": 0.05952848750100495,
+                  "independent": 0.03040736568460955,
+                  "partly_shared": 0.030390429483572817,
+                  "genus_shared": 0.030373493270052853
+                },
+                "pink": {
+                  "initial": 0.5753290293348456,
+                  "independent": 0.34930011847725734,
+                  "partly_shared": 0.3484235684343293,
+                  "genus_shared": 0.3475463933884267
+                },
+                "purple": {
+                  "initial": 0.8836682635597519,
+                  "independent": 0.6538762174558693,
+                  "partly_shared": 0.6514637360221659,
+                  "genus_shared": 0.6490260349173946
+                },
+                "red": {
+                  "initial": 0.41319476235728936,
+                  "independent": 0.2442853644172749,
+                  "partly_shared": 0.24377186123783331,
+                  "genus_shared": 0.24325807268945537
+                },
+                "white": {
+                  "initial": 0.9986918510733536,
+                  "independent": 0.9590791412649806,
+                  "partly_shared": 0.9578044374385198,
+                  "genus_shared": 0.9564991057172832
+                },
+                "yellow": {
+                  "initial": 0.9989291813890938,
+                  "independent": 0.9674599903996707,
+                  "partly_shared": 0.965487840332741,
+                  "genus_shared": 0.9633650196306638
+                }
+              },
+              "exact_minus_previous_MC_absolute": {
+                "initial": 0.002125419987258681,
+                "independent": 0.0008742951587921155,
+                "genus_shared": 0.0006033145631541004
+              }
+            },
+            "candidate": {
+              "absolute": {
+                "initial": 4.975925150809715,
+                "independent": 3.7965776948077887,
+                "partly_shared": 3.7879277052374327,
+                "genus_shared": 3.77906262232813
+              },
+              "ratio_of_expected_breadth": {
+                "initial": 1,
+                "independent": 0.7629893094734322,
+                "partly_shared": 0.7612509413693725,
+                "genus_shared": 0.7594693464617682
+              },
+              "absolute_shared_loss_penalty": 0.017515072479658667,
+              "states": {
+                "black": {
+                  "initial": 0.028486717344593064,
+                  "independent": 0.014243358672296523,
+                  "partly_shared": 0.014243358672296523,
+                  "genus_shared": 0.014243358672296523
+                },
+                "blue": {
+                  "initial": 0.45744648800452536,
+                  "independent": 0.25191095271966957,
+                  "partly_shared": 0.2516697777248725,
+                  "genus_shared": 0.2514282442129581
+                },
+                "brown": {
+                  "initial": 0.26043444196328797,
+                  "independent": 0.13121214272250334,
+                  "partly_shared": 0.13121214272250334,
+                  "genus_shared": 0.13121214272250334
+                },
+                "gray": {
+                  "initial": 0,
+                  "independent": 0,
+                  "partly_shared": 0,
+                  "genus_shared": 0
+                },
+                "green": {
+                  "initial": 0.40755948278537557,
+                  "independent": 0.22293893158759995,
+                  "partly_shared": 0.22293893158759995,
+                  "genus_shared": 0.22293893158759995
+                },
+                "orange": {
+                  "initial": 0.06089176396451537,
+                  "independent": 0.032040039458768106,
+                  "partly_shared": 0.032040039458768106,
+                  "genus_shared": 0.032040039458768106
+                },
+                "pink": {
+                  "initial": 0.6564670378710477,
+                  "independent": 0.41202360254714543,
+                  "partly_shared": 0.4074753891012167,
+                  "genus_shared": 0.4029017131575617
+                },
+                "purple": {
+                  "initial": 0.8846834685968148,
+                  "independent": 0.6528425102307622,
+                  "partly_shared": 0.6519227485247405,
+                  "genus_shared": 0.6510018429728194
+                },
+                "red": {
+                  "initial": 0.22088916506595116,
+                  "independent": 0.12423587540538586,
+                  "partly_shared": 0.12423587540538586,
+                  "genus_shared": 0.12423587540538586
+                },
+                "white": {
+                  "initial": 0.9990721461726833,
+                  "independent": 0.9619429514338788,
+                  "partly_shared": 0.9601926248979026,
+                  "genus_shared": 0.9583862263204802
+                },
+                "yellow": {
+                  "initial": 0.9999944390409209,
+                  "independent": 0.993187330029779,
+                  "partly_shared": 0.9919968171421467,
+                  "genus_shared": 0.9906742478177568
+                }
+              },
+              "exact_minus_previous_MC_absolute": {
+                "initial": 0.003929958502022934,
+                "independent": 0.00403451463552873,
+                "genus_shared": 0.0038440331445181997
+              }
+            },
+            "candidate_minus_native": {
+              "absolute_gap": {
+                "initial": -0.9774422563570312,
+                "independent": -0.7045556690357031,
+                "partly_shared": -0.6969109659282867,
+                "genus_shared": -0.6891627009254919
+              },
+              "change_in_loss_from_initial_to_genus": -0.28827955543153927,
+              "change_in_shared_loss_penalty": -0.01539296811021119,
+              "statewise": {
+                "black": {
+                  "initial": -0.06193838195244534,
+                  "independent": -0.03175013963225752,
+                  "partly_shared": -0.031725423784578544,
+                  "genus_shared": -0.031700707854307966
+                },
+                "blue": {
+                  "initial": -0.04440209491609037,
+                  "independent": -0.05048697463008284,
+                  "partly_shared": -0.04911814433650008,
+                  "genus_shared": -0.047745048933737155
+                },
+                "brown": {
+                  "initial": -0.39875864981957915,
+                  "independent": -0.30030919685082913,
+                  "partly_shared": -0.2951247505327569,
+                  "genus_shared": -0.2898446779338105
+                },
+                "gray": {
+                  "initial": -0.020722886956287184,
+                  "independent": -0.01041770651514639,
+                  "partly_shared": -0.01041770651514639,
+                  "genus_shared": -0.01041770651514639
+                },
+                "green": {
+                  "initial": -0.34427668820922297,
+                  "independent": -0.2834557628134442,
+                  "partly_shared": -0.281046562340303,
+                  "genus_shared": -0.2786263852079853
+                },
+                "orange": {
+                  "initial": 0.001363276463510421,
+                  "independent": 0.0016326737741585579,
+                  "partly_shared": 0.001649609975195289,
+                  "genus_shared": 0.0016665461887152531
+                },
+                "pink": {
+                  "initial": 0.08113800853620201,
+                  "independent": 0.06272348406988809,
+                  "partly_shared": 0.05905182066688741,
+                  "genus_shared": 0.05535531976913499
+                },
+                "purple": {
+                  "initial": 0.0010152050370628718,
+                  "independent": -0.0010337072251070945,
+                  "partly_shared": 0.00045901250257462944,
+                  "genus_shared": 0.0019758080554247437
+                },
+                "red": {
+                  "initial": -0.1923055972913382,
+                  "independent": -0.12004948901188903,
+                  "partly_shared": -0.11953598583244746,
+                  "genus_shared": -0.11902219728406951
+                },
+                "white": {
+                  "initial": 0.0003802950993296861,
+                  "independent": 0.00286381016889814,
+                  "partly_shared": 0.00238818745938274,
+                  "genus_shared": 0.0018871206031969567
+                },
+                "yellow": {
+                  "initial": 0.0010652576518270784,
+                  "independent": 0.025727339630108315,
+                  "partly_shared": 0.02650897680940567,
+                  "genus_shared": 0.027309228187093026
+                }
+              }
+            }
+          },
+          "leave_region_and_all_local_source_labels": {
+            "regions": 157,
+            "status": "descriptive",
+            "native": {
+              "absolute": {
+                "initial": 5.922213979252276,
+                "independent": 4.4855966465564014,
+                "partly_shared": 4.469117733186955,
+                "genus_shared": 4.452310969567121
+              },
+              "ratio_of_expected_breadth": {
+                "initial": 1,
+                "independent": 0.7574188744734857,
+                "partly_shared": 0.754636314872097,
+                "genus_shared": 0.7517983958643214
+              },
+              "absolute_shared_loss_penalty": 0.033285676989280866,
+              "states": {
+                "black": {
+                  "initial": 0.08537818175059181,
+                  "independent": 0.04326535854355238,
+                  "partly_shared": 0.043258100211920475,
+                  "genus_shared": 0.04325084177770672
+                },
+                "blue": {
+                  "initial": 0.5240726614105301,
+                  "independent": 0.31923771193187855,
+                  "partly_shared": 0.31743557709994213,
+                  "genus_shared": 0.3156279022222303
+                },
+                "brown": {
+                  "initial": 0.6607709227185692,
+                  "independent": 0.43264963315566496,
+                  "partly_shared": 0.42748149507931527,
+                  "genus_shared": 0.42221809384923
+                },
+                "gray": {
+                  "initial": 0.017786540598445835,
+                  "independent": 0.00894179032397874,
+                  "partly_shared": 0.00894179032397874,
+                  "genus_shared": 0.00894179032397874
+                },
+                "green": {
+                  "initial": 0.741733180954792,
+                  "independent": 0.4979236484863816,
+                  "partly_shared": 0.4956845224925339,
+                  "genus_shared": 0.4934350476925173
+                },
+                "orange": {
+                  "initial": 0.050199447462888146,
+                  "independent": 0.025583470911875426,
+                  "partly_shared": 0.025573413842421833,
+                  "genus_shared": 0.025563356757463556
+                },
+                "pink": {
+                  "initial": 0.5898475637915831,
+                  "independent": 0.3598183870730975,
+                  "partly_shared": 0.35891290632363737,
+                  "genus_shared": 0.35800669405215735
+                },
+                "purple": {
+                  "initial": 0.8829597450050163,
+                  "independent": 0.6538464258179315,
+                  "partly_shared": 0.6512007814034886,
+                  "genus_shared": 0.6485250490308379
+                },
+                "red": {
+                  "initial": 0.3716000906723654,
+                  "independent": 0.21574816044307274,
+                  "partly_shared": 0.21530857894386207,
+                  "genus_shared": 0.21486873457238267
+                },
+                "white": {
+                  "initial": 0.998555678659341,
+                  "independent": 0.9557203594786082,
+                  "partly_shared": 0.9544029900943668,
+                  "genus_shared": 0.9530551144712773
+                },
+                "yellow": {
+                  "initial": 0.9993099662281525,
+                  "independent": 0.9728617003903598,
+                  "partly_shared": 0.9709175773714881,
+                  "genus_shared": 0.968818344817339
+                }
+              },
+              "exact_minus_previous_MC_absolute": {
+                "initial": 0.004618437851002355,
+                "independent": 0.002100083865909319,
+                "genus_shared": 0.002336655904050744
+              }
+            },
+            "candidate": {
+              "absolute": {
+                "initial": 4.8361156261468325,
+                "independent": 3.7487964792868413,
+                "partly_shared": 3.7415137434548074,
+                "genus_shared": 3.734079872858393
+              },
+              "ratio_of_expected_breadth": {
+                "initial": 1,
+                "independent": 0.7751668423762831,
+                "partly_shared": 0.7736609363155058,
+                "genus_shared": 0.772123778982827
+              },
+              "absolute_shared_loss_penalty": 0.014716606428448298,
+              "states": {
+                "black": {
+                  "initial": 0.022404022054017807,
+                  "independent": 0.0112020110270089,
+                  "partly_shared": 0.0112020110270089,
+                  "genus_shared": 0.0112020110270089
+                },
+                "blue": {
+                  "initial": 0.3746496887823717,
+                  "independent": 0.1991853562278325,
+                  "partly_shared": 0.19917613741501916,
+                  "genus_shared": 0.1991669186022058
+                },
+                "brown": {
+                  "initial": 0.15919506435485842,
+                  "independent": 0.07965944224849755,
+                  "partly_shared": 0.07965944224849755,
+                  "genus_shared": 0.07965944224849755
+                },
+                "gray": {
+                  "initial": 0,
+                  "independent": 0,
+                  "partly_shared": 0,
+                  "genus_shared": 0
+                },
+                "green": {
+                  "initial": 0.5239508343773506,
+                  "independent": 0.32122581780140713,
+                  "partly_shared": 0.32122581780140713,
+                  "genus_shared": 0.32122581780140713
+                },
+                "orange": {
+                  "initial": 0.0687166649952321,
+                  "independent": 0.03489763333665463,
+                  "partly_shared": 0.03489763333665463,
+                  "genus_shared": 0.03489763333665463
+                },
+                "pink": {
+                  "initial": 0.6687949014362264,
+                  "independent": 0.4201487426648366,
+                  "partly_shared": 0.4162038990786282,
+                  "genus_shared": 0.412237723472219
+                },
+                "purple": {
+                  "initial": 0.9004405558298045,
+                  "independent": 0.6697713832220197,
+                  "partly_shared": 0.6688256884128015,
+                  "genus_shared": 0.6678797188521702
+                },
+                "red": {
+                  "initial": 0.11929676676119982,
+                  "independent": 0.06812955952147007,
+                  "partly_shared": 0.06812955952147007,
+                  "genus_shared": 0.06812955952147007
+                },
+                "white": {
+                  "initial": 0.9986676883524993,
+                  "independent": 0.9487726908383588,
+                  "partly_shared": 0.9469841930913333,
+                  "genus_shared": 0.9451423857974814
+                },
+                "yellow": {
+                  "initial": 0.9999994392032722,
+                  "independent": 0.9958038423987557,
+                  "partly_shared": 0.9952093615219868,
+                  "genus_shared": 0.9945386621992781
+                }
+              },
+              "exact_minus_previous_MC_absolute": {
+                "initial": -0.012112877037880665,
+                "independent": -0.0061991437352868495,
+                "genus_shared": -0.00622958083553149
+              }
+            },
+            "candidate_minus_native": {
+              "absolute_gap": {
+                "initial": -1.0860983531054427,
+                "independent": -0.7368001672695599,
+                "partly_shared": -0.727603989732148,
+                "genus_shared": -0.7182310967087279
+              },
+              "change_in_loss_from_initial_to_genus": -0.36786725639671464,
+              "change_in_shared_loss_penalty": -0.018569070560831975,
+              "statewise": {
+                "black": {
+                  "initial": -0.062974159696574,
+                  "independent": -0.03206334751654348,
+                  "partly_shared": -0.032056089184911575,
+                  "genus_shared": -0.03204883075069782
+                },
+                "blue": {
+                  "initial": -0.1494229726281584,
+                  "independent": -0.12005235570404604,
+                  "partly_shared": -0.11825943968492297,
+                  "genus_shared": -0.1164609836200245
+                },
+                "brown": {
+                  "initial": -0.5015758583637108,
+                  "independent": -0.35299019090716743,
+                  "partly_shared": -0.3478220528308177,
+                  "genus_shared": -0.3425586516007324
+                },
+                "gray": {
+                  "initial": -0.017786540598445835,
+                  "independent": -0.00894179032397874,
+                  "partly_shared": -0.00894179032397874,
+                  "genus_shared": -0.00894179032397874
+                },
+                "green": {
+                  "initial": -0.21778234657744144,
+                  "independent": -0.17669783068497447,
+                  "partly_shared": -0.1744587046911268,
+                  "genus_shared": -0.17220922989111015
+                },
+                "orange": {
+                  "initial": 0.018517217532343956,
+                  "independent": 0.009314162424779206,
+                  "partly_shared": 0.009324219494232799,
+                  "genus_shared": 0.009334276579191076
+                },
+                "pink": {
+                  "initial": 0.07894733764464335,
+                  "independent": 0.060330355591739104,
+                  "partly_shared": 0.05729099275499083,
+                  "genus_shared": 0.05423102942006164
+                },
+                "purple": {
+                  "initial": 0.01748081082478825,
+                  "independent": 0.01592495740408817,
+                  "partly_shared": 0.017624907009312962,
+                  "genus_shared": 0.019354669821332382
+                },
+                "red": {
+                  "initial": -0.25230332391116556,
+                  "independent": -0.14761860092160267,
+                  "partly_shared": -0.147179019422392,
+                  "genus_shared": -0.1467391750509126
+                },
+                "white": {
+                  "initial": 0.00011200969315827702,
+                  "independent": -0.006947668640249427,
+                  "partly_shared": -0.007418797003033495,
+                  "genus_shared": -0.007912728673795888
+                },
+                "yellow": {
+                  "initial": 0.000689472975119676,
+                  "independent": 0.02294214200839595,
+                  "partly_shared": 0.024291784150498708,
+                  "genus_shared": 0.02572031738193914
+                }
+              }
+            }
+          },
+          "recorded": {
+            "regions": 27,
+            "status": "insufficient_support"
+          }
+        },
+        "native": {
+          "absolute": {
+            "initial": 5.973083459548079,
+            "independent": 4.4922770073414755,
+            "partly_shared": 4.477190830256462,
+            "genus_shared": 4.461773499891004
+          },
+          "ratio_of_expected_breadth": {
+            "initial": 1,
+            "independent": 0.7520867635225307,
+            "partly_shared": 0.7495610701872236,
+            "genus_shared": 0.7469799359255195
+          },
+          "absolute_shared_loss_penalty": 0.030503507450471368,
+          "states": {
+            "black": {
+              "initial": 0.08882131602960627,
+              "independent": 0.04571898707792224,
+              "partly_shared": 0.045599200445668134,
+              "genus_shared": 0.04547941376475735
+            },
+            "blue": {
+              "initial": 0.43155084979036235,
+              "independent": 0.2555819786111447,
+              "partly_shared": 0.2542691019316943,
+              "genus_shared": 0.2529533738706155
+            },
+            "brown": {
+              "initial": 0.6228072072756109,
+              "independent": 0.39937201438998443,
+              "partly_shared": 0.3957238514267947,
+              "genus_shared": 0.39197541342692344
+            },
+            "gray": {
+              "initial": 0.034520060343238144,
+              "independent": 0.017305222975720635,
+              "partly_shared": 0.017305222975720635,
+              "genus_shared": 0.017305222975720635
+            },
+            "green": {
+              "initial": 0.7624931278172333,
+              "independent": 0.5118958054915723,
+              "partly_shared": 0.5094682714316864,
+              "genus_shared": 0.5070223091667954
+            },
+            "orange": {
+              "initial": 0.07434238657622111,
+              "independent": 0.038077370655222195,
+              "partly_shared": 0.03804461750864648,
+              "genus_shared": 0.038011864354716575
+            },
+            "pink": {
+              "initial": 0.5650338343907979,
+              "independent": 0.3380124352739302,
+              "partly_shared": 0.3372391759243212,
+              "genus_shared": 0.33646544775798487
+            },
+            "purple": {
+              "initial": 0.8690100272399502,
+              "independent": 0.6362292310469397,
+              "partly_shared": 0.6342810497026623,
+              "genus_shared": 0.6322987584383541
+            },
+            "red": {
+              "initial": 0.5269866745883065,
+              "independent": 0.3257363084247775,
+              "partly_shared": 0.32418002169565585,
+              "genus_shared": 0.3226157610272946
+            },
+            "white": {
+              "initial": 0.9990486588060047,
+              "independent": 0.9676193021354446,
+              "partly_shared": 0.9663180349251379,
+              "genus_shared": 0.9649828203519214
+            },
+            "yellow": {
+              "initial": 0.9984693166907475,
+              "independent": 0.9567283512588171,
+              "partly_shared": 0.954762282288474,
+              "genus_shared": 0.9526631147559201
+            }
+          }
+        }
+      },
+      "author_shape": {
+        "native_regions": 276,
+        "states": 6,
+        "comparisons": {
+          "leave_region": {
+            "regions": 221,
+            "status": "descriptive",
+            "native": {
+              "absolute": {
+                "initial": 5.1510335772771585,
+                "independent": 4.270341365756327,
+                "partly_shared": 4.245167592724724,
+                "genus_shared": 4.219411904456884
+              },
+              "ratio_of_expected_breadth": {
+                "initial": 1,
+                "independent": 0.8290261171261154,
+                "partly_shared": 0.824138986678616,
+                "genus_shared": 0.8191388856539485
+              },
+              "absolute_shared_loss_penalty": 0.05092946129944309,
+              "states": {
+                "bell": {
+                  "initial": 0.4534572729938961,
+                  "independent": 0.26182486997418364,
+                  "partly_shared": 0.25981621928317633,
+                  "genus_shared": 0.25780342964737635
+                },
+                "dish": {
+                  "initial": 0.9990237458178887,
+                  "independent": 0.9680072061701658,
+                  "partly_shared": 0.9656232415831769,
+                  "genus_shared": 0.963069303135112
+                },
+                "flag": {
+                  "initial": 0.8719009174732513,
+                  "independent": 0.647894212004326,
+                  "partly_shared": 0.6395834049654306,
+                  "genus_shared": 0.6311375332903318
+                },
+                "funnel": {
+                  "initial": 0.9893564669248722,
+                  "independent": 0.887791746153228,
+                  "partly_shared": 0.8839163319098318,
+                  "genus_shared": 0.8799269365005348
+                },
+                "gullet": {
+                  "initial": 0.8515404767613078,
+                  "independent": 0.6176570840788584,
+                  "partly_shared": 0.6126388995619969,
+                  "genus_shared": 0.60757544014452
+                },
+                "tube": {
+                  "initial": 0.9857546973059428,
+                  "independent": 0.8871662473755642,
+                  "partly_shared": 0.8835894954211111,
+                  "genus_shared": 0.8798992617390091
+                }
+              },
+              "exact_minus_previous_MC_absolute": {
+                "initial": -0.0023176670667330868,
+                "independent": 0.00018558799772439016,
+                "genus_shared": 0.0006006891381780122
+              }
+            },
+            "candidate": {
+              "absolute": {
+                "initial": 5.199923236838475,
+                "independent": 4.330653744307231,
+                "partly_shared": 4.3065253101853935,
+                "genus_shared": 4.281962537675094
+              },
+              "ratio_of_expected_breadth": {
+                "initial": 1,
+                "independent": 0.8328303221145712,
+                "partly_shared": 0.8281901701309994,
+                "genus_shared": 0.8234664903012113
+              },
+              "absolute_shared_loss_penalty": 0.048691206632136996,
+              "states": {
+                "bell": {
+                  "initial": 0.4741600092322576,
+                  "independent": 0.2872092822756685,
+                  "partly_shared": 0.28424142557277465,
+                  "genus_shared": 0.2812633311532642
+                },
+                "dish": {
+                  "initial": 0.9994604818477946,
+                  "independent": 0.9625929061046117,
+                  "partly_shared": 0.9602802321867199,
+                  "genus_shared": 0.9578837995848454
+                },
+                "flag": {
+                  "initial": 0.8744757222151185,
+                  "independent": 0.6489543699522453,
+                  "partly_shared": 0.6420157965603109,
+                  "genus_shared": 0.634922654359108
+                },
+                "funnel": {
+                  "initial": 0.9872402732035709,
+                  "independent": 0.88099107549786,
+                  "partly_shared": 0.8768434089188233,
+                  "genus_shared": 0.8726394153977685
+                },
+                "gullet": {
+                  "initial": 0.8706906950957383,
+                  "independent": 0.6332213808098371,
+                  "partly_shared": 0.6291442585926105,
+                  "genus_shared": 0.6250314044444647
+                },
+                "tube": {
+                  "initial": 0.9938960552439958,
+                  "independent": 0.9176847296670083,
+                  "partly_shared": 0.9140001883541542,
+                  "genus_shared": 0.9102219327356432
+                }
+              },
+              "exact_minus_previous_MC_absolute": {
+                "initial": -0.0023179961931987236,
+                "independent": -0.0007780491041620152,
+                "genus_shared": -0.0007312044124301309
+              }
+            },
+            "candidate_minus_native": {
+              "absolute_gap": {
+                "initial": 0.048889659561316745,
+                "independent": 0.060312378550905044,
+                "partly_shared": 0.06135771746066976,
+                "genus_shared": 0.06255063321820986
+              },
+              "change_in_loss_from_initial_to_genus": -0.013660973656893116,
+              "change_in_shared_loss_penalty": -0.0022382546673048176,
+              "statewise": {
+                "bell": {
+                  "initial": 0.020702736238361497,
+                  "independent": 0.02538441230148486,
+                  "partly_shared": 0.024425206289598322,
+                  "genus_shared": 0.023459901505887837
+                },
+                "dish": {
+                  "initial": 0.0004367360299059042,
+                  "independent": -0.005414300065554101,
+                  "partly_shared": -0.0053430093964570435,
+                  "genus_shared": -0.00518550355026659
+                },
+                "flag": {
+                  "initial": 0.0025748047418672204,
+                  "independent": 0.0010601579479193601,
+                  "partly_shared": 0.00243239159488029,
+                  "genus_shared": 0.003785121068776154
+                },
+                "funnel": {
+                  "initial": -0.0021161937213013404,
+                  "independent": -0.006800670655367935,
+                  "partly_shared": -0.007072922991008479,
+                  "genus_shared": -0.0072875211027663145
+                },
+                "gullet": {
+                  "initial": 0.019150218334430424,
+                  "independent": 0.0155642967309787,
+                  "partly_shared": 0.016505359030613564,
+                  "genus_shared": 0.01745596429994467
+                },
+                "tube": {
+                  "initial": 0.00814135793805304,
+                  "independent": 0.03051848229144416,
+                  "partly_shared": 0.030410692933043104,
+                  "genus_shared": 0.030322670996634105
+                }
+              }
+            }
+          },
+          "leave_region_and_all_local_source_labels": {
+            "regions": 197,
+            "status": "descriptive",
+            "native": {
+              "absolute": {
+                "initial": 5.145728723109189,
+                "independent": 4.261422510151962,
+                "partly_shared": 4.2372927969898955,
+                "genus_shared": 4.212606913099552
+              },
+              "ratio_of_expected_breadth": {
+                "initial": 1,
+                "independent": 0.8281475257360817,
+                "partly_shared": 0.8234582553799316,
+                "genus_shared": 0.8186609010655697
+              },
+              "absolute_shared_loss_penalty": 0.04881559705241045,
+              "states": {
+                "bell": {
+                  "initial": 0.4529600844133808,
+                  "independent": 0.261143452235249,
+                  "partly_shared": 0.2591815921791587,
+                  "genus_shared": 0.2572161034522472
+                },
+                "dish": {
+                  "initial": 0.9995855100471991,
+                  "independent": 0.9739484870944235,
+                  "partly_shared": 0.9717662546015415,
+                  "genus_shared": 0.9694091726727254
+                },
+                "flag": {
+                  "initial": 0.8653978319265206,
+                  "independent": 0.640720067844497,
+                  "partly_shared": 0.6328113650059846,
+                  "genus_shared": 0.6247678149676773
+                },
+                "funnel": {
+                  "initial": 0.9889970797752776,
+                  "independent": 0.8845122186274088,
+                  "partly_shared": 0.8807455628181763,
+                  "genus_shared": 0.8768721657585004
+                },
+                "gullet": {
+                  "initial": 0.8540502830737043,
+                  "independent": 0.619164150516137,
+                  "partly_shared": 0.6143682533013457,
+                  "genus_shared": 0.6095344827119856
+                },
+                "tube": {
+                  "initial": 0.9847379338731073,
+                  "independent": 0.8819341338342471,
+                  "partly_shared": 0.8784197690836881,
+                  "genus_shared": 0.8748071735364159
+                }
+              },
+              "exact_minus_previous_MC_absolute": {
+                "initial": 0.00022586777923905288,
+                "independent": 0.0007658150765150751,
+                "genus_shared": 0.000885871618649503
+              }
+            },
+            "candidate": {
+              "absolute": {
+                "initial": 5.253938638724959,
+                "independent": 4.324838739461288,
+                "partly_shared": 4.300202266029808,
+                "genus_shared": 4.275014143487057
+              },
+              "ratio_of_expected_breadth": {
+                "initial": 1,
+                "independent": 0.8231612580292436,
+                "partly_shared": 0.8184721142981207,
+                "genus_shared": 0.8136779733165156
+              },
+              "absolute_shared_loss_penalty": 0.049824595974230945,
+              "states": {
+                "bell": {
+                  "initial": 0.5393594111405786,
+                  "independent": 0.3259610570680801,
+                  "partly_shared": 0.3224375911138992,
+                  "genus_shared": 0.31890222460593926
+                },
+                "dish": {
+                  "initial": 0.9998019868494422,
+                  "independent": 0.9755338669143356,
+                  "partly_shared": 0.9735737766785184,
+                  "genus_shared": 0.9715184988664195
+                },
+                "flag": {
+                  "initial": 0.8519655417155395,
+                  "independent": 0.6269542253069705,
+                  "partly_shared": 0.6193355234466401,
+                  "genus_shared": 0.6114686294430361
+                },
+                "funnel": {
+                  "initial": 0.9819005027102624,
+                  "independent": 0.8477231880012499,
+                  "partly_shared": 0.8441185740843146,
+                  "genus_shared": 0.8404773592944317
+                },
+                "gullet": {
+                  "initial": 0.8873789422779388,
+                  "independent": 0.6383728559422454,
+                  "partly_shared": 0.6351692906842364,
+                  "genus_shared": 0.6319506122486234
+                },
+                "tube": {
+                  "initial": 0.9935322540311984,
+                  "independent": 0.9102935462284063,
+                  "partly_shared": 0.9055675100221987,
+                  "genus_shared": 0.9006968190286074
+                }
+              },
+              "exact_minus_previous_MC_absolute": {
+                "initial": -0.00014606939686867548,
+                "independent": -0.0007204960050248843,
+                "genus_shared": 0.000247778203420701
+              }
+            },
+            "candidate_minus_native": {
+              "absolute_gap": {
+                "initial": 0.10820991561577015,
+                "independent": 0.06341622930932539,
+                "partly_shared": 0.06290946903991251,
+                "genus_shared": 0.06240723038750556
+              },
+              "change_in_loss_from_initial_to_genus": 0.045802685228264584,
+              "change_in_shared_loss_penalty": 0.0010089989218198259,
+              "statewise": {
+                "bell": {
+                  "initial": 0.0863993267271978,
+                  "independent": 0.06481760483283111,
+                  "partly_shared": 0.06325599893474049,
+                  "genus_shared": 0.06168612115369204
+                },
+                "dish": {
+                  "initial": 0.00021647680224312627,
+                  "independent": 0.001585379819912136,
+                  "partly_shared": 0.0018075220769768752,
+                  "genus_shared": 0.0021093261936940833
+                },
+                "flag": {
+                  "initial": -0.013432290210981135,
+                  "independent": -0.01376584253752644,
+                  "partly_shared": -0.013475841559344448,
+                  "genus_shared": -0.013299185524641155
+                },
+                "funnel": {
+                  "initial": -0.007096577065015208,
+                  "independent": -0.0367890306261589,
+                  "partly_shared": -0.03662698873386172,
+                  "genus_shared": -0.036394806464068674
+                },
+                "gullet": {
+                  "initial": 0.033328659204234445,
+                  "independent": 0.019208705426108308,
+                  "partly_shared": 0.02080103738289074,
+                  "genus_shared": 0.02241612953663774
+                },
+                "tube": {
+                  "initial": 0.008794320158091118,
+                  "independent": 0.028359412394159178,
+                  "partly_shared": 0.02714774093851058,
+                  "genus_shared": 0.025889645492191526
+                }
+              }
+            }
+          },
+          "recorded": {
+            "regions": 53,
+            "status": "descriptive",
+            "native": {
+              "absolute": {
+                "initial": 5.146982777394204,
+                "independent": 4.278834071521166,
+                "partly_shared": 4.257723614088351,
+                "genus_shared": 4.236201623663536
+              },
+              "ratio_of_expected_breadth": {
+                "initial": 1,
+                "independent": 0.8313286165079105,
+                "partly_shared": 0.8272270956080285,
+                "genus_shared": 0.8230456185455172
+              },
+              "absolute_shared_loss_penalty": 0.04263244785762943,
+              "states": {
+                "bell": {
+                  "initial": 0.4456714095742217,
+                  "independent": 0.25382097807985965,
+                  "partly_shared": 0.2517330413468422,
+                  "genus_shared": 0.24964347379673774
+                },
+                "dish": {
+                  "initial": 0.9995919839599305,
+                  "independent": 0.9709821592161895,
+                  "partly_shared": 0.9689028534576386,
+                  "genus_shared": 0.9667104377943483
+                },
+                "flag": {
+                  "initial": 0.8223247686234837,
+                  "independent": 0.5766851348377189,
+                  "partly_shared": 0.570884064464383,
+                  "genus_shared": 0.5650049803374135
+                },
+                "funnel": {
+                  "initial": 0.9871826018031243,
+                  "independent": 0.8729185816671367,
+                  "partly_shared": 0.8703109464813736,
+                  "genus_shared": 0.8676668088677595
+                },
+                "gullet": {
+                  "initial": 0.8962613134771815,
+                  "independent": 0.6761469516200135,
+                  "partly_shared": 0.6709259594232829,
+                  "genus_shared": 0.6656603844053562
+                },
+                "tube": {
+                  "initial": 0.995950699956262,
+                  "independent": 0.9282802661002475,
+                  "partly_shared": 0.9249667489148309,
+                  "genus_shared": 0.9215155384619211
+                }
+              },
+              "exact_minus_previous_MC_absolute": {
+                "initial": 0.016381362299863866,
+                "independent": 0.009575752314208152,
+                "genus_shared": 0.011413767615527703
+              }
+            },
+            "candidate": {
+              "absolute": {
+                "initial": 5.179328810379525,
+                "independent": 4.324754082490796,
+                "partly_shared": 4.285037770565577,
+                "genus_shared": 4.2444179335965995
+              },
+              "ratio_of_expected_breadth": {
+                "initial": 1,
+                "independent": 0.8350028045765049,
+                "partly_shared": 0.8273345692936577,
+                "genus_shared": 0.8194918857228494
+              },
+              "absolute_shared_loss_penalty": 0.08033614889419649,
+              "states": {
+                "bell": {
+                  "initial": 0.3817173989432625,
+                  "independent": 0.23070056281664594,
+                  "partly_shared": 0.2247681969480635,
+                  "genus_shared": 0.21882468462749405
+                },
+                "dish": {
+                  "initial": 0.997026970594353,
+                  "independent": 0.9131325392884344,
+                  "partly_shared": 0.9039251382767373,
+                  "genus_shared": 0.8944516003374948
+                },
+                "flag": {
+                  "initial": 0.8733715875673284,
+                  "independent": 0.6245476720013274,
+                  "partly_shared": 0.6160924780933698,
+                  "genus_shared": 0.6075815038668044
+                },
+                "funnel": {
+                  "initial": 0.9803910718084701,
+                  "independent": 0.833003193242976,
+                  "partly_shared": 0.8281562501396051,
+                  "genus_shared": 0.8231589110092333
+                },
+                "gullet": {
+                  "initial": 0.9493435796147809,
+                  "independent": 0.7611278748722532,
+                  "partly_shared": 0.7522338370478742,
+                  "genus_shared": 0.7431396612958714
+                },
+                "tube": {
+                  "initial": 0.9974782018513301,
+                  "independent": 0.9622422402691592,
+                  "partly_shared": 0.959861870059927,
+                  "genus_shared": 0.9572615724597019
+                }
+              },
+              "exact_minus_previous_MC_absolute": {
+                "initial": 0.008190838681412238,
+                "independent": 0.0035668562133182036,
+                "genus_shared": 0.004460690954790181
+              }
+            },
+            "candidate_minus_native": {
+              "absolute_gap": {
+                "initial": 0.03234603298532113,
+                "independent": 0.045920010969630526,
+                "partly_shared": 0.027314156477225515,
+                "genus_shared": 0.008216309933063493
+              },
+              "change_in_loss_from_initial_to_genus": 0.024129723052257634,
+              "change_in_shared_loss_penalty": 0.03770370103656703,
+              "statewise": {
+                "bell": {
+                  "initial": -0.06395401063095918,
+                  "independent": -0.023120415263213706,
+                  "partly_shared": -0.02696484439877872,
+                  "genus_shared": -0.030818789169243688
+                },
+                "dish": {
+                  "initial": -0.002565013365577573,
+                  "independent": -0.05784961992775506,
+                  "partly_shared": -0.06497771518090134,
+                  "genus_shared": -0.07225883745685346
+                },
+                "flag": {
+                  "initial": 0.05104681894384466,
+                  "independent": 0.047862537163608554,
+                  "partly_shared": 0.045208413628986754,
+                  "genus_shared": 0.0425765235293909
+                },
+                "funnel": {
+                  "initial": -0.006791529994654266,
+                  "independent": -0.03991538842416065,
+                  "partly_shared": -0.042154696341768494,
+                  "genus_shared": -0.04450789785852616
+                },
+                "gullet": {
+                  "initial": 0.053082266137599365,
+                  "independent": 0.08498092325223972,
+                  "partly_shared": 0.08130787762459124,
+                  "genus_shared": 0.07747927689051515
+                },
+                "tube": {
+                  "initial": 0.0015275018950681174,
+                  "independent": 0.03396197416891167,
+                  "partly_shared": 0.034895121145096075,
+                  "genus_shared": 0.03574603399778076
+                }
+              }
+            }
+          }
+        },
+        "native": {
+          "absolute": {
+            "initial": 5.122530190642202,
+            "independent": 4.246281706759893,
+            "partly_shared": 4.218962247805052,
+            "genus_shared": 4.190608390116659
+          },
+          "ratio_of_expected_breadth": {
+            "initial": 1,
+            "independent": 0.828942250944068,
+            "partly_shared": 0.8236090546644741,
+            "genus_shared": 0.8180739271721678
+          },
+          "absolute_shared_loss_penalty": 0.05567331664323394,
+          "states": {
+            "bell": {
+              "initial": 0.41521400792271473,
+              "independent": 0.23886088928630694,
+              "partly_shared": 0.2371076852590392,
+              "genus_shared": 0.2353496351832217
+            },
+            "dish": {
+              "initial": 0.9991800011461576,
+              "independent": 0.9650262055772593,
+              "partly_shared": 0.9626629550506467,
+              "genus_shared": 0.9600915718473626
+            },
+            "flag": {
+              "initial": 0.8817943443431936,
+              "independent": 0.6723939445562216,
+              "partly_shared": 0.6642038165127293,
+              "genus_shared": 0.6557653596775758
+            },
+            "funnel": {
+              "initial": 0.991440829532829,
+              "independent": 0.9062556025325248,
+              "partly_shared": 0.9011855404417538,
+              "genus_shared": 0.8956922214412305
+            },
+            "gullet": {
+              "initial": 0.8571156488529048,
+              "independent": 0.6100000743989427,
+              "partly_shared": 0.6044215676963726,
+              "genus_shared": 0.5988068082654111
+            },
+            "tube": {
+              "initial": 0.9777853588444024,
+              "independent": 0.8537449904086377,
+              "partly_shared": 0.8493806828445107,
+              "genus_shared": 0.8449027937018571
+            }
+          }
+        }
+      },
+      "author_symmetry": {
+        "native_regions": 279,
+        "states": 2,
+        "comparisons": {
+          "leave_region": {
+            "regions": 223,
+            "status": "descriptive",
+            "native": {
+              "absolute": {
+                "initial": 1.9907587682822632,
+                "independent": 1.9129712675689636,
+                "partly_shared": 1.9091656887870263,
+                "genus_shared": 1.905221821336465
+              },
+              "ratio_of_expected_breadth": {
+                "initial": 1,
+                "independent": 0.9609257023238336,
+                "partly_shared": 0.9590140800607199,
+                "genus_shared": 0.9570329924907958
+              },
+              "absolute_shared_loss_penalty": 0.007749446232498736,
+              "states": {
+                "bilateral": {
+                  "initial": 0.990758768324999,
+                  "independent": 0.9130786772229154,
+                  "partly_shared": 0.9093069257231975,
+                  "genus_shared": 0.9054046486620675
+                },
+                "radial": {
+                  "initial": 0.9999999999572641,
+                  "independent": 0.9998925903460484,
+                  "partly_shared": 0.9998587630638287,
+                  "genus_shared": 0.9998171726743974
+                }
+              },
+              "exact_minus_previous_MC_absolute": {
+                "initial": 0.0005331516903348543,
+                "independent": 0.0011252214459613885,
+                "genus_shared": 0.0011448478172144672
+              }
+            },
+            "candidate": {
+              "absolute": {
+                "initial": 1.9930543594858676,
+                "independent": 1.905311942949683,
+                "partly_shared": 1.9022869028099516,
+                "genus_shared": 1.8991587273742823
+              },
+              "ratio_of_expected_breadth": {
+                "initial": 1,
+                "independent": 0.9559759039593788,
+                "partly_shared": 0.9544581128738854,
+                "genus_shared": 0.9528885744311526
+              },
+              "absolute_shared_loss_penalty": 0.006153215575400717,
+              "states": {
+                "bilateral": {
+                  "initial": 0.9930543594889653,
+                  "independent": 0.9054306169465789,
+                  "partly_shared": 0.9024393161849382,
+                  "genus_shared": 0.899350973407131
+                },
+                "radial": {
+                  "initial": 0.9999999999969024,
+                  "independent": 0.9998813260031042,
+                  "partly_shared": 0.9998475866250134,
+                  "genus_shared": 0.9998077539671513
+                }
+              },
+              "exact_minus_previous_MC_absolute": {
+                "initial": 0.0005865904275716982,
+                "independent": 0.0017720152984208593,
+                "genus_shared": 0.0018156451962156872
+              }
+            },
+            "candidate_minus_native": {
+              "absolute_gap": {
+                "initial": 0.0022955912036045634,
+                "independent": -0.00765932461928065,
+                "partly_shared": -0.006878785977074586,
+                "genus_shared": -0.006063093962182631
+              },
+              "change_in_loss_from_initial_to_genus": 0.008358685165787194,
+              "change_in_shared_loss_penalty": -0.001596230657098019,
+              "statewise": {
+                "bilateral": {
+                  "initial": 0.0022955911639662707,
+                  "independent": -0.007648060276336466,
+                  "partly_shared": -0.006867609538259267,
+                  "genus_shared": -0.006053675254936497
+                },
+                "radial": {
+                  "initial": 3.9638292648191964e-11,
+                  "independent": -0.00001126434294418388,
+                  "partly_shared": -0.000011176438815319045,
+                  "genus_shared": -0.000009418707246133806
+                }
+              }
+            }
+          },
+          "leave_region_and_all_local_source_labels": {
+            "regions": 199,
+            "status": "descriptive",
+            "native": {
+              "absolute": {
+                "initial": 1.9899334959131783,
+                "independent": 1.9090408662607434,
+                "partly_shared": 1.905325445490874,
+                "genus_shared": 1.901496350356187
+              },
+              "ratio_of_expected_breadth": {
+                "initial": 1,
+                "independent": 0.9593490788417965,
+                "partly_shared": 0.9574819708316544,
+                "genus_shared": 0.9555577381160633
+              },
+              "absolute_shared_loss_penalty": 0.007544515904556404,
+              "states": {
+                "bilateral": {
+                  "initial": 0.9899334959153545,
+                  "independent": 0.9091353191753757,
+                  "partly_shared": 0.9054482744887599,
+                  "genus_shared": 0.9016538132390625
+                },
+                "radial": {
+                  "initial": 0.9999999999978239,
+                  "independent": 0.9999055470853677,
+                  "partly_shared": 0.9998771710021142,
+                  "genus_shared": 0.9998425371171247
+                }
+              },
+              "exact_minus_previous_MC_absolute": {
+                "initial": 0.000847440636796426,
+                "independent": 0.0012047910812025275,
+                "genus_shared": 0.0012940159048711042
+              }
+            },
+            "candidate": {
+              "absolute": {
+                "initial": 1.9901007804111241,
+                "independent": 1.89627395370412,
+                "partly_shared": 1.8934381764649055,
+                "genus_shared": 1.890507557186754
+              },
+              "ratio_of_expected_breadth": {
+                "initial": 1,
+                "independent": 0.9528532285246273,
+                "partly_shared": 0.9514282870004958,
+                "genus_shared": 0.9499556885738241
+              },
+              "absolute_shared_loss_penalty": 0.00576639651736599,
+              "states": {
+                "bilateral": {
+                  "initial": 0.9901007804139622,
+                  "independent": 0.8963925167842913,
+                  "partly_shared": 0.893591221707656,
+                  "genus_shared": 0.8907015889811702
+                },
+                "radial": {
+                  "initial": 0.9999999999971619,
+                  "independent": 0.9998814369198286,
+                  "partly_shared": 0.9998469547572496,
+                  "genus_shared": 0.9998059682055838
+                }
+              },
+              "exact_minus_previous_MC_absolute": {
+                "initial": 0.0005043608131340971,
+                "independent": 0.0011592481010931355,
+                "genus_shared": 0.0011242061776581824
+              }
+            },
+            "candidate_minus_native": {
+              "absolute_gap": {
+                "initial": 0.00016728449794578548,
+                "independent": -0.012766912556623544,
+                "partly_shared": -0.011887269025968372,
+                "genus_shared": -0.010988793169433131
+              },
+              "change_in_loss_from_initial_to_genus": 0.011156077667378916,
+              "change_in_shared_loss_penalty": -0.0017781193871904133,
+              "statewise": {
+                "bilateral": {
+                  "initial": 0.00016728449860770045,
+                  "independent": -0.012742802391084385,
+                  "partly_shared": -0.011857052781103827,
+                  "genus_shared": -0.010952224257892218
+                },
+                "radial": {
+                  "initial": -6.619149672815183e-13,
+                  "independent": -0.000024110165539159567,
+                  "partly_shared": -0.000030216244864544883,
+                  "genus_shared": -0.00003656891154091291
+                }
+              }
+            }
+          },
+          "recorded": {
+            "regions": 53,
+            "status": "descriptive",
+            "native": {
+              "absolute": {
+                "initial": 1.9921989877321524,
+                "independent": 1.9095495795950064,
+                "partly_shared": 1.9061921718693433,
+                "genus_shared": 1.9027492374174426
+              },
+              "ratio_of_expected_breadth": {
+                "initial": 1,
+                "independent": 0.9585134774959246,
+                "partly_shared": 0.9568282001986578,
+                "genus_shared": 0.9550999920863648
+              },
+              "absolute_shared_loss_penalty": 0.006800342177563756,
+              "states": {
+                "bilateral": {
+                  "initial": 0.9921989877334463,
+                  "independent": 0.9096225693424511,
+                  "partly_shared": 0.90628481194699,
+                  "genus_shared": 0.9028656083539199
+                },
+                "radial": {
+                  "initial": 0.9999999999987061,
+                  "independent": 0.9999270102525553,
+                  "partly_shared": 0.9999073599223534,
+                  "genus_shared": 0.9998836290635226
+                }
+              },
+              "exact_minus_previous_MC_absolute": {
+                "initial": -0.0010203518904889908,
+                "independent": 0.000009414168410160073,
+                "genus_shared": -0.00012906503075815756
+              }
+            },
+            "candidate": {
+              "absolute": {
+                "initial": 1.9984409675693535,
+                "independent": 1.9443889052577885,
+                "partly_shared": 1.9393011933446873,
+                "genus_shared": 1.934040201963827
+              },
+              "ratio_of_expected_breadth": {
+                "initial": 1,
+                "independent": 0.9729528851796373,
+                "partly_shared": 0.9704070446991505,
+                "genus_shared": 0.9677744968950195
+              },
+              "absolute_shared_loss_penalty": 0.010348703293961536,
+              "states": {
+                "bilateral": {
+                  "initial": 0.9984409710764263,
+                  "independent": 0.9447269188940431,
+                  "partly_shared": 0.9397243713701954,
+                  "genus_shared": 0.9345683151974529
+                },
+                "radial": {
+                  "initial": 0.9999999964929273,
+                  "independent": 0.9996619863637454,
+                  "partly_shared": 0.9995768219744919,
+                  "genus_shared": 0.999471886766374
+                }
+              },
+              "exact_minus_previous_MC_absolute": {
+                "initial": -0.00037978714762765264,
+                "independent": -0.00042467575004301317,
+                "genus_shared": -0.0005417160103571295
+              }
+            },
+            "candidate_minus_native": {
+              "absolute_gap": {
+                "initial": 0.006241979837201095,
+                "independent": 0.03483932566278214,
+                "partly_shared": 0.033109021475344,
+                "genus_shared": 0.03129096454638436
+              },
+              "change_in_loss_from_initial_to_genus": -0.025048984709183264,
+              "change_in_shared_loss_penalty": 0.00354836111639778,
+              "statewise": {
+                "bilateral": {
+                  "initial": 0.006241983342979984,
+                  "independent": 0.03510434955159203,
+                  "partly_shared": 0.03343955942320542,
+                  "genus_shared": 0.031702706843532935
+                },
+                "radial": {
+                  "initial": -3.50577888941217e-9,
+                  "independent": -0.0002650238888098899,
+                  "partly_shared": -0.0003305379478614201,
+                  "genus_shared": -0.00041174229714857624
+                }
+              }
+            }
+          }
+        },
+        "native": {
+          "absolute": {
+            "initial": 1.9911743818536791,
+            "independent": 1.9192697728860326,
+            "partly_shared": 1.915459255772892,
+            "genus_shared": 1.911473199059409
+          },
+          "ratio_of_expected_breadth": {
+            "initial": 1,
+            "independent": 0.9638883416626187,
+            "partly_shared": 0.9619746382984797,
+            "genus_shared": 0.9599727761060924
+          },
+          "absolute_shared_loss_penalty": 0.007796573826623687,
+          "states": {
+            "bilateral": {
+              "initial": 0.9911743818878371,
+              "independent": 0.919396985293928,
+              "partly_shared": 0.915679763144159,
+              "genus_shared": 0.911816151407636
+            },
+            "radial": {
+              "initial": 0.999999999965842,
+              "independent": 0.9998727875921046,
+              "partly_shared": 0.999779492628733,
+              "genus_shared": 0.9996570476517728
+            }
+          }
+        }
+      }
+    }
+  }
+}

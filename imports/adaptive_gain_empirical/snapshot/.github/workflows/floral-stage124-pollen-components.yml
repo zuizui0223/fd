@@ -1,0 +1,61 @@
+name: Stage124 paired pollen components and UK measured pollen source
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - "research/floral_macro_stage124/**"
+      - ".github/workflows/floral-stage124-pollen-components.yml"
+permissions:
+  contents: read
+jobs:
+  paired-original-reward-components:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install "numpy==2.3.5" "pandas==2.2.3" "scipy==1.16.3" "scikit-learn==1.7.2" "openpyxl==3.1.5"
+      - run: python -m unittest discover -s research/floral_macro_stage124 -p "test_*.py" -v
+      - name: Restore original Keasar and Bodner appendix ZIP
+        run: |
+          curl --fail --location --silent --show-error --retry 2 --retry-all-errors --connect-timeout 25 --max-time 180 "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12640470/supplementaryFiles" -o reward-original.zip
+      - name: Restore original Filipiak source
+        run: |
+          curl --fail --location --silent --show-error --retry 2 --retry-all-errors --connect-timeout 25 --max-time 180 "https://zenodo.org/records/5862277/files/phenology_pollen_nectar_sugar_database.csv?download=1" -o filipiak.csv
+          echo "c3313482d844ae02807727ac3b818c840a3346af54ae73b752b01a41477e7db4  filipiak.csv" | sha256sum -c
+      - run: python -u research/floral_macro_stage124/pollen_components.py --source filipiak.csv --author reward-original.zip --out derived/stage124_pollen_components.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: stage124-paired-pollen-components
+          path: derived/
+          if-no-files-found: error
+          retention-days: 90
+  uk-pollen-original-source:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install "numpy==2.3.5" "pandas==2.2.3" "scipy==1.16.3" "scikit-learn==1.7.2" "openpyxl==3.1.5"
+      - name: Restore original Keasar and Bodner appendix ZIP
+        run: |
+          curl --fail --location --silent --show-error --retry 2 --retry-all-errors --connect-timeout 25 --max-time 180 "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12640470/supplementaryFiles" -o reward-original.zip
+      - name: Obtain official OGL EIDC data twice and supporting documentation
+        run: |
+          for i in 1 2; do
+            curl --fail --location --silent --show-error --retry 2 --retry-all-errors --connect-timeout 25 --max-time 180 "https://data-package.ceh.ac.uk/data/0b454d53-dfe7-48fd-9e18-b683d004b159.zip" -o "uk-pollen-$i.zip"
+            unzip -tq "uk-pollen-$i.zip"
+          done
+          curl --fail --location --silent --show-error --retry 2 --retry-all-errors --connect-timeout 25 --max-time 180 "https://data-package.ceh.ac.uk/sd/0b454d53-dfe7-48fd-9e18-b683d004b159.zip" -o uk-support.zip
+          unzip -tq uk-support.zip
+      - run: python -u research/floral_macro_stage124/uk_pollen_source.py --first uk-pollen-1.zip --second uk-pollen-2.zip --support uk-support.zip --author reward-original.zip --out derived/stage124_uk_pollen_source.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: stage124-uk-pollen-source-schema
+          path: derived/
+          if-no-files-found: error
+          retention-days: 90

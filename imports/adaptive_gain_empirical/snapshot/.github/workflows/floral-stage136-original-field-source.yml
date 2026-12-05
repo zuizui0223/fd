@@ -1,0 +1,43 @@
+name: Stage136 independent original field source admission
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - "research/floral_macro_stage136/**"
+      - ".github/workflows/floral-stage136-original-field-source.yml"
+permissions:
+  contents: read
+  actions: read
+jobs:
+  source-audit:
+    strategy:
+      fail-fast: false
+      matrix:
+        source: [caatinga, heathland, aride, oregon]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install "numpy==2.3.5" "pandas==2.2.3" "openpyxl==3.1.5"
+      - name: Restore exact parent expanded source
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl --fail --location --silent --show-error --retry 2 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/zuizui0223/adaptive-gain/actions/artifacts/15585893260/zip" -o source.zip
+          echo "b7ad878b64bf24f569acb77469fe3f69935aff28b727ee1b980262774b5fa3d7  source.zip" | sha256sum -c
+      - name: Original source retrieval, exact species and necessary transfer support
+        env:
+          SOURCE: ${{ matrix.source }}
+        run: python -u research/floral_macro_stage136/source_admission.py --source "$SOURCE" --archive source.zip --out "derived/$SOURCE.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: stage136-source-audit-${{ matrix.source }}
+          path: derived/
+          if-no-files-found: warn
+          retention-days: 90

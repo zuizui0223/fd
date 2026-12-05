@@ -1,0 +1,80 @@
+{
+  "run": 47030383517,
+  "attempt": 2,
+  "job": 144581343028,
+  "head": "d3e40c0a354775d86a01e63882567d8f6d59f642",
+  "artifact_digest_reported": "3bebedfef60b3405143aef480443118f4720c81e7958f6064d92cf940e055cc5",
+  "result": {
+    "source_receipt": {
+      "version_id": "229629",
+      "archive_bytes": 101473715,
+      "verified_member_sha256": {
+        "Aggregated_Data.csv": "13db98622515f3db172cf429682f307ce6f7170916d2759f65131932feac8bb2",
+        "Diversity_Env_All.csv": "9c74b779bd11423494583417a17f86b2bb0d058bed41eb409d7dca8e4538d170",
+        "Grid.dbf": "780c3512665737a621720b7ac08c6b8d0b2d8b462fcc7c8f0f064ca8ebca8d6c",
+        "Grid.prj": "da5ba59a3aab0d7f6ee209750f35a3642f308afee1f6313cee3707ef7a62c18b",
+        "Grid.shp": "19a15db3c50fa41e86dd34d40bea8f27dd477595a912bfd1cd25fc8318028f83",
+        "Grid.shx": "63ac00af0d9e8b8bbf3f7c9a98813738ce969c06cf5009760ce4b2af2513e3de"
+      },
+      "extra_pin_source": "publisher file-list job 143391433125, run 46861425048"
+    },
+    "trait_pins": {
+      "archive_sha256": "b6e6b2c0b9f4c348e11185382d3f604610d1aad4181b0088b18a146f6180f782",
+      "dwc_taxon_core_bees_hoverflies.csv": {
+        "sha256": "17e487ecfe775858b786ca0e4e0e60529d5b7adfc670d18bde00d8f2ee193a2c",
+        "encoding": "utf-8-sig"
+      },
+      "dwc_mof_bees_hoverflies.csv": {
+        "sha256": "4c8f13913775483d458ed5e4f7946e6518873ed3b455a209b775bfa9c1cc310d",
+        "encoding": "cp1252"
+      },
+      "trait_metadata.csv": {
+        "sha256": "fae52c364472e36958e49864d509fb3e8c7828aee8b795ae6a4c7ce470292378",
+        "encoding": "utf-8-sig"
+      }
+    },
+    "parent_pairs": 415,
+    "primary": {
+      "parent_focal_units": 35,
+      "sampled_targets": 1120,
+      "targets_with_min_donors": 7633,
+      "matched_targets": 449,
+      "retained_matched_targets": 447,
+      "focal_units": 34,
+      "status": "descriptive",
+      "means": {
+        "same_genus_pair_coverage": 0.561440494483205,
+        "mixed_genus_pair_coverage": 0.6469325904220034,
+        "mixed_minus_same": 0.0854920959387983,
+        "same_candidate_presence": 0.413112209201298,
+        "other_candidate_presence": 0.4847732029743024,
+        "marginal_component": 0.07141091547783202,
+        "joint_nonrecording_component": 0.014081180460966269,
+        "same_joint_excess": 0.026664153735505597,
+        "mixed_joint_excess": 0.012582973274539342,
+        "matched_outside_count": 13.295581684401832,
+        "same_gap": 0.04912910335686541,
+        "other_gap": 0.04909394077580642,
+        "matched_strata": 1.9749585443846505,
+        "target_nonrecorded_donors": 8.441916373201659
+      },
+      "mixed_minus_same_positive_focal_units": 33,
+      "mixed_minus_same_leave_focal_range": [
+        0.08144418453699909,
+        0.08876530944650783
+      ],
+      "marginal_component_positive_focal_units": 33,
+      "marginal_component_leave_focal_range": [
+        0.06810920474429666,
+        0.07498998505757377
+      ],
+      "joint_nonrecording_component_positive_focal_units": 22,
+      "joint_nonrecording_component_leave_focal_range": [
+        0.011149565367306113,
+        0.015222344906077642
+      ]
+    },
+    "fixed_donor_sets": true,
+    "no_actual_loss_absence_or_function_claim": true
+  }
+}

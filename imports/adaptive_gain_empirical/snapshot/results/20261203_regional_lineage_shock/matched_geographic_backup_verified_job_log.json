@@ -1,0 +1,104 @@
+{
+  "run": 47025414087,
+  "job": 143976981848,
+  "head": "c3b94a7d8043dbe237d2d196fe9511ab24be501d",
+  "artifact_digest_reported": "923b0510d3de38a033d98efceed261ed2820d56f760f928760a1a1962e662db1",
+  "result": {
+    "source_audit": {
+      "original_all_WCVP_name_rows": 1448984,
+      "strict_NHM_names_exact_WCVP_accepted": 23057,
+      "NHM_names_WCVP_accepted_ambiguous": 1,
+      "original_all_WCVP_distribution_rows": 1995338,
+      "matched_extinct_doubtful_unknown_or_missing_excluded": 582,
+      "regional_native_taxon_incidence": 200563,
+      "source_non_native_explicitly_introduced": 65831,
+      "global_TDWG3_regions_with_source_native_trait_taxa": 366,
+      "globally_unique_accepted_NHM_source_native_species": 23021
+    },
+    "original_state_replay": 10685,
+    "primary_native": {
+      "parent_pairs": 3747,
+      "sampled_targets": 113424,
+      "matched_targets": 24681,
+      "pairs_with_min_targets": 1938,
+      "focal_units_with_min_donors": 173,
+      "retained_pairs": 1876,
+      "retained_matched_targets": 22437,
+      "donor_units": 217,
+      "status": "descriptive",
+      "means": {
+        "same_genus_documented": 0.3339165156217732,
+        "other_genus_documented": 0.35093870003690797,
+        "other_minus_same": 0.017022184415134704,
+        "same_rank_gap": 0.04362047317549224,
+        "other_rank_gap": 0.04380644533325865,
+        "matched_outside_region_count": 20.202367370434125,
+        "matched_strata": 2.2590642511790033,
+        "same_candidate_count": 2.7080703091064167,
+        "other_candidate_count": 5.095494337705557
+      },
+      "positive_focal_units": 101,
+      "leave_focal_range": [
+        0.015610533436831438,
+        0.018447026157304643
+      ]
+    },
+    "candidate": {
+      "parent_pairs": 1826,
+      "sampled_targets": 49308,
+      "matched_targets": 5754,
+      "pairs_with_min_targets": 553,
+      "focal_units_with_min_donors": 55,
+      "retained_pairs": 476,
+      "retained_matched_targets": 4091,
+      "donor_units": 88,
+      "status": "descriptive",
+      "means": {
+        "same_genus_documented": 0.38000393424716666,
+        "other_genus_documented": 0.4316845116342911,
+        "other_minus_same": 0.05168057738712439,
+        "same_rank_gap": 0.043990027966214075,
+        "other_rank_gap": 0.04461334119035069,
+        "matched_outside_region_count": 27.701818393686644,
+        "matched_strata": 1.4622089929054387,
+        "same_candidate_count": 1.4922898531346538,
+        "other_candidate_count": 1.7611499785104578
+      },
+      "positive_focal_units": 42,
+      "leave_focal_range": [
+        0.04577034116589829,
+        0.05646478561034273
+      ]
+    },
+    "native_on_candidate_pairs": {
+      "parent_pairs": 1826,
+      "sampled_targets": 58262,
+      "matched_targets": 16501,
+      "pairs_with_min_targets": 1270,
+      "focal_units_with_min_donors": 128,
+      "retained_pairs": 1112,
+      "retained_matched_targets": 14089,
+      "donor_units": 190,
+      "status": "descriptive",
+      "means": {
+        "same_genus_documented": 0.3012303404444312,
+        "other_genus_documented": 0.32335971479172715,
+        "other_minus_same": 0.0221293743472959,
+        "same_rank_gap": 0.04348859751863547,
+        "other_rank_gap": 0.043803627793783,
+        "matched_outside_region_count": 20.576989437144775,
+        "matched_strata": 2.3606487100622697,
+        "same_candidate_count": 2.671410323072983,
+        "other_candidate_count": 4.858990883920497
+      },
+      "positive_focal_units": 84,
+      "leave_focal_range": [
+        0.02069695405192618,
+        0.02409929536765332
+      ]
+    },
+    "candidate_and_native_target_support_not_identical": true,
+    "outside_breadth_frame": "all native TDWG3 regions excluding focal and donor",
+    "no_actual_loss_absence_or_function_claim": true
+  }
+}

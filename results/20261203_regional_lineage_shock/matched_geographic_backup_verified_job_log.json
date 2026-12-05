@@ -1,0 +1,65 @@
+{
+  "run": 47025419567,
+  "job": 143976999278,
+  "head": "f9ae56990da59fd12f79a2f73da025fd7f65cb9c",
+  "artifact_digest_reported": "5184670eb5c00517b78da1905b8231c23b65034320cb6b9916c3061008948052",
+  "result": {
+    "source_receipt": {
+      "version_id": "229629",
+      "archive_bytes": 101473685,
+      "verified_member_sha256": {
+        "Aggregated_Data.csv": "13db98622515f3db172cf429682f307ce6f7170916d2759f65131932feac8bb2",
+        "Diversity_Env_All.csv": "9c74b779bd11423494583417a17f86b2bb0d058bed41eb409d7dca8e4538d170",
+        "Grid.dbf": "780c3512665737a621720b7ac08c6b8d0b2d8b462fcc7c8f0f064ca8ebca8d6c",
+        "Grid.prj": "da5ba59a3aab0d7f6ee209750f35a3642f308afee1f6313cee3707ef7a62c18b",
+        "Grid.shp": "19a15db3c50fa41e86dd34d40bea8f27dd477595a912bfd1cd25fc8318028f83",
+        "Grid.shx": "63ac00af0d9e8b8bbf3f7c9a98813738ce969c06cf5009760ce4b2af2513e3de"
+      },
+      "extra_pin_source": "publisher file-list job 143391433125, run 46861425048"
+    },
+    "trait_pins": {
+      "archive_sha256": "b6e6b2c0b9f4c348e11185382d3f604610d1aad4181b0088b18a146f6180f782",
+      "dwc_taxon_core_bees_hoverflies.csv": {
+        "sha256": "17e487ecfe775858b786ca0e4e0e60529d5b7adfc670d18bde00d8f2ee193a2c",
+        "encoding": "utf-8-sig"
+      },
+      "dwc_mof_bees_hoverflies.csv": {
+        "sha256": "4c8f13913775483d458ed5e4f7946e6518873ed3b455a209b775bfa9c1cc310d",
+        "encoding": "cp1252"
+      },
+      "trait_metadata.csv": {
+        "sha256": "fae52c364472e36958e49864d509fb3e8c7828aee8b795ae6a4c7ce470292378",
+        "encoding": "utf-8-sig"
+      }
+    },
+    "primary": {
+      "parent_pairs": 415,
+      "sampled_targets": 13280,
+      "matched_targets": 10054,
+      "pairs_with_min_targets": 415,
+      "focal_units_with_min_donors": 35,
+      "retained_pairs": 415,
+      "retained_matched_targets": 10054,
+      "donor_units": 33,
+      "status": "descriptive",
+      "means": {
+        "same_genus_documented": 0.4157130194644671,
+        "other_genus_documented": 0.46712189249190084,
+        "other_minus_same": 0.0514088730274338,
+        "same_rank_gap": 0.04866700081246952,
+        "other_rank_gap": 0.04900419895143059,
+        "matched_outside_region_count": 17.851725214776234,
+        "matched_strata": 4.2213569190256495,
+        "same_candidate_count": 4.821754856321104,
+        "other_candidate_count": 5.6526237439112705
+      },
+      "positive_focal_units": 32,
+      "leave_focal_range": [
+        0.048754987576282396,
+        0.053313518561671436
+      ]
+    },
+    "outside_breadth_frame": "35 eligible blocks excluding focal and donor",
+    "no_actual_loss_absence_or_function_claim": true
+  }
+}

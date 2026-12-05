@@ -1,0 +1,54 @@
+name: Stage142 exploratory regional cue opportunity and climate
+on:
+  pull_request:
+    paths:
+      - "research/floral_macro_stage142/**"
+      - ".github/workflows/floral-stage142-spatial-cue-opportunity.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  spatial:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install "numpy==2.3.5" "pandas==2.2.3"
+      - name: Restore six exact original-source-derived artifacts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p archives
+          for id in 15670640526 15670966303 14420920043 14419407872 14595854235 15069908329; do
+            curl --fail --location --silent --show-error --retry 2 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/zuizui0223/adaptive-gain/actions/artifacts/$id/zip" -o "archives/github-actions-artifact-$id.zip"
+          done
+      - name: Verify source hashes and reproduce spatial estimates
+        run: python -u research/floral_macro_stage142/spatial_opportunity.py --archives archives --out derived/stage142_spatial_results.json
+      - name: Compare actual local replay anchors
+        run: |
+          python - <<'PY'
+          import json,math
+          r=json.load(open("derived/stage142_spatial_results.json"))
+          assert r["excluded_holdout_region_count"]==37
+          assert r["source_climate_regions_after_exclusion"]==294
+          all_models=[o for v in r["results"].values() for o in v.values()]
+          assert sum(o["status"]=="estimated_exploratory" for o in all_models)==18
+          terms=[v for o in all_models for v in o["terms"].values()]
+          assert len(terms)==26
+          assert all(t[k]["interval"][0]<=0<=t[k]["interval"][1] for t in terms for k in ("20x45","30x60"))
+          assert math.isclose(r["results"]["NHM_hue|range_genus_residual"]["global_wind"]["terms"]["wind"]["beta"],.07295161876494072,abs_tol=1e-8)
+          print("STAGE142_LOCAL_REPLAY_ANCHORS_PASS")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: stage142-spatial-cue-opportunity
+          path: derived/
+          if-no-files-found: error
+          retention-days: 90

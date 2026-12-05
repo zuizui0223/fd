@@ -1,0 +1,53 @@
+name: Stage139 equal-budget conditional floral information
+on:
+  pull_request:
+    paths:
+      - "research/floral_macro_stage139/**"
+      - ".github/workflows/floral-stage139-budget-routing.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  routing:
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [globi, oregon]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install "numpy==2.3.5" "pandas==2.2.3" "openpyxl==3.1.5"
+      - name: Restore exact source and parent result
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MODE: ${{ matrix.mode }}
+        run: |
+          curl --fail --location --silent --show-error --retry 2 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/zuizui0223/adaptive-gain/actions/artifacts/15585893260/zip" -o source.zip
+          echo "b7ad878b64bf24f569acb77469fe3f69935aff28b727ee1b980262774b5fa3d7  source.zip" | sha256sum -c
+          if [ "$MODE" = globi ]; then
+            id=15595984518
+            sha=efc71c2558c014f25f521904ea0c021f1fb321d310c7cf1c6fb4db2926882a4c
+          else
+            id=15609043056
+            sha=23bd8d1f643db88f30fb6fbd5dee25e29f87620d3b0748c6bf7e93f3eb6c919f
+          fi
+          curl --fail --location --silent --show-error --retry 2 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/zuizui0223/adaptive-gain/actions/artifacts/$id/zip" -o parent.zip
+          echo "$sha  parent.zip" | sha256sum -c
+      - name: Replay parent scoring and compare equal weighted budget allocations
+        env:
+          MODE: ${{ matrix.mode }}
+        run: python -u research/floral_macro_stage139/budget_routing.py --mode "$MODE" --archive source.zip --parent parent.zip --outdir derived
+      - uses: actions/upload-artifact@v4
+        with:
+          name: stage139-budget-routing-${{ matrix.mode }}
+          path: derived/
+          if-no-files-found: error
+          retention-days: 90

@@ -1,0 +1,109 @@
+{
+  "run": 47201361275,
+  "job": 144593590464,
+  "head": "544ffed6de5be78d62d1c330c1f7aca3359ee654",
+  "artifact_digest_reported": "9dc46fb3ea462559cc0a78211550ab80d6290a937cc975a9e86c5ef09c0fb2cd",
+  "result": {
+    "source_receipt": {
+      "version_id": "229629",
+      "archive_bytes": 101474105,
+      "verified_member_sha256": {
+        "Aggregated_Data.csv": "13db98622515f3db172cf429682f307ce6f7170916d2759f65131932feac8bb2",
+        "Diversity_Env_All.csv": "9c74b779bd11423494583417a17f86b2bb0d058bed41eb409d7dca8e4538d170",
+        "Grid.dbf": "780c3512665737a621720b7ac08c6b8d0b2d8b462fcc7c8f0f064ca8ebca8d6c",
+        "Grid.prj": "da5ba59a3aab0d7f6ee209750f35a3642f308afee1f6313cee3707ef7a62c18b",
+        "Grid.shp": "19a15db3c50fa41e86dd34d40bea8f27dd477595a912bfd1cd25fc8318028f83",
+        "Grid.shx": "63ac00af0d9e8b8bbf3f7c9a98813738ce969c06cf5009760ce4b2af2513e3de"
+      },
+      "extra_pin_source": "publisher file-list job 143391433125, run 46861425048"
+    },
+    "trait_pins": {
+      "archive_sha256": "b6e6b2c0b9f4c348e11185382d3f604610d1aad4181b0088b18a146f6180f782",
+      "dwc_taxon_core_bees_hoverflies.csv": {
+        "sha256": "17e487ecfe775858b786ca0e4e0e60529d5b7adfc670d18bde00d8f2ee193a2c",
+        "encoding": "utf-8-sig"
+      },
+      "dwc_mof_bees_hoverflies.csv": {
+        "sha256": "4c8f13913775483d458ed5e4f7946e6518873ed3b455a209b775bfa9c1cc310d",
+        "encoding": "cp1252"
+      },
+      "trait_metadata.csv": {
+        "sha256": "fae52c364472e36958e49864d509fb3e8c7828aee8b795ae6a4c7ce470292378",
+        "encoding": "utf-8-sig"
+      }
+    },
+    "parent_pairs": 415,
+    "primary": {
+      "parent_focals": 35,
+      "sampled_targets": 1120,
+      "matched_targets": 449,
+      "rate_matched_targets": 247,
+      "exact_decomposition": {
+        "focal_units": 34,
+        "retained_targets": 447,
+        "status": "descriptive",
+        "means": {
+          "same_genus_pair_coverage": 0.561440494483205,
+          "mixed_genus_pair_coverage": 0.6469325904220034,
+          "mixed_minus_same": 0.0854920959387983,
+          "same_candidate_presence": 0.413112209201298,
+          "other_candidate_presence": 0.4847732029743024,
+          "marginal_component": 0.07141091547783202,
+          "joint_nonrecording_component": 0.014081180460966269,
+          "same_joint_excess": 0.026664153735505597,
+          "mixed_joint_excess": 0.012582973274539342,
+          "matched_outside_count": 13.295581684401832,
+          "same_gap": 0.04912910335686541,
+          "other_gap": 0.04909394077580642,
+          "matched_strata": 1.9749585443846505,
+          "target_nonrecorded_donors": 8.441916373201659,
+          "pair_marginal_component": 0.05389538252565689,
+          "pair_covariance_component": 0.03159671341314141,
+          "finite_roster_correction": 0.01751553295217514,
+          "same_pair_covariance": 0.04417968668768074,
+          "mixed_pair_covariance": 0.012582973274539336
+        },
+        "mixed_minus_same_positive_focals": 33,
+        "mixed_minus_same_leave_focal_range": [
+          0.08144418453699909,
+          0.08876530944650783
+        ],
+        "pair_marginal_component_positive_focals": 30,
+        "pair_marginal_component_leave_focal_range": [
+          0.050298185612542366,
+          0.05750012348154068
+        ],
+        "pair_covariance_component_positive_focals": 31,
+        "pair_covariance_component_leave_focal_range": [
+          0.028966231583226264,
+          0.03303336403783194
+        ],
+        "finite_roster_correction_positive_focals": 34,
+        "finite_roster_correction_leave_focal_range": [
+          0.016777599645678286,
+          0.017977914422106375
+        ]
+      },
+      "equal_realized_rate": {
+        "focal_units": 22,
+        "retained_targets": 214,
+        "status": "descriptive",
+        "means": {
+          "same_coverage": 0.5320385089606373,
+          "mixed_coverage": 0.5466864949281734,
+          "mixed_minus_same": 0.014647985967536139,
+          "anchor_absence": 0.6224521543210472,
+          "second_absence": 0.6337237466445204,
+          "matched_anchors": 1.4527384630255444
+        },
+        "mixed_minus_same_positive_focals": 18,
+        "mixed_minus_same_leave_focal_range": [
+          0.012468524981863257,
+          0.018784662548000822
+        ]
+      }
+    },
+    "fixed_donor_sets": true,
+    "no_actual_loss_absence_or_function_claim": true
+  }
+}

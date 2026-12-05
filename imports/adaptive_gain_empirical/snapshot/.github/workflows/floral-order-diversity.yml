@@ -1,0 +1,47 @@
+name: Fixed-diversity order headroom counterfactuals
+on:
+  pull_request:
+    paths:
+      - 'research/floral_order_allocation/diversity.py'
+      - '.github/workflows/floral-order-diversity.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy==2.3.5 pandas==2.2.3 scipy==1.16.3
+      - name: Restore pinned Stage153
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl --fail --location --silent --show-error --retry 2 -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/zuizui0223/adaptive-gain/actions/artifacts/15802346670/zip" -o source.zip
+      - run: python -u research/floral_order_allocation/diversity.py source.zip derived
+      - name: Check local anchors
+        run: |
+          python - <<'PY'
+          import json
+          d=json.load(open('derived/results.json'))
+          assert d['complete_target_rectangles']==1790
+          a=d['results']['class_all'];s=d['results']['species_strict']
+          assert a['switches']==114 and a['regions']==37 and a['nonzero_switches']==77
+          assert s['switches']==s['regions']==s['nonzero_switches']==6
+          assert abs(a['equal_eligible_region_mean_absolute']-.0014444732008405833)<1e-12
+          assert abs(s['equal_eligible_region_mean_absolute']-.0014746380779768313)<1e-12
+          assert s['max_abs_always_both_change']<1e-12
+          print('FIXED_DIVERSITY_LOCAL_REPLAY_PASS')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: floral-order-diversity
+          path: derived/
+          if-no-files-found: error

@@ -1,0 +1,416 @@
+{
+  "repository": "zuizui0223/fd",
+  "run_id": 47505109137,
+  "job_id": 145627505889,
+  "log_marker": "FD_MIGRATED_HUMMINGBIRD_RESULT",
+  "artifact_id": 15925793631,
+  "reported_artifact_zip_sha256": "2166f450b38e3a67cac0a249f536efab3f04d6db708f03f45ea31c43b3883791",
+  "artifact_zip_bytes_independently_downloaded": false,
+  "scope": "FD-native replay aggregate from completed job log",
+  "result": {
+    "replay": {
+      "source_run": 47503215171,
+      "failed_job": 145621661299,
+      "matrix_parser": "FD original v2 reader; semicolon 103/103",
+      "source_members_replayed": 103,
+      "original_positive_links": 4797,
+      "independent_fd_census": {
+        "matrices": 103,
+        "plant_row_incidence": 1928,
+        "receiver_column_incidence": 747,
+        "unfiltered_m5_size_ceiling": 70,
+        "unfiltered_m2_size_ceiling": 92,
+        "distinct_literal_receiver_headers": 182,
+        "metadata_rows": 106,
+        "trait_rows": 1031
+      },
+      "source_dependency_git_blobs": {
+        "imports/adaptive_gain_empirical/snapshot/research/floral_macro_stage166/analyze.py": "db8443be6431ba7ecaf420e112f4741ec0b84aae",
+        "imports/adaptive_gain_empirical/snapshot/research/floral_macro_stage166/joint_core.py": "55d0ec24152c5d1a9cfc9dcc05ac72017c6034a4",
+        "imports/adaptive_gain_empirical/snapshot/research/floral_macro_stage165/intake.py": "d77f179638266038b2b6ece5317bebd5f85c680c",
+        "imports/adaptive_gain_empirical/snapshot/research/floral_macro_stage156/behavior.py": "b2ea2ee468fdae8ee6da033f6eabdfbf305ac72a",
+        "scripts/external_hummingbird_v2_intake.py": "3c9d3fc7b54fdae58de36fdbaf5cf5b3938090a5",
+        "results/20261201_external_hummingbird/v2_intake_from_verified_job_log.json": "5a211b50b598641d1b5495e1b49482d6b029201e"
+      },
+      "same_original_networks_as_fd_bill_analysis": true,
+      "no_new_independent_replication": true,
+      "old_actions_artifact_required": false
+    },
+    "traits": {
+      "plant_rows": 1031,
+      "bird_rows": 181,
+      "plant_lexical_species": 1030,
+      "bird_lexical_species": 181,
+      "duplicate_plant_name_keys": 1,
+      "duplicate_bird_name_keys": 0,
+      "source_colour_labels": {
+        "1": 358,
+        "2": 175,
+        "3": 185,
+        "1, 1": 50,
+        "NA": 37,
+        "3, 3": 36,
+        "2, 2": 34,
+        "1, 1, 1": 18,
+        "3, 3, 3": 14,
+        "2, 3": 9,
+        "": 8,
+        "1, 1, 1, 1": 7,
+        "3, 3, 3, 3": 6,
+        "2, 1": 6,
+        "2, 2, 2": 5,
+        "2, 2, 2, 2": 4,
+        "2, 2, 3": 3,
+        "3, 3, 3, 3, 3": 3,
+        "3, 2": 3,
+        "2, 3, 3": 3,
+        "1, 2 ": 3,
+        "1, 2": 3,
+        "2, 2, 2, 2, 2, 2": 3,
+        "2, 2, 2, 2, 2": 3,
+        "3, 3, 3, 2": 2,
+        "3, 3 ": 2,
+        "1, 1 ": 2,
+        "3, 3, 3, 3, 3, 3, 3, 3, 3": 1,
+        "3, 1, 2, 2, 2, 2": 1,
+        "3, 3, 3, 2, 2, 2, 2, 2, 2, 3, 3, 3": 1
+      },
+      "introduced_labels": {
+        "3": 1,
+        "8": 2,
+        "17": 2,
+        "20": 3,
+        "26": 1,
+        "27": 1,
+        "28": 2,
+        "30": 1,
+        "34": 1,
+        "39": 1,
+        "62": 1,
+        "65": 2,
+        "67": 1,
+        "70": 1,
+        "74": 4,
+        "83": 1,
+        "94": 1,
+        "96": 3,
+        "97": 2,
+        "": 984
+      },
+      "length_value_audit": {
+        "nonmissing_source": 852,
+        "valid": 838,
+        "nonmissing_unadmitted": 14
+      },
+      "reward_value_audit": {
+        "nonmissing_source": 592,
+        "valid": 592,
+        "nonmissing_unadmitted": 0
+      },
+      "source_region_labels": {
+        "Lowland South America": 43,
+        "Central & North America": 22,
+        "Andes": 21,
+        "Caribbean": 20
+      },
+      "source_reference_labels": 44,
+      "cuts": {
+        "length": {
+          "cuts": [
+            12.745,
+            22.305,
+            34.9
+          ],
+          "source_values": 836,
+          "observed_min": 0.41,
+          "observed_max": 174.63
+        },
+        "reward": {
+          "cuts": [
+            16.725,
+            21.3,
+            25.8
+          ],
+          "source_values": 591,
+          "observed_min": 0.5,
+          "observed_max": 72.58
+        }
+      },
+      "admitted_plant_names": 1029,
+      "admitted_bird_names": 181,
+      "pair_carrier_species": 551,
+      "triple_carrier_species": 322,
+      "unknown_nonmissing_colour_code_rows": 268,
+      "source_defined_plant_traits_not_same_specimen": true
+    },
+    "matrix_status": {
+      "admitted_source_matrix": 103
+    },
+    "unmatched_metadata_rows": 3,
+    "panels": {
+      "colour_length|m1": {
+        "networks": 36,
+        "reference_labels": 21,
+        "geographic_blocks": 4,
+        "genus_degree_movable_plant_incidence": 22,
+        "movable_networks": 9,
+        "status": "limited_support",
+        "network_equal": {
+          "species_joint": 0.5153706242788637,
+          "species_same_receiver_split": 0.05638605938939102,
+          "species_different_receiver_split": -4.493438702412358e-18,
+          "species_missing_marginal": 0.4282433163317452,
+          "species_genus_degree_joint_residual": -0.00022505144032922137
+        },
+        "reference_label_equal": {
+          "species_joint": 0.5164625811505156,
+          "species_same_receiver_split": 0.07115949852830517,
+          "species_different_receiver_split": -1.3605104603268617e-18,
+          "species_missing_marginal": 0.41237792032117937,
+          "species_genus_degree_joint_residual": -0.00038580246913581036
+        },
+        "delete_block_range": [
+          -0.000368265993265998,
+          -1.6656301757606547e-18
+        ]
+      },
+      "colour_length|m2": {
+        "networks": 36,
+        "reference_labels": 21,
+        "geographic_blocks": 4,
+        "genus_degree_movable_plant_incidence": 22,
+        "movable_networks": 9,
+        "status": "limited_support",
+        "network_equal": {
+          "species_joint": 0.7256495655130978,
+          "species_same_receiver_split": 0.05982093838303742,
+          "species_different_receiver_split": 0.016577725145887273,
+          "species_missing_marginal": 0.19795177095797745,
+          "species_genus_degree_joint_residual": -0.00025720164609053966
+        },
+        "reference_label_equal": {
+          "species_joint": 0.7347587291506349,
+          "species_same_receiver_split": 0.07380102249676372,
+          "species_different_receiver_split": 0.018892233675749697,
+          "species_missing_marginal": 0.17254801467685163,
+          "species_genus_degree_joint_residual": -0.0004409171075837813
+        },
+        "delete_block_range": [
+          -0.0004208754208754248,
+          -4.933279736437463e-18
+        ]
+      },
+      "colour_length|m5": {
+        "networks": 31,
+        "reference_labels": 17,
+        "geographic_blocks": 4,
+        "genus_degree_movable_plant_incidence": 22,
+        "movable_networks": 9,
+        "status": "limited_support",
+        "network_equal": {
+          "species_joint": 0.926352042234338,
+          "species_same_receiver_split": 0.025953276420844672,
+          "species_different_receiver_split": 0.009072186390676437,
+          "species_missing_marginal": 0.03862249495414084,
+          "species_genus_degree_joint_residual": -0.00003733572281959433
+        },
+        "reference_label_equal": {
+          "species_joint": 0.9281102148843097,
+          "species_same_receiver_split": 0.03147087403186365,
+          "species_different_receiver_split": 0.010878669728353283,
+          "species_missing_marginal": 0.02954024135547338,
+          "species_genus_degree_joint_residual": -0.00006808278867102531
+        },
+        "delete_block_range": [
+          -0.0000578703703703712,
+          5.13992141030165e-19
+        ]
+      },
+      "colour_length_reward|m1": {
+        "networks": 26,
+        "reference_labels": 19,
+        "geographic_blocks": 3,
+        "genus_degree_movable_plant_incidence": 11,
+        "movable_networks": 5,
+        "status": "limited_support",
+        "network_equal": {
+          "species_joint": 0.4351881605952635,
+          "species_same_receiver_split": 0.054275505190517596,
+          "species_different_receiver_split": -8.030589038459802e-19,
+          "species_missing_marginal": 0.5105363342142188,
+          "species_genus_degree_joint_residual": -1.858666363023766e-18
+        },
+        "reference_label_equal": {
+          "species_joint": 0.44440776733327675,
+          "species_same_receiver_split": 0.0607486361235654,
+          "species_different_receiver_split": -3.2365938373872845e-18,
+          "species_missing_marginal": 0.4948435965431579,
+          "species_genus_degree_joint_residual": -4.953501630669384e-18
+        },
+        "delete_block_range": [
+          -3.3690772778205803e-18,
+          2.008288402615079e-18
+        ]
+      },
+      "colour_length_reward|m2": {
+        "networks": 26,
+        "reference_labels": 19,
+        "geographic_blocks": 3,
+        "genus_degree_movable_plant_incidence": 11,
+        "movable_networks": 5,
+        "status": "limited_support",
+        "network_equal": {
+          "species_joint": 0.6631840575628238,
+          "species_same_receiver_split": 0.06436844235497195,
+          "species_different_receiver_split": 0.022418673072696436,
+          "species_missing_marginal": 0.2500288270095076,
+          "species_genus_degree_joint_residual": -6.377928276153041e-18
+        },
+        "reference_label_equal": {
+          "species_joint": 0.6779428439348401,
+          "species_same_receiver_split": 0.07155632673964794,
+          "species_different_receiver_split": 0.02081548030695088,
+          "species_missing_marginal": 0.2296853490185611,
+          "species_genus_degree_joint_residual": -6.812632116172225e-18
+        },
+        "delete_block_range": [
+          -1.457912985590592e-17,
+          -5.726290997400013e-19
+        ]
+      },
+      "colour_length_reward|m5": {
+        "networks": 22,
+        "reference_labels": 15,
+        "geographic_blocks": 3,
+        "genus_degree_movable_plant_incidence": 11,
+        "movable_networks": 5,
+        "status": "limited_support",
+        "network_equal": {
+          "species_joint": 0.8930343330669316,
+          "species_same_receiver_split": 0.040597200083956,
+          "species_different_receiver_split": 0.012397452416542554,
+          "species_missing_marginal": 0.05397101443256993,
+          "species_genus_degree_joint_residual": -1.3763095346592848e-18
+        },
+        "reference_label_equal": {
+          "species_joint": 0.8913519453442008,
+          "species_same_receiver_split": 0.04506686092521404,
+          "species_different_receiver_split": 0.012515305654415642,
+          "species_missing_marginal": 0.051065888076169456,
+          "species_genus_degree_joint_residual": -2.0185873175002845e-18
+        },
+        "delete_block_range": [
+          -2.329139212500328e-18,
+          0
+        ]
+      },
+      "colour_length_triple_cohort|m1": {
+        "networks": 26,
+        "reference_labels": 19,
+        "geographic_blocks": 3,
+        "genus_degree_movable_plant_incidence": 9,
+        "movable_networks": 4,
+        "status": "limited_support",
+        "network_equal": {
+          "species_joint": 0.511718106386996,
+          "species_same_receiver_split": 0.035973734702022545,
+          "species_different_receiver_split": 1.2465148760102675e-18,
+          "species_missing_marginal": 0.4523081589109814,
+          "species_genus_degree_joint_residual": -4.801183486573481e-19
+        },
+        "reference_label_equal": {
+          "species_joint": 0.5136173510589895,
+          "species_same_receiver_split": 0.04012111732824806,
+          "species_different_receiver_split": -4.19634491277676e-18,
+          "species_missing_marginal": 0.4462615316127626,
+          "species_genus_degree_joint_residual": -2.346683967637654e-18
+        },
+        "delete_block_range": [
+          -1.8299575821055885e-18,
+          3.1823646995285094e-18
+        ]
+      },
+      "colour_length_triple_cohort|m2": {
+        "networks": 26,
+        "reference_labels": 19,
+        "geographic_blocks": 3,
+        "genus_degree_movable_plant_incidence": 9,
+        "movable_networks": 4,
+        "status": "limited_support",
+        "network_equal": {
+          "species_joint": 0.7345929485392442,
+          "species_same_receiver_split": 0.042697769919499806,
+          "species_different_receiver_split": 0.01644609722862112,
+          "species_missing_marginal": 0.20626318431263485,
+          "species_genus_degree_joint_residual": -3.587581764629597e-18
+        },
+        "reference_label_equal": {
+          "species_joint": 0.7414771485001496,
+          "species_same_receiver_split": 0.048417620361391085,
+          "species_different_receiver_split": 0.018608575468871322,
+          "species_missing_marginal": 0.19149665566958804,
+          "species_genus_degree_joint_residual": -4.377196369386714e-18
+        },
+        "delete_block_range": [
+          -1.0705196003324865e-17,
+          2.5816756524169355e-18
+        ]
+      },
+      "colour_length_triple_cohort|m5": {
+        "networks": 22,
+        "reference_labels": 15,
+        "geographic_blocks": 3,
+        "genus_degree_movable_plant_incidence": 9,
+        "movable_networks": 4,
+        "status": "limited_support",
+        "network_equal": {
+          "species_joint": 0.9269918831694621,
+          "species_same_receiver_split": 0.020539447369197526,
+          "species_different_receiver_split": 0.009355622217906551,
+          "species_missing_marginal": 0.043113047243433913,
+          "species_genus_degree_joint_residual": -4.587698448864283e-19
+        },
+        "reference_label_equal": {
+          "species_joint": 0.9242353616291439,
+          "species_same_receiver_split": 0.024527814989226335,
+          "species_different_receiver_split": 0.008966622275750418,
+          "species_missing_marginal": 0.04227020110587931,
+          "species_genus_degree_joint_residual": -6.728624391667615e-19
+        },
+        "delete_block_range": [
+          -7.763797375001095e-19,
+          0
+        ]
+      }
+    },
+    "matched_pair_triple": {
+      "1": {
+        "networks": 26,
+        "pair_joint": 0.511718106386996,
+        "triple_joint": 0.4351881605952635,
+        "observed_gap": 0.0765299457917324,
+        "genus_degree_expected_gap": 0.07652994579173239,
+        "gap_residual": 1.921539850312771e-17,
+        "reference_equal_residual": 1.2660438000111434e-17
+      },
+      "2": {
+        "networks": 26,
+        "pair_joint": 0.7345929485392442,
+        "triple_joint": 0.6631840575628238,
+        "observed_gap": 0.0714088909764202,
+        "genus_degree_expected_gap": 0.0714088909764202,
+        "gap_residual": 2.135044278125301e-18,
+        "reference_equal_residual": 2.921639538487254e-18
+      },
+      "5": {
+        "networks": 22,
+        "pair_joint": 0.9269918831694621,
+        "triple_joint": 0.8930343330669316,
+        "observed_gap": 0.0339575501025305,
+        "genus_degree_expected_gap": 0.0339575501025305,
+        "gap_residual": 0,
+        "reference_equal_residual": 0
+      }
+    }
+  }
+}

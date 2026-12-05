@@ -1,0 +1,70 @@
+name: Stage145 fixed-roster floral state coverage
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - "research/floral_macro_stage145/**"
+      - ".github/workflows/floral-stage145-state-coverage.yml"
+permissions:
+  contents: read
+  actions: read
+jobs:
+  coverage:
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [recorded, native]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install "numpy==2.3.5" "pandas==2.2.3" "scipy==1.16.3"
+      - run: python research/floral_macro_stage145/coverage.py --self-test
+      - name: Restore exact frozen source and analog rosters
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MODE: ${{ matrix.mode }}
+        run: |
+          mkdir -p archives
+          ids="15585893260 14420920043 14595854235"
+          if [ "$MODE" = native ]; then ids="$ids 15742949311 15744767891"; else ids="$ids 15744059605"; fi
+          for id in $ids; do
+            curl --fail --location --silent --show-error --retry 2 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/zuizui0223/adaptive-gain/actions/artifacts/$id/zip" -o "archives/github-actions-artifact-$id.zip"
+          done
+      - uses: actions/cache/restore@v4
+        if: matrix.mode == 'native'
+        id: wcvp
+        with:
+          path: wcvp.zip
+          key: stage125-wcvp-d32ea2b3a85e
+      - name: Verify original native source
+        if: matrix.mode == 'native'
+        run: |
+          if [ ! -s wcvp.zip ]; then
+            curl --fail --location --silent --show-error --retry 3 --connect-timeout 30 --max-time 1200 https://sftp.kew.org/pub/data-repositories/WCVP/wcvp.zip -o wcvp.zip
+          fi
+          echo "d32ea2b3a85e489b14e83bcc9eae7274532e1d113753f7be290d4b2dfde573fa  wcvp.zip" | sha256sum -c
+      - uses: actions/cache/save@v4
+        if: matrix.mode == 'native' && steps.wcvp.outputs.cache-hit != 'true'
+        with:
+          path: wcvp.zip
+          key: stage125-wcvp-d32ea2b3a85e
+      - name: Exact directional coverage on frozen comparison rosters
+        env:
+          MODE: ${{ matrix.mode }}
+        run: |
+          args=()
+          if [ "$MODE" = native ]; then args+=(--wcvp wcvp.zip); fi
+          python -u research/floral_macro_stage145/coverage.py --archives archives --outdir derived --mode "$MODE" "${args[@]}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: stage145-state-coverage-${{ matrix.mode }}
+          path: derived/
+          if-no-files-found: error
+          retention-days: 90
