@@ -1,0 +1,718 @@
+{
+  "repository": "zuizui0223/fd",
+  "run_id": 47571270634,
+  "job_id": 145834427599,
+  "head": "a3e5a503f625b48ac6354e8a6fea0a08da57c174",
+  "artifact_id": 15954247012,
+  "reported_artifact_zip_sha256": "6ec91e8066be1d41280b729c7cc1311c40cafbedec26be66b873c82fc3ce4d09",
+  "artifact_zip_bytes_independently_downloaded": false,
+  "result": {
+    "geometry": {
+      "source": {
+        "sha256": "c172bcf6aba20e19477adc60aebf0023068f0175dca8480f0760b090dcf64840",
+        "expected_sha256": null,
+        "bytes": 1846370,
+        "git_blob": "91104e5159e31f88154833a51d3b0d1c9271083f"
+      },
+      "valid_features": 350,
+      "invalid_features_excluded": 19
+    },
+    "geographic_support": {
+      "unique_region_centres": 3839,
+      "multiple_region_codes": 6,
+      "no_region_match": 1223,
+      "source_grid_crs": "EPSG:3035",
+      "admitted_bee_cells": 5068,
+      "regions_with_assigned_bee_cells": 26,
+      "regions_with_minimum_bee_cells": 24,
+      "common_regions": 24,
+      "common_region_cell_counts_sorted": [
+        10,
+        12,
+        14,
+        40,
+        43,
+        51,
+        52,
+        54,
+        67,
+        74,
+        78,
+        100,
+        138,
+        139,
+        143,
+        144,
+        195,
+        229,
+        244,
+        289,
+        315,
+        366,
+        381,
+        652
+      ],
+      "cells_in_common_regions": 3830
+    },
+    "panels": {
+      "validation": {
+        "status": "common_frame_sampled",
+        "flow": {
+          "parent_sites": 226,
+          "sites_below_three_common_pairs": 143,
+          "matched_sites": 83
+        },
+        "training_support": {
+          "variable_geographic_carriers": {
+            "bee": 277,
+            "plant": 105
+          }
+        },
+        "support": {
+          "bee": {
+            "sites": 83,
+            "groups": 10,
+            "studies": 17,
+            "carriers": 207,
+            "genera": 35,
+            "unique_pairs": 1009,
+            "pair_rows": 2250
+          },
+          "plant": {
+            "sites": 83,
+            "groups": 10,
+            "studies": 17,
+            "carriers": 92,
+            "genera": 54,
+            "unique_pairs": 258,
+            "pair_rows": 490
+          }
+        },
+        "original_geography_same_support": {
+          "bee": {
+            "equal_pair": {
+              "status": "descriptive",
+              "support": {
+                "sites": 83,
+                "groups": 10,
+                "studies": 17,
+                "carriers": 207,
+                "genera": 35,
+                "unique_pairs": 1009,
+                "pair_rows": 2250
+              },
+              "inverse_recurrence": false,
+              "movable_sites": 83,
+              "movable_groups": 10,
+              "chain_geo_coefficient_difference": 0.014038420089127942,
+              "coefficients": {
+                "obs": {
+                  "gap": 0.3541836435289477,
+                  "mid": 0.03687949801982792,
+                  "same_genus": 0.021858210605170448,
+                  "same_family": 0.12343083900058137,
+                  "qlo": -0.30755684921074844,
+                  "qhi": 0.14428824362010614,
+                  "qproduct": 0.16483009710642077,
+                  "degree_lo": 1.3910306347273487,
+                  "degree_hi": -0.3057894087324371,
+                  "degree_product": -0.176190785134749,
+                  "geo_complementarity": -0.24081133979363764
+                },
+                "ref": {
+                  "gap": -0.015212612851591126,
+                  "mid": -0.020511226918321277,
+                  "same_genus": 0.007027390540506945,
+                  "same_family": 0.00240969969683519,
+                  "qlo": 0.1589038526340044,
+                  "qhi": 0.06931432711415428,
+                  "qproduct": -0.3482325075612915,
+                  "degree_lo": 0.885408674081339,
+                  "degree_hi": 0.08495386683162325,
+                  "degree_product": -0.1275847879918136,
+                  "geo_complementarity": -0.014059888034501844
+                },
+                "res": {
+                  "gap": 0.36939625638053863,
+                  "mid": 0.0573907249381491,
+                  "same_genus": 0.014830820064663353,
+                  "same_family": 0.12102113930374635,
+                  "qlo": -0.46646070184475313,
+                  "qhi": 0.07497391650595157,
+                  "qproduct": 0.5130626046677128,
+                  "degree_lo": 0.5056219606460105,
+                  "degree_hi": -0.39074327556405997,
+                  "degree_product": -0.04860599714293753,
+                  "geo_complementarity": -0.22675145175913575
+                }
+              },
+              "mean_overlap": {
+                "obs": 0.2901804098469203,
+                "ref": 0.22585807402875466,
+                "res": 0.06432233581816565
+              },
+              "coefficient_identity_verified": true,
+              "leave_group_valid": 10,
+              "residual_geo_leave_group_range": [
+                -0.2565268962982743,
+                -0.17171940456802626
+              ]
+            },
+            "inverse_recurrence": {
+              "status": "descriptive",
+              "support": {
+                "sites": 83,
+                "groups": 10,
+                "studies": 17,
+                "carriers": 207,
+                "genera": 35,
+                "unique_pairs": 1009,
+                "pair_rows": 2250
+              },
+              "inverse_recurrence": true,
+              "movable_sites": 83,
+              "movable_groups": 10,
+              "chain_geo_coefficient_difference": 0.019386840888692393,
+              "coefficients": {
+                "obs": {
+                  "gap": 0.4145251646773133,
+                  "mid": -0.026331318066133397,
+                  "same_genus": -0.027617904612572013,
+                  "same_family": 0.14209235245643395,
+                  "qlo": -0.32355586525582397,
+                  "qhi": 0.028198737696836215,
+                  "qproduct": 0.3443860654444347,
+                  "degree_lo": 1.6511390556126135,
+                  "degree_hi": -0.11182560375796041,
+                  "degree_product": -0.2002356120522861,
+                  "geo_complementarity": -0.194240578062927
+                },
+                "ref": {
+                  "gap": -0.10367628238900085,
+                  "mid": -0.01924835410517692,
+                  "same_genus": 0.0006128145144515699,
+                  "same_family": 0.005473135966412274,
+                  "qlo": 0.11493235510135338,
+                  "qhi": 0.05954768184992795,
+                  "qproduct": -0.28478721008790425,
+                  "degree_lo": 0.83358740408733,
+                  "degree_hi": 0.087952914817582,
+                  "degree_product": -0.0534582974267746,
+                  "geo_complementarity": -0.017305105779422965
+                },
+                "res": {
+                  "gap": 0.5182014470663134,
+                  "mid": -0.007082963960956179,
+                  "same_genus": -0.02823071912702371,
+                  "same_family": 0.13661921649002176,
+                  "qlo": -0.4384882203571775,
+                  "qhi": -0.03134894415309182,
+                  "qproduct": 0.6291732755323387,
+                  "degree_lo": 0.8175516515252843,
+                  "degree_hi": -0.19977851857554246,
+                  "degree_product": -0.14677731462551105,
+                  "geo_complementarity": -0.1769354722835042
+                }
+              },
+              "mean_overlap": {
+                "obs": 0.2524845057484836,
+                "ref": 0.2086090779211544,
+                "res": 0.04387542782732906
+              },
+              "coefficient_identity_verified": true,
+              "leave_group_valid": 10,
+              "residual_geo_leave_group_range": [
+                -0.21137008244266475,
+                -0.1446921968484842
+              ]
+            }
+          },
+          "plant": {
+            "equal_pair": {
+              "status": "descriptive",
+              "support": {
+                "sites": 83,
+                "groups": 10,
+                "studies": 17,
+                "carriers": 92,
+                "genera": 54,
+                "unique_pairs": 258,
+                "pair_rows": 490
+              },
+              "inverse_recurrence": false,
+              "movable_sites": 83,
+              "movable_groups": 10,
+              "chain_geo_coefficient_difference": 0.0032560975551220203,
+              "coefficients": {
+                "obs": {
+                  "gap": 1.037319784450263,
+                  "mid": 0.23926495777150797,
+                  "same_genus": 0.0232696648640632,
+                  "same_family": 0.03863303899748039,
+                  "qlo": -3.7709188428899876,
+                  "qhi": -2.366251846316377,
+                  "qproduct": 3.704275313203665,
+                  "degree_lo": 1.1674868730877324,
+                  "degree_hi": -0.32993146752894575,
+                  "degree_product": -0.876289191962895,
+                  "geo_complementarity": -0.019751255680635862
+                },
+                "ref": {
+                  "gap": -0.004610970061927712,
+                  "mid": 0.0007623818391917753,
+                  "same_genus": 0.0007067475773251465,
+                  "same_family": 0.000270173333078057,
+                  "qlo": 0.09961916442632411,
+                  "qhi": 0.02752255714396121,
+                  "qproduct": -0.03881222587913442,
+                  "degree_lo": 0.7709813207052231,
+                  "degree_hi": 0.022991179892089358,
+                  "degree_product": -0.15625634758617465,
+                  "geo_complementarity": 0.005384539465291112
+                },
+                "res": {
+                  "gap": 1.0419307545121903,
+                  "mid": 0.23850257593231605,
+                  "same_genus": 0.022562917286738017,
+                  "same_family": 0.03836286566440231,
+                  "qlo": -3.870538007316304,
+                  "qhi": -2.3937744034603305,
+                  "qproduct": 3.743087539082792,
+                  "degree_lo": 0.39650555238250823,
+                  "degree_hi": -0.3529226474210347,
+                  "degree_product": -0.7200328443767197,
+                  "geo_complementarity": -0.025135795145927065
+                }
+              },
+              "mean_overlap": {
+                "obs": 0.20154444422884268,
+                "ref": 0.19601271203951398,
+                "res": 0.005531732189328708
+              },
+              "coefficient_identity_verified": true,
+              "leave_group_valid": 10,
+              "residual_geo_leave_group_range": [
+                -0.09244425108604784,
+                0.06078252354935551
+              ]
+            },
+            "inverse_recurrence": {
+              "status": "descriptive",
+              "support": {
+                "sites": 83,
+                "groups": 10,
+                "studies": 17,
+                "carriers": 92,
+                "genera": 54,
+                "unique_pairs": 258,
+                "pair_rows": 490
+              },
+              "inverse_recurrence": true,
+              "movable_sites": 83,
+              "movable_groups": 10,
+              "chain_geo_coefficient_difference": 0.008049763001961044,
+              "coefficients": {
+                "obs": {
+                  "gap": 1.2805500155752214,
+                  "mid": 0.27390891218197283,
+                  "same_genus": 0.025529981075240418,
+                  "same_family": 0.03604520783239104,
+                  "qlo": -1.0535412230320715,
+                  "qhi": 0.8109408397458573,
+                  "qproduct": 0.29440739319473874,
+                  "degree_lo": 1.3239265963839537,
+                  "degree_hi": -0.3796938277110687,
+                  "degree_product": -1.100139305094115,
+                  "geo_complementarity": -0.10832616650005247
+                },
+                "ref": {
+                  "gap": -0.057233209365052044,
+                  "mid": -0.00821106182795882,
+                  "same_genus": -0.0005360582458488827,
+                  "same_family": -0.0025656471144300647,
+                  "qlo": 1.0750165162965322,
+                  "qhi": 0.9090911990063736,
+                  "qproduct": -1.1012381122742416,
+                  "degree_lo": 0.8658889283336931,
+                  "degree_hi": 0.041811842314871096,
+                  "degree_product": -0.33273682177187724,
+                  "geo_complementarity": 0.008696828572502683
+                },
+                "res": {
+                  "gap": 1.337783224940274,
+                  "mid": 0.28211997400993155,
+                  "same_genus": 0.026066039321089102,
+                  "same_family": 0.03861085494682121,
+                  "qlo": -2.128557739328607,
+                  "qhi": -0.09815035926051877,
+                  "qproduct": 1.3956455054689834,
+                  "degree_lo": 0.4580376680502603,
+                  "degree_hi": -0.42150567002593997,
+                  "degree_product": -0.7674024833222359,
+                  "geo_complementarity": -0.11702299507255501
+                }
+              },
+              "mean_overlap": {
+                "obs": 0.2153657351037015,
+                "ref": 0.19271781714522448,
+                "res": 0.022647917958477037
+              },
+              "coefficient_identity_verified": true,
+              "leave_group_valid": 10,
+              "residual_geo_leave_group_range": [
+                -0.16238642424889355,
+                -0.01632398031590753
+              ]
+            }
+          }
+        },
+        "common_TDWG_geography_same_support": {
+          "bee": {
+            "equal_pair": {
+              "status": "descriptive",
+              "support": {
+                "sites": 83,
+                "groups": 10,
+                "studies": 17,
+                "carriers": 207,
+                "genera": 35,
+                "unique_pairs": 1009,
+                "pair_rows": 2250
+              },
+              "inverse_recurrence": false,
+              "movable_sites": 83,
+              "movable_groups": 10,
+              "chain_geo_coefficient_difference": 0.0064010766403653115,
+              "coefficients": {
+                "obs": {
+                  "gap": 0.3648244414526503,
+                  "mid": 0.05885689526497088,
+                  "same_genus": 0.058661235865387636,
+                  "same_family": 0.13146639542620592,
+                  "qlo": -0.27216891249288266,
+                  "qhi": 0.058488424437618126,
+                  "qproduct": 0.29742773297312175,
+                  "degree_lo": 1.42938130043022,
+                  "degree_hi": -0.28646969819432455,
+                  "degree_product": -0.23335344628965293,
+                  "geo_complementarity": -0.06864110630422406
+                },
+                "ref": {
+                  "gap": -0.0030183911055095512,
+                  "mid": -0.026008554046318164,
+                  "same_genus": 0.010623440888374592,
+                  "same_family": 0.0024589391057610425,
+                  "qlo": 0.0717609970785886,
+                  "qhi": 0.017345618033235897,
+                  "qproduct": -0.16173324250683302,
+                  "degree_lo": 0.875018310001444,
+                  "degree_hi": 0.07938852302731851,
+                  "degree_product": -0.09776458524497529,
+                  "geo_complementarity": 0.010536691321806173
+                },
+                "res": {
+                  "gap": 0.3678428325581614,
+                  "mid": 0.08486544931128925,
+                  "same_genus": 0.04803779497701293,
+                  "same_family": 0.12900745632044497,
+                  "qlo": -0.343929909571471,
+                  "qhi": 0.04114280640438211,
+                  "qproduct": 0.45916097547995455,
+                  "degree_lo": 0.5543629904287761,
+                  "degree_hi": -0.36585822122164297,
+                  "degree_product": -0.13558886104467854,
+                  "geo_complementarity": -0.07917779762603014
+                }
+              },
+              "mean_overlap": {
+                "obs": 0.2901804098469203,
+                "ref": 0.22585807402875466,
+                "res": 0.06432233581816565
+              },
+              "coefficient_identity_verified": true,
+              "leave_group_valid": 10,
+              "residual_geo_leave_group_range": [
+                -0.11894599800721387,
+                -0.038514156533200686
+              ]
+            },
+            "inverse_recurrence": {
+              "status": "descriptive",
+              "support": {
+                "sites": 83,
+                "groups": 10,
+                "studies": 17,
+                "carriers": 207,
+                "genera": 35,
+                "unique_pairs": 1009,
+                "pair_rows": 2250
+              },
+              "inverse_recurrence": true,
+              "movable_sites": 83,
+              "movable_groups": 10,
+              "chain_geo_coefficient_difference": 0.00618236861000951,
+              "coefficients": {
+                "obs": {
+                  "gap": 0.49571220038747704,
+                  "mid": -0.02585945020686458,
+                  "same_genus": -0.00951606392726799,
+                  "same_family": 0.15228040618745498,
+                  "qlo": -0.4675999577491336,
+                  "qhi": -0.006605527645935855,
+                  "qproduct": 0.558246414574509,
+                  "degree_lo": 1.5755915330872363,
+                  "degree_hi": -0.12999614061439999,
+                  "degree_product": -0.05661097429377166,
+                  "geo_complementarity": -0.07300082417984802
+                },
+                "ref": {
+                  "gap": -0.08764180616939032,
+                  "mid": -0.025567322956635462,
+                  "same_genus": 0.0012117844187323238,
+                  "same_family": 0.00701719767268299,
+                  "qlo": 0.007445559121730594,
+                  "qhi": 0.01740871391561439,
+                  "qproduct": -0.09462829664235711,
+                  "degree_lo": 0.8143550279270652,
+                  "degree_hi": 0.07895882650839449,
+                  "degree_product": -0.004575845129302289,
+                  "geo_complementarity": -0.00125310373678458
+                },
+                "res": {
+                  "gap": 0.5833540065568668,
+                  "mid": -0.000292127250228977,
+                  "same_genus": -0.01072784834600033,
+                  "same_family": 0.145263208514772,
+                  "qlo": -0.475045516870864,
+                  "qhi": -0.02401424156154995,
+                  "qproduct": 0.6528747112168657,
+                  "degree_lo": 0.7612365051601713,
+                  "degree_hi": -0.2089549671227944,
+                  "degree_product": -0.052035129164468424,
+                  "geo_complementarity": -0.07174772044306343
+                }
+              },
+              "mean_overlap": {
+                "obs": 0.2524845057484836,
+                "ref": 0.2086090779211544,
+                "res": 0.04387542782732906
+              },
+              "coefficient_identity_verified": true,
+              "leave_group_valid": 10,
+              "residual_geo_leave_group_range": [
+                -0.12576751929118266,
+                -0.017386571855776568
+              ]
+            }
+          },
+          "plant": {
+            "equal_pair": {
+              "status": "descriptive",
+              "support": {
+                "sites": 83,
+                "groups": 10,
+                "studies": 17,
+                "carriers": 92,
+                "genera": 54,
+                "unique_pairs": 258,
+                "pair_rows": 490
+              },
+              "inverse_recurrence": false,
+              "movable_sites": 83,
+              "movable_groups": 10,
+              "chain_geo_coefficient_difference": 0.004228591794207863,
+              "coefficients": {
+                "obs": {
+                  "gap": 1.1245366356309792,
+                  "mid": 0.19750396669115308,
+                  "same_genus": 0.010656814872955628,
+                  "same_family": 0.0321039607005459,
+                  "qlo": 0.11221998670197428,
+                  "qhi": 0.019194561331427544,
+                  "qproduct": 0.03042191468512142,
+                  "degree_lo": 1.1804630158428704,
+                  "degree_hi": -0.2959060602728128,
+                  "degree_product": -0.9388217960019727,
+                  "geo_complementarity": 0.04629924249762998
+                },
+                "ref": {
+                  "gap": 0.015076228089851323,
+                  "mid": 0.0016253658464411298,
+                  "same_genus": 0.00489496550844346,
+                  "same_family": 0.0004790458152853132,
+                  "qlo": 0.012554040042936346,
+                  "qhi": -0.03841822568955963,
+                  "qproduct": 0.027926751175827946,
+                  "degree_lo": 0.7869454228347363,
+                  "degree_hi": 0.030861733760314865,
+                  "degree_product": -0.19446817339916359,
+                  "geo_complementarity": 0.035498363202865015
+                },
+                "res": {
+                  "gap": 1.1094604075411283,
+                  "mid": 0.19587860084471195,
+                  "same_genus": 0.00576184936451196,
+                  "same_family": 0.031624914885260626,
+                  "qlo": 0.09966594665903776,
+                  "qhi": 0.05761278702098714,
+                  "qproduct": 0.0024951635092934667,
+                  "degree_lo": 0.3935175930081337,
+                  "degree_hi": -0.32676779403312806,
+                  "degree_product": -0.7443536226028081,
+                  "geo_complementarity": 0.010800879294765026
+                }
+              },
+              "mean_overlap": {
+                "obs": 0.20154444422884268,
+                "ref": 0.19601271203951398,
+                "res": 0.005531732189328708
+              },
+              "coefficient_identity_verified": true,
+              "leave_group_valid": 10,
+              "residual_geo_leave_group_range": [
+                -0.03439821116684101,
+                0.04432100603434248
+              ]
+            },
+            "inverse_recurrence": {
+              "status": "descriptive",
+              "support": {
+                "sites": 83,
+                "groups": 10,
+                "studies": 17,
+                "carriers": 92,
+                "genera": 54,
+                "unique_pairs": 258,
+                "pair_rows": 490
+              },
+              "inverse_recurrence": true,
+              "movable_sites": 83,
+              "movable_groups": 10,
+              "chain_geo_coefficient_difference": 0.00877453510435781,
+              "coefficients": {
+                "obs": {
+                  "gap": 1.36672675639729,
+                  "mid": 0.23843900446924204,
+                  "same_genus": 0.009882458937449457,
+                  "same_family": 0.0306581013545201,
+                  "qlo": 0.09662197070310684,
+                  "qhi": 0.09388910241322142,
+                  "qproduct": -0.14113769040134214,
+                  "degree_lo": 1.2854242580553668,
+                  "degree_hi": -0.3438465924695604,
+                  "degree_product": -1.0991107665905777,
+                  "geo_complementarity": -0.03171471997987411
+                },
+                "ref": {
+                  "gap": -0.0388292738856747,
+                  "mid": -0.005297915408730297,
+                  "same_genus": -0.001454009154640454,
+                  "same_family": -0.0014213525970622276,
+                  "qlo": 0.06302546496585815,
+                  "qhi": -0.028567462453589515,
+                  "qproduct": -0.030811817305734627,
+                  "degree_lo": 0.8674653128613283,
+                  "degree_hi": 0.04892132552124197,
+                  "degree_product": -0.3480628847853854,
+                  "geo_complementarity": 0.03172883557466006
+                },
+                "res": {
+                  "gap": 1.4055560302829666,
+                  "mid": 0.24373691987797233,
+                  "same_genus": 0.011336468092090048,
+                  "same_family": 0.032079453951582466,
+                  "qlo": 0.03359650573724876,
+                  "qhi": 0.12245656486681089,
+                  "qproduct": -0.11032587309560787,
+                  "degree_lo": 0.41795894519403715,
+                  "degree_hi": -0.3927679179908028,
+                  "degree_product": -0.7510478818051908,
+                  "geo_complementarity": -0.06344355555453411
+                }
+              },
+              "mean_overlap": {
+                "obs": 0.2153657351037015,
+                "ref": 0.19271781714522448,
+                "res": 0.022647917958477037
+              },
+              "coefficient_identity_verified": true,
+              "leave_group_valid": 10,
+              "residual_geo_leave_group_range": [
+                -0.12748914771955477,
+                -0.03275724704805831
+              ]
+            }
+          }
+        },
+        "changed_proposals": 169680,
+        "total_proposals": 357272
+      },
+      "validation_excluding_discovery_linked": {
+        "status": "insufficient_common_support",
+        "flow": {
+          "parent_sites": 181,
+          "sites_below_three_common_pairs": 119,
+          "matched_sites": 62
+        },
+        "training_support": {
+          "variable_geographic_carriers": {
+            "bee": 269,
+            "plant": 101
+          }
+        },
+        "support": {
+          "bee": {
+            "sites": 62,
+            "groups": 9,
+            "studies": 12,
+            "carriers": 201,
+            "genera": 33,
+            "unique_pairs": 977,
+            "pair_rows": 2043
+          },
+          "plant": {
+            "sites": 62,
+            "groups": 9,
+            "studies": 12,
+            "carriers": 85,
+            "genera": 52,
+            "unique_pairs": 218,
+            "pair_rows": 382
+          }
+        }
+      },
+      "discovery": {
+        "status": "parent_support_failure",
+        "support": {
+          "bee": {
+            "sites": 14,
+            "groups": 4,
+            "studies": 4,
+            "carriers": 69,
+            "genera": 17,
+            "unique_pairs": 128,
+            "pair_rows": 189
+          },
+          "plant": {
+            "sites": 14,
+            "groups": 4,
+            "studies": 4,
+            "carriers": 46,
+            "genera": 35,
+            "unique_pairs": 80,
+            "pair_rows": 114
+          }
+        }
+      }
+    },
+    "min_common_regions": 10,
+    "min_admitted_bee_cells_per_region": 10,
+    "min_record_and_nonrecord_regions_per_species": 2,
+    "same_region_ids_not_same_within_region_coverage": true,
+    "external_geographic_source_processes_still_differ": true,
+    "same_focal_pair_rows_and_degree_reference": true,
+    "not_independent_validation": true,
+    "no_causal_function_or_actual_occupancy_claim": true,
+    "raw_rows_exported": false
+  }
+}
