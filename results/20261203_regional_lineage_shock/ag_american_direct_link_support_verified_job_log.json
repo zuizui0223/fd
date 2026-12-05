@@ -1,0 +1,579 @@
+{
+  "source_repository": "zuizui0223/adaptive-gain",
+  "run": 47503614827,
+  "job": 145622894266,
+  "head": "f6442b1aefca3c18f9966f5565ccb92d82fdb371",
+  "artifact_digest_reported": "571a0471528cef21a7d09caf230dea209e95a35d2d82dad9030348347651bbd0",
+  "result": {
+    "scope": "source-pinned direct-link support counts, no fitted effect",
+    "numeric_tube_species": 11252,
+    "sources": {
+      "roswell": {
+        "source": {
+          "version_id": "73793",
+          "publisher_member_sha256": {
+            "Roswell_etal_2019_PLoSOne_Data.zip": "e6be9d488e353c8317d57bc99eb74307015740bc74b67646e6526e2528b0285e"
+          },
+          "original_members_replayed": true
+        },
+        "status": "counted",
+        "support": {
+          "encoding": "utf-8-sig",
+          "flow": {
+            "literal_plant_rows": 20257,
+            "literal_bee_rows": 18445,
+            "exact_family_bee_rows": 18269,
+            "conflicting_species_family_labels": 0,
+            "valid_direct_name_and_key_rows": 18066,
+            "tube_join_rows": 9594,
+            "tube_plant_species": 54,
+            "bee_species": 128,
+            "original_rows": 20441,
+            "unique_nonempty_specimen_ID_rows": 20439,
+            "full_split_bee_name_conflicts": 0,
+            "literal_site_round_keys": 35,
+            "keep_flag_counts": {
+              "Y": 19836,
+              "D": 574,
+              "NA": 31
+            },
+            "det_flag_category_count": 14,
+            "original_GLMM_filter_rows": 18698,
+            "original_GLMM_filter_sites": 6,
+            "original_GLMM_filter_rounds": 5,
+            "original_GLMM_filter_bee_labels": 152,
+            "original_GLMM_filter_plant_codes": 109,
+            "matches_reported_18698_and_six_sites_five_rounds": true
+          },
+          "documentation": [
+            "In this study, we assess differences between floral preferences of male and female bees in the field. We collected bees foraging on flowers in meadows in New Jersey, USA. In order to observe preference differences, we collected as many individuals as possible during replicated, short (3-day) windows",
+            "Each row in this file corresponds to a single bee specimen, and includes the family, genus, species, sex, and sociality for that bee, the time, date, and site of collection, collector and determiner name, and the plant family, genus, and species of the flower from which the bee was caught.",
+            "Finally there are a few columns with metadata about the collection event (keep, Bombus). On a few collection dates no bees from the genus Bombus were intentionally caught. For the paper we included these dates but reran analyses to ensure that this did not affect results. Only rows designated \"keep\"",
+            "* uniqueID: Specimen identification number; corresponds to a labeled specimen in Winfree lab collection in New Brunswick, New Jersey, USA.",
+            "* bee_genus",
+            "* bee_species",
+            "* plant_code: Usually a 6 letter code consisting of the first three letters of the genus and species names for a plant species e.g APO_CAN for Apocynum cannabinum. Determined in the field by data collector",
+            "* plant_species: species epithet for plant from which specimen was collected",
+            "* plant_genus: plant genus epithet",
+            "* site",
+            "* sampling_round: number from 1-5 corresponding to a 3(ish) day sampling round; rounds were spaced 10(ish) days apart.",
+            "* sday: date as yyyy-mm-dd.",
+            "* keep: Row retained in subsequent analyses (day wasn't rained out, etc.)",
+            "* det: Name of person who determined species ID of bee specimen",
+            "* latitude: coordinate for the site (sometimes >2 Ha"
+          ],
+          "original_code_excerpt": [
+            {
+              "source": "GLMM_sex.R",
+              "admission_code_lines": [
+                "XerDate<-XerDate[XerDate$bee_sex%in%c(\"M\", \"F\")&XerDate$keep==\"Y\"&XerDate$site!=\"Featherbed\" & XerDate$bee_species!=\"sp\"&XerDate$plant_code!=\"NECTARY\",]",
+                "XerDate$sampling_round<-as.factor(XerDate$sampling_round)",
+                "# crossfit<-glmer(formula=bee_sex~1+(1|sampling_round)+(1|site)+(1|bee)+(1|bee:site)+(1|sampling_round:bee), data=XerDate, family=\"binomial\", verbose=T)",
+                "# plant_crossfit1<-glmer(formula=bee_sex~1+(1|sampling_round)+(1|site)+(1|bee)+(1|bee:site)+(1|sampling_round:bee)+(1|plant_code), data=XerDate, family=\"binomial\", verbose=T)",
+                "# plant_crossfit2<-glmer(formula=bee_sex~1+(1|sampling_round)+(1|site)+(1|bee)+(1|bee:site)+(1|sampling_round:bee)+(1|plant_code)+(1|plant_code:bee), data=XerDate, family=\"binomial\", verbose=T)",
+                "# plant_crossfit3<-glmer(formula=bee_sex~1+(1|sampling_round)+(1|site)+(1|bee)+(1|bee:site)+(1|sampling_round:bee)+(1|plant_code)+(1|plant_code:bee)+(1|plant_code:sampling_round), data=XerDate, family=\"binomial\", verbose=T)",
+                "# plant_crossfit4<-glmer(formula=bee_sex~1+(1|sampling_round)+(1|site)+(1|bee)+(1|sampling_round:bee)+(1|plant_code)+(1|plant_code:bee), data=XerDate, family=\"binomial\", verbose=T)",
+                "# plant_crossfit5<-glmer(formula=bee_sex~1+(1|sampling_round)+(1|site)+(1|bee)+(1|sampling_round:bee)+(1|plant_code)+(1|plant_code:bee)+(1|plant_code:sampling_round), data=XerDate, family=\"binomial\", verbose=T)",
+                "# plant_crossfit6<-glmer(formula=bee_sex~1+(1|sampling_round)+(1|bee)+(1|sampling_round:bee)+(1|plant_code)+(1|plant_code:bee)+(1|plant_code:sampling_round), data=XerDate, family=\"binomial\", verbose=T)",
+                "# fixed_time<-glmer(formula=bee_sex~sampling_round+(sampling_round|plant_code)+(sampling_round|plant_code:bee)+(sampling_round|bee)+(sampling_round|site)+(sampling_round|site:bee), data=XerDate, family=\"binomial\", verbose=T)",
+                "# fixed_timeR<-glmer(formula=bee_sex~sampling_round+(sampling_round|plant_code)+(sampling_round|plant_code:bee)+(sampling_round|plant_code:site)+(sampling_round|bee)+(sampling_round|site)+(sampling_round|site:bee)+(1|plant_code)+(1|plant_code:bee)+(1|bee)+(1|site)+(1|plant_code:site)+(1|site:bee), d",
+                "# fixed_time2<-glmer(formula=bee_sex~sampling_round+(1|plant_code)+(1|plant_code:bee)+(1|bee)+(1|plant_code:sampling_round)+(1|plant_code:bee:sampling_round)+(1|bee:sampling_round), data=XerDate, family=\"binomial\", verbose=T)",
+                "rand_time<-glmer(formula=as.factor(bee_sex)~(1|sampling_round)+(1|plant_code)+(1|plant_code:bee)+(1|bee)+(1|plant_code:sampling_round)+(1|bee:sampling_round)+(1|site)+(1|site:sampling_round)+(1|site:bee)+(1|site:plant_code)+(1|site:bee:sampling_round)+(1|site:plant_code:sampling_round), data=XerDate",
+                "# fixed_time_full<-glmer(formula=bee_sex~sampling_round+(1|plant_code)+(1|plant_code:bee)+(1|bee)+(1|plant_code:sampling_round)+(1|bee:sampling_round)+(1|site)+(1|site:sampling_round)+(1|site:bee)+(1|site:plant_code)+(1|site:bee:sampling_round)+(1|site:plant_code:sampling_round), data=XerDate, famil",
+                "# fixed_time_full2<-glmer(formula=bee_sex~sampling_round+(1|plant_code)+(1|plant_code:bee)+(1|bee)+(1|plant_code:sampling_round)+(1|bee:sampling_round)+(1|site)+(1|site:sampling_round)+(1|site:bee)+(1|site:plant_code)+(1|site:bee:sampling_round)+(1|site:plant_code:sampling_round), data=XerDate, fami",
+                "# trunc_phenology<-allFit(lmer(formula=bee_sex~sampling_round+(1|plant_code)+(1|plant_code:bee)+(1|bee)+(1|plant_code:sampling_round)+(1|bee:sampling_round)+(1|site)+(1|site:sampling_round)+(1|site:bee)+(1|site:plant_code)+(1|site:bee:sampling_round)+(1|site:plant_code:sampling_round), data=dropleve",
+                "# crossfit<-glmer(formula=bee_sex~1+(1|sampling_round)+(1|site)+(1|bee)+(1|sampling_round:site)+(1|bee:site)+(1|sampling_round:bee), data=XerDate, family=\"binomial\", verbose=T)",
+                "#model with plant interactions, most recently run without: +(1|sampling_round:plant_code) +(1|bee_species:plant_code)",
+                "# plantfit3<-glmer(formula=bee_sex~1+(1|sampling_round)+(1|site)+(1|bee_species)+(1|sampling_round:bee_species)+(1|plant_code), data=XerDate, family=\"binomial\", verbose=T)",
+                "# plantfit.next<-glmer(formula=bee_sex~1+(1|sampling_round)+(1|site)+(1|bee_species)+(1|sampling_round:bee_species)+(1|plant_species), data=XerDate, family=\"binomial\", verbose=T)",
+                "# plantfit4<-glmer(formula=bee_sex~1+(1|sampling_round)+(1|site)+(1|bee_species)+(1|sampling_round:bee_species)+(1|plant_family)+(1|bee_species:plant_family)+(1|sampling_round:plant_family), data=XerDate, family=\"binomial\", verbose=T)",
+                "# plantfit5<-glmer(formula=bee_sex~1+(1|sampling_round)+(1|site)+(1|bee_species)+(1|sampling_round:bee_species)+(1|plant_clade)+(1|bee_species:plant_clade)+(1|sampling_round:plant_clade), data=XerDate, family=\"binomial\", verbose=T)"
+              ]
+            },
+            {
+              "source": "MH_null.R",
+              "admission_code_lines": []
+            },
+            {
+              "source": "MH_null-2.R",
+              "admission_code_lines": []
+            }
+          ],
+          "all_literal_unique_specimens": {
+            "spatial": {
+              "eligible_windows": 31,
+              "panels": {
+                "broad": {
+                  "cells": 31,
+                  "study_labels": 1,
+                  "bee_species": 31,
+                  "plant_species": 35,
+                  "plant_genera": 27,
+                  "distinct_pairs": 508,
+                  "support_by_study": {
+                    "Roswell2019": {
+                      "cells": 31,
+                      "bees": 31,
+                      "plants": 35,
+                      "pairs": 508
+                    }
+                  },
+                  "necessary_count_gate": false
+                },
+                "common_background": {
+                  "cells": 29,
+                  "study_labels": 1,
+                  "bee_species": 29,
+                  "plant_species": 35,
+                  "plant_genera": 27,
+                  "distinct_pairs": 508,
+                  "support_by_study": {
+                    "Roswell2019": {
+                      "cells": 29,
+                      "bees": 29,
+                      "plants": 35,
+                      "pairs": 508
+                    }
+                  },
+                  "necessary_count_gate": false
+                }
+              },
+              "study_labels_not_certified_independent_components": true
+            },
+            "temporal": {
+              "eligible_windows": 31,
+              "panels": {
+                "broad": {
+                  "cells": 41,
+                  "study_labels": 1,
+                  "bee_species": 15,
+                  "plant_species": 33,
+                  "plant_genera": 27,
+                  "distinct_pairs": 202,
+                  "support_by_study": {
+                    "Roswell2019": {
+                      "cells": 41,
+                      "bees": 15,
+                      "plants": 33,
+                      "pairs": 202
+                    }
+                  },
+                  "necessary_count_gate": false
+                },
+                "common_background": {
+                  "cells": 26,
+                  "study_labels": 1,
+                  "bee_species": 12,
+                  "plant_species": 33,
+                  "plant_genera": 27,
+                  "distinct_pairs": 154,
+                  "support_by_study": {
+                    "Roswell2019": {
+                      "cells": 26,
+                      "bees": 12,
+                      "plants": 33,
+                      "pairs": 154
+                    }
+                  },
+                  "necessary_count_gate": false
+                }
+              },
+              "study_labels_not_certified_independent_components": true
+            }
+          },
+          "positive_keep_flag_round1to5_candidate": {
+            "rows": 9290,
+            "sites": 7,
+            "spatial": {
+              "eligible_windows": 30,
+              "panels": {
+                "broad": {
+                  "cells": 31,
+                  "study_labels": 1,
+                  "bee_species": 31,
+                  "plant_species": 35,
+                  "plant_genera": 27,
+                  "distinct_pairs": 508,
+                  "support_by_study": {
+                    "Roswell2019": {
+                      "cells": 31,
+                      "bees": 31,
+                      "plants": 35,
+                      "pairs": 508
+                    }
+                  },
+                  "necessary_count_gate": false
+                },
+                "common_background": {
+                  "cells": 29,
+                  "study_labels": 1,
+                  "bee_species": 29,
+                  "plant_species": 35,
+                  "plant_genera": 27,
+                  "distinct_pairs": 508,
+                  "support_by_study": {
+                    "Roswell2019": {
+                      "cells": 29,
+                      "bees": 29,
+                      "plants": 35,
+                      "pairs": 508
+                    }
+                  },
+                  "necessary_count_gate": false
+                }
+              },
+              "study_labels_not_certified_independent_components": true
+            },
+            "temporal": {
+              "eligible_windows": 30,
+              "panels": {
+                "broad": {
+                  "cells": 40,
+                  "study_labels": 1,
+                  "bee_species": 15,
+                  "plant_species": 33,
+                  "plant_genera": 27,
+                  "distinct_pairs": 201,
+                  "support_by_study": {
+                    "Roswell2019": {
+                      "cells": 40,
+                      "bees": 15,
+                      "plants": 33,
+                      "pairs": 201
+                    }
+                  },
+                  "necessary_count_gate": false
+                },
+                "common_background": {
+                  "cells": 25,
+                  "study_labels": 1,
+                  "bee_species": 12,
+                  "plant_species": 33,
+                  "plant_genera": 27,
+                  "distinct_pairs": 151,
+                  "support_by_study": {
+                    "Roswell2019": {
+                      "cells": 25,
+                      "bees": 12,
+                      "plants": 33,
+                      "pairs": 151
+                    }
+                  },
+                  "necessary_count_gate": false
+                }
+              },
+              "study_labels_not_certified_independent_components": true
+            }
+          },
+          "original_GLMM_filter_strict_link_candidate": {
+            "rows": 8611,
+            "sites": 6,
+            "site_round_frame": {
+              "eligible_windows": 28,
+              "panels": {
+                "broad": {
+                  "cells": 31,
+                  "study_labels": 1,
+                  "bee_species": 31,
+                  "plant_species": 35,
+                  "plant_genera": 27,
+                  "distinct_pairs": 508,
+                  "support_by_study": {
+                    "Roswell2019": {
+                      "cells": 31,
+                      "bees": 31,
+                      "plants": 35,
+                      "pairs": 508
+                    }
+                  },
+                  "necessary_count_gate": false
+                },
+                "common_background": {
+                  "cells": 29,
+                  "study_labels": 1,
+                  "bee_species": 29,
+                  "plant_species": 35,
+                  "plant_genera": 27,
+                  "distinct_pairs": 508,
+                  "support_by_study": {
+                    "Roswell2019": {
+                      "cells": 29,
+                      "bees": 29,
+                      "plants": 35,
+                      "pairs": 508
+                    }
+                  },
+                  "necessary_count_gate": false
+                }
+              },
+              "study_labels_not_certified_independent_components": true
+            },
+            "temporal": {
+              "eligible_windows": 28,
+              "panels": {
+                "broad": {
+                  "cells": 40,
+                  "study_labels": 1,
+                  "bee_species": 15,
+                  "plant_species": 33,
+                  "plant_genera": 27,
+                  "distinct_pairs": 201,
+                  "support_by_study": {
+                    "Roswell2019": {
+                      "cells": 40,
+                      "bees": 15,
+                      "plants": 33,
+                      "pairs": 201
+                    }
+                  },
+                  "necessary_count_gate": false
+                },
+                "common_background": {
+                  "cells": 25,
+                  "study_labels": 1,
+                  "bee_species": 12,
+                  "plant_species": 33,
+                  "plant_genera": 27,
+                  "distinct_pairs": 151,
+                  "support_by_study": {
+                    "Roswell2019": {
+                      "cells": 25,
+                      "bees": 12,
+                      "plants": 33,
+                      "pairs": 151
+                    }
+                  },
+                  "necessary_count_gate": false
+                }
+              },
+              "study_labels_not_certified_independent_components": true
+            }
+          },
+          "spatial_frame_is_site_round_not_annual_site": true,
+          "single_study_not_macro_replication": true,
+          "original_18698_specimen_cohort_not_yet_certified": true
+        }
+      },
+      "guzman": {
+        "source": {
+          "version_id": "187149",
+          "publisher_member_sha256": {
+            "main_pollinator_plant.csv": "b4d28c8f685975bf8975d1192d4bcb8eb87948875508dc5b449f5eb8051a12e7",
+            "README.txt": "90cbdeb43e57738729f1ae8f88985fd216505bfe0156093bb885ed1bff479b1a"
+          },
+          "original_members_replayed": true
+        },
+        "status": "counted",
+        "support": {
+          "encoding": "utf-8-sig",
+          "flow": {
+            "literal_plant_rows": 31803,
+            "literal_bee_rows": 52576,
+            "exact_family_bee_rows": 46215,
+            "conflicting_species_family_labels": 0,
+            "valid_direct_name_and_key_rows": 21639,
+            "tube_join_rows": 3838,
+            "tube_plant_species": 79,
+            "bee_species": 161,
+            "original_rows": 67954,
+            "net_rows": 37238,
+            "non_net_rows": 30716,
+            "unique_nonempty_catalog_rows": 67954,
+            "valid_dates": 67954,
+            "conflicted_site_coordinate_keys": 0,
+            "direct_valid_key_rows": 37238,
+            "date_field_audit": {
+              "integer_year_in_published_interval": 67954,
+              "numeric_month_rows": 0,
+              "standard_month_names_resolved": 67954,
+              "valid_month_rows": 67954,
+              "integer_day_rows": 67954,
+              "month_field_categories": {
+                "May": 28502,
+                "Jun": 16235,
+                "Apr": 10438,
+                "Jul": 9740,
+                "Aug": 2339,
+                "Mar": 700
+              },
+              "all_components_valid_before_calendar_check": 67954
+            }
+          },
+          "by_study": {
+            "BB_NT_2011_2012": {
+              "net_rows": 38,
+              "sites": 18,
+              "literal_plant_names": 1,
+              "tube_join_rows": 25,
+              "tube_plants": 1,
+              "tube_bees": 12
+            },
+            "BP_NT_2015_2016": {
+              "net_rows": 1023,
+              "sites": 19,
+              "literal_plant_names": 46,
+              "tube_join_rows": 368,
+              "tube_plants": 11,
+              "tube_bees": 19
+            },
+            "FM_NT_2010": {
+              "net_rows": 1952,
+              "sites": 26,
+              "literal_plant_names": 0,
+              "tube_join_rows": 0,
+              "tube_plants": 0,
+              "tube_bees": 0
+            },
+            "GO_NT_2009_2010": {
+              "net_rows": 4021,
+              "sites": 6,
+              "literal_plant_names": 61,
+              "tube_join_rows": 394,
+              "tube_plants": 10,
+              "tube_bees": 48
+            },
+            "GO_NT_2014_2015": {
+              "net_rows": 6980,
+              "sites": 19,
+              "literal_plant_names": 47,
+              "tube_join_rows": 176,
+              "tube_plants": 11,
+              "tube_bees": 32
+            },
+            "GO_PT_2007": {
+              "net_rows": 2314,
+              "sites": 20,
+              "literal_plant_names": 0,
+              "tube_join_rows": 0,
+              "tube_plants": 0,
+              "tube_bees": 0
+            },
+            "HB_NT_2016": {
+              "net_rows": 334,
+              "sites": 7,
+              "literal_plant_names": 27,
+              "tube_join_rows": 120,
+              "tube_plants": 14,
+              "tube_bees": 21
+            },
+            "HR_NT_2013": {
+              "net_rows": 3905,
+              "sites": 28,
+              "literal_plant_names": 90,
+              "tube_join_rows": 779,
+              "tube_plants": 30,
+              "tube_bees": 38
+            },
+            "OS_NT_2012": {
+              "net_rows": 5422,
+              "sites": 20,
+              "literal_plant_names": 121,
+              "tube_join_rows": 405,
+              "tube_plants": 27,
+              "tube_bees": 38
+            },
+            "OS_NT_2017": {
+              "net_rows": 7870,
+              "sites": 18,
+              "literal_plant_names": 100,
+              "tube_join_rows": 930,
+              "tube_plants": 24,
+              "tube_bees": 70
+            },
+            "PS_NT_2016": {
+              "net_rows": 492,
+              "sites": 1,
+              "literal_plant_names": 19,
+              "tube_join_rows": 198,
+              "tube_plants": 8,
+              "tube_bees": 21
+            },
+            "SC_NT_2010": {
+              "net_rows": 2887,
+              "sites": 8,
+              "literal_plant_names": 46,
+              "tube_join_rows": 443,
+              "tube_plants": 11,
+              "tube_bees": 85
+            }
+          },
+          "annual_site_year": {
+            "eligible_windows": 29,
+            "panels": {
+              "broad": {
+                "cells": 5,
+                "study_labels": 2,
+                "bee_species": 4,
+                "plant_species": 12,
+                "plant_genera": 10,
+                "distinct_pairs": 25,
+                "support_by_study": {
+                  "HR_NT_2013": {
+                    "cells": 3,
+                    "bees": 3,
+                    "plants": 8,
+                    "pairs": 17
+                  },
+                  "OS_NT_2012": {
+                    "cells": 2,
+                    "bees": 2,
+                    "plants": 5,
+                    "pairs": 8
+                  }
+                },
+                "necessary_count_gate": false
+              },
+              "common_background": {
+                "cells": 3,
+                "study_labels": 1,
+                "bee_species": 3,
+                "plant_species": 7,
+                "plant_genera": 6,
+                "distinct_pairs": 14,
+                "support_by_study": {
+                  "HR_NT_2013": {
+                    "cells": 3,
+                    "bees": 3,
+                    "plants": 7,
+                    "pairs": 14
+                  }
+                },
+                "necessary_count_gate": false
+              }
+            },
+            "study_labels_not_certified_independent_components": true
+          },
+          "within_site_year_fortnight": {
+            "eligible_windows": 4,
+            "panels": {
+              "broad": {
+                "cells": 0,
+                "study_labels": 0,
+                "bee_species": 0,
+                "plant_species": 0,
+                "plant_genera": 0,
+                "distinct_pairs": 0,
+                "support_by_study": {},
+                "necessary_count_gate": false
+              },
+              "common_background": {
+                "cells": 0,
+                "study_labels": 0,
+                "bee_species": 0,
+                "plant_species": 0,
+                "plant_genera": 0,
+                "distinct_pairs": 0,
+                "support_by_study": {},
+                "necessary_count_gate": false
+              }
+            },
+            "study_labels_not_certified_independent_components": true
+          },
+          "original_method_mapping_not_certified": true,
+          "no_flower_availability_or_effort_claim": true
+        }
+      }
+    },
+    "raw_rows_exported": false
+  }
+}
