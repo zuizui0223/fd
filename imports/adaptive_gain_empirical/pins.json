@@ -1,0 +1,1969 @@
+{
+  "schema": 1,
+  "source_repository": "zuizui0223/adaptive-gain",
+  "source_main": "0f6a8863de885c622813e4558ebb85a576b34b0a",
+  "destination_base": "36933257f7c51f1c4451f7c1c2173bdfbba2a759",
+  "scope": "Empirical and macroecological branch snapshots, including negative results and mixed empirical/theory bridges; mathematical core and theory-only experiment proposals stay in source. Quarantine until transitive source/cohort audit. No protected raw rows, no active imported workflows.",
+  "pins": [
+    {
+      "pr": 0,
+      "ref": "main",
+      "sha": "0f6a8863de885c622813e4558ebb85a576b34b0a",
+      "title": "Source main"
+    },
+    {
+      "pr": 260,
+      "ref": "analysis/floral-stage166-hummingbird-joint-repertoire-20261205",
+      "sha": "1b6308fc277a8bc3296a3b032ed17020df942668",
+      "title": "[Stage166 MACRO] Original hummingbird joint floral repertoire and Erica identity repair",
+      "base": "analysis/floral-stage165-original-multitrait-intake-20261205"
+    },
+    {
+      "pr": 255,
+      "ref": "analysis/floral-order-allocation-decomposition-20261204",
+      "sha": "e3315bdac29133026c38177b0392e96f663c9777",
+      "title": "Decompose target-conditioned order gain at matched priority use",
+      "base": "analysis/floral-stage153-geographic-order-transfer-20261204"
+    },
+    {
+      "pr": 245,
+      "ref": "analysis/floral-direct-mouthpart-oregon-20261204",
+      "sha": "6791d5a331dc6d24aed788fc28ab1e46ef70018b",
+      "title": "External Oregon transfer with directly measured bee mouthparts",
+      "base": "analysis/floral-direct-mouthpart-expansion-20261204"
+    },
+    {
+      "pr": 229,
+      "ref": "analysis/floral-stage142-spatial-cue-opportunity-20261204",
+      "sha": "fb378c31b0e2905feb6c0ccf47063125d75a046b",
+      "title": "[Stage142 MACRO] Regional cue resolution and climate/recorded Bombus correspondence",
+      "base": "analysis/floral-stage141-paired-native-resolution-20261203"
+    },
+    {
+      "pr": 225,
+      "ref": "analysis/floral-trait-substitution-lineage-holdout-20261203",
+      "sha": "5237414bc5b68f77c292a1de0743f1a08fbc2a73",
+      "title": "Compare floral trait substitution with whole plant genus held out",
+      "base": "analysis/floral-stage139-equal-budget-routing-20261203"
+    },
+    {
+      "pr": 220,
+      "ref": "analysis/floral-field-protocol-repair-20261202",
+      "sha": "ecdb139d4327ecb07b38873332efedffde3fb9e9",
+      "title": "Diagnose heathland and Aride original field source protocol",
+      "base": "analysis/floral-stage136-original-field-source-admission-20261202"
+    },
+    {
+      "pr": 215,
+      "ref": "analysis/reward-uk-paired-source-admission-20261202",
+      "sha": "3b0766bd35841063f7735c14630e4b182abc14a7",
+      "title": "UK paired reward source admission: original measured nectar and pollen",
+      "base": "analysis/floral-stage130-goal-allocation-macro-20261202"
+    },
+    {
+      "pr": 206,
+      "ref": "analysis/floral-stage127-guild-turnover-lineage-null-20261130",
+      "sha": "f9108646e9efe8825bb38d81b8a1fc5be6ad618f",
+      "title": "[Stage127 MACRO] Cross-network guild contrast exceeds unstratified but not lineage-conditioned trait-label null",
+      "base": "analysis/floral-stage126-cross-network-functional-turnover-20261130"
+    },
+    {
+      "pr": 155,
+      "ref": "analysis/floral-wcvp-native-europe-macro-guild-stage76-20261118",
+      "sha": "17d4530114962b342510793d9800b6d1efbd9be0",
+      "title": "[Stage76 MACRO] WCVP native filter × 54 original guild studies weakens floral hue signal; DoPI validation",
+      "base": "analysis/floral-continental-network-signal-macro-stage75-20261118"
+    },
+    {
+      "pr": 153,
+      "ref": "analysis/floral-field-spectra-visitor-kent-dryad-web-stage74-20261117",
+      "sha": "144ffa30cfd8d5b7f2071081e934bec7283fc32d",
+      "title": "[Stage74] Original 2021 UV-guide field experiment: 377 source visits, 27 pairs; Kent optical+visits files 403-gated",
+      "base": "analysis/floral-dryad-original-site-optical-stage73-20261117"
+    },
+    {
+      "pr": 145,
+      "ref": "analysis/floral-global-photo-colour-bee-hex-macro-stage66-20261117",
+      "sha": "df67ef7a934e2cf6186c953400ed452a5cf3b5b6",
+      "title": "[Stage66] Global macro: original 447,500 floral-colour photographs × 2,695 eligible modeled bee HEX cells with climate and species controls",
+      "base": "analysis/floral-phenology-confirmed-open-flower-pilot-stage65-20261117"
+    },
+    {
+      "pr": 132,
+      "ref": "analysis/floral-temperate-uv-range-validation-stage52-20261116",
+      "sha": "c86e8443129fe498ac9f962db22434cf2023b856",
+      "title": "[Stage52] Original UV plants × Bombus source guild share: positive pilot attenuates under genus and climate matching",
+      "base": "analysis/floral-2021-Cerrado-source-region-stage51-20261116"
+    },
+    {
+      "pr": 124,
+      "ref": "analysis/floral-within-bee-trial-selection-stage44-20261116",
+      "sha": "a6f131431fa1356b97fb316d6e65e70aaa3853f7",
+      "title": "[Stage44] Sharp within-bee original-trajectory selection bounds on the wind landing effect",
+      "base": "analysis/floral-selection-deletion-stage43-20261116"
+    },
+    {
+      "pr": 115,
+      "ref": "analysis/floral-crall-within-between-wind-stage36-20261115",
+      "sha": "245e23e24c22b4036409e4ffcf5fd7be0e605106",
+      "title": "[Stage36] Original 70-session orchid-bee wind reanalysis: within-site positive, across-site negative",
+      "base": "analysis/floral-crall-zenodo-source-stage35-20261115"
+    },
+    {
+      "pr": 91,
+      "ref": "analysis/bee-social-cue-sequences-20261030",
+      "sha": "c332911fc0b2a51d05abbb81ee1a119d14ca0762",
+      "title": "[Stage13] Original 57-bee social-cue visitation order does not exceed marginal-preserving null",
+      "base": "main"
+    },
+    {
+      "pr": 90,
+      "ref": "analysis/wind-community-mode-stage12-20261030",
+      "sha": "cb4239ed477d4432838fe6166dca8ebca78db39a",
+      "title": "[Stage12] Test wind × co-survey heterospecific composition on actual honeybee flight/walk choices",
+      "base": "analysis/wind-reward-stage11-20261030"
+    },
+    {
+      "pr": 87,
+      "ref": "analysis/bee-direction-history-control-20261029",
+      "sha": "478a559a213ad44eaac40f7270ea4ddcf685f04e",
+      "title": "[Behavior Stage 9b] Challenge external direction transfer with train-only bee route history",
+      "base": "analysis/bee-multiarray-crosslayout-20261029"
+    },
+    {
+      "pr": 86,
+      "ref": "analysis/bee-cross-colony-transfer-20261029",
+      "sha": "a93541dea6192d29009b84315a9f9c6b487fd54a",
+      "title": "[Behavior Stage 9] Donor-colony flower-orientation effects transfer, fine visit-order law does not",
+      "base": "analysis/bee-trip-conditioned-history-null-20261028"
+    },
+    {
+      "pr": 81,
+      "ref": "analysis/bee-multicolony-robotic-flowers-20261028",
+      "sha": "1e0178f365a5db38abe49af0dac8a4eda0a2e2a5",
+      "title": "[Movement Stage 7b] Audit independent 18-colony robotic-flower visitation events",
+      "base": "analysis/bee-turn-inertia-vs-history-20261028"
+    },
+    {
+      "pr": 80,
+      "ref": "analysis/bee-moving-flower-kinematics-20261028",
+      "sha": "893bbdabe1dbdad272440c73fc145d35daa17d00",
+      "title": "[Movement Stage 7] Audit independent two-hive 728-track moving-flower kinematics",
+      "base": "analysis/bee-turn-inertia-vs-history-20261028"
+    },
+    {
+      "pr": 76,
+      "ref": "analysis/poms-pan-family-composition-20261028",
+      "sha": "e173c4e4e53ac3ad92b2aec7cc8617f3f8d32da0",
+      "title": "[Macro Stage 3g] Test source-defined flowering-family composition beyond Pan richness",
+      "base": "analysis/poms-pan-flower-availability-20261027"
+    },
+    {
+      "pr": 69,
+      "ref": "analysis/macro-cue-architecture-stage0-20261018",
+      "sha": "286dc617dc4ecaa3524f742a7e14125046705b85",
+      "title": "[Macro ecology] Audit 30-study raw visitation data against matched cue-topology predictions",
+      "base": "main"
+    },
+    {
+      "pr": 68,
+      "ref": "analysis/topology-versus-opportunity-value-20261011",
+      "sha": "b62586465e7a0e9fec4acccdf037b22457a7bde3",
+      "title": "Audit ecological routing: topology, deadlines, guessing and fair comparators",
+      "base": "main"
+    },
+    {
+      "pr": 65,
+      "ref": "revision/rewiring-prospective-test-v1",
+      "sha": "44d6458236870e762398593773c9128d4ed5a77a",
+      "title": "[V5 empirical bridge] Network-response validity + direct routeability experiment",
+      "base": "main"
+    }
+  ],
+  "open_pr_catalog": [
+    {
+      "pr": 260,
+      "ref": "analysis/floral-stage166-hummingbird-joint-repertoire-20261205",
+      "sha": "1b6308fc277a8bc3296a3b032ed17020df942668",
+      "base": "analysis/floral-stage165-original-multitrait-intake-20261205",
+      "title": "[Stage166 MACRO] Original hummingbird joint floral repertoire and Erica identity repair",
+      "selected_leaf": true
+    },
+    {
+      "pr": 259,
+      "ref": "analysis/floral-stage165-original-multitrait-intake-20261205",
+      "sha": "072f64fe16bcd4ecf9b7e7611bc40f14b61fd3af",
+      "base": "analysis/floral-stage164-receiver-joint-repertoire-20261205",
+      "title": "[Stage165 MACRO] Original multi-trait source expansion and VOC overlap audit",
+      "selected_leaf": false
+    },
+    {
+      "pr": 258,
+      "ref": "analysis/floral-stage164-receiver-joint-repertoire-20261205",
+      "sha": "2cbc2a05a4eea7bf2f9062b4b836b9b3844e11d7",
+      "base": "analysis/floral-stage163-cognition-network-coverage-20261205",
+      "title": "[Stage164 MACRO] Joint floral representation across recorded receiver repertoires",
+      "selected_leaf": false
+    },
+    {
+      "pr": 257,
+      "ref": "analysis/floral-stage163-cognition-network-coverage-20261205",
+      "sha": "cd1af5eba1b7e573de1d582c74971547232a9c6d",
+      "base": "analysis/floral-stage162-threshold-retention-20261204",
+      "title": "[Stage163 MACRO] Species-exact cognition experiment coverage and new measurement allocation",
+      "selected_leaf": false
+    },
+    {
+      "pr": 256,
+      "ref": "analysis/floral-stage162-threshold-retention-20261204",
+      "sha": "6800733c8e736417767b79c5ffd76561172bae5f",
+      "base": "analysis/floral-stage161-discrete-moment-reference-20261204",
+      "title": "[Stage162 EMPIRICAL / MACRO] Cognitive competence thresholds and proportional-retention transfer",
+      "selected_leaf": false
+    },
+    {
+      "pr": 255,
+      "ref": "analysis/floral-order-allocation-decomposition-20261204",
+      "sha": "e3315bdac29133026c38177b0392e96f663c9777",
+      "base": "analysis/floral-stage153-geographic-order-transfer-20261204",
+      "title": "Decompose target-conditioned order gain at matched priority use",
+      "selected_leaf": true
+    },
+    {
+      "pr": 254,
+      "ref": "analysis/floral-stage161-discrete-moment-reference-20261204",
+      "sha": "eeb96f29ca5895b2d6e91f907ed8f56c09537338",
+      "base": "analysis/floral-stage160-stress-distributional-tail-20261204",
+      "title": "[Stage161 EMPIRICAL / META] Discrete score-support sensitivity of cognitive tails",
+      "selected_leaf": false
+    },
+    {
+      "pr": 253,
+      "ref": "analysis/floral-stage160-stress-distributional-tail-20261204",
+      "sha": "051aaf94a05a7e1c04da3a05cbe6f5618371a9ae",
+      "base": "analysis/floral-stage159-forward-error-prediction-20261204",
+      "title": "[Stage160 EMPIRICAL / META] Control-referenced cognitive score tails under stress",
+      "selected_leaf": false
+    },
+    {
+      "pr": 252,
+      "ref": "analysis/floral-stage159-forward-error-prediction-20261204",
+      "sha": "43743778a5ba4d1d941ae17f6c0cb3468d9aebff",
+      "base": "analysis/floral-stage158-fixed-individual-trial-margins-20261204",
+      "title": "[Stage159 EMPIRICAL] Held-out individual prediction of serial error beyond cumulative history",
+      "selected_leaf": false
+    },
+    {
+      "pr": 251,
+      "ref": "analysis/floral-stage158-fixed-individual-trial-margins-20261204",
+      "sha": "3fb2b3b0ab439f3498630e0e0aac9d1062e6783b",
+      "base": "analysis/floral-stage157-error-heterogeneity-20261204",
+      "title": "[Stage158 EMPIRICAL] Serial error clustering with individual and trial margins fixed",
+      "selected_leaf": false
+    },
+    {
+      "pr": 250,
+      "ref": "analysis/floral-stage157-error-heterogeneity-20261204",
+      "sha": "e430fef6acf17df7b8b4e42bd9b4fa17cc0c6886",
+      "base": "analysis/floral-stage156-empirical-discrimination-20261204",
+      "title": "[Stage157 EMPIRICAL] Individual heterogeneity versus serial error clustering",
+      "selected_leaf": false
+    },
+    {
+      "pr": 249,
+      "ref": "analysis/floral-stage156-empirical-discrimination-20261204",
+      "sha": "6829afdc0befdd54e7535660b8ad967e5e990f42",
+      "base": "analysis/floral-stage155-repeat-confirmation-20261204",
+      "title": "[Stage156 EMPIRICAL] Original discrimination trials and paired-error source admission",
+      "selected_leaf": false
+    },
+    {
+      "pr": 248,
+      "ref": "analysis/floral-stage155-repeat-confirmation-20261204",
+      "sha": "b157c80a22a3375a0a3855b6453a2a9a7f78d9dd",
+      "base": "analysis/floral-stage154-noisy-cue-screening-20261204",
+      "title": "[Stage155 MACRO / THEORY] Repeat confirmation under correlated cue errors",
+      "selected_leaf": false
+    },
+    {
+      "pr": 247,
+      "ref": "analysis/floral-stage154-noisy-cue-screening-20261204",
+      "sha": "66789f53a4a13d272b087ea4c61a2159deab7f69",
+      "base": "analysis/floral-stage153-geographic-order-transfer-20261204",
+      "title": "[Stage154 MACRO / THEORY] Recognition error reverses finite-budget screening utility",
+      "selected_leaf": false
+    },
+    {
+      "pr": 246,
+      "ref": "analysis/floral-stage153-geographic-order-transfer-20261204",
+      "sha": "1df355380d4e291c05ebd728f5a9096030b430b1",
+      "base": "analysis/floral-stage152-disjoint-cost-transfer-20261204",
+      "title": "[Stage153 MACRO / THEORY] Geographic transfer of cue ordering with genus-disjoint reference",
+      "selected_leaf": false
+    },
+    {
+      "pr": 245,
+      "ref": "analysis/floral-direct-mouthpart-oregon-20261204",
+      "sha": "6791d5a331dc6d24aed788fc28ab1e46ef70018b",
+      "base": "analysis/floral-direct-mouthpart-expansion-20261204",
+      "title": "External Oregon transfer with directly measured bee mouthparts",
+      "selected_leaf": true
+    },
+    {
+      "pr": 244,
+      "ref": "analysis/floral-direct-mouthpart-expansion-20261204",
+      "sha": "634841017056bbd5ca7e891088428a4b5991098f",
+      "base": "analysis/floral-primary-mouthpart-audit-20261204",
+      "title": "Direct measured tropical morphology: rank reversal and network support",
+      "selected_leaf": false
+    },
+    {
+      "pr": 243,
+      "ref": "analysis/floral-stage152-disjoint-cost-transfer-20261204",
+      "sha": "c2d1c1118df0c4f70407f43c5a2c9564b01f8515",
+      "base": "analysis/floral-stage151-fixed-cost-screening-20261204",
+      "title": "[Stage152 MACRO / THEORY] Species-disjoint reference and cost-sensitive cue ordering",
+      "selected_leaf": false
+    },
+    {
+      "pr": 242,
+      "ref": "analysis/floral-stage151-fixed-cost-screening-20261204",
+      "sha": "d49b3c4aea7ab8a9bd5a6fe54f609f04076218e5",
+      "base": "analysis/floral-stage150-structural-versus-budget-20261204",
+      "title": "[Stage151 MACRO / THEORY] Equal-query-budget screening of joint floral states",
+      "selected_leaf": false
+    },
+    {
+      "pr": 241,
+      "ref": "analysis/floral-stage150-structural-versus-budget-20261204",
+      "sha": "0885f5885848bc93788430ac45127669b9b71ae7",
+      "base": "analysis/floral-stage149-membership-conditional-20261204",
+      "title": "[Stage150 MACRO / THEORY] Structural absence versus finite-budget joint representation",
+      "selected_leaf": false
+    },
+    {
+      "pr": 240,
+      "ref": "analysis/floral-stage149-membership-conditional-20261204",
+      "sha": "82b2dc4a5ff3b9a8b65a61f9fba75d2a7bbbc321",
+      "base": "analysis/floral-stage148-joint-state-representation-20261204",
+      "title": "[Stage149 MACRO / THEORY] Exact lineage-conditioned membership reference for joint floral states",
+      "selected_leaf": false
+    },
+    {
+      "pr": 239,
+      "ref": "analysis/floral-stage148-joint-state-representation-20261204",
+      "sha": "bcd4db7f0293fba4c85eb00c3f5eaf1411a5c7a9",
+      "base": "analysis/floral-stage147-target-specific-representation-20261204",
+      "title": "[Stage148 MACRO / THEORY] Joint floral states versus marginal coverage at fixed species budget",
+      "selected_leaf": false
+    },
+    {
+      "pr": 238,
+      "ref": "analysis/floral-stage147-target-specific-representation-20261204",
+      "sha": "a9d76df8c6cdc2c9b99d0b8076f8f61227e8af3c",
+      "base": "analysis/floral-stage146-continuous-tube-coverage-20261204",
+      "title": "[Stage147 MACRO / FD] Focal-specific versus generic donor trait representation",
+      "selected_leaf": false
+    },
+    {
+      "pr": 237,
+      "ref": "analysis/floral-stage146-continuous-tube-coverage-20261204",
+      "sha": "b46ac18d59af69dcb2ada9b3a4ea4c1cb216d46c",
+      "base": "analysis/floral-stage145-fixed-roster-coverage-20261204",
+      "title": "[Stage146 MACRO / FD] Continuous tube-distance representation at fixed budget",
+      "selected_leaf": false
+    },
+    {
+      "pr": 236,
+      "ref": "analysis/floral-stage145-fixed-roster-coverage-20261204",
+      "sha": "26c052c47f9a454833b9891527a505db00226bb6",
+      "base": "analysis/floral-stage144-donor-balanced-analogs-20261204",
+      "title": "[Stage145 MACRO / FD bridge] Fixed-roster floral state representation after genus turnover",
+      "selected_leaf": false
+    },
+    {
+      "pr": 235,
+      "ref": "analysis/floral-primary-mouthpart-audit-20261204",
+      "sha": "4ab994141ef5089d96c86fb7bcdbf468ebb075cc",
+      "base": "analysis/floral-measured-morphology-sources-20261204",
+      "title": "Audit versioned primary mouthpart measurements against Keasar compilation",
+      "selected_leaf": false
+    },
+    {
+      "pr": 234,
+      "ref": "analysis/floral-measured-morphology-sources-20261204",
+      "sha": "87e106165ee1b6e13ddb1870e1a1bf314a0b9757",
+      "base": "analysis/floral-receiver-morphology-bridge-20261204",
+      "title": "Admit original continental floral network and primary bee morphology sources",
+      "selected_leaf": false
+    },
+    {
+      "pr": 233,
+      "ref": "analysis/floral-receiver-morphology-bridge-20261204",
+      "sha": "7290e559bb9d9292d6d3fcd82b411eabee709072",
+      "base": "analysis/floral-reciprocal-receiver-conservation-20261204",
+      "title": "FD bridge: measured receiver ITD and continuous floral tube/hue transfer",
+      "selected_leaf": false
+    },
+    {
+      "pr": 232,
+      "ref": "analysis/floral-reciprocal-receiver-conservation-20261204",
+      "sha": "a3324ea5918481d0daf5ee5bf182deb8099f384c",
+      "base": "analysis/floral-native-turnover-predictive-transfer-20261203",
+      "title": "Reciprocal receiver conservation and continuous tube-length identifiability",
+      "selected_leaf": false
+    },
+    {
+      "pr": 231,
+      "ref": "analysis/floral-stage144-donor-balanced-analogs-20261204",
+      "sha": "7ea5f8f1c3b52f2e3292aba683a5a0cc4edad10e",
+      "base": "analysis/floral-stage142-143-spatial-analogs-20261204",
+      "title": "[Stage144 MACRO] Native climatic analogs with capped donor reuse",
+      "selected_leaf": false
+    },
+    {
+      "pr": 230,
+      "ref": "analysis/floral-stage142-143-spatial-analogs-20261204",
+      "sha": "c77f0dc7c199b71d96ba264adce375b056da349c",
+      "base": "analysis/floral-stage141-paired-native-resolution-20261203",
+      "title": "[Stage142–143 MACRO] Climate and floral-state convergence under complete focal genus turnover",
+      "selected_leaf": false
+    },
+    {
+      "pr": 229,
+      "ref": "analysis/floral-stage142-spatial-cue-opportunity-20261204",
+      "sha": "fb378c31b0e2905feb6c0ccf47063125d75a046b",
+      "base": "analysis/floral-stage141-paired-native-resolution-20261203",
+      "title": "[Stage142 MACRO] Regional cue resolution and climate/recorded Bombus correspondence",
+      "selected_leaf": true
+    },
+    {
+      "pr": 228,
+      "ref": "analysis/floral-native-turnover-predictive-transfer-20261203",
+      "sha": "c805448b93b5dec0cfdeb3190bdf5489db06ee37",
+      "base": "analysis/floral-stage139-regional-lineage-shock-20261203",
+      "title": "Match native taxonomic and floral-state turnover to donor predictive transfer",
+      "selected_leaf": false
+    },
+    {
+      "pr": 227,
+      "ref": "analysis/floral-stage141-paired-native-resolution-20261203",
+      "sha": "03c41ba18ed007256dbdaa98113e1ae11718119a",
+      "base": "analysis/floral-stage140-regional-cue-complementarity-20261203",
+      "title": "[Stage141 MACRO] Native congeneric cue resolution with matched hue/tube carriers",
+      "selected_leaf": false
+    },
+    {
+      "pr": 226,
+      "ref": "analysis/floral-stage140-regional-cue-complementarity-20261203",
+      "sha": "550a58744882b2a749431c9f5dac6532466d4f2e",
+      "base": "analysis/floral-stage139-equal-budget-routing-20261203",
+      "title": "[Stage140 MACRO / THEORY] Regional cue complementarity versus taxonomic resolution",
+      "selected_leaf": false
+    },
+    {
+      "pr": 225,
+      "ref": "analysis/floral-trait-substitution-lineage-holdout-20261203",
+      "sha": "5237414bc5b68f77c292a1de0743f1a08fbc2a73",
+      "base": "analysis/floral-stage139-equal-budget-routing-20261203",
+      "title": "Compare floral trait substitution with whole plant genus held out",
+      "selected_leaf": true
+    },
+    {
+      "pr": 224,
+      "ref": "analysis/floral-stage139-equal-budget-routing-20261203",
+      "sha": "8bb3a92280c4ddced647c14e1099a7a1aca571f7",
+      "base": "analysis/floral-stage138-oregon-hue-falsification-20261202",
+      "title": "[Stage139 MACRO / THEORY] Equal-budget uncertainty routing of flower trait information",
+      "selected_leaf": false
+    },
+    {
+      "pr": 223,
+      "ref": "analysis/floral-stage139-regional-lineage-shock-20261203",
+      "sha": "39a11e1bb379e98fb196874a2d95c8c7d9454dd4",
+      "base": "analysis/floral-stage133-palette-range-lineage-20261202",
+      "title": "[Stage139 MACRO / FD bridge] Rarefied regional floral trait-state vulnerability",
+      "selected_leaf": false
+    },
+    {
+      "pr": 222,
+      "ref": "analysis/floral-stage138-oregon-hue-falsification-20261202",
+      "sha": "dfa639155896b59489b799a6c7e3112dc041b4a8",
+      "base": "analysis/floral-stage137-field-semantic-repair-20261202",
+      "title": "[Stage138 MACRO] Oregon hue transfer falsification and field census support",
+      "selected_leaf": false
+    },
+    {
+      "pr": 221,
+      "ref": "analysis/floral-stage137-field-semantic-repair-20261202",
+      "sha": "5f952d352bd7ec786b17a7a06cb4e15aeb19065e",
+      "base": "analysis/floral-stage136-original-field-source-admission-20261202",
+      "title": "[Stage137 MACRO] Exact source semantics: census-matched heathland and Oregon foraging transfer",
+      "selected_leaf": false
+    },
+    {
+      "pr": 220,
+      "ref": "analysis/floral-field-protocol-repair-20261202",
+      "sha": "ecdb139d4327ecb07b38873332efedffde3fb9e9",
+      "base": "analysis/floral-stage136-original-field-source-admission-20261202",
+      "title": "Diagnose heathland and Aride original field source protocol",
+      "selected_leaf": true
+    },
+    {
+      "pr": 219,
+      "ref": "analysis/floral-stage136-original-field-source-admission-20261202",
+      "sha": "44a25670a9f2f2a67a7e6cd7cd035a22ea6f8ae3",
+      "base": "analysis/floral-stage135-receiver-transfer-confidence-20261202",
+      "title": "[Stage136 MACRO] Original field-source expansion after global snapshot",
+      "selected_leaf": false
+    },
+    {
+      "pr": 218,
+      "ref": "analysis/floral-stage135-receiver-transfer-confidence-20261202",
+      "sha": "4e65c61e2b5ef4f58d924690b54a398bdea48251",
+      "base": "analysis/floral-stage134-cross-region-host-transfer-20261202",
+      "title": "[Stage135 MACRO] Fixed-confidence host transfer and congeneric receiver information",
+      "selected_leaf": false
+    },
+    {
+      "pr": 217,
+      "ref": "analysis/floral-stage134-cross-region-host-transfer-20261202",
+      "sha": "712d2e5a85ab928e8a1df86da1bbf7fa23014802",
+      "base": "analysis/floral-stage133-palette-range-lineage-20261202",
+      "title": "[Stage134 MACRO] Cross-region and source-held-out host transfer: taxonomy vs flower traits",
+      "selected_leaf": false
+    },
+    {
+      "pr": 216,
+      "ref": "analysis/floral-stage133-palette-range-lineage-20261202",
+      "sha": "d9ebd8e306fc51c703a95996c161eb1d93224ae2",
+      "base": "analysis/floral-stage132-external-host-pool-20261202",
+      "title": "[Stage133 MACRO] Floral palette compression after native lineage and range standardization",
+      "selected_leaf": false
+    },
+    {
+      "pr": 215,
+      "ref": "analysis/reward-uk-paired-source-admission-20261202",
+      "sha": "3b0766bd35841063f7735c14630e4b182abc14a7",
+      "base": "analysis/floral-stage130-goal-allocation-macro-20261202",
+      "title": "UK paired reward source admission: original measured nectar and pollen",
+      "selected_leaf": true
+    },
+    {
+      "pr": 214,
+      "ref": "analysis/floral-stage132-external-host-pool-20261202",
+      "sha": "c488eab21a4d115e7b31361f0e5860eb3577db83",
+      "base": "analysis/floral-stage131-regional-floral-conversion-20261202",
+      "title": "[Stage132 MACRO] Global floral palette compression: regional native vs externally recorded host candidates",
+      "selected_leaf": false
+    },
+    {
+      "pr": 213,
+      "ref": "analysis/floral-stage130-goal-allocation-macro-20261202",
+      "sha": "1566b3c2b0b1e5deb57bc77a64518063de812baf",
+      "base": "analysis/floral-stage129-goal-conditioned-cue-budget-20261202",
+      "title": "Stage130: distinguish cue allocation from cue count, replay regional diagnostic",
+      "selected_leaf": false
+    },
+    {
+      "pr": 212,
+      "ref": "analysis/floral-stage129-goal-conditioned-cue-budget-20261202",
+      "sha": "78cb04acfea2f9dba60c3da4b89e7ce755c66c77",
+      "base": "analysis/floral-stage128-conditional-receiver-cue-budget-20261202",
+      "title": "Stage129: separate reward-goal cue switching and acquisition stopping",
+      "selected_leaf": false
+    },
+    {
+      "pr": 211,
+      "ref": "analysis/floral-stage128-conditional-receiver-cue-budget-20261202",
+      "sha": "39f0930214bd68a682e08ab4b5a68d2ad1c59571",
+      "base": "analysis/floral-stage125-global-receiver-floral-portfolios-20261129",
+      "title": "Stage128: preserve null receiver-conditioned cue budget analysis",
+      "selected_leaf": false
+    },
+    {
+      "pr": 210,
+      "ref": "analysis/floral-stage131-regional-floral-conversion-20261202",
+      "sha": "5ac9bd5901e5d22774dccd1a26a8865210112108",
+      "base": "analysis/floral-stage130-repertoire-loss-20261202",
+      "title": "[Stage131 MACRO] Regional species-to-trait conversion: rarefaction and native-to-recorded composition",
+      "selected_leaf": false
+    },
+    {
+      "pr": 209,
+      "ref": "analysis/floral-stage130-repertoire-loss-20261202",
+      "sha": "8986ea0e4a1eb4ef3e4e50e5923d7e7b7f586ccb",
+      "base": "analysis/floral-stage129-single-cue-global-turnover-20261202",
+      "title": "[Stage130 MACRO / FD bridge] Virtual plant loss separates retained floral-state fraction from absolute repertoire breadth",
+      "selected_leaf": false
+    },
+    {
+      "pr": 208,
+      "ref": "analysis/floral-stage129-single-cue-global-turnover-20261202",
+      "sha": "13b6a0abba3e4944ee2c203c4906cb9d6ea9e76e",
+      "base": "analysis/floral-stage128-global-local-repertoire-20261202",
+      "title": "[Stage129 GLOBAL] Expand independent floral trait carriers and source-disjoint receiver turnover",
+      "selected_leaf": false
+    },
+    {
+      "pr": 207,
+      "ref": "analysis/floral-stage128-global-local-repertoire-20261202",
+      "sha": "f1581b77e6c2b1c221f5a1894630b298af3a524b",
+      "base": "analysis/floral-stage125-global-receiver-floral-portfolios-20261129",
+      "title": "[Stage128 MACRO] Global recorded floral repertoire dispersion: fixed margins and lineage reference",
+      "selected_leaf": false
+    },
+    {
+      "pr": 206,
+      "ref": "analysis/floral-stage127-guild-turnover-lineage-null-20261130",
+      "sha": "f9108646e9efe8825bb38d81b8a1fc5be6ad618f",
+      "base": "analysis/floral-stage126-cross-network-functional-turnover-20261130",
+      "title": "[Stage127 MACRO] Cross-network guild contrast exceeds unstratified but not lineage-conditioned trait-label null",
+      "selected_leaf": true
+    },
+    {
+      "pr": 205,
+      "ref": "analysis/floral-stage126-cross-network-functional-turnover-20261130",
+      "sha": "ef5266a8fc18e6b29bcbcc598c6640c6ef96024e",
+      "base": "analysis/floral-stage125-global-receiver-floral-portfolios-20261129",
+      "title": "[Stage126 MACRO] Cross-network functional guild contrast under plant species and genus turnover",
+      "selected_leaf": false
+    },
+    {
+      "pr": 204,
+      "ref": "analysis/floral-stage125-global-receiver-floral-portfolios-20261129",
+      "sha": "647bb300af76d0267107a9dcd1c1d9cfc94371fd",
+      "base": "analysis/floral-stage124-pollen-size-number-decomposition-20261129",
+      "title": "[Stage125 GLOBAL] Macro redirection: cross-regional floral cue portfolio conservation vs host taxonomic turnover",
+      "selected_leaf": false
+    },
+    {
+      "pr": 203,
+      "ref": "analysis/floral-stage124-pollen-size-number-decomposition-20261129",
+      "sha": "a1dce1217d3e06626ecfed8aff89e462834d5e59",
+      "base": "analysis/floral-stage123-reward-study-site-transfer-20261129",
+      "title": "[Stage124] Pollen number vs mass: exact matched components and UK measured grain-volume source",
+      "selected_leaf": false
+    },
+    {
+      "pr": 202,
+      "ref": "analysis/floral-stage123-reward-study-site-transfer-20261129",
+      "sha": "f562f39db6575baadda3fbb616258f29931bb44b",
+      "base": "analysis/floral-stage122-reward-environment-species-null-20261127",
+      "title": "[Stage123] New reward source: study/site discrimination and disjoint-species transfer",
+      "selected_leaf": false
+    },
+    {
+      "pr": 201,
+      "ref": "analysis/floral-stage122-reward-environment-species-null-20261127",
+      "sha": "fd672fd8922c1ac8a1b7491c17ef7ca119df0f2c",
+      "base": "analysis/floral-stage121-regional-reward-information-20261127",
+      "title": "[Stage122 GLOBAL] Reward information × wind/Bombus: actual regional screen, species-preserving null and source expansion",
+      "selected_leaf": false
+    },
+    {
+      "pr": 200,
+      "ref": "analysis/floral-stage121-regional-reward-information-20261127",
+      "sha": "7838721262d883450f6b85817cbdcaacde9bc849",
+      "base": "analysis/floral-stage120-paired-reward-source-transfer-20261126",
+      "title": "[Stage121 GLOBAL] Native-assemblage reward information transfer under local-lineage exclusion",
+      "selected_leaf": false
+    },
+    {
+      "pr": 199,
+      "ref": "analysis/floral-stage120-paired-reward-source-transfer-20261126",
+      "sha": "291261685be3ff3ffab3bf3dc072624a4a22aa0d",
+      "base": "analysis/floral-stage119-budgeted-reward-prediction-20261126",
+      "title": "[Stage120 GLOBAL] Paired reward-target prediction, nectar zero sensitivity and source/genus-disjoint transfer",
+      "selected_leaf": false
+    },
+    {
+      "pr": 198,
+      "ref": "analysis/floral-stage119-budgeted-reward-prediction-20261126",
+      "sha": "b82e683ba8d98ffc7f2509badeca0bd032c0b8c8",
+      "base": "analysis/floral-stage118-reward-information-source-20261126",
+      "title": "[Stage119 GLOBAL] Original reward source species normalization and same-budget adaptive vs fixed nested lineage prediction",
+      "selected_leaf": false
+    },
+    {
+      "pr": 197,
+      "ref": "analysis/floral-stage118-reward-information-source-20261126",
+      "sha": "536dbe4d121775ae000c13d6acddd850fc3a0c31",
+      "base": "analysis/floral-stage117-lineage-conditioned-source-null-20261126",
+      "title": "[Stage118 GLOBAL] Floral reward prediction target: source-verified morphology, nectar, pollen × existing sensory/visitor evidence",
+      "selected_leaf": false
+    },
+    {
+      "pr": 196,
+      "ref": "analysis/floral-stage117-lineage-conditioned-source-null-20261126",
+      "sha": "c6ebb175fc95b70f14923200f3a0534cb6bfb2e1",
+      "base": "analysis/floral-stage116-marking-gust-bombus-taxonomic-20261126",
+      "title": "[Stage117 GLOBAL] Common-scale lineage hierarchy and range-preserving conditional floral marking source null",
+      "selected_leaf": false
+    },
+    {
+      "pr": 195,
+      "ref": "analysis/floral-stage116-marking-gust-bombus-taxonomic-20261126",
+      "sha": "0d23c9e6948e22f874a33fd517c956f8495d2b28",
+      "base": "analysis/floral-stage115-same-species-cue-support-20261126",
+      "title": "[Stage116 GLOBAL] Original 72-region floral marking × gust × recorded Bombus, genus/family composition falsification",
+      "selected_leaf": false
+    },
+    {
+      "pr": 194,
+      "ref": "analysis/floral-stage115-same-species-cue-support-20261126",
+      "sha": "fef32966e70665df1182450531c916838f9e78f8",
+      "base": "analysis/floral-stage114-ERA5point72-source-cue-reporting-diagnostic-20261121",
+      "title": "[Stage115 GLOBAL] Same-species floral cue source support: explicit-state overlap and size bottleneck",
+      "selected_leaf": false
+    },
+    {
+      "pr": 193,
+      "ref": "analysis/floral-stage114-ERA5point72-source-cue-reporting-diagnostic-20261121",
+      "sha": "439d3666d4e74f40abeec34b98c501a17b59c9dc",
+      "base": "analysis/floral-stage113-mainland72-ERA5-points-20261121",
+      "title": "[Stage114 GLOBAL] Original 72-region ERA5 gust × 3 floral source cues with documentation & geographic block diagnostics",
+      "selected_leaf": false
+    },
+    {
+      "pr": 192,
+      "ref": "analysis/floral-stage113-mainland72-ERA5-points-20261121",
+      "sha": "7e6e8670c85b6031b0dc647f721b14d1ee7605b8",
+      "base": "analysis/floral-stage112-GAM-33grid-ERA5-model-1991-2020-20261121",
+      "title": "[Stage113 GLOBAL] Fill 39 missing original mainland exploration ERA5-model 1991–2020 point gusts to complete 72 regions",
+      "selected_leaf": false
+    },
+    {
+      "pr": 191,
+      "ref": "analysis/floral-stage112-GAM-33grid-ERA5-model-1991-2020-20261121",
+      "sha": "12848532a294f81295f3567b0860ab92264ecee9",
+      "base": "analysis/floral-stage111-original-mainland72-geographic-grid-budget-20261121",
+      "title": "[Stage112 GLOBAL] Actually acquire 1991–2020 model-derived ERA5 gust at all 33 genuine GAM mainland 0.25° land cells",
+      "selected_leaf": false
+    },
+    {
+      "pr": 190,
+      "ref": "analysis/floral-stage111-original-mainland72-geographic-grid-budget-20261121",
+      "sha": "e1020c77f3e0ab018f0dd20865371e311901d200",
+      "base": "analysis/floral-stage110-public-ERA5-DEL-CAB-34grid-20261120",
+      "title": "[Stage111 GLOBAL] Audit exact 72-mainland ERA5 0.25° acquisition budget; source-selected 3 new geographic blocks",
+      "selected_leaf": false
+    },
+    {
+      "pr": 189,
+      "ref": "analysis/floral-stage110-public-ERA5-DEL-CAB-34grid-20261120",
+      "sha": "1ea3e709c5b2e65df5c7f992f12c2255c04c6b92",
+      "base": "analysis/floral-stage109-openmeteo-ERA5-025-grid-30yr-WDC-20261120",
+      "title": "[Stage110 GLOBAL] CDS-free public ERA5-model 1991–2020 34 original mainland 0.25° land-grid-cell gusts in Delaware and Cabinda",
+      "selected_leaf": false
+    },
+    {
+      "pr": 188,
+      "ref": "analysis/floral-stage109-openmeteo-ERA5-025-grid-30yr-WDC-20261120",
+      "sha": "89836d5e6f1d1dad9f2d0ab9dde862b0bc594add",
+      "base": "analysis/floral-stage108-official-CDS-199101-10fg-authenticated-pilot-20261120",
+      "title": "[Stage109 GLOBAL] Bypass CDS auth using public ERA5-model 1991–2020 genuine WDC 0.25° mainland area-weighted gust",
+      "selected_leaf": false
+    },
+    {
+      "pr": 187,
+      "ref": "analysis/floral-stage108-official-CDS-199101-10fg-authenticated-pilot-20261120",
+      "sha": "7b46b45ed441315fc8cc0ac619bd027f2d435be3",
+      "base": "analysis/floral-stage107-worldclim72-source-reporting-sensitivity-20261120",
+      "title": "[Stage108 GLOBAL] Official Copernicus CDS original ERA5 1991-01 10fg daily-max WDC pilot with secure auth/licence gate",
+      "selected_leaf": false
+    },
+    {
+      "pr": 186,
+      "ref": "analysis/floral-stage107-worldclim72-source-reporting-sensitivity-20261120",
+      "sha": "4a127fd82aab078dd90c0dcf87440a63d51ca145",
+      "base": "analysis/floral-stage106-CDS-grid-land-area-gust-preflight-20261120",
+      "title": "[Stage107 GLOBAL] Original 72 mainland WorldClim mean wind × floral cue source ascertainment sensitivity",
+      "selected_leaf": false
+    },
+    {
+      "pr": 185,
+      "ref": "analysis/floral-stage106-CDS-grid-land-area-gust-preflight-20261120",
+      "sha": "5bae4c4927cc5f32ec888b157d60fc09783670ec",
+      "base": "analysis/floral-stage105-mainland-ERA5-point-cue-docbias-screen-20261120",
+      "title": "[Stage106 GLOBAL] Original TDWG mainland × ERA5 0.25° geodesic grid-area weights and official CDS daily 10fg contract",
+      "selected_leaf": false
+    },
+    {
+      "pr": 184,
+      "ref": "analysis/floral-stage105-mainland-ERA5-point-cue-docbias-screen-20261120",
+      "sha": "44d3e7b951652b889bde29d0f47728d2eac64447",
+      "base": "analysis/floral-stage104-interval-Austraits-mainland-source-20261120",
+      "title": "[Stage105 GLOBAL] First source-verified wind × floral cues on 33 mainland exploration regions, audit documentation confounding",
+      "selected_leaf": false
+    },
+    {
+      "pr": 183,
+      "ref": "analysis/floral-stage104-interval-Austraits-mainland-source-20261120",
+      "sha": "1ac8691cb4f8096a3c1245207e0253b37893568e",
+      "base": "analysis/floral-stage103-WFO-native-flower-size-intervals-20261120",
+      "title": "[Stage104 GLOBAL] Union original WFO 212 bounded floral-size reports with measured-source AusTraits 104 within mainland 72/37",
+      "selected_leaf": false
+    },
+    {
+      "pr": 182,
+      "ref": "analysis/floral-stage103-WFO-native-flower-size-intervals-20261120",
+      "sha": "7082d05bd79f9cd41187b7bccb6992373083f34b",
+      "base": "analysis/floral-stage102-wfo-size-extraction-quality-20261120",
+      "title": "[Stage103 GLOBAL] Recover original WFO flower diameter intervals and upper bounds instead of invented point values",
+      "selected_leaf": false
+    },
+    {
+      "pr": 181,
+      "ref": "analysis/floral-stage102-wfo-size-extraction-quality-20261120",
+      "sha": "949b09f4970b7ee3dd128a92792875098c10fe02",
+      "base": "analysis/floral-stage101-merged-diameter-mainland-source-support-20261119",
+      "title": "[Stage102 GLOBAL] Independently audit original WFO floral diameter text specificity and mainland holdout support",
+      "selected_leaf": false
+    },
+    {
+      "pr": 180,
+      "ref": "analysis/floral-stage101-merged-diameter-mainland-source-support-20261119",
+      "sha": "91c9eb34226709ef1c40ff20297518f2c296d4f0",
+      "base": "analysis/floral-stage100-original-WFO-flower-diameter-20261119",
+      "title": "[Stage101 GLOBAL] Exact WFO 237 textual flower-diameter × AusTraits 104 measured species union in 72/37 mainland source",
+      "selected_leaf": false
+    },
+    {
+      "pr": 179,
+      "ref": "analysis/floral-stage100-original-WFO-flower-diameter-20261119",
+      "sha": "a49e78656f085c928df2e8284a4753cbf6369cd6",
+      "base": "analysis/floral-stage99-species-holdout-leakage-source-audit-20261119",
+      "title": "[Stage100 GLOBAL] Recover original eFloras whole-flower diameter source phrases beyond AusTraits 104 species",
+      "selected_leaf": false
+    },
+    {
+      "pr": 178,
+      "ref": "analysis/floral-stage99-species-holdout-leakage-source-audit-20261119",
+      "sha": "c8e199da229b7ee8fae7ba7f830f814eceb5ff40",
+      "base": "analysis/floral-stage98-heldout-geographic-boundary-audit-20261119",
+      "title": "[Stage99 GLOBAL] Audit exact floral species and genus recurrence across 72/37 mainland spatial holdout",
+      "selected_leaf": false
+    },
+    {
+      "pr": 177,
+      "ref": "analysis/floral-stage98-heldout-geographic-boundary-audit-20261119",
+      "sha": "e369fa4e621cb7c321e5b30429e08480a7ad511d",
+      "base": "analysis/floral-stage97-ERA5-next25-mainland-20261119",
+      "title": "[Stage98 GLOBAL] Audit exact source TDWG3 88×37 mainland holdout boundary adjacency before spatial claims",
+      "selected_leaf": false
+    },
+    {
+      "pr": 176,
+      "ref": "analysis/floral-stage97-ERA5-next25-mainland-20261119",
+      "sha": "445cbaf398012bfb74696a48b741cb4efe8b07bc",
+      "base": "analysis/floral-stage96-mainland-scent-three-cue-source-support-20261119",
+      "title": "[Stage97 GLOBAL] Authentic 30-year ERA5-model strong-gust climate in next 25 frozen mainland regions",
+      "selected_leaf": false
+    },
+    {
+      "pr": 175,
+      "ref": "analysis/floral-stage96-mainland-scent-three-cue-source-support-20261119",
+      "sha": "89bd697d305528e767d0a19d720c067c0c1475b0",
+      "base": "analysis/floral-stage95-ERA5-1991-2020-climate-gust-pilot-20261119",
+      "title": "[Stage96 GLOBAL] Source-authenticated mainland flora fragrance positive/negative × three independent cue coverage",
+      "selected_leaf": false
+    },
+    {
+      "pr": 174,
+      "ref": "analysis/floral-stage95-ERA5-1991-2020-climate-gust-pilot-20261119",
+      "sha": "ac9af24112f2909cd4f14b77f8f9f738171109d6",
+      "base": "analysis/floral-stage94-continent-mainland-landmask-20261119",
+      "title": "[Stage95 GLOBAL] Original ERA5 1991–2020 strong-gust climatology across fixed mainland discovery blocks",
+      "selected_leaf": false
+    },
+    {
+      "pr": 173,
+      "ref": "analysis/floral-stage94-continent-mainland-landmask-20261119",
+      "sha": "fb227ccc17055d87c9ca4e4f0d62159b9af4af31",
+      "base": "analysis/floral-stage93-wfo-full-flora-scent-original-20261119",
+      "title": "[Stage94 GLOBAL] Audit true continental-mainland TDWG3 regions against independent Natural Earth landmass topology",
+      "selected_leaf": false
+    },
+    {
+      "pr": 172,
+      "ref": "analysis/floral-stage93-wfo-full-flora-scent-original-20261119",
+      "sha": "52eb409e5625218e0000c6c0dfecb93959ac379a",
+      "base": "analysis/floral-stage92-source-diameter-austraits-20261119",
+      "title": "[Stage93 GLOBAL] Original WFO eFloras botanical prose for independently evidenced floral fragrance",
+      "selected_leaf": false
+    },
+    {
+      "pr": 171,
+      "ref": "analysis/floral-stage92-source-diameter-austraits-20261119",
+      "sha": "2c2ecb4cc148c2218e413cbac19a001325476f12",
+      "base": "analysis/floral-stage91-three-cue-mainland-source-preflight-20261119",
+      "title": "[Stage92 GLOBAL] Recover authentic AusTraits flower diameter source support × mainland floral macro frame",
+      "selected_leaf": false
+    },
+    {
+      "pr": 170,
+      "ref": "analysis/floral-stage91-three-cue-mainland-source-preflight-20261119",
+      "sha": "62fe5fd28a2d3e4c1b7683c8fb5ca1afc175cf33",
+      "base": "analysis/floral-stage90-range-recurrence-independent-genera-20261119",
+      "title": "[Stage91 GLOBAL] Source-audit three independent flower cues and freeze mainland-only shared split",
+      "selected_leaf": false
+    },
+    {
+      "pr": 169,
+      "ref": "analysis/floral-stage90-range-recurrence-independent-genera-20261119",
+      "sha": "e95527a93353e81dbc98b5a3d307bc8d93ac37a9",
+      "base": "analysis/floral-stage89-GIFT32-independent-pollination-mode-geography-20261119",
+      "title": "[Stage90 GLOBAL] Independent native-range recurrence, source genus common support and spatial-mode robustness",
+      "selected_leaf": false
+    },
+    {
+      "pr": 168,
+      "ref": "analysis/floral-stage89-GIFT32-independent-pollination-mode-geography-20261119",
+      "sha": "aa0d8fb31a0efecab6fb991d3dd8f0109464557d",
+      "base": "analysis/floral-stage88-global-pollination-mode-matched-20261118",
+      "title": "[Stage89 GLOBAL] GIFT v3.2 independent 5,771 biotic/wind species × WCVP native floral spatial coverage",
+      "selected_leaf": false
+    },
+    {
+      "pr": 167,
+      "ref": "analysis/floral-stage88-global-pollination-mode-matched-20261118",
+      "sha": "30b81b16fc7dd76b086e13f59111abd22889c9fd",
+      "base": "analysis/floral-stage87-global-TDWG3-wind-bombus-20261118",
+      "title": "[Stage88 GLOBAL] Source-confirmed animal-vs-wind pollination classification × native plant spatial floras",
+      "selected_leaf": false
+    },
+    {
+      "pr": 166,
+      "ref": "analysis/floral-stage87-global-TDWG3-wind-bombus-20261118",
+      "sha": "5f02cb17e18c78bf9688d5de7238d933f6b1465e",
+      "base": "analysis/floral-stage86-dopi49-receptor-outcome-independent-20261118",
+      "title": "[Stage87 GLOBAL] Flower-signal biogeography from 59k NHM plant taxa × native WCVP TDWG3 and wind–Bombus geography",
+      "selected_leaf": false
+    },
+    {
+      "pr": 165,
+      "ref": "analysis/floral-stage86-dopi49-receptor-outcome-independent-20261118",
+      "sha": "d6bc89208e90eb822962f2b686cd0d1e9cbe6fb6",
+      "base": "analysis/floral-stage85-dopi50-apis-receptor-spectra-20261118",
+      "title": "[Stage86 MACRO] Real DoPI 49 age-comparable optical taxa: independent DOI-site/guild and effort feasibility",
+      "selected_leaf": false
+    },
+    {
+      "pr": 164,
+      "ref": "analysis/floral-stage85-dopi50-apis-receptor-spectra-20261118",
+      "sha": "17d51eaba9dfbb51b22f29618e1529915888636b",
+      "base": "analysis/floral-stage84-original-dopi-v2-coverage-20261118",
+      "title": "[Stage85 MACRO] Expand real Ohashi flower-age Apis far/near optical phenotypes from 28 to 50 DoPI-matched taxa",
+      "selected_leaf": false
+    },
+    {
+      "pr": 163,
+      "ref": "analysis/floral-stage84-original-dopi-v2-coverage-20261118",
+      "sha": "8c8a1be198018878a43bcef68fb79e42bdfdd8a9",
+      "base": "analysis/floral-stage83-receptor-guild-taxon-generalization-20261118",
+      "title": "[Stage84 MACRO] Source-authenticated DoPI v2 × Ohashi optical taxon coverage, independent-publication admission",
+      "selected_leaf": false
+    },
+    {
+      "pr": 162,
+      "ref": "analysis/floral-stage83-receptor-guild-taxon-generalization-20261118",
+      "sha": "cc6af349d64002dfc3db51c4122373d5db0061aa",
+      "base": "analysis/floral-stage82-species-independence-wind-gates-20261118",
+      "title": "[Stage83 MACRO] Real Apis far/near visual contrast × Bombus: 28-taxon label falsification and study independence",
+      "selected_leaf": false
+    },
+    {
+      "pr": 161,
+      "ref": "analysis/floral-stage82-species-independence-wind-gates-20261118",
+      "sha": "f03ca6b14b9d01b5ad03804692327091547e1a5f",
+      "base": "analysis/floral-stage81-ohashi-receptor-verified-species-20261118",
+      "title": "[Stage82 MACRO] 28-species trait permutation and 36-network wind × age-spectral independence audit",
+      "selected_leaf": false
+    },
+    {
+      "pr": 160,
+      "ref": "analysis/floral-stage81-ohashi-receptor-verified-species-20261118",
+      "sha": "b02c77d59217cd09d330445fd6b8a53a2d9d6171",
+      "base": "analysis/floral-stage80-sequential-cue-identifiability-20261118",
+      "title": "[Stage81] Audit original 219-species flower-age spectra for 28 strict EuPP matches; classify measured bee negatives",
+      "selected_leaf": false
+    },
+    {
+      "pr": 159,
+      "ref": "analysis/floral-stage80-sequential-cue-identifiability-20261118",
+      "sha": "bd63976162596982122d234c45f01f39fa6b7590",
+      "base": "analysis/floral-stage79-far-near-signals-original-overlap-20261118",
+      "title": "[Stage80 MACRO] Conditional far/near sensory cue routing, learning costs and wind landing: source co-measurement gates",
+      "selected_leaf": false
+    },
+    {
+      "pr": 158,
+      "ref": "analysis/floral-stage79-far-near-signals-original-overlap-20261118",
+      "sha": "fa61c81081238395bbd2958d93618e3954ae8644",
+      "base": "analysis/floral-bombus-strong-gust-extremes-stage78-20261118",
+      "title": "[Stage79 MACRO] Strong gust × ordered floral visual cues: 392 size networks, 9 age-change taxa, 28 spectral source taxa, study-level power gates",
+      "selected_leaf": false
+    },
+    {
+      "pr": 157,
+      "ref": "analysis/floral-bombus-strong-gust-extremes-stage78-20261118",
+      "sha": "e85e69931805ce91ea381f54097fd32aede7793a",
+      "base": "analysis/floral-bombus-visual-wind-climate-path-stage77-20261118",
+      "title": "[Stage78 MACRO] Strong GUST days (ERA5 >=15 m/s) × floral visual cue × Bombus, climate paths",
+      "selected_leaf": false
+    },
+    {
+      "pr": 156,
+      "ref": "analysis/floral-bombus-visual-wind-climate-path-stage77-20261118",
+      "sha": "6b74e07f0fa9f543de896eca34fa021bc049a857",
+      "base": "analysis/floral-continental-network-signal-macro-stage75-20261118",
+      "title": "[Stage77 MACRO] Floral visual signal × Bombus, wind and climate path-screen; source-verified 305-plant VOC data",
+      "selected_leaf": false
+    },
+    {
+      "pr": 155,
+      "ref": "analysis/floral-wcvp-native-europe-macro-guild-stage76-20261118",
+      "sha": "17d4530114962b342510793d9800b6d1efbd9be0",
+      "base": "analysis/floral-continental-network-signal-macro-stage75-20261118",
+      "title": "[Stage76 MACRO] WCVP native filter × 54 original guild studies weakens floral hue signal; DoPI validation",
+      "selected_leaf": true
+    },
+    {
+      "pr": 154,
+      "ref": "analysis/floral-continental-network-signal-macro-stage75-20261118",
+      "sha": "083e238e6f8eeda4bc2fceee4baa3145d857e331",
+      "base": "analysis/floral-unselected-guild-effort-stage71-20261117",
+      "title": "[Stage75 MACRO] 59k plant TEXT × 54 real guild studies: 424 cross-hue networks, bioregion/genus tests",
+      "selected_leaf": false
+    },
+    {
+      "pr": 153,
+      "ref": "analysis/floral-field-spectra-visitor-kent-dryad-web-stage74-20261117",
+      "sha": "144ffa30cfd8d5b7f2071081e934bec7283fc32d",
+      "base": "analysis/floral-dryad-original-site-optical-stage73-20261117",
+      "title": "[Stage74] Original 2021 UV-guide field experiment: 377 source visits, 27 pairs; Kent optical+visits files 403-gated",
+      "selected_leaf": true
+    },
+    {
+      "pr": 152,
+      "ref": "analysis/floral-dryad-original-site-optical-stage73-20261117",
+      "sha": "9dfcbade29432025c5759bf153564f413e761f9f",
+      "base": "analysis/floral-original-field-site-sensory-sources-stage72-20261117",
+      "title": "[Stage73] Official Dryad 6-file identities + real Wisconsin wind×visits: source year conflict and zero within-day wind variation",
+      "selected_leaf": false
+    },
+    {
+      "pr": 151,
+      "ref": "analysis/floral-original-field-site-sensory-sources-stage72-20261117",
+      "sha": "352e9d9927ee85ca40739e8d11fcc8cdf7c02ae4",
+      "base": "analysis/floral-unselected-guild-effort-stage71-20261117",
+      "title": "[Stage72] Original field multisensory network data: 41×168 raw visits, 40 VOC joins, source-access audit",
+      "selected_leaf": false
+    },
+    {
+      "pr": 150,
+      "ref": "analysis/floral-unselected-guild-effort-stage71-20261117",
+      "sha": "25b3b0393c784cd88a3a9fe5e13464ff05e019bf",
+      "base": "analysis/floral-wcvp-tdwg-native-site-stage70-20261117",
+      "title": "[Stage71] Corrected outcome-blind floral UV × observed bee networks: study heterogeneity eliminates positive sign",
+      "selected_leaf": false
+    },
+    {
+      "pr": 149,
+      "ref": "analysis/floral-wcvp-tdwg-native-site-stage70-20261117",
+      "sha": "16b7ba8fe5afa9d85d28f1d09101875d96799e74",
+      "base": "analysis/floral-euppollnet-corrected-real-visitor-stage69-20261117",
+      "title": "[Stage70] Official WCVP × TDWG field-native source audit: 73 primary vs 135 repaired-map sensitivity",
+      "selected_leaf": false
+    },
+    {
+      "pr": 148,
+      "ref": "analysis/floral-euppollnet-corrected-real-visitor-stage69-20261117",
+      "sha": "97f14cb3f6143a1e107c10e6b4ca3b0f3626b7be",
+      "base": "analysis/floral-nhm-literature-text-trait-gates-stage68-20261117",
+      "title": "[Stage69] Corrected 623k real EuPPollNet visits × 963 botanical TEXT taxa × 36 measured spectral taxa",
+      "selected_leaf": false
+    },
+    {
+      "pr": 147,
+      "ref": "analysis/floral-nhm-literature-text-trait-gates-stage68-20261117",
+      "sha": "85959890ef438eec3abd6538d6315429aaf04750",
+      "base": "analysis/floral-literature-database-macro-systematic-stage67-20261117",
+      "title": "[Stage68] Global botanical TEXT-only floral trait source: authenticated 59k-scale coverage and guild-match gates",
+      "selected_leaf": false
+    },
+    {
+      "pr": 146,
+      "ref": "analysis/floral-literature-database-macro-systematic-stage67-20261117",
+      "sha": "cbcb93803a512ff6a1af841df048368096494929",
+      "base": "analysis/floral-phenology-confirmed-open-flower-pilot-stage65-20261117",
+      "title": "[Stage67] Literature/public-database floral visual macro: 28-source searches, authentic UV and spectra, strict species overlap",
+      "selected_leaf": false
+    },
+    {
+      "pr": 145,
+      "ref": "analysis/floral-global-photo-colour-bee-hex-macro-stage66-20261117",
+      "sha": "df67ef7a934e2cf6186c953400ed452a5cf3b5b6",
+      "base": "analysis/floral-phenology-confirmed-open-flower-pilot-stage65-20261117",
+      "title": "[Stage66] Global macro: original 447,500 floral-colour photographs × 2,695 eligible modeled bee HEX cells with climate and species controls",
+      "selected_leaf": true
+    },
+    {
+      "pr": 144,
+      "ref": "analysis/floral-phenology-confirmed-open-flower-pilot-stage65-20261117",
+      "sha": "7acd01c46dad95f2a0ce70c394fc43c02bad0b23",
+      "base": "analysis/floral-original-photo-marking-pilot-stage64-20261117",
+      "title": "[Stage65] Original flowering-annotated CC flower images: corrected photo-ID overlap and three visible markings",
+      "selected_leaf": false
+    },
+    {
+      "pr": 143,
+      "ref": "analysis/floral-original-photo-marking-pilot-stage64-20261117",
+      "sha": "6c4a01e60db05941275ef400260d0fc3b5173ca6",
+      "base": "theory/floral-noisy-conditional-routeability-stage63-20261117",
+      "title": "[Stage64] Original CC flower photos: 17 licensed IDs, 8 pixels, 2 visible petal markings and 6 unscorable",
+      "selected_leaf": false
+    },
+    {
+      "pr": 142,
+      "ref": "theory/floral-noisy-conditional-routeability-stage63-20261117",
+      "sha": "bce993507da58bddefeeeb090352e72b22b00627",
+      "base": "analysis/floral-wind-backup-colony-odor-stage62-20261117",
+      "title": "[Stage63] Noisy Bayesian conditional flower cue-routing vs optimal fixed multisensory policy",
+      "selected_leaf": false
+    },
+    {
+      "pr": 141,
+      "ref": "analysis/floral-wind-backup-colony-odor-stage62-20261117",
+      "sha": "97c219ae5001aa20c34b36af0da909d629734d6d",
+      "base": "analysis/floral-prior-wind-visual-odor-2017-stage61-20261117",
+      "title": "[Stage62] Original Lawson 2017 shared-colony and odor-stratified wind/visual backup reanalysis",
+      "selected_leaf": false
+    },
+    {
+      "pr": 140,
+      "ref": "analysis/floral-prior-wind-visual-odor-2017-stage61-20261117",
+      "sha": "115a03fe0366c5ef8afd9aefc4fd60fdfb875ff8",
+      "base": "analysis/floral-voc-visible-photo-review-stage60-20261117",
+      "title": "[Stage61] Original 2017 windy odor–visual backup data, missing factorial interactions, and conditional-routing novelty gate",
+      "selected_leaf": false
+    },
+    {
+      "pr": 139,
+      "ref": "analysis/floral-voc-visible-photo-review-stage60-20261117",
+      "sha": "f1207d49f6dd19fb92fa1bf88f3d7f9463e07d71",
+      "base": "analysis/floral-voc-visual-accepted-overlap-stage59-20261117",
+      "title": "[Stage60] Authentic 80 VOC × FCP flower-photo species, 55 high-coverage visible-pattern review targets",
+      "selected_leaf": false
+    },
+    {
+      "pr": 138,
+      "ref": "analysis/floral-voc-visual-accepted-overlap-stage59-20261117",
+      "sha": "6273a440ef20a6000c25f32ecb9757bdf286084a",
+      "base": "analysis/floral-wind-scent-routeability-stage58-20261117",
+      "title": "[Stage59] Original 305-species VOC × 817 visual accepted-name overlap proves joint-data gap",
+      "selected_leaf": false
+    },
+    {
+      "pr": 137,
+      "ref": "analysis/floral-wind-scent-routeability-stage58-20261117",
+      "sha": "f8b972b3243dffa1f31b226353cc7d672b910470",
+      "base": "analysis/floral-environment-path-literature-stage57-20261117",
+      "title": "[Stage58] Wind × scent × vision: exact conditional sensory-routeability, authentic VOC sources, and staged pollination hypothesis",
+      "selected_leaf": false
+    },
+    {
+      "pr": 136,
+      "ref": "analysis/floral-environment-path-literature-stage57-20261117",
+      "sha": "3771408396a7b5954bc28a4d6b92ad3b9f9acde5",
+      "base": "analysis/floral-source-locality-spectra-stage56-20261117",
+      "title": "[Stage57] Shared environment × modelled Bombus confounding, 817-species visual-evidence atlas and source-traced literature screening",
+      "selected_leaf": false
+    },
+    {
+      "pr": 135,
+      "ref": "analysis/floral-source-locality-spectra-stage56-20261117",
+      "sha": "f15dc61c1b3f288c0b6902ec774a3a3cc45ee92c",
+      "base": "analysis/floral-congener-bombus-159-stage55-20261117",
+      "title": "[Stage56] Source-population identifiability and live FReD sample-location spectral database audit",
+      "selected_leaf": false
+    },
+    {
+      "pr": 134,
+      "ref": "analysis/floral-congener-bombus-159-stage55-20261117",
+      "sha": "ff694db69e6737a412878764ee1c2b0daf966669",
+      "base": "analysis/floral-multimodal-literature-atlas-stage54-20261116",
+      "title": "[Stage55] All 159 original measured UV plants × native-overlap congener Bombus HEX coverage audit",
+      "selected_leaf": false
+    },
+    {
+      "pr": 133,
+      "ref": "analysis/floral-multimodal-literature-atlas-stage54-20261116",
+      "sha": "8f87303a32685222994e9cc6e027d6da711dd654",
+      "base": "analysis/floral-native-range-checklist-stage53-20261116",
+      "title": "[Stage54] Multi-modal floral visual information atlas, 61 measured UV congeneric controls, colour-age spectra and wind accessibility",
+      "selected_leaf": false
+    },
+    {
+      "pr": 132,
+      "ref": "analysis/floral-temperate-uv-range-validation-stage52-20261116",
+      "sha": "c86e8443129fe498ac9f962db22434cf2023b856",
+      "base": "analysis/floral-2021-Cerrado-source-region-stage51-20261116",
+      "title": "[Stage52] Original UV plants × Bombus source guild share: positive pilot attenuates under genus and climate matching",
+      "selected_leaf": true
+    },
+    {
+      "pr": 131,
+      "ref": "analysis/floral-2021-Cerrado-source-region-stage51-20261116",
+      "sha": "a350b441b9c300c5c4f3fb2167318069b7f30891",
+      "base": "analysis/floral-gbif-plant-hex-pilot-stage50-20261116",
+      "title": "[Stage51] 71 measured UV plants rechecked within Brazilian source range and authentic bee HEXes",
+      "selected_leaf": false
+    },
+    {
+      "pr": 130,
+      "ref": "analysis/floral-gbif-plant-hex-pilot-stage50-20261116",
+      "sha": "cf84d8c7f97287934dbd4b788877d973ceeb51dc",
+      "base": "analysis/floral-literature-uv-taxonomic-atlas-stage49-20261116",
+      "title": "[Stage50] Real 60 literature UV species × original bee HEX geospatial pilot exposes source-region and climate confounding",
+      "selected_leaf": false
+    },
+    {
+      "pr": 129,
+      "ref": "analysis/floral-literature-uv-taxonomic-atlas-stage49-20261116",
+      "sha": "7f682baedc9ae9279da09e09e4188246e905ac6e",
+      "base": "analysis/floral-visible-guide-photo-candidate-stage48-20261116",
+      "title": "[Stage49] Literature-confirmed floral UV species registry: 121 source taxa and 111 GBIF accepted species keys",
+      "selected_leaf": false
+    },
+    {
+      "pr": 128,
+      "ref": "analysis/floral-visible-guide-photo-candidate-stage48-20261116",
+      "sha": "49464b26e2741caa035ad6ff6ddfafd8f6dd8807",
+      "base": "analysis/floral-uv-bombus-hex-feasibility-stage47-20261116",
+      "title": "[Stage48] Global 4,475-photo-species visual-guide candidate atlas, 58 textual-pattern leads and 8 UV references",
+      "selected_leaf": false
+    },
+    {
+      "pr": 127,
+      "ref": "analysis/floral-uv-bombus-hex-feasibility-stage47-20261116",
+      "sha": "63b81fdbc5e82fb39698593b81b8573b1917893c",
+      "base": "analysis/floral-visual-bombus-sdm-source-stage46-20261116",
+      "title": "[Stage47] Original UV plant study sites × global bee HEX model applicability and identification gate",
+      "selected_leaf": false
+    },
+    {
+      "pr": 126,
+      "ref": "analysis/floral-visual-bombus-sdm-source-stage46-20261116",
+      "sha": "94d147d86431f038e136d00feeb5c031a90a879a",
+      "base": "analysis/floral-visual-bombus-macro-stage45-20261116",
+      "title": "[Stage46] Reproduce 3,370-species bee model and map source-filtered Bombus predictions globally",
+      "selected_leaf": false
+    },
+    {
+      "pr": 125,
+      "ref": "analysis/floral-visual-bombus-macro-stage45-20261116",
+      "sha": "c5e170b7bc2c96e5f48d39580082590fbab4ad3e",
+      "base": "main",
+      "title": "[Stage45] Verified 80-taxon UV and 59,369-taxon floral visual atlas with Bombus macro design",
+      "selected_leaf": false
+    },
+    {
+      "pr": 124,
+      "ref": "analysis/floral-within-bee-trial-selection-stage44-20261116",
+      "sha": "a6f131431fa1356b97fb316d6e65e70aaa3853f7",
+      "base": "analysis/floral-selection-deletion-stage43-20261116",
+      "title": "[Stage44] Sharp within-bee original-trajectory selection bounds on the wind landing effect",
+      "selected_leaf": true
+    },
+    {
+      "pr": 123,
+      "ref": "analysis/floral-selection-deletion-stage43-20261116",
+      "sha": "edde60632e2c713a40a9db12ce84a1bc915cdefc",
+      "base": "analysis/floral-original-selection-stage42-20261116",
+      "title": "[Stage43] Exact whole-bee selection robustness and source denominator nonidentification",
+      "selected_leaf": false
+    },
+    {
+      "pr": 122,
+      "ref": "analysis/floral-original-selection-stage42-20261116",
+      "sha": "5ce70d0df5d03563d78d76ec06ee7fc1d5cf9cef",
+      "base": "analysis/floral-landing-preprocess-robustness-stage41-20261115",
+      "title": "[Stage42] Identify archived trial selection gap and verify wind effects within original flower conditions",
+      "selected_leaf": false
+    },
+    {
+      "pr": 121,
+      "ref": "analysis/floral-landing-preprocess-robustness-stage41-20261115",
+      "sha": "4f66a6b61f5c2bd53a045654c0bd080aba43967c",
+      "base": "analysis/floral-chang-matlab-selection-stage40-20261115",
+      "title": "[Stage41] Independently stress-test original bumblebee landing speeds across 6 preprocessing choices",
+      "selected_leaf": false
+    },
+    {
+      "pr": 120,
+      "ref": "analysis/floral-chang-matlab-selection-stage40-20261115",
+      "sha": "42d3cfc19b2968c0b6f6b442fdb63d0c46eb9641",
+      "base": "analysis/floral-wind-landing-kinematics-stage39-20261115",
+      "title": "[Stage40] Original bumblebee 3-D wind-landing refit: static floral landmark and 23 matched bees",
+      "selected_leaf": false
+    },
+    {
+      "pr": 119,
+      "ref": "analysis/floral-wind-landing-kinematics-stage39-20261115",
+      "sha": "ad74112c77fb8052480e0e3fabe32503065b2c47",
+      "base": "analysis/floral-wind-landing-independent-source-stage38-20261115",
+      "title": "[Stage39] Original bumblebee landing frames: 157 tracks, 95,153 rows, 3 usable 3-D markers",
+      "selected_leaf": false
+    },
+    {
+      "pr": 118,
+      "ref": "analysis/floral-wind-landing-independent-source-stage38-20261115",
+      "sha": "4ce76debd863608cbe7a7b94f13cdfa3031ad083",
+      "base": "analysis/floral-crall-date-multicluster-stage37-20261115",
+      "title": "[Stage38] Wind-attraction versus landing: original Chang trajectories and Goyal hourly-rate benchmark",
+      "selected_leaf": false
+    },
+    {
+      "pr": 117,
+      "ref": "analysis/floral-crall-date-multicluster-stage37-20261115",
+      "sha": "28555ca5632dec87cec8c9c5152515098f7bf564",
+      "base": "analysis/floral-crall-within-site-wind-stage36-20261115",
+      "title": "[Stage37] Crall original wind–bait association robust to day controls and two-way site/date clustering",
+      "selected_leaf": false
+    },
+    {
+      "pr": 116,
+      "ref": "analysis/floral-crall-within-site-wind-stage36-20261115",
+      "sha": "37e07f7f5a8920edfd1212a02a2cd8093d02fdb5",
+      "base": "analysis/floral-crall-zenodo-source-stage35-20261115",
+      "title": "[Stage36] Crall original 70-session wind-visitation refit, site-conditioned and source-audited",
+      "selected_leaf": false
+    },
+    {
+      "pr": 115,
+      "ref": "analysis/floral-crall-within-between-wind-stage36-20261115",
+      "sha": "245e23e24c22b4036409e4ffcf5fd7be0e605106",
+      "base": "analysis/floral-crall-zenodo-source-stage35-20261115",
+      "title": "[Stage36] Original 70-session orchid-bee wind reanalysis: within-site positive, across-site negative",
+      "selected_leaf": true
+    },
+    {
+      "pr": 114,
+      "ref": "analysis/floral-crall-zenodo-source-stage35-20261115",
+      "sha": "117208a9196a1b84d6267e1f240b8e084bdb1404",
+      "base": "theory/floral-wind-by-scent-interaction-stage34-20261115",
+      "title": "[Stage35] Retrieve original Crall wind–scent Zenodo data: 70 sessions, nine sites",
+      "selected_leaf": false
+    },
+    {
+      "pr": 113,
+      "ref": "theory/floral-wind-by-scent-interaction-stage34-20261115",
+      "sha": "023e48e40c98193507760a7b66a3ee8942478ecf",
+      "base": "analysis/floral-receiver-cognition-guild-stage33-20261115",
+      "title": "[Stage34] Floral scent × wind: distinguish greater detection interaction from net pollen benefit",
+      "selected_leaf": false
+    },
+    {
+      "pr": 112,
+      "ref": "analysis/floral-receiver-cognition-guild-stage33-20261115",
+      "sha": "6021e6aee16b1f153d691eaf45447c37e889ead0",
+      "base": "analysis/floral-uv-dryad-source-grain-stage32-20261115",
+      "title": "[Stage33] Pollinator cognition × wind-driven scent reach versus landing costs: exact route-value tests",
+      "selected_leaf": false
+    },
+    {
+      "pr": 111,
+      "ref": "analysis/floral-uv-dryad-source-grain-stage32-20261115",
+      "sha": "d390a90388bb982b9ef0dfb5b8e499ecd29b522c",
+      "base": "analysis/floral-uv-original-workbook-stage31-20261115",
+      "title": "[Stage32] UV guide original Dryad workbook source gate: HTTP 401, no effect extraction",
+      "selected_leaf": false
+    },
+    {
+      "pr": 110,
+      "ref": "analysis/floral-uv-original-workbook-stage31-20261115",
+      "sha": "60743b9dd70011ea28c8d5d792152fd54f87cdfb",
+      "base": "design/floral-route-value-evidence-map-stage30-20261115",
+      "title": "[Stage31] Floral display × scent × guide decision hierarchy with original FReD spectral pilot",
+      "selected_leaf": false
+    },
+    {
+      "pr": 109,
+      "ref": "design/floral-route-value-evidence-map-stage30-20261115",
+      "sha": "00701554422f682c6ae5848614b97c5a06592c47",
+      "base": "analysis/bee-impossible-randomization-identification-stage29-20261115",
+      "title": "[Stage30] Floral signals as decision routing: sourced evidence map and phase-specific meta/macro protocol",
+      "selected_leaf": false
+    },
+    {
+      "pr": 107,
+      "ref": "analysis/bee-impossible-randomization-identification-stage29-20261115",
+      "sha": "ff7acca609b1baa1f9f8b85a6525aaa3b20318d7",
+      "base": "analysis/bee-impossible-no-cue-source-qa-stage28-20261115",
+      "title": "[Stage29] Immutable author-trial audit: impossible no-cue 20.7% remains source-unidentified",
+      "selected_leaf": false
+    },
+    {
+      "pr": 106,
+      "ref": "analysis/bee-impossible-no-cue-source-qa-stage28-20261115",
+      "sha": "08227a7b726a9be43190f581b46e822dd9193528",
+      "base": "analysis/bee-estimand-contamination-stage27-20261115",
+      "title": "[Stage28] Below-chance unqueried Impossible accuracy flags missing target-side provenance",
+      "selected_leaf": false
+    },
+    {
+      "pr": 105,
+      "ref": "analysis/bee-estimand-contamination-stage27-20261115",
+      "sha": "0dd350ee8d12beabc56dfa5d584630b9b8e477bd",
+      "base": "analysis/bee-author-data-request-semantics-stage26-20261115",
+      "title": "[Stage27] Published bee-trial pooled information flag attenuates voluntary-query gradient",
+      "selected_leaf": false
+    },
+    {
+      "pr": 104,
+      "ref": "analysis/bee-author-data-request-semantics-stage26-20261115",
+      "sha": "bc28ba5a161939405a866b7b5948d8c628b8f0ae",
+      "base": "design/bee-original-source-confidence-gate-stage25-20261115",
+      "title": "[Stage26] Public bee-trial source audit separates free cue exposure from animal-paid requests",
+      "selected_leaf": false
+    },
+    {
+      "pr": 103,
+      "ref": "design/bee-original-source-confidence-gate-stage25-20261115",
+      "sha": "3ad994d2098f5954965512ff11e49a74a3e4c458",
+      "base": "theory/bee-robust-8d-rectangle-stage24-20261115",
+      "title": "[Stage25] Original bee-source class-rate confidence gate with strict biological no-go",
+      "selected_leaf": false
+    },
+    {
+      "pr": 102,
+      "ref": "theory/bee-robust-8d-rectangle-stage24-20261115",
+      "sha": "78a58e5cb97eec185ee0fccd69070399c374f9ce",
+      "base": "theory/bee-exact-cost-window-stage23-20261115",
+      "title": "[Stage24] Exact uniform contingent-information advantage across eight uncertain parameters",
+      "selected_leaf": false
+    },
+    {
+      "pr": 101,
+      "ref": "theory/bee-exact-cost-window-stage23-20261115",
+      "sha": "3872ed68dda5f115b628cf7e23a55c5beb146d79",
+      "base": "theory/bee-asymmetric-leaf-errors-stage22-20261114",
+      "title": "[Stage23] Exact intermediate cost window for contingent information-source choice",
+      "selected_leaf": false
+    },
+    {
+      "pr": 100,
+      "ref": "theory/bee-asymmetric-leaf-errors-stage22-20261114",
+      "sha": "2c027624ecd4de8cb7ceebe0c42b6a3d783ff934",
+      "base": "theory/bee-noisy-leaf-channel-stage21-20261112",
+      "title": "[Stage22] Exact four-class paid-cue recognition errors determine contingent query value",
+      "selected_leaf": false
+    },
+    {
+      "pr": 99,
+      "ref": "theory/bee-noisy-leaf-channel-stage21-20261112",
+      "sha": "975ed5e562e74c3c7bb994166fcaac7380d71764",
+      "base": "theory/bee-asymmetric-root-errors-stage20-20261112",
+      "title": "[Stage21] Exact paid cue-readout reliability threshold and blinded per-bit pilot gate",
+      "selected_leaf": false
+    },
+    {
+      "pr": 98,
+      "ref": "theory/bee-asymmetric-root-errors-stage20-20261112",
+      "sha": "4009e32e78f064fb6be5d2b4aec7fedca9c07f3e",
+      "base": "theory/bee-noisy-root-threshold-stage19-20261112",
+      "title": "[Stage20] Exact two-class root-recognition criterion and per-colony pilot source gate",
+      "selected_leaf": false
+    },
+    {
+      "pr": 97,
+      "ref": "theory/bee-noisy-root-threshold-stage19-20261112",
+      "sha": "7047307e260d993443ead41f81021b6ad2a5a361",
+      "base": "theory/bee-state-dependent-stop-stage18-20261111",
+      "title": "[Stage19] Exact root-cue recognition threshold for contingent query value",
+      "selected_leaf": false
+    },
+    {
+      "pr": 96,
+      "ref": "theory/bee-state-dependent-stop-stage18-20261111",
+      "sha": "28f00378d7ea733227a8be3dcc55f66a6911119a",
+      "base": "design/bee-optional-first-query-stage17-20261111",
+      "title": "[Stage18] Exact branch-dependent stop/query topology with prior bee source audit",
+      "selected_leaf": false
+    },
+    {
+      "pr": 95,
+      "ref": "design/bee-optional-first-query-stage17-20261111",
+      "sha": "8ffaa56c643e6ee61fabe7a0a9acd828e5a1572d",
+      "base": "theory/bee-query-value-stage16-20261111",
+      "title": "[Stage17] Voluntary SKIP or U/V conditional source requests across three query-cost tiers",
+      "selected_leaf": false
+    },
+    {
+      "pr": 94,
+      "ref": "theory/bee-query-value-stage16-20261111",
+      "sha": "df96aa54ca78f34846e58c7f6995c56c365aa0c1",
+      "base": "design/bee-self-directed-query-stage15-20261111",
+      "title": "[Stage16] Exact root-noise and information-cost frontier with mandatory vs optional querying",
+      "selected_leaf": false
+    },
+    {
+      "pr": 93,
+      "ref": "design/bee-self-directed-query-stage15-20261111",
+      "sha": "bf586b3458f00acf64980dfb3c20ab26f62cd230",
+      "base": "design/bee-cue-order-recency-control-20261030",
+      "title": "[Stage15] Test genuinely self-selected contingent information requests versus precommitment",
+      "selected_leaf": false
+    },
+    {
+      "pr": 92,
+      "ref": "design/bee-cue-order-recency-control-20261030",
+      "sha": "ccd53be99e08fac01b51ab05e028a8ee2c91ecfd",
+      "base": "design/bee-cue-order-wind-factorial-20261029",
+      "title": "[Stage14] Match last cue recency in prospective order × wind bee experiment (synthetic only)",
+      "selected_leaf": false
+    },
+    {
+      "pr": 91,
+      "ref": "analysis/bee-social-cue-sequences-20261030",
+      "sha": "c332911fc0b2a51d05abbb81ee1a119d14ca0762",
+      "base": "main",
+      "title": "[Stage13] Original 57-bee social-cue visitation order does not exceed marginal-preserving null",
+      "selected_leaf": true
+    },
+    {
+      "pr": 90,
+      "ref": "analysis/wind-community-mode-stage12-20261030",
+      "sha": "cb4239ed477d4432838fe6166dca8ebca78db39a",
+      "base": "analysis/wind-reward-stage11-20261030",
+      "title": "[Stage12] Test wind × co-survey heterospecific composition on actual honeybee flight/walk choices",
+      "selected_leaf": true
+    },
+    {
+      "pr": 89,
+      "ref": "analysis/wind-reward-stage11-20261030",
+      "sha": "3f6c57fbd83f65e2ae69c993042aa95de998584f",
+      "base": "analysis/bee-wind-trajectory-20261029",
+      "title": "[Stage11] Independent floral reward does not establish wind-response buffering",
+      "selected_leaf": false
+    },
+    {
+      "pr": 88,
+      "ref": "analysis/bee-wind-trajectory-20261029",
+      "sha": "3ffb0030b3653ed22f0a00ac6cb46e7608b0a1d4",
+      "base": "main",
+      "title": "[Movement Stage 10] Original 3D bee trajectories bound directional transfer under wind",
+      "selected_leaf": false
+    },
+    {
+      "pr": 87,
+      "ref": "analysis/bee-direction-history-control-20261029",
+      "sha": "478a559a213ad44eaac40f7270ea4ddcf685f04e",
+      "base": "analysis/bee-multiarray-crosslayout-20261029",
+      "title": "[Behavior Stage 9b] Challenge external direction transfer with train-only bee route history",
+      "selected_leaf": true
+    },
+    {
+      "pr": 86,
+      "ref": "analysis/bee-cross-colony-transfer-20261029",
+      "sha": "a93541dea6192d29009b84315a9f9c6b487fd54a",
+      "base": "analysis/bee-trip-conditioned-history-null-20261028",
+      "title": "[Behavior Stage 9] Donor-colony flower-orientation effects transfer, fine visit-order law does not",
+      "selected_leaf": true
+    },
+    {
+      "pr": 85,
+      "ref": "design/bee-cue-order-wind-factorial-20261029",
+      "sha": "0f4fc450a56c0b54edd7d78211c2b51616ef9c63",
+      "base": "main",
+      "title": "[Experiment Stage 9] Validated prospective cue-order × wind randomized bee protocol (NO empirical animals)",
+      "selected_leaf": false
+    },
+    {
+      "pr": 84,
+      "ref": "analysis/bee-multiarray-crosslayout-20261029",
+      "sha": "d3e7ee90836559facc0b0aef17ba511b100fb7d7",
+      "base": "main",
+      "title": "[Behavior Stage 9] External frozen direction rule predicts flower choices across three independent layouts",
+      "selected_leaf": false
+    },
+    {
+      "pr": 83,
+      "ref": "analysis/bee-trip-conditioned-history-null-20261028",
+      "sha": "69fc50eaf930fbe0cbbcfa21216f33845c3b8d53",
+      "base": "analysis/bee-cambridge-floral-biomechanics-20261028",
+      "title": "[Behavior Stage 8b] Within-bout controls leave small orientation-order prediction; previous drinking null",
+      "selected_leaf": false
+    },
+    {
+      "pr": 82,
+      "ref": "analysis/bee-cambridge-floral-biomechanics-20261028",
+      "sha": "f0b463e13235c6ddaab536c7de6ebbe762558df2",
+      "base": "main",
+      "title": "[Behavior Stage 8] Independent 3-colony bee visit history predicts flower orientation; prior-drink increment weak",
+      "selected_leaf": false
+    },
+    {
+      "pr": 81,
+      "ref": "analysis/bee-multicolony-robotic-flowers-20261028",
+      "sha": "1e0178f365a5db38abe49af0dac8a4eda0a2e2a5",
+      "base": "analysis/bee-turn-inertia-vs-history-20261028",
+      "title": "[Movement Stage 7b] Audit independent 18-colony robotic-flower visitation events",
+      "selected_leaf": true
+    },
+    {
+      "pr": 80,
+      "ref": "analysis/bee-moving-flower-kinematics-20261028",
+      "sha": "893bbdabe1dbdad272440c73fc145d35daa17d00",
+      "base": "analysis/bee-turn-inertia-vs-history-20261028",
+      "title": "[Movement Stage 7] Audit independent two-hive 728-track moving-flower kinematics",
+      "selected_leaf": true
+    },
+    {
+      "pr": 79,
+      "ref": "analysis/bee-turn-inertia-vs-history-20261028",
+      "sha": "c9c9756eadc3e2fe141817d38ada0303b4a83601",
+      "base": "analysis/bee-spatial-geometric-baseline-20261028",
+      "title": "[Behavior Stage 6] Separate endpoint turn direction from prior-flower route history",
+      "selected_leaf": false
+    },
+    {
+      "pr": 78,
+      "ref": "analysis/bee-spatial-geometric-baseline-20261028",
+      "sha": "d86b4088d7d62604fb73a178da9e5dfb38c0eb21",
+      "base": "analysis/bee-behavior-route-sequences-20261028",
+      "title": "[Behavior Stage 5] Distinguish flower geometry from individual bee route-order predictability",
+      "selected_leaf": false
+    },
+    {
+      "pr": 77,
+      "ref": "analysis/bee-behavior-route-sequences-20261028",
+      "sha": "698ca9198538c65829f4066b6ae9ba68285f8192",
+      "base": "main",
+      "title": "[Behavior Stage 4] Audit original individually tagged bumblebee flower visitation sequences",
+      "selected_leaf": false
+    },
+    {
+      "pr": 76,
+      "ref": "analysis/poms-pan-family-composition-20261028",
+      "sha": "e173c4e4e53ac3ad92b2aec7cc8617f3f8d32da0",
+      "base": "analysis/poms-pan-flower-availability-20261027",
+      "title": "[Macro Stage 3g] Test source-defined flowering-family composition beyond Pan richness",
+      "selected_leaf": true
+    },
+    {
+      "pr": 75,
+      "ref": "analysis/poms-pan-flower-availability-20261027",
+      "sha": "c47850f817c0245d16c68e84f04f0f4b442f50c5",
+      "base": "analysis/poms-flower-structure-interaction-20261026",
+      "title": "[Macro Stage 3f] Audit joint PoMS pan-trap flowering inventory and FIT survey linkage",
+      "selected_leaf": false
+    },
+    {
+      "pr": 74,
+      "ref": "analysis/poms-flower-structure-interaction-20261026",
+      "sha": "00509660634df438d3fe8b23ca6d607ab037d529",
+      "base": "analysis/poms-stage3d-clock-recorder-20261026",
+      "title": "[Macro Stage 3e] Test wind × floral structure modification of pollinator-guild composition",
+      "selected_leaf": false
+    },
+    {
+      "pr": 73,
+      "ref": "analysis/poms-stage3d-clock-recorder-20261026",
+      "sha": "a68ba256d4fd2c7f87a393e99b97635787ca17cf",
+      "base": "analysis/poms-zero-inclusive-20261026",
+      "title": "[Macro Stage 3d] Audit wind–guild effect against clock time and recorder effects",
+      "selected_leaf": false
+    },
+    {
+      "pr": 72,
+      "ref": "analysis/poms-zero-inclusive-20261026",
+      "sha": "11b419119fd41719e9d1078c07be5b9602b40252",
+      "base": "analysis/macro-community-day-20261026",
+      "title": "[Macro Stage 3] Source-verified PoMS wind filters in overall visits and guild composition",
+      "selected_leaf": false
+    },
+    {
+      "pr": 71,
+      "ref": "analysis/macro-community-day-20261026",
+      "sha": "6c8ca0f8c092771f4161eea6fc8f65f7e47fdbaa",
+      "base": "analysis/macro-resource-time-20261019",
+      "title": "[Macro Stage 2] Separate community-wide phenology from visitor-specific time structure",
+      "selected_leaf": false
+    },
+    {
+      "pr": 70,
+      "ref": "analysis/macro-resource-time-20261019",
+      "sha": "32b5de1d148704cb60de677a2f8c71b47549ac3e",
+      "base": "main",
+      "title": "[Macro data] Test temporal partner partitioning across all OIK-07303 sources",
+      "selected_leaf": false
+    },
+    {
+      "pr": 69,
+      "ref": "analysis/macro-cue-architecture-stage0-20261018",
+      "sha": "286dc617dc4ecaa3524f742a7e14125046705b85",
+      "base": "main",
+      "title": "[Macro ecology] Audit 30-study raw visitation data against matched cue-topology predictions",
+      "selected_leaf": true
+    },
+    {
+      "pr": 68,
+      "ref": "analysis/topology-versus-opportunity-value-20261011",
+      "sha": "b62586465e7a0e9fec4acccdf037b22457a7bde3",
+      "base": "main",
+      "title": "Audit ecological routing: topology, deadlines, guessing and fair comparators",
+      "selected_leaf": true
+    },
+    {
+      "pr": 67,
+      "ref": "theory/opportunity-fitness-process-v1",
+      "sha": "740093821d8b6309c3d70a22dfa2eab97395799a",
+      "base": "main",
+      "title": "Derive sharp evolutionary limits of adaptive routing",
+      "selected_leaf": false
+    },
+    {
+      "pr": 65,
+      "ref": "revision/rewiring-prospective-test-v1",
+      "sha": "44d6458236870e762398593773c9128d4ed5a77a",
+      "base": "main",
+      "title": "[V5 empirical bridge] Network-response validity + direct routeability experiment",
+      "selected_leaf": true
+    },
+    {
+      "pr": 64,
+      "ref": "submission/tpb-routing-paper-v1",
+      "sha": "3eab9100d6df44cc7fe44a1b02b2e28f29e1bad5",
+      "base": "freeze/routing-paper-submission-candidate-v1",
+      "title": "[Routing paper] Prepare TPB editorial submission surface",
+      "selected_leaf": false
+    },
+    {
+      "pr": 63,
+      "ref": "submission/tpb-routing-v1",
+      "sha": "5b24f7701be2c021b5666efd4043eca280a2ef82",
+      "base": "freeze/routing-paper-submission-candidate-v1",
+      "title": "[Routing paper] Prepare TPB submission surface",
+      "selected_leaf": false
+    },
+    {
+      "pr": 62,
+      "ref": "submission/routing-paper-tpb-v1",
+      "sha": "dd69df700517e215a674a1568d8f12d3e076a0eb",
+      "base": "freeze/routing-paper-submission-candidate-v1",
+      "title": "[Routing paper] Assemble TPB submission package v1",
+      "selected_leaf": false
+    },
+    {
+      "pr": 61,
+      "ref": "figures/routing-paper-v2-self-contained",
+      "sha": "68caf51d4ec908f54dca6bd773b491769239a252",
+      "base": "freeze/routing-paper-integrated-v1-self-contained",
+      "title": "[Routing paper] Freeze validated Figures 1–3 and submission candidate",
+      "selected_leaf": false
+    },
+    {
+      "pr": 60,
+      "ref": "manuscript/routing-paper-integrated-v1",
+      "sha": "1205ab8b16ce93e8a473bf87907ac4fcb8c92bc7",
+      "base": "freeze/routing-paper-manuscript-v0",
+      "title": "[Routing paper] Assemble integrated TPB-style manuscript v0",
+      "selected_leaf": false
+    },
+    {
+      "pr": 59,
+      "ref": "review/routing-paper-collision-and-tpb-v1",
+      "sha": "cd4a39aefa927e4f3106641441ec78b7d3ea7970",
+      "base": "freeze/routing-paper-manuscript-v0",
+      "title": "[Routing paper review] Freeze collision ledger and TPB submission gate",
+      "selected_leaf": false
+    },
+    {
+      "pr": 58,
+      "ref": "theory/routing-stationary-majority-threshold",
+      "sha": "c49876d53ab0684b01ac0d264bc843b7aa6a37fd",
+      "base": "theory/routing-sharp-modal-corollaries",
+      "title": "[Side theory] Add exact stationary-majority threshold",
+      "selected_leaf": false
+    },
+    {
+      "pr": 57,
+      "ref": "manuscript/routing-layer-selection-v1",
+      "sha": "b01c34b51f0a4a7740e8e3e85fe6b9d6dca4d3eb",
+      "base": "theory/routing-stationary-majority-threshold",
+      "title": "[Routing paper] Build isolated second-paper manuscript spine",
+      "selected_leaf": false
+    },
+    {
+      "pr": 55,
+      "ref": "theory/routing-sharp-modal-corollaries",
+      "sha": "9a70ad3afa00eb0f92980c7d9c12cdccf3750992",
+      "base": "fix/pr26-exact-rational-type-errors",
+      "title": "[Side theory] Sharpen routing aggregate-layer modality threshold",
+      "selected_leaf": false
+    },
+    {
+      "pr": 54,
+      "ref": "theory/routing-second-paper-novelty-boundary",
+      "sha": "5de3acff8f9982d3726fc30cdd081700c61abfe8",
+      "base": "theory/routing-reversible-mutation-certificate",
+      "title": "[Theory governance] Freeze routing second-paper novelty boundary",
+      "selected_leaf": false
+    },
+    {
+      "pr": 53,
+      "ref": "fix/pr26-exact-rational-type-errors",
+      "sha": "a1e65908ffc00a8c9483b0fc233fde145adc874c",
+      "base": "theory/routing-reversible-mutation-certificate",
+      "title": "[Review fix] Reject float inputs in exact routing arithmetic",
+      "selected_leaf": false
+    },
+    {
+      "pr": 52,
+      "ref": "planning/aedes-compound-resynthesis-v1",
+      "sha": "f36c1bf975c40896b480da3462cc847846d4ab59",
+      "base": "freeze/aedes-assay-readiness-v1",
+      "title": "[Planning] Add reproducible Zeledon compound-resynthesis gate",
+      "selected_leaf": false
+    },
+    {
+      "pr": 51,
+      "ref": "planning/aedes-assay-readiness-v1",
+      "sha": "ff385d8989a518fad7ec545814a8a22c6e43e0c1",
+      "base": "freeze/aedes-execution-readiness-v1",
+      "title": "[Planning] Freeze Aedes Phase 1/2 assay replication SOPs",
+      "selected_leaf": false
+    },
+    {
+      "pr": 50,
+      "ref": "planning/aedes-domestic-lvp-route-v1",
+      "sha": "0537308f17aab31c8464757642a5498f3263c33a",
+      "base": "freeze/aedes-execution-readiness-v1",
+      "title": "[Planning] Resolve domestic Liverpool pedigree route for Aedes execution",
+      "selected_leaf": false
+    },
+    {
+      "pr": 48,
+      "ref": "planning/aedes-materials-readiness-v1",
+      "sha": "35c5f089ef45a580d5783bc4e554308e8e173f0e",
+      "base": "freeze/aedes-execution-planning-v1",
+      "title": "[Planning] Audit Aedes material acquisition readiness",
+      "selected_leaf": false
+    },
+    {
+      "pr": 47,
+      "ref": "planning/aedes-causal-experiment-feasibility-v1",
+      "sha": "8d2992f9533070a856b91e7b7c823dd22dd0aaa6",
+      "base": "freeze/aedes-pre-data-admission-v1",
+      "title": "[Planning] Stage Aedes causal routing feasibility after pre-data freeze",
+      "selected_leaf": false
+    },
+    {
+      "pr": 46,
+      "ref": "analysis/evoTS-moving-optimum-audit",
+      "sha": "d02db26658c4e7113364d088659072fbd6a363fa",
+      "base": "theory/ou-congruence-gate",
+      "title": "Audit what trait-only OU likelihoods identify causally",
+      "selected_leaf": false
+    },
+    {
+      "pr": 35,
+      "ref": "biology/aedes-gonotrophic-finite-task",
+      "sha": "b5949dab3709e11d89eff745414ce56aed24a03f",
+      "base": "main",
+      "title": "[Biology qualification] Predeclare Aedes gonotrophic q=1 finite task",
+      "selected_leaf": false
+    },
+    {
+      "pr": 34,
+      "ref": "biology/celegans-genotype-policy-qualification",
+      "sha": "8443111720ad5596673517bc579dfc96f006a99e",
+      "base": "main",
+      "title": "[Biology qualification] Screen C. elegans state-dependent chemosensation",
+      "selected_leaf": false
+    },
+    {
+      "pr": 33,
+      "ref": "theory/downstream-population-nonidentifiability-ceiling",
+      "sha": "6f4b362a16fef68dbdb3e75b1a573b7f5d2d634b",
+      "base": "theory/routing-rate-scale-nonidentifiability",
+      "title": "[Side theory] Close downstream population nonidentifiability ceiling",
+      "selected_leaf": false
+    },
+    {
+      "pr": 32,
+      "ref": "theory/routing-rate-scale-nonidentifiability",
+      "sha": "76cbe5095e3b1882ed0f383666a515a01846de6b",
+      "base": "theory/routing-stationary-nonidentifiability",
+      "title": "[Side theory] Separate absolute mutation-rate scale from phase occupancy",
+      "selected_leaf": false
+    },
+    {
+      "pr": 29,
+      "ref": "theory/routing-stationary-nonidentifiability",
+      "sha": "7b8cb0a38b4ad08cb8a44b3672c9caa87260c0df",
+      "base": "theory/routing-reversible-mutation-certificate",
+      "title": "[Side theory] Prove stationary phase nonidentifiability under fixed gain-path support",
+      "selected_leaf": false
+    },
+    {
+      "pr": 26,
+      "ref": "theory/routing-reversible-mutation-certificate",
+      "sha": "1bb628338b783ca6a5465048741941bb2521c259",
+      "base": "theory/routing-representation-dependence",
+      "title": "[Side theory] Add reversible mutation representation certificate",
+      "selected_leaf": false
+    },
+    {
+      "pr": 24,
+      "ref": "theory/routing-representation-dependence",
+      "sha": "0cd6e151ce8c0de9109bada4b6a1e003b03e2cb7",
+      "base": "theory/routing-origin-fixation-selection",
+      "title": "[Side theory] Prove exact routing representation dependence",
+      "selected_leaf": false
+    },
+    {
+      "pr": 20,
+      "ref": "theory/routing-origin-fixation-selection",
+      "sha": "d93bc21ecc224a9e495858219aa93f31207f3576",
+      "base": "theory/routing-full-target-mesoscopic",
+      "title": "[Side theory] Add finite-population routing origin-fixation selection",
+      "selected_leaf": false
+    },
+    {
+      "pr": 18,
+      "ref": "theory/routing-full-target-mesoscopic",
+      "sha": "adce40d68d306b7f904929aba03ace44d211fbb3",
+      "base": "theory/routing-neutral-plateau-dynamics",
+      "title": "[Side theory] Add exact full-target routing mesoscopic dynamics",
+      "selected_leaf": false
+    },
+    {
+      "pr": 17,
+      "ref": "theory/routing-neutral-plateau-dynamics",
+      "sha": "1fbd399956f843a03ef5149d15351e99065b03c7",
+      "base": "theory/local-routing-mutation-accessibility",
+      "title": "[Side theory] Add exact neutral-plateau first-gain dynamics",
+      "selected_leaf": false
+    },
+    {
+      "pr": 15,
+      "ref": "theory/local-routing-mutation-accessibility",
+      "sha": "c0c2bf544bd8c8cf53058116931afee2d654441d",
+      "base": "main",
+      "title": "[Side theory] Add local routing-mutation accessibility theorem",
+      "selected_leaf": false
+    },
+    {
+      "pr": 14,
+      "ref": "theory/reachability-admissibility-synthesis",
+      "sha": "51267acb4464210aea8b1e77465e5af8d09c0de4",
+      "base": "main",
+      "title": "[Side theory] Synthesize reachability and admissibility gates across source models",
+      "selected_leaf": false
+    }
+  ]
+}
