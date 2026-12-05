@@ -1,0 +1,1351 @@
+{
+  "repository": "zuizui0223/adaptive-gain",
+  "run_id": 47470219090,
+  "job_id": 145516714308,
+  "log_marker": "STAGE163_RESULT",
+  "artifact_id": 15911266709,
+  "reported_artifact_zip_sha256": "97df16432c9a3e7c5cbdd1dd72cc99af94dc1e360d53f1df25173a1c9bb0e815",
+  "artifact_zip_bytes_independently_downloaded": false,
+  "scope": "Source run aggregate from completed job log, not independent evidence",
+  "result": {
+    "source_pins": {
+      "15585893260": "b7ad878b64bf24f569acb77469fe3f69935aff28b727ee1b980262774b5fa3d7",
+      "15823589589": "81b93ad798166140d02e6662510b774897c29cf9e4a39ef39a70485e9f9e8c4e",
+      "14595854235": "95fb60fa049ed4e79673e1f1dc12aaddb97f5fadd1dc27f905d31dd25b8cfe90",
+      "14420920043": "4c0ab25596078be4b2aa35a254e42695fd260e1720864e173970aac8aa7db83a",
+      "15825989462": "9e1ccc3ee29314f312cbc31ed53c9762870e5a4a5a1ca3bd2b9f8dc39c55f646"
+    },
+    "excluded_holdout_ids": 37,
+    "nonholdout_direct_rows": 52741,
+    "nonholdout_regions": 142,
+    "stress_species": [
+      "apis cerana",
+      "apis mellifera",
+      "bombus impatiens",
+      "bombus terrestris"
+    ],
+    "separately_tested_visual_and_olfactory_species": [
+      "apis mellifera",
+      "bombus terrestris"
+    ],
+    "scopes": {
+      "all_direct": {
+        "all": {
+          "regions": 142,
+          "plant_region_rosters": 5367,
+          "distinct_links": 19428,
+          "bee_species": 1388,
+          "plant_species": 1955,
+          "known_species_observed": 4,
+          "related_species_observed": 111,
+          "link_fraction_known": 0.1703726580193535,
+          "link_fraction_related": 0.48641136504014826,
+          "link_fraction_both_domains": 0.10634136298126415,
+          "plant_region_equal": {
+            "partners": 3.619899385131358,
+            "known_partners": 0.6167318800074529,
+            "genus_partners": 1.7607602012297372,
+            "both_domains_partners": 0.3849450344699087,
+            "known_any": 0.48854108440469535,
+            "known_only": 0.14495994037637414,
+            "mixed": 0.34358114402832124,
+            "unknown_only": 0.5114589155953047,
+            "genus_any": 0.7441773802869387,
+            "genus_only": 0.3927706353642631,
+            "both_domains_any": 0.3454443823365008,
+            "known_fraction": 0.24768846245095014,
+            "genus_fraction": 0.5620273362699212,
+            "both_domains_fraction": 0.14370859137794081
+          },
+          "region_equal": {
+            "partners": 2.149832211319963,
+            "known_partners": 0.42696087466498833,
+            "genus_partners": 1.0534293770008825,
+            "both_domains_partners": 0.3284413990642476,
+            "known_any": 0.3795047991648407,
+            "known_only": 0.19403927627051698,
+            "mixed": 0.18546552289432366,
+            "unknown_only": 0.6204952008351591,
+            "genus_any": 0.6430901776879995,
+            "genus_only": 0.45354437202719045,
+            "both_domains_any": 0.3096315795873771,
+            "known_fraction": 0.25954920599397835,
+            "genus_fraction": 0.5439263068925517,
+            "both_domains_fraction": 0.20570841187653965
+          },
+          "known_species_counts": {
+            "apis mellifera": 1661,
+            "bombus impatiens": 1219,
+            "bombus terrestris": 405,
+            "apis cerana": 25
+          },
+          "leave_one_known_species_out_lost_rosters": {
+            "apis cerana": 21,
+            "apis mellifera": 973,
+            "bombus impatiens": 747,
+            "bombus terrestris": 193
+          },
+          "known_reach_partition": {
+            "only_known": 778,
+            "mixed": 1844,
+            "no_known": 2745
+          }
+        },
+        "NHM_hue": {
+          "regions": 114,
+          "plant_region_rosters": 1436,
+          "distinct_links": 4386,
+          "bee_species": 823,
+          "plant_species": 639,
+          "known_species_observed": 4,
+          "related_species_observed": 83,
+          "link_fraction_known": 0.1826265389876881,
+          "link_fraction_related": 0.43365253077975374,
+          "link_fraction_both_domains": 0.1124031007751938,
+          "plant_region_equal": {
+            "partners": 3.054317548746518,
+            "known_partners": 0.557799442896936,
+            "genus_partners": 1.3245125348189415,
+            "both_domains_partners": 0.34331476323119775,
+            "known_any": 0.4623955431754875,
+            "known_only": 0.17409470752089137,
+            "mixed": 0.2883008356545961,
+            "unknown_only": 0.5376044568245125,
+            "genus_any": 0.6998607242339833,
+            "genus_only": 0.40598885793871864,
+            "both_domains_any": 0.318941504178273,
+            "known_fraction": 0.2688970628727378,
+            "genus_fraction": 0.5392340850408629,
+            "both_domains_fraction": 0.15471820426798213
+          },
+          "region_equal": {
+            "partners": 2.112242970909504,
+            "known_partners": 0.45959207699819365,
+            "genus_partners": 0.9161435185413729,
+            "both_domains_partners": 0.34495478907260957,
+            "known_any": 0.41098299056814946,
+            "known_only": 0.24989045360896708,
+            "mixed": 0.16109253695918235,
+            "unknown_only": 0.5890170094318504,
+            "genus_any": 0.6165528355187587,
+            "genus_only": 0.4496767593559368,
+            "both_domains_any": 0.32988184677736004,
+            "known_fraction": 0.30962793933319616,
+            "genus_fraction": 0.5246088779992779,
+            "both_domains_fraction": 0.23971834816005264
+          },
+          "known_species_counts": {
+            "apis mellifera": 425,
+            "bombus impatiens": 298,
+            "bombus terrestris": 68,
+            "apis cerana": 10
+          },
+          "leave_one_known_species_out_lost_rosters": {
+            "apis cerana": 9,
+            "apis mellifera": 288,
+            "bombus impatiens": 197,
+            "bombus terrestris": 33
+          },
+          "known_reach_partition": {
+            "only_known": 250,
+            "mixed": 414,
+            "no_known": 772
+          }
+        },
+        "NHM_tube": {
+          "regions": 123,
+          "plant_region_rosters": 2784,
+          "distinct_links": 10410,
+          "bee_species": 1044,
+          "plant_species": 969,
+          "known_species_observed": 4,
+          "related_species_observed": 105,
+          "link_fraction_known": 0.1702209414024976,
+          "link_fraction_related": 0.49212295869356387,
+          "link_fraction_both_domains": 0.10009606147934678,
+          "plant_region_equal": {
+            "partners": 3.7392241379310347,
+            "known_partners": 0.6364942528735632,
+            "genus_partners": 1.8401580459770115,
+            "both_domains_partners": 0.3742816091954023,
+            "known_any": 0.49245689655172414,
+            "known_only": 0.13936781609195403,
+            "mixed": 0.3530890804597701,
+            "unknown_only": 0.5075431034482759,
+            "genus_any": 0.7600574712643678,
+            "genus_only": 0.3936781609195402,
+            "both_domains_any": 0.3426724137931034,
+            "known_fraction": 0.24695274195693812,
+            "genus_fraction": 0.5706178938570294,
+            "both_domains_fraction": 0.13407759288893886
+          },
+          "region_equal": {
+            "partners": 2.306240736834561,
+            "known_partners": 0.4507138455493247,
+            "genus_partners": 1.1583334969299268,
+            "both_domains_partners": 0.3313763940495221,
+            "known_any": 0.38857956582808795,
+            "known_only": 0.19521654411495634,
+            "mixed": 0.19336302171313163,
+            "unknown_only": 0.611420434171912,
+            "genus_any": 0.6701654384074645,
+            "genus_only": 0.4724879498827779,
+            "both_domains_any": 0.311481236670411,
+            "known_fraction": 0.26330418678090384,
+            "genus_fraction": 0.5656721528013965,
+            "both_domains_fraction": 0.20102724696463645
+          },
+          "known_species_counts": {
+            "apis mellifera": 867,
+            "bombus impatiens": 717,
+            "bombus terrestris": 175,
+            "apis cerana": 13
+          },
+          "leave_one_known_species_out_lost_rosters": {
+            "apis cerana": 9,
+            "apis mellifera": 466,
+            "bombus impatiens": 408,
+            "bombus terrestris": 87
+          },
+          "known_reach_partition": {
+            "only_known": 388,
+            "mixed": 983,
+            "no_known": 1413
+          }
+        },
+        "author_shape": {
+          "regions": 130,
+          "plant_region_rosters": 3412,
+          "distinct_links": 13858,
+          "bee_species": 1090,
+          "plant_species": 948,
+          "known_species_observed": 4,
+          "related_species_observed": 96,
+          "link_fraction_known": 0.16019627651897822,
+          "link_fraction_related": 0.49747438302785396,
+          "link_fraction_both_domains": 0.10355029585798817,
+          "plant_region_equal": {
+            "partners": 4.061547479484173,
+            "known_partners": 0.6506447831184057,
+            "genus_partners": 2.0205158264947247,
+            "both_domains_partners": 0.42057444314185227,
+            "known_any": 0.5017584994138335,
+            "known_only": 0.12924970691676435,
+            "mixed": 0.37250879249706914,
+            "unknown_only": 0.49824150058616645,
+            "genus_any": 0.7532239155920282,
+            "genus_only": 0.3716295427901524,
+            "both_domains_any": 0.36547479484173506,
+            "known_fraction": 0.2334531856368736,
+            "genus_fraction": 0.5604388842746406,
+            "both_domains_fraction": 0.1416714107765897
+          },
+          "region_equal": {
+            "partners": 2.3828669266596854,
+            "known_partners": 0.457037308129541,
+            "genus_partners": 1.1968924562982648,
+            "both_domains_partners": 0.3509745877595452,
+            "known_any": 0.4029670993880941,
+            "known_only": 0.19692872486602445,
+            "mixed": 0.20603837452206966,
+            "unknown_only": 0.5970329006119057,
+            "genus_any": 0.6837063478635765,
+            "genus_only": 0.468988249895433,
+            "both_domains_any": 0.3281452682473274,
+            "known_fraction": 0.2664658077963908,
+            "genus_fraction": 0.5706800413744766,
+            "both_domains_fraction": 0.21051024887108893
+          },
+          "known_species_counts": {
+            "apis mellifera": 1095,
+            "bombus impatiens": 779,
+            "bombus terrestris": 340,
+            "apis cerana": 6
+          },
+          "leave_one_known_species_out_lost_rosters": {
+            "apis cerana": 6,
+            "apis mellifera": 587,
+            "bombus impatiens": 459,
+            "bombus terrestris": 152
+          },
+          "known_reach_partition": {
+            "only_known": 441,
+            "mixed": 1271,
+            "no_known": 1700
+          }
+        },
+        "author_symmetry": {
+          "regions": 130,
+          "plant_region_rosters": 3420,
+          "distinct_links": 13829,
+          "bee_species": 1085,
+          "plant_species": 957,
+          "known_species_observed": 4,
+          "related_species_observed": 96,
+          "link_fraction_known": 0.16053221491069491,
+          "link_fraction_related": 0.4980114252657459,
+          "link_fraction_both_domains": 0.10362282160676839,
+          "plant_region_equal": {
+            "partners": 4.0435672514619885,
+            "known_partners": 0.6491228070175439,
+            "genus_partners": 2.0137426900584794,
+            "both_domains_partners": 0.4190058479532164,
+            "known_any": 0.5005847953216375,
+            "known_only": 0.1283625730994152,
+            "mixed": 0.37222222222222223,
+            "unknown_only": 0.4994152046783626,
+            "genus_any": 0.7526315789473684,
+            "genus_only": 0.37222222222222223,
+            "both_domains_any": 0.36432748538011694,
+            "known_fraction": 0.2327243477757347,
+            "genus_fraction": 0.5601683644673705,
+            "both_domains_fraction": 0.1409136024083014
+          },
+          "region_equal": {
+            "partners": 2.3804801078867497,
+            "known_partners": 0.45839979068618364,
+            "genus_partners": 1.1969268102151907,
+            "both_domains_partners": 0.3510288929648895,
+            "known_any": 0.4034018665368087,
+            "known_only": 0.19626680849417724,
+            "mixed": 0.20713505804263146,
+            "unknown_only": 0.5965981334631913,
+            "genus_any": 0.6839799272424884,
+            "genus_only": 0.46844635189457756,
+            "both_domains_any": 0.32832843569306247,
+            "known_fraction": 0.2665806652004027,
+            "genus_fraction": 0.5706501757613289,
+            "both_domains_fraction": 0.21002592616221885
+          },
+          "known_species_counts": {
+            "apis mellifera": 1095,
+            "bombus impatiens": 779,
+            "bombus terrestris": 338,
+            "apis cerana": 8
+          },
+          "leave_one_known_species_out_lost_rosters": {
+            "apis cerana": 7,
+            "apis mellifera": 587,
+            "bombus impatiens": 459,
+            "bombus terrestris": 151
+          },
+          "known_reach_partition": {
+            "only_known": 439,
+            "mixed": 1273,
+            "no_known": 1708
+          }
+        },
+        "joint": {
+          "regions": 80,
+          "plant_region_rosters": 438,
+          "distinct_links": 1414,
+          "bee_species": 423,
+          "plant_species": 189,
+          "known_species_observed": 4,
+          "related_species_observed": 69,
+          "link_fraction_known": 0.18811881188118812,
+          "link_fraction_related": 0.43988684582743987,
+          "link_fraction_both_domains": 0.10678925035360678,
+          "plant_region_equal": {
+            "partners": 3.228310502283105,
+            "known_partners": 0.6073059360730594,
+            "genus_partners": 1.4200913242009132,
+            "both_domains_partners": 0.3447488584474886,
+            "known_any": 0.4908675799086758,
+            "known_only": 0.1780821917808219,
+            "mixed": 0.3127853881278539,
+            "unknown_only": 0.5091324200913242,
+            "genus_any": 0.7009132420091324,
+            "genus_only": 0.3812785388127854,
+            "both_domains_any": 0.3219178082191781,
+            "known_fraction": 0.2850788776277294,
+            "genus_fraction": 0.5301971198400489,
+            "both_domains_fraction": 0.14835507601674003
+          },
+          "region_equal": {
+            "partners": 2.6677386788048554,
+            "known_partners": 0.5128773208001149,
+            "genus_partners": 1.1900222428715075,
+            "both_domains_partners": 0.32494572829131646,
+            "known_any": 0.43044117647058816,
+            "known_only": 0.19140206403074042,
+            "mixed": 0.23903911243984774,
+            "unknown_only": 0.5695588235294118,
+            "genus_any": 0.6727211269123033,
+            "genus_only": 0.42336756176829704,
+            "both_domains_any": 0.3032790616246498,
+            "known_fraction": 0.28154497193543354,
+            "genus_fraction": 0.5405061218882959,
+            "both_domains_fraction": 0.17101118971010792
+          },
+          "known_species_counts": {
+            "apis mellifera": 136,
+            "bombus impatiens": 111,
+            "bombus terrestris": 15,
+            "apis cerana": 4
+          },
+          "leave_one_known_species_out_lost_rosters": {
+            "apis cerana": 3,
+            "apis mellifera": 85,
+            "bombus impatiens": 71,
+            "bombus terrestris": 5
+          },
+          "known_reach_partition": {
+            "only_known": 78,
+            "mixed": 137,
+            "no_known": 223
+          }
+        },
+        "blocked_design": {
+          "eligible_regions": 74,
+          "blocks": 13,
+          "evaluated_regions": 74,
+          "evaluated_blocks": 13,
+          "means": {
+            "base": 0.44168810238710104,
+            "greedy": 0.46098117751904105,
+            "degree": 0.4596298261676896,
+            "new_greedy": 0.019293075131939983,
+            "new_degree": 0.01794172378058863,
+            "gain_greedy_vs_degree": 0.0013513513513513503
+          },
+          "gain_positive_regions": 1,
+          "gain_negative_regions": 0,
+          "delete_block_gain_range": [
+            0,
+            0.0017241379310344814
+          ],
+          "folds": [
+            {
+              "block": "(1, 1)",
+              "train_regions": 72,
+              "test_regions": 2,
+              "greedy": [
+                "bombus pascuorum",
+                "bombus griseocollis",
+                "bombus bimaculatus",
+                "xylocopa virginica"
+              ],
+              "degree": [
+                "bombus pascuorum",
+                "bombus griseocollis",
+                "xylocopa virginica",
+                "bombus bimaculatus"
+              ],
+              "greedy_train_gains": [
+                0.04635061307195712,
+                0.027222889911270934,
+                0.023055167935581575,
+                0.020377250843921075
+              ],
+              "eligible_species": 633
+            },
+            {
+              "block": "(2, 2)",
+              "train_regions": 73,
+              "test_regions": 1,
+              "greedy": [
+                "bombus pascuorum",
+                "bombus griseocollis",
+                "bombus bimaculatus",
+                "xylocopa virginica"
+              ],
+              "degree": [
+                "bombus pascuorum",
+                "bombus griseocollis",
+                "xylocopa virginica",
+                "bombus bimaculatus"
+              ],
+              "greedy_train_gains": [
+                0.045715673166861974,
+                0.02684997361111654,
+                0.022739343717285962,
+                0.02009811042140158
+              ],
+              "eligible_species": 639
+            },
+            {
+              "block": "(3, 1)",
+              "train_regions": 66,
+              "test_regions": 8,
+              "greedy": [
+                "bombus pascuorum",
+                "bombus bimaculatus",
+                "bombus griseocollis",
+                "xylocopa virginica"
+              ],
+              "degree": [
+                "bombus pascuorum",
+                "bombus griseocollis",
+                "xylocopa virginica",
+                "bombus bimaculatus"
+              ],
+              "greedy_train_gains": [
+                0.05056430516940788,
+                0.029501245034238385,
+                0.025005138222078054,
+                0.021373710388198085
+              ],
+              "eligible_species": 591
+            },
+            {
+              "block": "(3, 2)",
+              "train_regions": 73,
+              "test_regions": 1,
+              "greedy": [
+                "bombus pascuorum",
+                "bombus griseocollis",
+                "bombus bimaculatus",
+                "xylocopa virginica"
+              ],
+              "degree": [
+                "bombus pascuorum",
+                "bombus griseocollis",
+                "xylocopa virginica",
+                "bombus bimaculatus"
+              ],
+              "greedy_train_gains": [
+                0.045715673166861974,
+                0.02684997361111654,
+                0.022739343717285962,
+                0.02009811042140158
+              ],
+              "eligible_species": 638
+            },
+            {
+              "block": "(3, 3)",
+              "train_regions": 73,
+              "test_regions": 1,
+              "greedy": [
+                "bombus pascuorum",
+                "bombus griseocollis",
+                "bombus bimaculatus",
+                "xylocopa virginica"
+              ],
+              "degree": [
+                "bombus pascuorum",
+                "bombus griseocollis",
+                "xylocopa virginica",
+                "bombus bimaculatus"
+              ],
+              "greedy_train_gains": [
+                0.045715673166861974,
+                0.02684997361111654,
+                0.022739343717285962,
+                0.02009811042140158
+              ],
+              "eligible_species": 638
+            },
+            {
+              "block": "(3, 4)",
+              "train_regions": 73,
+              "test_regions": 1,
+              "greedy": [
+                "bombus pascuorum",
+                "bombus griseocollis",
+                "bombus bimaculatus",
+                "xylocopa virginica"
+              ],
+              "degree": [
+                "bombus pascuorum",
+                "bombus griseocollis",
+                "xylocopa virginica",
+                "bombus bimaculatus"
+              ],
+              "greedy_train_gains": [
+                0.045715673166861974,
+                0.02684997361111654,
+                0.022739343717285962,
+                0.02009811042140158
+              ],
+              "eligible_species": 636
+            },
+            {
+              "block": "(3, 5)",
+              "train_regions": 73,
+              "test_regions": 1,
+              "greedy": [
+                "bombus pascuorum",
+                "bombus griseocollis",
+                "bombus bimaculatus",
+                "xylocopa virginica"
+              ],
+              "degree": [
+                "bombus pascuorum",
+                "bombus griseocollis",
+                "xylocopa virginica",
+                "bombus bimaculatus"
+              ],
+              "greedy_train_gains": [
+                0.045715673166861974,
+                0.02684997361111654,
+                0.022739343717285962,
+                0.02009811042140158
+              ],
+              "eligible_species": 637
+            },
+            {
+              "block": "(4, 0)",
+              "train_regions": 70,
+              "test_regions": 4,
+              "greedy": [
+                "bombus pascuorum",
+                "bombus bimaculatus",
+                "xylocopa virginica",
+                "bombus griseocollis"
+              ],
+              "degree": [
+                "bombus pascuorum",
+                "bombus griseocollis",
+                "xylocopa virginica",
+                "bombus bimaculatus"
+              ],
+              "greedy_train_gains": [
+                0.047674916302584566,
+                0.02797688010411405,
+                0.02373099131236635,
+                0.01997391732867732
+              ],
+              "eligible_species": 561
+            },
+            {
+              "block": "(4, 1)",
+              "train_regions": 42,
+              "test_regions": 32,
+              "greedy": [
+                "bombus pascuorum",
+                "bombus lapidarius",
+                "trigona fulviventris",
+                "bombus sonorus"
+              ],
+              "degree": [
+                "bombus pascuorum",
+                "bombus lapidarius",
+                "bombus lucorum",
+                "bombus pratorum"
+              ],
+              "greedy_train_gains": [
+                0.0794581938376409,
+                0.017844835278721445,
+                0.01759804821029311,
+                0.015385607070702162
+              ],
+              "eligible_species": 417
+            },
+            {
+              "block": "(4, 2)",
+              "train_regions": 70,
+              "test_regions": 4,
+              "greedy": [
+                "bombus pascuorum",
+                "bombus griseocollis",
+                "bombus bimaculatus",
+                "xylocopa virginica"
+              ],
+              "degree": [
+                "bombus griseocollis",
+                "xylocopa virginica",
+                "bombus pascuorum",
+                "bombus bimaculatus"
+              ],
+              "greedy_train_gains": [
+                0.03633765651398914,
+                0.028000686765878708,
+                0.023713887019455343,
+                0.02095945801089025
+              ],
+              "eligible_species": 581
+            },
+            {
+              "block": "(4, 3)",
+              "train_regions": 58,
+              "test_regions": 16,
+              "greedy": [
+                "bombus griseocollis",
+                "bombus bimaculatus",
+                "xylocopa virginica",
+                "bombus ternarius"
+              ],
+              "degree": [
+                "bombus griseocollis",
+                "xylocopa virginica",
+                "bombus bimaculatus",
+                "bombus ternarius"
+              ],
+              "greedy_train_gains": [
+                0.0337939323036467,
+                0.02862020847175644,
+                0.02529589759935029,
+                0.023259302040046857
+              ],
+              "eligible_species": 485
+            },
+            {
+              "block": "(4, 5)",
+              "train_regions": 73,
+              "test_regions": 1,
+              "greedy": [
+                "bombus pascuorum",
+                "bombus griseocollis",
+                "bombus bimaculatus",
+                "xylocopa virginica"
+              ],
+              "degree": [
+                "bombus pascuorum",
+                "bombus griseocollis",
+                "xylocopa virginica",
+                "bombus bimaculatus"
+              ],
+              "greedy_train_gains": [
+                0.045715673166861974,
+                0.02684997361111654,
+                0.022739343717285962,
+                0.02009811042140158
+              ],
+              "eligible_species": 639
+            },
+            {
+              "block": "(5, 3)",
+              "train_regions": 72,
+              "test_regions": 2,
+              "greedy": [
+                "bombus pascuorum",
+                "bombus griseocollis",
+                "bombus bimaculatus",
+                "xylocopa virginica"
+              ],
+              "degree": [
+                "bombus pascuorum",
+                "bombus griseocollis",
+                "xylocopa virginica",
+                "bombus bimaculatus"
+              ],
+              "greedy_train_gains": [
+                0.04099608090821438,
+                0.027222889911270934,
+                0.023055167935581575,
+                0.020377250843921075
+              ],
+              "eligible_species": 634
+            }
+          ],
+          "full_data_priority_descriptive": {
+            "greedy": [
+              "bombus pascuorum",
+              "bombus griseocollis",
+              "bombus bimaculatus",
+              "xylocopa virginica"
+            ],
+            "degree": [
+              "bombus pascuorum",
+              "bombus griseocollis",
+              "xylocopa virginica",
+              "bombus bimaculatus"
+            ],
+            "greedy_train_gains": [
+              0.04509789379974216,
+              0.026487136129885257,
+              0.022432055288673966,
+              0.01982651433462592
+            ],
+            "eligible_species": 639
+          },
+          "status": "descriptive"
+        }
+      },
+      "exclude_iNaturalist": {
+        "all": {
+          "regions": 47,
+          "plant_region_rosters": 1257,
+          "distinct_links": 7664,
+          "bee_species": 854,
+          "plant_species": 736,
+          "known_species_observed": 3,
+          "related_species_observed": 70,
+          "link_fraction_known": 0.10203549060542798,
+          "link_fraction_related": 0.4342379958246347,
+          "link_fraction_both_domains": 0.10125260960334029,
+          "plant_region_equal": {
+            "partners": 6.097056483691328,
+            "known_partners": 0.6221161495624503,
+            "genus_partners": 2.6475735879077167,
+            "both_domains_partners": 0.6173428798727129,
+            "known_any": 0.4741447891805887,
+            "known_only": 0.05807478122513922,
+            "mixed": 0.41607000795544946,
+            "unknown_only": 0.5258552108194113,
+            "genus_any": 0.726332537788385,
+            "genus_only": 0.32856006364359586,
+            "both_domains_any": 0.4709626093874304,
+            "known_fraction": 0.1523871964601677,
+            "genus_fraction": 0.5086139860406331,
+            "both_domains_fraction": 0.15159773522467596
+          },
+          "region_equal": {
+            "partners": 3.750044233847988,
+            "known_partners": 0.4963213680349264,
+            "genus_partners": 1.387202709912505,
+            "both_domains_partners": 0.47351578615879575,
+            "known_any": 0.44381461934233274,
+            "known_only": 0.14513046133181293,
+            "mixed": 0.29868415801051973,
+            "unknown_only": 0.5561853806576672,
+            "genus_any": 0.6213315595404348,
+            "genus_only": 0.32953990113075193,
+            "both_domains_any": 0.4217555846853137,
+            "known_fraction": 0.23228048334332488,
+            "genus_fraction": 0.45088588900252,
+            "both_domains_fraction": 0.22583838613763663
+          },
+          "known_species_counts": {
+            "apis mellifera": 444,
+            "bombus terrestris": 332,
+            "bombus impatiens": 6
+          },
+          "leave_one_known_species_out_lost_rosters": {
+            "apis mellifera": 258,
+            "bombus impatiens": 4,
+            "bombus terrestris": 148
+          },
+          "known_reach_partition": {
+            "only_known": 73,
+            "mixed": 523,
+            "no_known": 661
+          }
+        },
+        "NHM_hue": {
+          "regions": 36,
+          "plant_region_rosters": 285,
+          "distinct_links": 1766,
+          "bee_species": 494,
+          "plant_species": 200,
+          "known_species_observed": 3,
+          "related_species_observed": 47,
+          "link_fraction_known": 0.08833522083805209,
+          "link_fraction_related": 0.33069082672706684,
+          "link_fraction_both_domains": 0.08663646659116647,
+          "plant_region_equal": {
+            "partners": 6.196491228070175,
+            "known_partners": 0.5473684210526316,
+            "genus_partners": 2.049122807017544,
+            "both_domains_partners": 0.5368421052631579,
+            "known_any": 0.4280701754385965,
+            "known_only": 0.06315789473684211,
+            "mixed": 0.3649122807017544,
+            "unknown_only": 0.5719298245614035,
+            "genus_any": 0.6491228070175439,
+            "genus_only": 0.27017543859649124,
+            "both_domains_any": 0.42105263157894735,
+            "known_fraction": 0.13468557793503197,
+            "genus_fraction": 0.4223874393994718,
+            "both_domains_fraction": 0.13360902291110852
+          },
+          "region_equal": {
+            "partners": 4.117863790972823,
+            "known_partners": 0.4928802343657416,
+            "genus_partners": 1.2474774261178536,
+            "both_domains_partners": 0.46268699765076576,
+            "known_any": 0.4411837592739884,
+            "known_only": 0.22139970493465114,
+            "mixed": 0.21978405433933718,
+            "unknown_only": 0.5588162407260117,
+            "genus_any": 0.6421915909074044,
+            "genus_only": 0.3768941572383601,
+            "both_domains_any": 0.4121982520276115,
+            "known_fraction": 0.26394537798094303,
+            "genus_fraction": 0.467463794165386,
+            "both_domains_fraction": 0.2611593656840612
+          },
+          "known_species_counts": {
+            "apis mellifera": 99,
+            "bombus terrestris": 54,
+            "bombus impatiens": 3
+          },
+          "leave_one_known_species_out_lost_rosters": {
+            "apis mellifera": 65,
+            "bombus impatiens": 2,
+            "bombus terrestris": 21
+          },
+          "known_reach_partition": {
+            "only_known": 18,
+            "mixed": 104,
+            "no_known": 163
+          }
+        },
+        "NHM_tube": {
+          "regions": 41,
+          "plant_region_rosters": 519,
+          "distinct_links": 3527,
+          "bee_species": 620,
+          "plant_species": 286,
+          "known_species_observed": 3,
+          "related_species_observed": 67,
+          "link_fraction_known": 0.08874397504961724,
+          "link_fraction_related": 0.4542103770910122,
+          "link_fraction_both_domains": 0.08760986674227389,
+          "plant_region_equal": {
+            "partners": 6.795761078998074,
+            "known_partners": 0.603082851637765,
+            "genus_partners": 3.086705202312139,
+            "both_domains_partners": 0.5953757225433526,
+            "known_any": 0.4508670520231214,
+            "known_only": 0.05009633911368015,
+            "mixed": 0.4007707129094412,
+            "unknown_only": 0.5491329479768786,
+            "genus_any": 0.7456647398843931,
+            "genus_only": 0.36608863198458574,
+            "both_domains_any": 0.44508670520231214,
+            "known_fraction": 0.1346381853786727,
+            "genus_fraction": 0.541928347962105,
+            "both_domains_fraction": 0.13322243005027698
+          },
+          "region_equal": {
+            "partners": 4.30879955732778,
+            "known_partners": 0.49125555866081627,
+            "genus_partners": 1.6351812478886172,
+            "both_domains_partners": 0.46523929849821466,
+            "known_any": 0.43128262128024925,
+            "known_only": 0.11605601357582715,
+            "mixed": 0.3152266077044221,
+            "unknown_only": 0.5687173787197507,
+            "genus_any": 0.654745281498669,
+            "genus_only": 0.3408622034151846,
+            "both_domains_any": 0.40607936924772897,
+            "known_fraction": 0.2107668516998658,
+            "genus_fraction": 0.4699622276819193,
+            "both_domains_fraction": 0.20344367748184572
+          },
+          "known_species_counts": {
+            "apis mellifera": 159,
+            "bombus terrestris": 150,
+            "bombus impatiens": 4
+          },
+          "leave_one_known_species_out_lost_rosters": {
+            "apis mellifera": 80,
+            "bombus impatiens": 3,
+            "bombus terrestris": 72
+          },
+          "known_reach_partition": {
+            "only_known": 26,
+            "mixed": 208,
+            "no_known": 285
+          }
+        },
+        "author_shape": {
+          "regions": 41,
+          "plant_region_rosters": 967,
+          "distinct_links": 6053,
+          "bee_species": 709,
+          "plant_species": 511,
+          "known_species_observed": 2,
+          "related_species_observed": 61,
+          "link_fraction_known": 0.10771518255410541,
+          "link_fraction_related": 0.46076325788865025,
+          "link_fraction_both_domains": 0.10771518255410541,
+          "plant_region_equal": {
+            "partners": 6.259565667011375,
+            "known_partners": 0.6742502585315409,
+            "genus_partners": 2.8841778697001033,
+            "both_domains_partners": 0.6742502585315409,
+            "known_any": 0.5056876938986556,
+            "known_only": 0.05894519131334023,
+            "mixed": 0.4467425025853154,
+            "unknown_only": 0.49431230610134436,
+            "genus_any": 0.750775594622544,
+            "genus_only": 0.33712512926577043,
+            "both_domains_any": 0.5056876938986556,
+            "known_fraction": 0.16199153649902037,
+            "genus_fraction": 0.530856574551147,
+            "both_domains_fraction": 0.16199153649902037
+          },
+          "region_equal": {
+            "partners": 4.179686748778707,
+            "known_partners": 0.49406934866320884,
+            "genus_partners": 1.4769072185245464,
+            "both_domains_partners": 0.49406934866320884,
+            "known_any": 0.43669256911430276,
+            "known_only": 0.13168871719802744,
+            "mixed": 0.30500385191627516,
+            "unknown_only": 0.5633074308856971,
+            "genus_any": 0.6454059676375097,
+            "genus_only": 0.33376762167228957,
+            "both_domains_any": 0.43669256911430276,
+            "known_fraction": 0.2200474059536906,
+            "genus_fraction": 0.4596649572489467,
+            "both_domains_fraction": 0.2200474059536906
+          },
+          "known_species_counts": {
+            "apis mellifera": 366,
+            "bombus terrestris": 286
+          },
+          "leave_one_known_species_out_lost_rosters": {
+            "apis mellifera": 203,
+            "bombus terrestris": 123
+          },
+          "known_reach_partition": {
+            "only_known": 57,
+            "mixed": 432,
+            "no_known": 478
+          }
+        },
+        "author_symmetry": {
+          "regions": 42,
+          "plant_region_rosters": 971,
+          "distinct_links": 6019,
+          "bee_species": 708,
+          "plant_species": 515,
+          "known_species_observed": 3,
+          "related_species_observed": 63,
+          "link_fraction_known": 0.10832364180096361,
+          "link_fraction_related": 0.4620368832031899,
+          "link_fraction_both_domains": 0.10815750124605417,
+          "plant_region_equal": {
+            "partners": 6.198764160659114,
+            "known_partners": 0.6714727085478888,
+            "genus_partners": 2.864057672502575,
+            "both_domains_partners": 0.670442842430484,
+            "known_any": 0.5046343975283213,
+            "known_only": 0.057672502574665295,
+            "mixed": 0.446961894953656,
+            "unknown_only": 0.49536560247167866,
+            "genus_any": 0.7507723995880535,
+            "genus_only": 0.33985581874356335,
+            "both_domains_any": 0.5036045314109165,
+            "known_fraction": 0.16136712920825888,
+            "genus_fraction": 0.5313044705708471,
+            "both_domains_fraction": 0.1608521961495565
+          },
+          "region_equal": {
+            "partners": 4.122748517132056,
+            "known_partners": 0.5040203190052571,
+            "genus_partners": 1.489297030903094,
+            "both_domains_partners": 0.4802107951957333,
+            "known_any": 0.4484601120933921,
+            "known_only": 0.12625020357431832,
+            "mixed": 0.32220990851907355,
+            "unknown_only": 0.5515398879066078,
+            "genus_any": 0.6534679952065555,
+            "genus_only": 0.34921335847460955,
+            "both_domains_any": 0.42465058828386826,
+            "known_fraction": 0.2246414573480345,
+            "genus_fraction": 0.4718463046537204,
+            "both_domains_fraction": 0.21273669544327264
+          },
+          "known_species_counts": {
+            "apis mellifera": 367,
+            "bombus terrestris": 284,
+            "bombus impatiens": 1
+          },
+          "leave_one_known_species_out_lost_rosters": {
+            "apis mellifera": 205,
+            "bombus impatiens": 1,
+            "bombus terrestris": 122
+          },
+          "known_reach_partition": {
+            "only_known": 56,
+            "mixed": 434,
+            "no_known": 481
+          }
+        },
+        "joint": {
+          "regions": 28,
+          "plant_region_rosters": 81,
+          "distinct_links": 534,
+          "bee_species": 242,
+          "plant_species": 52,
+          "known_species_observed": 3,
+          "related_species_observed": 44,
+          "link_fraction_known": 0.07865168539325842,
+          "link_fraction_related": 0.37453183520599254,
+          "link_fraction_both_domains": 0.0749063670411985,
+          "plant_region_equal": {
+            "partners": 6.592592592592593,
+            "known_partners": 0.5185185185185185,
+            "genus_partners": 2.4691358024691357,
+            "both_domains_partners": 0.49382716049382713,
+            "known_any": 0.3950617283950617,
+            "known_only": 0.06172839506172839,
+            "mixed": 0.3333333333333333,
+            "unknown_only": 0.6049382716049383,
+            "genus_any": 0.6419753086419753,
+            "genus_only": 0.2962962962962963,
+            "both_domains_any": 0.37037037037037035,
+            "known_fraction": 0.12427663942438191,
+            "genus_fraction": 0.466077123553626,
+            "both_domains_fraction": 0.12161109509217093
+          },
+          "region_equal": {
+            "partners": 4.9193452380952385,
+            "known_partners": 0.43809523809523815,
+            "genus_partners": 1.7357142857142855,
+            "both_domains_partners": 0.3952380952380952,
+            "known_any": 0.37619047619047613,
+            "known_only": 0.13095238095238096,
+            "mixed": 0.24523809523809523,
+            "unknown_only": 0.6238095238095237,
+            "genus_any": 0.6535714285714286,
+            "genus_only": 0.3440476190476191,
+            "both_domains_any": 0.3333333333333333,
+            "known_fraction": 0.1844664393371662,
+            "genus_fraction": 0.47818832569284114,
+            "both_domains_fraction": 0.18032682894755583
+          },
+          "known_species_counts": {
+            "apis mellifera": 26,
+            "bombus terrestris": 14,
+            "bombus impatiens": 2
+          },
+          "leave_one_known_species_out_lost_rosters": {
+            "apis mellifera": 16,
+            "bombus impatiens": 2,
+            "bombus terrestris": 4
+          },
+          "known_reach_partition": {
+            "only_known": 5,
+            "mixed": 27,
+            "no_known": 49
+          }
+        },
+        "blocked_design": {
+          "eligible_regions": 24,
+          "blocks": 8,
+          "evaluated_regions": 24,
+          "evaluated_blocks": 8,
+          "means": {
+            "base": 0.4437897406565126,
+            "greedy": 0.5686539411150914,
+            "degree": 0.614164488096132,
+            "new_greedy": 0.12486420045857886,
+            "new_degree": 0.17037474743961933,
+            "gain_greedy_vs_degree": -0.04551054698104049
+          },
+          "gain_positive_regions": 1,
+          "gain_negative_regions": 12,
+          "delete_block_gain_range": [
+            -0.05201205369261771,
+            -0.03582723061322354
+          ],
+          "folds": [
+            {
+              "block": "(1, 1)",
+              "train_regions": 23,
+              "test_regions": 1,
+              "greedy": [
+                "bombus pascuorum",
+                "lasioglossum villosulum",
+                "bombus lucorum",
+                "agapostemon texanus"
+              ],
+              "degree": [
+                "bombus pascuorum",
+                "bombus lapidarius",
+                "bombus lucorum",
+                "bombus pratorum"
+              ],
+              "greedy_train_gains": [
+                0.12389220934550037,
+                0.03545023311078427,
+                0.021833537996048216,
+                0.019518188396906926
+              ],
+              "eligible_species": 266
+            },
+            {
+              "block": "(3, 1)",
+              "train_regions": 23,
+              "test_regions": 1,
+              "greedy": [
+                "bombus pascuorum",
+                "lasioglossum villosulum",
+                "bombus lucorum",
+                "bombus pratorum"
+              ],
+              "degree": [
+                "bombus pascuorum",
+                "bombus lapidarius",
+                "bombus lucorum",
+                "bombus pratorum"
+              ],
+              "greedy_train_gains": [
+                0.12389220934550037,
+                0.03545023311078427,
+                0.021833537996048216,
+                0.019199297642629103
+              ],
+              "eligible_species": 267
+            },
+            {
+              "block": "(3, 2)",
+              "train_regions": 23,
+              "test_regions": 1,
+              "greedy": [
+                "bombus pascuorum",
+                "lasioglossum villosulum",
+                "bombus lucorum",
+                "agapostemon texanus"
+              ],
+              "degree": [
+                "bombus pascuorum",
+                "bombus lapidarius",
+                "bombus lucorum",
+                "bombus pratorum"
+              ],
+              "greedy_train_gains": [
+                0.12389220934550037,
+                0.03545023311078427,
+                0.021833537996048216,
+                0.019518188396906926
+              ],
+              "eligible_species": 267
+            },
+            {
+              "block": "(4, 0)",
+              "train_regions": 21,
+              "test_regions": 3,
+              "greedy": [
+                "bombus pascuorum",
+                "bombus lucorum",
+                "bombus pratorum",
+                "lasioglossum malachurum"
+              ],
+              "degree": [
+                "bombus pascuorum",
+                "bombus lapidarius",
+                "bombus lucorum",
+                "bombus pratorum"
+              ],
+              "greedy_train_gains": [
+                0.13569146737840473,
+                0.023912922567100425,
+                0.021027802180022356,
+                0.01938962861640861
+              ],
+              "eligible_species": 209
+            },
+            {
+              "block": "(4, 1)",
+              "train_regions": 23,
+              "test_regions": 1,
+              "greedy": [
+                "bombus pascuorum",
+                "lasioglossum villosulum",
+                "bombus lucorum",
+                "bombus pratorum"
+              ],
+              "degree": [
+                "bombus pascuorum",
+                "bombus lapidarius",
+                "bombus lucorum",
+                "bombus pratorum"
+              ],
+              "greedy_train_gains": [
+                0.12389220934550037,
+                0.03545023311078427,
+                0.021833537996048216,
+                0.019199297642629103
+              ],
+              "eligible_species": 264
+            },
+            {
+              "block": "(4, 2)",
+              "train_regions": 20,
+              "test_regions": 4,
+              "greedy": [
+                "bombus pascuorum",
+                "lasioglossum villosulum",
+                "agapostemon texanus",
+                "bombus pratorum"
+              ],
+              "degree": [
+                "bombus pascuorum",
+                "bombus lapidarius",
+                "bombus pratorum",
+                "bombus lucorum"
+              ],
+              "greedy_train_gains": [
+                0.10529973590363806,
+                0.03990569911188468,
+                0.022445916656442976,
+                0.021816446089817726
+              ],
+              "eligible_species": 226
+            },
+            {
+              "block": "(4, 3)",
+              "train_regions": 13,
+              "test_regions": 11,
+              "greedy": [
+                "bombus pascuorum",
+                "lasioglossum incompletum",
+                "agapostemon texanus",
+                "bombus vosnesenskii"
+              ],
+              "degree": [
+                "bombus pascuorum",
+                "bombus lucorum",
+                "bombus pratorum",
+                "bombus lapidarius"
+              ],
+              "greedy_train_gains": [
+                0.09530935325917206,
+                0.04855232486811434,
+                0.03103567597494724,
+                0.028708133971291863
+              ],
+              "eligible_species": 135
+            },
+            {
+              "block": "(5, 3)",
+              "train_regions": 22,
+              "test_regions": 2,
+              "greedy": [
+                "bombus pascuorum",
+                "lasioglossum villosulum",
+                "agapostemon texanus",
+                "bombus lapidarius"
+              ],
+              "degree": [
+                "bombus pascuorum",
+                "bombus lapidarius",
+                "bombus lucorum",
+                "bombus pratorum"
+              ],
+              "greedy_train_gains": [
+                0.10700115088413666,
+                0.03706160734309266,
+                0.02040537877858452,
+                0.01703880626646737
+              ],
+              "eligible_species": 260
+            }
+          ],
+          "full_data_priority_descriptive": {
+            "greedy": [
+              "bombus pascuorum",
+              "lasioglossum villosulum",
+              "bombus lucorum",
+              "agapostemon texanus"
+            ],
+            "degree": [
+              "bombus pascuorum",
+              "bombus lapidarius",
+              "bombus lucorum",
+              "bombus pratorum"
+            ],
+            "greedy_train_gains": [
+              0.11873003395610424,
+              0.033973140064501604,
+              0.020923807246212865,
+              0.018704930547035814
+            ],
+            "eligible_species": 267
+          },
+          "status": "limited_support"
+        }
+      }
+    },
+    "no_cognition_value_assigned_to_field_species": true,
+    "same_species_not_same_task_environment_or_individual": true,
+    "not_true_pollination_or_local_cognition_measurement": true
+  }
+}
