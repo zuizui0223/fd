@@ -1,0 +1,26 @@
+name: FD bee partner overlap climate diagnostic
+on:
+  push:
+    branches: [analysis/external-bee-partner-climate-20261206]
+    paths: ['scripts/external_bee_partner_climate.py', '.github/workflows/external-bee-partner-climate.yml']
+permissions:
+  contents: read
+jobs:
+  macro:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy pandas scipy pyshp pyproj "shapely>=2,<3"
+      - run: python scripts/check_external_source_boundary.py
+      - run: python -u scripts/external_bee_partner_climate.py --out /tmp/bee_partner_climate.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bee-partner-climate
+          path: /tmp/bee_partner_climate.json
+          if-no-files-found: error

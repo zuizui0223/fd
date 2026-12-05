@@ -1,0 +1,157 @@
+{
+  "repository": "zuizui0223/fd",
+  "run_id": 47506510132,
+  "job_id": 145631891468,
+  "head": "cae7ef7a182d84b3ae3983e3e92092ab10141bd8",
+  "artifact_id": 15927465232,
+  "reported_artifact_zip_sha256": "b9e608cf6efee7bfe78ac1b621a7afbb09490d906cb4e131a951c4d384b32a6a",
+  "artifact_zip_bytes_independently_downloaded": false,
+  "result": {
+    "panels": {
+      "validation": {
+        "status": "insufficient_common_support",
+        "flow": {
+          "parent_sites": 226,
+          "parent_groups": 11,
+          "groups_below_training_block_gate": 6,
+          "sites_below_training_block_gate": 104,
+          "sites_below_three_common_pairs_in_either_role": 92,
+          "matched_sites": 30
+        },
+        "training_support": {
+          "training_blocks_per_heldout_group_sorted": [
+            9,
+            9,
+            9,
+            9,
+            9,
+            9,
+            10,
+            10,
+            10,
+            10,
+            10
+          ],
+          "variable_training_species_counts_sorted": {
+            "bee": [
+              136,
+              140,
+              147,
+              153,
+              155
+            ],
+            "plant": [
+              77,
+              78,
+              83,
+              91,
+              91
+            ]
+          }
+        },
+        "support": {
+          "bee": {
+            "sites": 30,
+            "groups": 4,
+            "studies": 6,
+            "carriers": 89,
+            "genera": 24,
+            "unique_pairs": 294,
+            "pair_rows": 436
+          },
+          "plant": {
+            "sites": 30,
+            "groups": 4,
+            "studies": 6,
+            "carriers": 48,
+            "genera": 38,
+            "unique_pairs": 112,
+            "pair_rows": 169
+          }
+        }
+      },
+      "validation_excluding_discovery_linked": {
+        "status": "insufficient_common_support",
+        "flow": {
+          "parent_sites": 181,
+          "parent_groups": 10,
+          "groups_below_training_block_gate": 10,
+          "sites_below_training_block_gate": 181,
+          "matched_sites": 0
+        },
+        "training_support": {
+          "training_blocks_per_heldout_group_sorted": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            9,
+            9,
+            9
+          ],
+          "variable_training_species_counts_sorted": {
+            "bee": [],
+            "plant": []
+          }
+        },
+        "support": {
+          "bee": {
+            "sites": 0,
+            "groups": 0,
+            "studies": 0,
+            "carriers": 0,
+            "genera": 0,
+            "unique_pairs": 0,
+            "pair_rows": 0
+          },
+          "plant": {
+            "sites": 0,
+            "groups": 0,
+            "studies": 0,
+            "carriers": 0,
+            "genera": 0,
+            "unique_pairs": 0,
+            "pair_rows": 0
+          }
+        }
+      },
+      "discovery": {
+        "status": "parent_support_failure",
+        "support": {
+          "bee": {
+            "sites": 14,
+            "groups": 4,
+            "studies": 4,
+            "carriers": 69,
+            "genera": 17,
+            "unique_pairs": 128,
+            "pair_rows": 189
+          },
+          "plant": {
+            "sites": 14,
+            "groups": 4,
+            "studies": 4,
+            "carriers": 46,
+            "genera": 35,
+            "unique_pairs": 80,
+            "pair_rows": 114
+          }
+        }
+      }
+    },
+    "projection": "EPSG:6933",
+    "grid_metres": 500000,
+    "min_training_blocks": 10,
+    "min_webs_per_training_block": 2,
+    "min_record_and_nonrecord_blocks_per_species": 2,
+    "same_focal_pair_rows_and_degree_reference": true,
+    "other_provenance_groups_only": true,
+    "training_and_test_blocks_may_overlap": true,
+    "same_compilation_not_independent_validation": true,
+    "no_actual_occupancy_function_or_causal_claim": true,
+    "raw_rows_exported": false
+  }
+}
