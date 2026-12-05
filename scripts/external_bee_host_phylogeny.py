@@ -206,11 +206,11 @@ def self_test():
     print("FD_BEE_HOST_PHYLOGENY_SELF_TEST_PASS",flush=True)
 
 def main():
-    p=argparse.ArgumentParser();p.add_argument("--out",type=Path,required=True);a=p.parse_args();self_test(); tree,source=load_tree()
+    p=argparse.ArgumentParser();p.add_argument("--out",type=Path,required=True);a=p.parse_args();self_test(); phylogeny,source=load_tree()
     prev=json.loads(PARENT.read_text())["result"];old=json.loads(CLIMATE_RECEIPT.read_text())["result"]
     with TemporaryDirectory() as t:
         w=Path(t);plant,pr,regions=floral_with_regions(w);bee,tax,itd,br=bee_frame()
-        tree,codes,gr=geometry(w)
+        geotree,codes,gr=geometry(w)
         pins={f:download(BASE+f,w/f,d,5000000,b) for f,(d,b) in SOURCES.items()}
         raw=pd.read_csv(w/"Interaction_data.csv.gz",dtype=str,encoding_errors="replace",low_memory=False);md=pd.read_csv(w/"Metadata.csv",dtype=str)
     assert len(raw)==623476 and pins==prev["network_pins"] and pr==prev["plant_source"]
@@ -233,14 +233,14 @@ def main():
         s["out"]=q["out"];s["movable"]=q["movable"]
     pools={r:frozenset(n for n,k in zip(plant[0],v) if k) for r,v in zip(regions,plant[3])}
     for group in (cl,cs):
-        loc,diag=assign(tree,codes,[[s["key"][3],s["key"][2]] for s in group])
+        loc,diag=assign(geotree,codes,[[s["key"][3],s["key"][2]] for s in group])
         for s,r in zip(group,loc):s["region"]=r if r in pools else None
     bank,bd=donors(val,bee,plant,tax,itd,mp)
     bs,sd=donors(val.loc[~val.Study_id.map(mp).isin(disc)],bee,plant,tax,itd,mp)
     out={"parent_climate_replayed":True,"tree_source":source,"source_pins":{"plant":pr,"bee":br,"network":pins,"climate":cr,"geometry":gr},
-      "donor_support":{"validation":bd,"strict":sd},"panels":{"validation":run_panel_tree(cl,bank,pools,tree,tax,'validation'),"validation_excluding_discovery_linked":run_panel_tree(cs,bs,pools,tree,tax,'validation_excluding_discovery_linked')},
-      "training_exclusion":"Outer test group excluded from all donor profiles, also exclude each observation's own group; no source or spatial independence claim.",
-      "native_range_proxy_not_local_availability":True,"taxonomic_genus_family_not_phylogenetic_distance":True,
+      "donor_support":{"validation":bd,"strict":sd},"panels":{"validation":run_panel_tree(cl,bank,pools,phylogeny,tax,'validation'),"validation_excluding_discovery_linked":run_panel_tree(cs,bs,pools,phylogeny,tax,'validation_excluding_discovery_linked')},
+      "training_exclusion":"Each observation excludes its own provenance group; component deletion additionally excludes deleted group. No new held-out prediction or spatial independence claim.",
+      "native_range_proxy_not_local_availability":True,"patristic_distance_covariate_not_phylogenetic_residual_covariance":True,
       "no_causal_mediation_actual_function_or_raw_rows":True}
     a.out.parent.mkdir(parents=True,exist_ok=True);a.out.write_text(json.dumps(out,indent=2,allow_nan=False)+"\n")
     print("FD_BEE_HOST_PHYLOGENY_RESULT",json.dumps(out,allow_nan=False),flush=True)
