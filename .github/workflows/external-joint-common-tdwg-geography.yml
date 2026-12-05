@@ -1,0 +1,29 @@
+name: Joint partner overlap common TDWG geography
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - "scripts/external_joint_common_tdwg_geography.py"
+      - ".github/workflows/external-joint-common-tdwg-geography.yml"
+permissions:
+  contents: read
+jobs:
+  macro:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy pandas scipy pyshp pyproj "shapely>=2,<3"
+      - run: python scripts/check_external_source_boundary.py
+      - run: python scripts/external_joint_common_tdwg_geography.py --self-test
+      - run: python -u scripts/external_joint_common_tdwg_geography.py --out /tmp/joint_common_tdwg_geography.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: joint-common-tdwg-geography
+          path: /tmp/joint_common_tdwg_geography.json
+          if-no-files-found: error

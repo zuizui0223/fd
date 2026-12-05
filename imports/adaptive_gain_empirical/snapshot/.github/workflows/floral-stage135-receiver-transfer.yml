@@ -1,0 +1,38 @@
+name: Stage135 fixed confidence and congeneric receiver transfer
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - "research/floral_macro_stage135/**"
+      - ".github/workflows/floral-stage135-receiver-transfer.yml"
+permissions:
+  contents: read
+  actions: read
+jobs:
+  receiver:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install "numpy==2.3.5" "pandas==2.2.3"
+      - name: Restore exact original source and Stage134 output
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for id in 15585893260 15595984518; do
+            curl --fail --location --silent --show-error --retry 2 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/zuizui0223/adaptive-gain/actions/artifacts/$id/zip" -o "$id.zip"
+          done
+          echo "b7ad878b64bf24f569acb77469fe3f69935aff28b727ee1b980262774b5fa3d7  15585893260.zip" | sha256sum -c
+          echo "efc71c2558c014f25f521904ea0c021f1fb321d310c7cf1c6fb4db2926882a4c  15595984518.zip" | sha256sum -c
+      - run: python -u research/floral_macro_stage135/receiver_transfer.py --archive 15585893260.zip --parent 15595984518.zip --outdir derived
+      - uses: actions/upload-artifact@v4
+        with:
+          name: stage135-receiver-transfer
+          path: derived/
+          if-no-files-found: error
+          retention-days: 90

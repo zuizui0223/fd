@@ -1,0 +1,769 @@
+{
+  "repository": "zuizui0223/fd",
+  "run_id": 47574068760,
+  "job_id": 145843279706,
+  "head": "a5b5025f09eb25045209b2cd0c3ad0785cbbe9af",
+  "artifact_id": 15954879772,
+  "reported_artifact_zip_sha256": "28b9e820ca8f9b1b2fceb43ef800f3bc26e122626771620754ac39e370620f1f",
+  "artifact_zip_bytes_independently_downloaded": false,
+  "result": {
+    "parent_climate_replayed": true,
+    "source_pins": {
+      "plant": {
+        "NHM": {
+          "sha256": "7548836b788ad5c9a3a6eaf382c05646ac2b0be73d889092228a3fba9dea5e0b",
+          "expected_sha256": "7548836b788ad5c9a3a6eaf382c05646ac2b0be73d889092228a3fba9dea5e0b",
+          "bytes": 17279412,
+          "git_blob": "e1cfd2d5c518c2061ec91d1a9e8b64fc7ca69389"
+        },
+        "WCVP": {
+          "sha256": "d32ea2b3a85e489b14e83bcc9eae7274532e1d113753f7be290d4b2dfde573fa",
+          "expected_sha256": "d32ea2b3a85e489b14e83bcc9eae7274532e1d113753f7be290d4b2dfde573fa",
+          "bytes": 88179649,
+          "git_blob": null
+        },
+        "numeric_tubes": 11252,
+        "family_matched": 10685,
+        "native_regions": 318,
+        "native_carrier_species": 10663
+      },
+      "bee": {
+        "source": {
+          "version_id": "229629",
+          "archive_bytes": 101473835,
+          "verified_member_sha256": {
+            "Aggregated_Data.csv": "13db98622515f3db172cf429682f307ce6f7170916d2759f65131932feac8bb2",
+            "Diversity_Env_All.csv": "9c74b779bd11423494583417a17f86b2bb0d058bed41eb409d7dca8e4538d170",
+            "Grid.dbf": "780c3512665737a621720b7ac08c6b8d0b2d8b462fcc7c8f0f064ca8ebca8d6c",
+            "Grid.prj": "da5ba59a3aab0d7f6ee209750f35a3642f308afee1f6313cee3707ef7a62c18b",
+            "Grid.shp": "19a15db3c50fa41e86dd34d40bea8f27dd477595a912bfd1cd25fc8318028f83",
+            "Grid.shx": "63ac00af0d9e8b8bbf3f7c9a98813738ce969c06cf5009760ce4b2af2513e3de"
+          },
+          "extra_pin_source": "publisher file-list job 143391433125, run 46861425048"
+        },
+        "trait_pins": {
+          "archive_sha256": "b6e6b2c0b9f4c348e11185382d3f604610d1aad4181b0088b18a146f6180f782",
+          "dwc_taxon_core_bees_hoverflies.csv": {
+            "sha256": "17e487ecfe775858b786ca0e4e0e60529d5b7adfc670d18bde00d8f2ee193a2c",
+            "encoding": "utf-8-sig"
+          },
+          "dwc_mof_bees_hoverflies.csv": {
+            "sha256": "4c8f13913775483d458ed5e4f7946e6518873ed3b455a209b775bfa9c1cc310d",
+            "encoding": "cp1252"
+          },
+          "trait_metadata.csv": {
+            "sha256": "fae52c364472e36958e49864d509fb3e8c7828aee8b795ae6a4c7ce470292378",
+            "encoding": "utf-8-sig"
+          }
+        },
+        "blocks": 35,
+        "species": 770
+      },
+      "network": {
+        "Interaction_data.csv.gz": {
+          "sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+          "expected_sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+          "bytes": 2374060,
+          "git_blob": "6e639d4af81feee76eefa6804622f8b901c39feb"
+        },
+        "Metadata.csv": {
+          "sha256": "adb396f31e7e7e3257425872b92d56c1051ca05849c6228a39675a71364d4833",
+          "expected_sha256": null,
+          "bytes": 28483,
+          "git_blob": "f9708e2f2b142ab2437a8be9d16e33aaefdef0ed"
+        }
+      },
+      "climate": {
+        "version_id": "229629",
+        "archive_bytes": 101473915,
+        "verified_member_sha256": {
+          "Aggregated_Data.csv": "13db98622515f3db172cf429682f307ce6f7170916d2759f65131932feac8bb2",
+          "Diversity_Env_All.csv": "9c74b779bd11423494583417a17f86b2bb0d058bed41eb409d7dca8e4538d170",
+          "Grid.dbf": "780c3512665737a621720b7ac08c6b8d0b2d8b462fcc7c8f0f064ca8ebca8d6c",
+          "Grid.prj": "da5ba59a3aab0d7f6ee209750f35a3642f308afee1f6313cee3707ef7a62c18b",
+          "Grid.shp": "19a15db3c50fa41e86dd34d40bea8f27dd477595a912bfd1cd25fc8318028f83",
+          "Grid.shx": "63ac00af0d9e8b8bbf3f7c9a98813738ce969c06cf5009760ce4b2af2513e3de"
+        },
+        "extra_pin_source": "publisher file-list job 143391433125, run 46861425048"
+      },
+      "geometry": {
+        "source": {
+          "sha256": "c172bcf6aba20e19477adc60aebf0023068f0175dca8480f0760b090dcf64840",
+          "expected_sha256": null,
+          "bytes": 1846370,
+          "git_blob": "91104e5159e31f88154833a51d3b0d1c9271083f"
+        },
+        "valid_features": 350,
+        "invalid_features_excluded": 19
+      }
+    },
+    "donor_support": {
+      "validation": {
+        "source_link_rows": 391967,
+        "distinct_component_bee_plant_links": 4438,
+        "bee_species": 331,
+        "plant_species": 221,
+        "donor_groups": 15
+      },
+      "strict": {
+        "source_link_rows": 388436,
+        "distinct_component_bee_plant_links": 3798,
+        "bee_species": 313,
+        "plant_species": 211,
+        "donor_groups": 13
+      }
+    },
+    "panels": {
+      "validation": {
+        "flow": {
+          "parent_sites": 224,
+          "pair_donor_group": 506,
+          "pair_donor_hosts": 275,
+          "site_region_unresolved": 80,
+          "sites_below_three_pairs": 6,
+          "matched_sites": 138,
+          "matched_pair_rows": 2505
+        },
+        "support": {
+          "sites": 138,
+          "groups": 10,
+          "studies": 15,
+          "carriers": 121,
+          "genera": 26,
+          "unique_pairs": 736,
+          "pair_rows": 2505
+        },
+        "status": "common_support",
+        "equal_pair": {
+          "support": {
+            "sites": 138,
+            "groups": 10,
+            "studies": 15,
+            "carriers": 121,
+            "genera": 26,
+            "unique_pairs": 736,
+            "pair_rows": 2505
+          },
+          "status": "descriptive",
+          "inverse_recurrence": false,
+          "max_chain_disagreement": [
+            0.004850649062806246,
+            0.006100424793908877,
+            0.00609800637866967
+          ],
+          "coefficients": {
+            "baseline": {
+              "observed": {
+                "gap": 0.8693005599763719,
+                "mid": -0.1174976509806504,
+                "same_genus": -0.01994940615486316,
+                "same_family": 0.13530514822008266,
+                "qlo": -0.6162595376448996,
+                "qhi": -0.4692738859191698,
+                "qproduct": 1.4923371564872399,
+                "degree_lo": 1.6686260628433804,
+                "degree_hi": 0.04422250681901821,
+                "degree_product": -1.244898375103393,
+                "geo_complementarity": -0.09577317813982193,
+                "thermal_w1_c": 0.007408345839112292,
+                "precip_w1_1000mm": -0.2311097178064916,
+                "log_donor_hosts_min": -0.05469099783155765,
+                "log_donor_hosts_max": 0.08669216626260526,
+                "native_host_fraction_min": 0.3148475355384361,
+                "native_host_fraction_max": -0.0025296399889674706
+              },
+              "reference": {
+                "gap": 0.028153355924203823,
+                "mid": -0.012745815288143112,
+                "same_genus": -0.00005379512585732762,
+                "same_family": -0.0014284604248126814,
+                "qlo": 0.05601269925828232,
+                "qhi": -0.021034689161128575,
+                "qproduct": -0.08280071032066837,
+                "degree_lo": 0.8070031193546553,
+                "degree_hi": 0.034872398291433404,
+                "degree_product": -0.025966232355611178,
+                "geo_complementarity": 0.0007558391724367167,
+                "thermal_w1_c": -0.00189445637536557,
+                "precip_w1_1000mm": 0.11085960534224615,
+                "log_donor_hosts_min": -0.005455744964100249,
+                "log_donor_hosts_max": 0.0111089631715503,
+                "native_host_fraction_min": -0.004284028753049123,
+                "native_host_fraction_max": 0.03370958259519147
+              },
+              "residual": {
+                "gap": 0.841147204052168,
+                "mid": -0.10475183569250723,
+                "same_genus": -0.019895611029005774,
+                "same_family": 0.1367336086448953,
+                "qlo": -0.6722722369031806,
+                "qhi": -0.44823919675804125,
+                "qproduct": 1.5751378668079057,
+                "degree_lo": 0.8616229434887239,
+                "degree_hi": 0.009350108527584753,
+                "degree_product": -1.218932142747782,
+                "geo_complementarity": -0.0965290173122586,
+                "thermal_w1_c": 0.009302802214477861,
+                "precip_w1_1000mm": -0.34196932314873824,
+                "log_donor_hosts_min": -0.04923525286745745,
+                "log_donor_hosts_max": 0.07558320309105505,
+                "native_host_fraction_min": 0.31913156429148587,
+                "native_host_fraction_max": -0.03623922258415916
+              }
+            },
+            "donor": {
+              "observed": {
+                "gap": 0.8703904067348766,
+                "mid": -0.11959148753116568,
+                "same_genus": -0.02049504659082817,
+                "same_family": 0.12933330863674838,
+                "qlo": -0.6641739502999746,
+                "qhi": -0.5043094068029556,
+                "qproduct": 1.5984210075687273,
+                "degree_lo": 1.6942263465483538,
+                "degree_hi": 0.04705089960048735,
+                "degree_product": -1.313651380427088,
+                "geo_complementarity": -0.09729364118409958,
+                "thermal_w1_c": 0.0092381265823109,
+                "precip_w1_1000mm": -0.22072721663318523,
+                "log_donor_hosts_min": -0.08033736472680068,
+                "log_donor_hosts_max": 0.09195047669532447,
+                "native_host_fraction_min": 0.2937079918764973,
+                "native_host_fraction_max": -0.007901353965849338,
+                "donor_host_overlap": 0.12366759790901806
+              },
+              "reference": {
+                "gap": 0.028393169088766042,
+                "mid": -0.013206549391665646,
+                "same_genus": -0.0001738594914584569,
+                "same_family": -0.0027425220005033637,
+                "qlo": 0.045469467526549824,
+                "qhi": -0.02874401074206611,
+                "qproduct": -0.059457700087019616,
+                "degree_lo": 0.8126362829174165,
+                "degree_hi": 0.03549476636130999,
+                "degree_product": -0.04109485080699541,
+                "geo_complementarity": 0.0004212719028604165,
+                "thermal_w1_c": -0.001491825907312425,
+                "precip_w1_1000mm": 0.1131442021839772,
+                "log_donor_hosts_min": -0.011099048810900916,
+                "log_donor_hosts_max": 0.012266017643002211,
+                "native_host_fraction_min": -0.008935637636066623,
+                "native_host_fraction_max": 0.032527574466185254,
+                "donor_host_overlap": 0.027212190867238497
+              },
+              "residual": {
+                "gap": 0.841997237646109,
+                "mid": -0.10638493813949992,
+                "same_genus": -0.020321187099369625,
+                "same_family": 0.13207583063725184,
+                "qlo": -0.7096434178265235,
+                "qhi": -0.4755653960608895,
+                "qproduct": 1.6578787076557444,
+                "degree_lo": 0.8815900636309377,
+                "degree_hi": 0.011556133239177594,
+                "degree_product": -1.2725565296200956,
+                "geo_complementarity": -0.09771491308695994,
+                "thermal_w1_c": 0.010729952489623303,
+                "precip_w1_1000mm": -0.33387141881716265,
+                "log_donor_hosts_min": -0.06923831591589978,
+                "log_donor_hosts_max": 0.07968445905232226,
+                "native_host_fraction_min": 0.30264362951256396,
+                "native_host_fraction_max": -0.04042892843203476,
+                "donor_host_overlap": 0.09645540704177956
+              }
+            },
+            "native": {
+              "observed": {
+                "gap": 0.8840603542406843,
+                "mid": -0.11719182180049742,
+                "same_genus": -0.020595060023650004,
+                "same_family": 0.1276496636854238,
+                "qlo": -0.7108104945108625,
+                "qhi": -0.531737317669834,
+                "qproduct": 1.7037762883259198,
+                "degree_lo": 1.663246254120091,
+                "degree_hi": 0.042589841847779426,
+                "degree_product": -1.2748859473127043,
+                "geo_complementarity": -0.10134611078529174,
+                "thermal_w1_c": 0.00897586032051232,
+                "precip_w1_1000mm": -0.21115606058377998,
+                "log_donor_hosts_min": -0.07408899763484202,
+                "log_donor_hosts_max": 0.09339813618950865,
+                "native_host_fraction_min": 0.2733653305755826,
+                "native_host_fraction_max": 0.06142125088772234,
+                "donor_host_overlap": 0.12386683005939884,
+                "native_opportunity_overlap_delta": -0.40578143669049627
+              },
+              "reference": {
+                "gap": 0.030118066824935015,
+                "mid": -0.012903755398884593,
+                "same_genus": -0.00018647936024636695,
+                "same_family": -0.0029549672468233193,
+                "qlo": 0.03958478731853016,
+                "qhi": -0.032204912208001764,
+                "qproduct": -0.04616378764190608,
+                "degree_lo": 0.8087271610079793,
+                "degree_hi": 0.03493186234025971,
+                "degree_product": -0.036203361077997265,
+                "geo_complementarity": -0.00009007575505983237,
+                "thermal_w1_c": -0.0015249191200740336,
+                "precip_w1_1000mm": 0.11435190729002279,
+                "log_donor_hosts_min": -0.010310618990882205,
+                "log_donor_hosts_max": 0.012448685834171212,
+                "native_host_fraction_min": -0.011502509996818764,
+                "native_host_fraction_max": 0.04127482123698967,
+                "donor_host_overlap": 0.02723733032626085,
+                "native_opportunity_overlap_delta": -0.051202206974772256
+              },
+              "residual": {
+                "gap": 0.8539422874157491,
+                "mid": -0.10428806640161287,
+                "same_genus": -0.02040858066340362,
+                "same_family": 0.13060463093224725,
+                "qlo": -0.7503952818293929,
+                "qhi": -0.49953240546183253,
+                "qproduct": 1.7499400759678276,
+                "degree_lo": 0.8545190931121104,
+                "degree_hi": 0.00765797950751958,
+                "degree_product": -1.2386825862347057,
+                "geo_complementarity": -0.10125603503023169,
+                "thermal_w1_c": 0.010500779440586337,
+                "precip_w1_1000mm": -0.32550796787380243,
+                "log_donor_hosts_min": -0.06377837864395981,
+                "log_donor_hosts_max": 0.08094945035533735,
+                "native_host_fraction_min": 0.2848678405724016,
+                "native_host_fraction_max": 0.020146429650733082,
+                "donor_host_overlap": 0.09662949973313761,
+                "native_opportunity_overlap_delta": -0.3545792297157235
+              }
+            }
+          },
+          "leave_group_valid": 10,
+          "delete_group_ranges": {
+            "gap": [
+              -0.026268493358783916,
+              1.30406924256914
+            ],
+            "mid": [
+              -0.22282389846454734,
+              -0.015388069235800429
+            ],
+            "same_genus": [
+              -0.045590926973270995,
+              0.02655781675479905
+            ],
+            "same_family": [
+              0.09040993035220779,
+              0.18454210426038517
+            ],
+            "qlo": [
+              -1.1510137447018172,
+              0.15141981502830723
+            ],
+            "qhi": [
+              -0.7070958724342973,
+              -0.22081675953698837
+            ],
+            "qproduct": [
+              -0.86889512640526,
+              2.6638535487017303
+            ],
+            "degree_lo": [
+              0.38893968341049284,
+              1.1391270928935173
+            ],
+            "degree_hi": [
+              -0.24015665345961013,
+              0.08015035659673261
+            ],
+            "degree_product": [
+              -1.6167378467536873,
+              -0.18785040792011912
+            ],
+            "geo_complementarity": [
+              -0.1305574608073042,
+              -0.03499945783710648
+            ],
+            "thermal_w1_c": [
+              0.002702935318426259,
+              0.014980169545224733
+            ],
+            "precip_w1_1000mm": [
+              -0.5203064215071663,
+              0.04282488909590711
+            ],
+            "log_donor_hosts_min": [
+              -0.10428321650234794,
+              -0.031140253194221798
+            ],
+            "log_donor_hosts_max": [
+              0.03350170340574285,
+              0.11714787532946574
+            ],
+            "native_host_fraction_min": [
+              0.02731665206082524,
+              0.49683909829525463
+            ],
+            "native_host_fraction_max": [
+              -0.6214866631393456,
+              0.9183339197301673
+            ],
+            "donor_host_overlap": [
+              0.01483690461565303,
+              0.2874371453596449
+            ],
+            "native_opportunity_overlap_delta": [
+              -0.95005522230367,
+              0.6504703626988035
+            ]
+          },
+          "nested_prediction": {
+            "valid_outer_groups": 10,
+            "candidate_outer_groups": 11,
+            "failures": {
+              "test_support": 1
+            },
+            "scored_support": {
+              "sites": 138,
+              "groups": 10,
+              "studies": 15,
+              "carriers": 121,
+              "genera": 26,
+              "unique_pairs": 736,
+              "pair_rows": 2505
+            },
+            "status": "insufficient_nested_support"
+          }
+        },
+        "inverse_recurrence": {
+          "support": {
+            "sites": 138,
+            "groups": 10,
+            "studies": 15,
+            "carriers": 121,
+            "genera": 26,
+            "unique_pairs": 736,
+            "pair_rows": 2505
+          },
+          "status": "descriptive",
+          "inverse_recurrence": true,
+          "max_chain_disagreement": [
+            0.006530025183934508,
+            0.0066368821708045304,
+            0.006851004381682688
+          ],
+          "coefficients": {
+            "baseline": {
+              "observed": {
+                "gap": 1.415207712161152,
+                "mid": -0.1334795984784926,
+                "same_genus": 0.008440368578571302,
+                "same_family": 0.10583394701588543,
+                "qlo": -0.9621543526115052,
+                "qhi": -0.6813171326233285,
+                "qproduct": 2.0614033427144367,
+                "degree_lo": 1.8955757345435338,
+                "degree_hi": 0.3601831232130445,
+                "degree_product": -2.2642816307990166,
+                "geo_complementarity": -0.013527604316956435,
+                "thermal_w1_c": -0.0005165111470677759,
+                "precip_w1_1000mm": -0.28937188160066435,
+                "log_donor_hosts_min": -0.07463945129242489,
+                "log_donor_hosts_max": 0.06080665991206891,
+                "native_host_fraction_min": 0.21527243484176256,
+                "native_host_fraction_max": -0.21598259275755619
+              },
+              "reference": {
+                "gap": 0.1467231058854631,
+                "mid": -0.01642995695014665,
+                "same_genus": -0.0018095126966097333,
+                "same_family": -0.0009507494821688122,
+                "qlo": 0.07986773903852892,
+                "qhi": -0.005714932083311091,
+                "qproduct": -0.08997617522972812,
+                "degree_lo": 0.8838399259192111,
+                "degree_hi": 0.07619331341600341,
+                "degree_product": -0.14819473095034139,
+                "geo_complementarity": 0.012465713542628886,
+                "thermal_w1_c": -0.0019271592018512286,
+                "precip_w1_1000mm": 0.08591808018370378,
+                "log_donor_hosts_min": 0.0010878740467865267,
+                "log_donor_hosts_max": 0.00865113810797161,
+                "native_host_fraction_min": -0.008131911649754067,
+                "native_host_fraction_max": 0.04038356458626916
+              },
+              "residual": {
+                "gap": 1.2684846062756912,
+                "mid": -0.117049641528346,
+                "same_genus": 0.010249881275180893,
+                "same_family": 0.10678469649805433,
+                "qlo": -1.0420220916500338,
+                "qhi": -0.6756022005400171,
+                "qproduct": 2.1513795179441626,
+                "degree_lo": 1.0117358086243247,
+                "degree_hi": 0.2839898097970414,
+                "degree_product": -2.116086899848677,
+                "geo_complementarity": -0.025993317859585325,
+                "thermal_w1_c": 0.0014106480547834525,
+                "precip_w1_1000mm": -0.3752899617843673,
+                "log_donor_hosts_min": -0.07572732533921145,
+                "log_donor_hosts_max": 0.05215552180409724,
+                "native_host_fraction_min": 0.22340434649151655,
+                "native_host_fraction_max": -0.25636615734382534
+              }
+            },
+            "donor": {
+              "observed": {
+                "gap": 1.426510352280825,
+                "mid": -0.12906103697572033,
+                "same_genus": 0.005822082961468275,
+                "same_family": 0.09853747949430053,
+                "qlo": -0.9445002927837918,
+                "qhi": -0.6989723437063704,
+                "qproduct": 2.0666088726230676,
+                "degree_lo": 1.819676980331661,
+                "degree_hi": 0.34699056502335013,
+                "degree_product": -2.168819142554758,
+                "geo_complementarity": -0.007103796008242753,
+                "thermal_w1_c": 0.00020556637671570872,
+                "precip_w1_1000mm": -0.2761292653903439,
+                "log_donor_hosts_min": -0.10298611513875432,
+                "log_donor_hosts_max": 0.06771227215059962,
+                "native_host_fraction_min": 0.1832584659596869,
+                "native_host_fraction_max": -0.22818985856060992,
+                "donor_host_overlap": 0.17624358393205947
+              },
+              "reference": {
+                "gap": 0.14859584453810648,
+                "mid": -0.01569784384845412,
+                "same_genus": -0.002243337416046383,
+                "same_family": -0.0021597039043884463,
+                "qlo": 0.08279284678905442,
+                "qhi": -0.00864023058576084,
+                "qproduct": -0.08911366903965494,
+                "degree_lo": 0.8712642330549625,
+                "degree_hi": 0.07400743353417816,
+                "degree_product": -0.13237751570507567,
+                "geo_complementarity": 0.013530076734726585,
+                "thermal_w1_c": -0.001807517907898893,
+                "precip_w1_1000mm": 0.08811225419761703,
+                "log_donor_hosts_min": -0.003608895247507727,
+                "log_donor_hosts_max": 0.009795331572714493,
+                "native_host_fraction_min": -0.013436318081810788,
+                "native_host_fraction_max": 0.0383609381670942,
+                "donor_host_overlap": 0.029201865087755477
+              },
+              "residual": {
+                "gap": 1.2779145077427203,
+                "mid": -0.11336319312726634,
+                "same_genus": 0.008065420377514817,
+                "same_family": 0.10069718339868908,
+                "qlo": -1.0272931395728466,
+                "qhi": -0.6903321131206095,
+                "qproduct": 2.155722541662721,
+                "degree_lo": 0.9484127472766967,
+                "degree_hi": 0.27298313148917175,
+                "degree_product": -2.0364416268496797,
+                "geo_complementarity": -0.02063387274296929,
+                "thermal_w1_c": 0.0020130842846145746,
+                "precip_w1_1000mm": -0.36424151958796086,
+                "log_donor_hosts_min": -0.09937721989124654,
+                "log_donor_hosts_max": 0.0579169405778851,
+                "native_host_fraction_min": 0.19669478404149784,
+                "native_host_fraction_max": -0.2665507967277036,
+                "donor_host_overlap": 0.14704171884430384
+              }
+            },
+            "native": {
+              "observed": {
+                "gap": 1.4685110108067279,
+                "mid": -0.12004144236428474,
+                "same_genus": 0.005465307446156546,
+                "same_family": 0.0990738708400468,
+                "qlo": -0.965092029668326,
+                "qhi": -0.7225464699013823,
+                "qproduct": 2.133480927095857,
+                "degree_lo": 1.7220818176549408,
+                "degree_hi": 0.345468027388757,
+                "degree_product": -2.0440517218177185,
+                "geo_complementarity": -0.013544269463464743,
+                "thermal_w1_c": 0.00015485738341655938,
+                "precip_w1_1000mm": -0.2609325252826291,
+                "log_donor_hosts_min": -0.0920784180259186,
+                "log_donor_hosts_max": 0.07070380922625272,
+                "native_host_fraction_min": 0.15250488703309897,
+                "native_host_fraction_max": -0.1048301373737567,
+                "donor_host_overlap": 0.18302492830629016,
+                "native_opportunity_overlap_delta": -0.6972435411540809
+              },
+              "reference": {
+                "gap": 0.15509089256864986,
+                "mid": -0.014303039522203336,
+                "same_genus": -0.002298509744038532,
+                "same_family": -0.002076755501290495,
+                "qlo": 0.07960850814315354,
+                "qhi": -0.012285770615097353,
+                "qproduct": -0.07877246914075502,
+                "degree_lo": 0.8561719632815499,
+                "degree_hi": 0.07377198591473463,
+                "degree_product": -0.11308328511975684,
+                "geo_complementarity": 0.012534111768955589,
+                "thermal_w1_c": -0.0018153596265437538,
+                "precip_w1_1000mm": 0.09046230203904437,
+                "log_donor_hosts_min": -0.0019221117746535342,
+                "log_donor_hosts_max": 0.01025794758097382,
+                "native_host_fraction_min": -0.01819209999689886,
+                "native_host_fraction_max": 0.05743747987533533,
+                "donor_host_overlap": 0.03025054286967923,
+                "native_opportunity_overlap_delta": -0.10782284011067834
+              },
+              "residual": {
+                "gap": 1.3134201182380796,
+                "mid": -0.1057384028420812,
+                "same_genus": 0.0077638171901950786,
+                "same_family": 0.10115062634133733,
+                "qlo": -1.0447005378114778,
+                "qhi": -0.7102606992862842,
+                "qproduct": 2.212253396236608,
+                "degree_lo": 0.8659098543733912,
+                "degree_hi": 0.2716960414740225,
+                "degree_product": -1.930968436697964,
+                "geo_complementarity": -0.026078381232420435,
+                "thermal_w1_c": 0.001970217009960339,
+                "precip_w1_1000mm": -0.35139482732167393,
+                "log_donor_hosts_min": -0.09015630625126489,
+                "log_donor_hosts_max": 0.06044586164527893,
+                "native_host_fraction_min": 0.17069698702999775,
+                "native_host_fraction_max": -0.16226761724909197,
+                "donor_host_overlap": 0.15277438543661073,
+                "native_opportunity_overlap_delta": -0.5894207010434028
+              }
+            }
+          },
+          "leave_group_valid": 10,
+          "delete_group_ranges": {
+            "gap": [
+              -0.43317027926894364,
+              1.8552079347887445
+            ],
+            "mid": [
+              -0.20834530071880417,
+              0.0014527343606397741
+            ],
+            "same_genus": [
+              -0.036353987268122716,
+              0.09573288974162067
+            ],
+            "same_family": [
+              0.045703027137143123,
+              0.13385991202899958
+            ],
+            "qlo": [
+              -1.5987302374173764,
+              -0.3920956581698008
+            ],
+            "qhi": [
+              -0.8737215551529459,
+              -0.36927673804820266
+            ],
+            "qproduct": [
+              0.08999010843036091,
+              3.4592634087952945
+            ],
+            "degree_lo": [
+              -0.011092871050335427,
+              0.9760917189286974
+            ],
+            "degree_hi": [
+              -0.07326010509810815,
+              0.31722650278971554
+            ],
+            "degree_product": [
+              -2.090070751124705,
+              -0.41042381203454364
+            ],
+            "geo_complementarity": [
+              -0.07125881158388728,
+              0.0429386450967782
+            ],
+            "thermal_w1_c": [
+              -0.00449858161287517,
+              0.0075408364140664
+            ],
+            "precip_w1_1000mm": [
+              -0.5220414599686457,
+              -0.09672941256935065
+            ],
+            "log_donor_hosts_min": [
+              -0.11810204752081338,
+              -0.05305935071193698
+            ],
+            "log_donor_hosts_max": [
+              -0.0018376958976641052,
+              0.08715226529413882
+            ],
+            "native_host_fraction_min": [
+              -0.10355879612008739,
+              0.44960178452939453
+            ],
+            "native_host_fraction_max": [
+              -1.029449457248452,
+              0.717342886408561
+            ],
+            "donor_host_overlap": [
+              0.13823778548629728,
+              0.30408973549821355
+            ],
+            "native_opportunity_overlap_delta": [
+              -1.2092335654152557,
+              0.7692513940311232
+            ]
+          },
+          "nested_prediction": {
+            "valid_outer_groups": 10,
+            "candidate_outer_groups": 11,
+            "failures": {
+              "test_support": 1
+            },
+            "scored_support": {
+              "sites": 138,
+              "groups": 10,
+              "studies": 15,
+              "carriers": 121,
+              "genera": 26,
+              "unique_pairs": 736,
+              "pair_rows": 2505
+            },
+            "status": "insufficient_nested_support"
+          }
+        }
+      },
+      "validation_excluding_discovery_linked": {
+        "flow": {
+          "parent_sites": 180,
+          "pair_donor_group": 666,
+          "pair_donor_hosts": 275,
+          "site_region_unresolved": 41,
+          "sites_below_three_pairs": 5,
+          "matched_sites": 134,
+          "matched_pair_rows": 2308
+        },
+        "support": {
+          "sites": 134,
+          "groups": 9,
+          "studies": 13,
+          "carriers": 108,
+          "genera": 25,
+          "unique_pairs": 619,
+          "pair_rows": 2308
+        },
+        "status": "insufficient_support"
+      }
+    },
+    "training_exclusion": "Outer test group excluded from all donor profiles, also exclude each observation's own group; no source or spatial independence claim.",
+    "native_range_proxy_not_local_availability": true,
+    "taxonomic_genus_family_not_phylogenetic_distance": true,
+    "no_causal_mediation_actual_function_or_raw_rows": true
+  }
+}

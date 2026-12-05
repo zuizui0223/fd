@@ -1,0 +1,124 @@
+{
+  "run": 47276765918,
+  "job": 144852301350,
+  "head": "20d8d142b3ac4f4653314bd96cab11abeb166efc",
+  "artifact_digest_reported": "f08a927dcbf60e7aed776dad71863bdf85b7c153c01c0d200cbb2228bc66c2f4",
+  "result": {
+    "raw_rows_exported": false,
+    "new_endpoints_exploratory": true,
+    "foldesi_svd": {
+      "source": {
+        "version_id": "91142",
+        "member_sha256": {
+          "Metadata.csv": "a46ca27b969962da46e579323879d721576c9b3abd10068052e0366d0b42a051"
+        },
+        "strict_csv_decoder": {
+          "Metadata.csv": "cp1252"
+        },
+        "original_inventory_replayed": true
+      },
+      "result": {
+        "released_rows": 111,
+        "published_rows": 127,
+        "released_subset_not_full_article": true,
+        "released_study_labels": 27,
+        "source_type_counts": {
+          "crop": 68,
+          "noncrop": 43
+        },
+        "exact_binomial_rows": 80,
+        "valid_species_trait_response_rows_before_duplicates": 80,
+        "quarantined_duplicate_key_rows": 7,
+        "retained_rows": 73,
+        "eligible_study_labels": 7,
+        "eligible_blocks": 8,
+        "eligible_anchors": 25,
+        "minimum_study_labels": 10,
+        "minimum_blocks": 10,
+        "minimum_anchors": 20,
+        "status": "insufficient_support",
+        "shared_honeybee_reference_identity_and_sampling_covariance_not_certified": true,
+        "body_length_ratios_include_literature_traits_not_individual_measurement": true,
+        "response_metric": "absolute difference of published lnRdelta estimates, not raw SVD or equivalence",
+        "support_block_taxon_counts": {
+          "3": 5,
+          "4": 3
+        }
+      }
+    },
+    "zhao_elevation": {
+      "source": {
+        "version_id": "146693",
+        "member_sha256": {
+          "01-species_interactions.csv": "f061a256b88de8769acfaff7521f7dd42c48b90ca1fe2b8d255c49c1a071bd2c",
+          "02-plant_characteristics.csv": "96c87bc42e2a1fc84b0bfc99b44a31173415bcc4e18d4f0f012848eaf1d2675a",
+          "03-insect_characteristics.csv": "56674c97a49fe4a67a317469a822607b8317017ff31171069565f45dcf1de29a",
+          "README.txt.txt": "d2d812ef8146f519664c949f0d94c473b3c72df71135dcb6a012083f29b4fe00"
+        },
+        "strict_csv_decoder": {
+          "02-plant_characteristics.csv": "utf-8-sig",
+          "01-species_interactions.csv": "utf-8-sig",
+          "03-insect_characteristics.csv": "utf-8-sig"
+        },
+        "original_inventory_replayed": true
+      },
+      "result": {
+        "source_interaction_rows": 4461,
+        "source_plant_rows": 121,
+        "source_insect_rows": 379,
+        "site_count": 4,
+        "quarantined_plant_key_rows": 0,
+        "quarantined_insect_key_rows": 0,
+        "eligible_measured_plant_rows": 121,
+        "eligible_exact_binomial_positive_proboscis_rows": 91,
+        "unmatched_plant_interaction_rows": 0,
+        "unmatched_insect_interaction_rows": 2897,
+        "fully_matched_interaction_rows": 1564,
+        "matched_rows_outside_positive_flower_abundance": 0,
+        "retained_interaction_rows": 1564,
+        "support_by_site": {
+          "2725m": {
+            "plant_order_units": 39,
+            "fewer_than_five_recorded_visitors": 23,
+            "fewer_than_four_positive_flower_censuses": 12,
+            "eligible_before_pair_match": 4,
+            "no_matched_pair_strata": 3,
+            "matched_plant_order_units": 1
+          },
+          "3235m": {
+            "plant_order_units": 37,
+            "eligible_before_pair_match": 7,
+            "no_matched_pair_strata": 7,
+            "fewer_than_five_recorded_visitors": 16,
+            "fewer_than_four_positive_flower_censuses": 14
+          },
+          "3670m": {
+            "plant_order_units": 31,
+            "fewer_than_five_recorded_visitors": 12,
+            "fewer_than_four_positive_flower_censuses": 14,
+            "eligible_before_pair_match": 5,
+            "no_matched_pair_strata": 5
+          },
+          "3910m": {
+            "plant_order_units": 27,
+            "fewer_than_five_recorded_visitors": 11,
+            "fewer_than_four_positive_flower_censuses": 14,
+            "eligible_before_pair_match": 2,
+            "no_matched_pair_strata": 2
+          }
+        },
+        "matched_units_before_site_gate": 1,
+        "qualifying_sites": 0,
+        "retained_plant_order_units": 0,
+        "distinct_plant_labels": 0,
+        "minimum_sites": 3,
+        "minimum_units_per_site": 5,
+        "minimum_total_units": 20,
+        "minimum_distinct_plants": 10,
+        "status": "insufficient_support",
+        "retrospective_outcome_matched": true,
+        "not_independent_landscapes_or_effective_pollination": true
+      }
+    }
+  }
+}

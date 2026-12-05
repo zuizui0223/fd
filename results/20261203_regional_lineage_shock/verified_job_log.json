@@ -1,0 +1,85 @@
+{
+  "run": 46998196281,
+  "job": 143883252605,
+  "head": "5fe34bc34886349fba25e941827b39a23419dd79",
+  "artifact_digest_reported": "058e39f98daaef3396b1baff76ea6af30f0ec8179c4e38a351690b5c35479a85",
+  "result": {
+    "source_receipt": {
+      "version_id": "229629",
+      "archive_bytes": 101473650,
+      "verified_member_sha256": {
+        "Aggregated_Data.csv": "13db98622515f3db172cf429682f307ce6f7170916d2759f65131932feac8bb2",
+        "Diversity_Env_All.csv": "9c74b779bd11423494583417a17f86b2bb0d058bed41eb409d7dca8e4538d170",
+        "Grid.dbf": "780c3512665737a621720b7ac08c6b8d0b2d8b462fcc7c8f0f064ca8ebca8d6c",
+        "Grid.prj": "da5ba59a3aab0d7f6ee209750f35a3642f308afee1f6313cee3707ef7a62c18b",
+        "Grid.shp": "19a15db3c50fa41e86dd34d40bea8f27dd477595a912bfd1cd25fc8318028f83",
+        "Grid.shx": "63ac00af0d9e8b8bbf3f7c9a98813738ce969c06cf5009760ce4b2af2513e3de"
+      },
+      "extra_pin_source": "publisher file-list job 143391433125, run 46861425048"
+    },
+    "trait_pins": {
+      "archive_sha256": "b6e6b2c0b9f4c348e11185382d3f604610d1aad4181b0088b18a146f6180f782",
+      "dwc_taxon_core_bees_hoverflies.csv": {
+        "sha256": "17e487ecfe775858b786ca0e4e0e60529d5b7adfc670d18bde00d8f2ee193a2c",
+        "encoding": "utf-8-sig"
+      },
+      "dwc_mof_bees_hoverflies.csv": {
+        "sha256": "4c8f13913775483d458ed5e4f7946e6518873ed3b455a209b775bfa9c1cc310d",
+        "encoding": "cp1252"
+      },
+      "trait_metadata.csv": {
+        "sha256": "fae52c364472e36958e49864d509fb3e8c7828aee8b795ae6a4c7ce470292378",
+        "encoding": "utf-8-sig"
+      }
+    },
+    "support": {
+      "matched_species": 770,
+      "matched_families": 6,
+      "genus_family_conflicts": 0,
+      "eligible_families": 6,
+      "eligible_species": 770,
+      "eligible_multi_species_genera": 41,
+      "eligible_species_in_multi_species_genera": 758,
+      "gate": true
+    },
+    "m": 20,
+    "reps": 128,
+    "p": 0.5,
+    "eligible_cells": 5068,
+    "eligible_blocks": 35,
+    "states": 4,
+    "no_climate_response_or_local_function": true,
+    "status": "descriptive",
+    "covered_species": 770,
+    "covered_genera": 53,
+    "block_equal": {
+      "means": {
+        "initial_states": 3.9148203903095227,
+        "independent_retained_states": 3.535365410551434,
+        "genus_retained_states": 2.8257503480191106,
+        "placement_reference_retained_states": 2.990113289924433,
+        "independent_retained_fraction": 0.9030540061708396,
+        "genus_retained_fraction": 0.7215012581062281,
+        "placement_reference_fraction": 0.7636940082923271,
+        "placement_excess_loss_fraction": 0.042192750186098776,
+        "genus_no_partner_probability": 0.08267719845699927
+      },
+      "absolute_MC_half_difference": {
+        "initial_states": 0.00007038476856857656,
+        "independent_retained_states": 0.000016855450395425464,
+        "genus_retained_states": 0.0003856323673216977,
+        "placement_reference_retained_states": 0.00011389380925885817,
+        "independent_retained_fraction": 0.000032251337445332595,
+        "genus_retained_fraction": 0.0000838941341549937,
+        "placement_reference_fraction": 0.00004876009765519829,
+        "placement_excess_loss_fraction": 0.00013265423181041403,
+        "genus_no_partner_probability": 0.00015655715418746996
+      }
+    },
+    "positive_blocks": 35,
+    "leave_block_range": [
+      0.040689477500903175,
+      0.04299603722015133
+    ]
+  }
+}

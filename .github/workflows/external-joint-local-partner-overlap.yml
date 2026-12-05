@@ -1,0 +1,29 @@
+name: Joint plant and bee local partner overlap
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - "scripts/external_joint_local_partner_overlap.py"
+      - ".github/workflows/external-joint-local-partner-overlap.yml"
+permissions:
+  contents: read
+jobs:
+  macro:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy pandas scipy pyshp pyproj "shapely>=2,<3"
+      - run: python scripts/check_external_source_boundary.py
+      - run: python scripts/external_joint_local_partner_overlap.py --self-test
+      - run: python -u scripts/external_joint_local_partner_overlap.py --out /tmp/joint_local_partner_overlap.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: joint-local-partner-overlap
+          path: /tmp/joint_local_partner_overlap.json
+          if-no-files-found: error

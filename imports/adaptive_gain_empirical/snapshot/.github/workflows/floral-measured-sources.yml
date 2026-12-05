@@ -1,0 +1,35 @@
+name: Measured morphology original source admission
+on:
+  pull_request:
+    paths:
+      - 'research/floral_measured_sources/**'
+      - '.github/workflows/floral-measured-sources.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        source: [mendeley, zenodo]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install pandas==2.2.3 numpy==2.3.5
+      - run: python -u research/floral_measured_sources/admit.py ${{ matrix.source }} derived
+      - uses: actions/upload-artifact@v4
+        with:
+          name: floral-measured-source-${{ matrix.source }}
+          path: derived/receipt.json
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        if: matrix.source == 'mendeley'
+        with:
+          name: floral-keasar-v1-ccby-originals
+          path: derived/original/
+          if-no-files-found: error

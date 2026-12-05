@@ -1,0 +1,688 @@
+{
+  "run": 47307555530,
+  "job": 144954320576,
+  "head": "825da39aed24ded43ab07a45418b58e37d9f7aaf",
+  "artifact_digest_reported": "507d9cab138d92a5c0902472fc731da9e3611634aca6443881b0025ca176d351",
+  "result": {
+    "source_receipt": {
+      "version_id": "229629",
+      "archive_bytes": 101473850,
+      "verified_member_sha256": {
+        "Aggregated_Data.csv": "13db98622515f3db172cf429682f307ce6f7170916d2759f65131932feac8bb2",
+        "Diversity_Env_All.csv": "9c74b779bd11423494583417a17f86b2bb0d058bed41eb409d7dca8e4538d170",
+        "Grid.dbf": "780c3512665737a621720b7ac08c6b8d0b2d8b462fcc7c8f0f064ca8ebca8d6c",
+        "Grid.prj": "da5ba59a3aab0d7f6ee209750f35a3642f308afee1f6313cee3707ef7a62c18b",
+        "Grid.shp": "19a15db3c50fa41e86dd34d40bea8f27dd477595a912bfd1cd25fc8318028f83",
+        "Grid.shx": "63ac00af0d9e8b8bbf3f7c9a98813738ce969c06cf5009760ce4b2af2513e3de"
+      },
+      "extra_pin_source": "publisher file-list job 143391433125, run 46861425048"
+    },
+    "trait_pins": {
+      "archive_sha256": "b6e6b2c0b9f4c348e11185382d3f604610d1aad4181b0088b18a146f6180f782",
+      "dwc_taxon_core_bees_hoverflies.csv": {
+        "sha256": "17e487ecfe775858b786ca0e4e0e60529d5b7adfc670d18bde00d8f2ee193a2c",
+        "encoding": "utf-8-sig"
+      },
+      "dwc_mof_bees_hoverflies.csv": {
+        "sha256": "4c8f13913775483d458ed5e4f7946e6518873ed3b455a209b775bfa9c1cc310d",
+        "encoding": "cp1252"
+      },
+      "trait_metadata.csv": {
+        "sha256": "fae52c364472e36958e49864d509fb3e8c7828aee8b795ae6a4c7ce470292378",
+        "encoding": "utf-8-sig"
+      }
+    },
+    "network_source_pins": {
+      "Interaction_data.csv.gz": {
+        "sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+        "expected_sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+        "bytes": 2374060,
+        "git_blob": "6e639d4af81feee76eefa6804622f8b901c39feb"
+      },
+      "Metadata.csv": {
+        "sha256": "adb396f31e7e7e3257425872b92d56c1051ca05849c6228a39675a71364d4833",
+        "expected_sha256": null,
+        "bytes": 28483,
+        "git_blob": "f9708e2f2b142ab2437a8be9d16e33aaefdef0ed"
+      }
+    },
+    "geo_blocks": 35,
+    "geo_species": 770,
+    "geo_variable_species": 767,
+    "panels": {
+      "validation": {
+        "status": "reference_diagnostic_completed",
+        "support": {
+          "cells": 218,
+          "studies": 24,
+          "groups": 13,
+          "plants": 109,
+          "plant_genera": 78,
+          "visitor_species": 176,
+          "visitor_genera": 29,
+          "unique_pairs": 2023,
+          "pair_rows": 4634,
+          "same_genus_pair_rows": 1228,
+          "same_family_pair_rows": 2248,
+          "site_year_windows": 591
+        },
+        "flow": {
+          "linked_visits": 438950,
+          "linked_species": 501,
+          "colliding_plant_names": 0,
+          "eligible_sites_original_trait_scope": 632,
+          "plant_study_cells": 2303,
+          "fewer_than_four_windows": 1686,
+          "fewer_than_three_variable_carriers": 310,
+          "fewer_than_three_variable_background_carriers": 78,
+          "below_80pct_species_geo_coverage": 11
+        },
+        "panels": {
+          "equal_cell_pair_weights": {
+            "status": "descriptive_reachable_class_reference",
+            "movable_cells": 180,
+            "movable_groups": 12,
+            "variable_pair_rows": 4371,
+            "weighted_diagnostics": {
+              "variable_pair_weight": 0.6526856000340845,
+              "observed_coverage": 0.5772890650794538,
+              "expected_coverage_chain0": 0.5772890650794538,
+              "expected_coverage_chain1": 0.5772890650794538,
+              "mean_absolute_pair_coverage_chain_diff": 0.0061999017850424675,
+              "mean_absolute_pair_phi_chain_diff": 0.03334498768777371
+            },
+            "changed_proposals": 202506,
+            "total_proposals": 1645056,
+            "chain_background_coefficient_difference": 0.0056081377563587664,
+            "chain_mean_coverage_difference": 0,
+            "coefficients": {
+              "observed": {
+                "rank_gap": -0.4991854177792404,
+                "rank_mid": -0.28010554337626603,
+                "rank_gap_sq": 0.6524066666045317,
+                "rank_mid_sq": 0.3474973858765465,
+                "same_genus": 0.06762891293721526,
+                "same_family": -0.01923189566281338,
+                "visit_q_min": -1.1340471202147901,
+                "visit_q_max": -2.798777016124628,
+                "visit_q_min_sq": 0.6288415075643479,
+                "visit_q_max_sq": 2.2312860447000795,
+                "visit_q_product": 0.3529166666698544,
+                "geo_q_min": -0.2387645021120304,
+                "geo_q_max": 0.615558695371393,
+                "geo_q_min_sq": -3.2658827190026867,
+                "geo_q_max_sq": -0.6985340193821217,
+                "geo_q_product": 3.535311193577164,
+                "geo_complementarity": 0.014916601470524777,
+                "bg_q_min": -0.34367368912006957,
+                "bg_q_max": -0.22448701593082349,
+                "bg_q_min_sq": -0.09855573242824263,
+                "bg_q_max_sq": 0.26967735633399037,
+                "bg_q_product": 0.32642988905360787,
+                "bg_complementarity": 0.2546708157406816
+              },
+              "reference_expectation": {
+                "rank_gap": -0.313824232558406,
+                "rank_mid": 0.3582317130672398,
+                "rank_gap_sq": 0.26405205739132487,
+                "rank_mid_sq": -0.47782403149899977,
+                "same_genus": 0.20856019067358172,
+                "same_family": -0.1506556544283411,
+                "visit_q_min": -0.7240196454339707,
+                "visit_q_max": -1.5504894108343532,
+                "visit_q_min_sq": 0.7394796511130035,
+                "visit_q_max_sq": 1.3928034734847594,
+                "visit_q_product": -0.31360276864458225,
+                "geo_q_min": -0.23181116095960097,
+                "geo_q_max": 1.2316695200806265,
+                "geo_q_min_sq": -3.4858806661092143,
+                "geo_q_max_sq": -1.7852698328619516,
+                "geo_q_product": 3.7748823135992176,
+                "geo_complementarity": 0.020134266346368862,
+                "bg_q_min": -0.8309391592265221,
+                "bg_q_max": -0.18755776475727368,
+                "bg_q_min_sq": 0.2532194022218494,
+                "bg_q_max_sq": 0.0014638306234009226,
+                "bg_q_product": 0.57895159867703,
+                "bg_complementarity": 0.28228129145362313
+              },
+              "residual": {
+                "rank_gap": -0.18536118522083533,
+                "rank_mid": -0.6383372564435065,
+                "rank_gap_sq": 0.38835460921320786,
+                "rank_mid_sq": 0.8253214173755469,
+                "same_genus": -0.1409312777363661,
+                "same_family": 0.13142375876552753,
+                "visit_q_min": -0.4100274747808175,
+                "visit_q_max": -1.248287605290276,
+                "visit_q_min_sq": -0.11063814354865478,
+                "visit_q_max_sq": 0.8384825712153233,
+                "visit_q_product": 0.6665194353144334,
+                "geo_q_min": -0.0069533411524278655,
+                "geo_q_max": -0.6161108247092311,
+                "geo_q_min_sq": 0.21999794710653128,
+                "geo_q_max_sq": 1.0867358134798295,
+                "geo_q_product": -0.23957112002206135,
+                "geo_complementarity": -0.0052176648758442525,
+                "bg_q_min": 0.48726547010645294,
+                "bg_q_max": -0.036929251173550656,
+                "bg_q_min_sq": -0.35177513465009147,
+                "bg_q_max_sq": 0.26821352571058943,
+                "bg_q_product": -0.25252170962342263,
+                "bg_complementarity": -0.02761047571294151
+              }
+            },
+            "coverage_reference": 0.5772890650794538,
+            "coverage_residual": 0,
+            "leave_group_valid": 13,
+            "leave_group_total": 13,
+            "leave_group_ranges": {
+              "observed": {
+                "geo_complementarity": [
+                  -0.12862864320203912,
+                  0.13873317519588635
+                ],
+                "bg_complementarity": [
+                  0.16029541463749558,
+                  0.32037230010655043
+                ]
+              },
+              "reference_expectation": {
+                "geo_complementarity": [
+                  -0.09203516820937005,
+                  0.13958139498581024
+                ],
+                "bg_complementarity": [
+                  0.20984475790029355,
+                  0.3037651939343189
+                ]
+              },
+              "residual": {
+                "geo_complementarity": [
+                  -0.036593474992669246,
+                  0.02619035368098954
+                ],
+                "bg_complementarity": [
+                  -0.04954934326279796,
+                  0.04743385036255326
+                ]
+              }
+            }
+          },
+          "inverse_pair_recurrence_sensitivity": {
+            "status": "descriptive_reachable_class_reference",
+            "movable_cells": 180,
+            "movable_groups": 12,
+            "variable_pair_rows": 4371,
+            "weighted_diagnostics": {
+              "variable_pair_weight": 0.6463827126255902,
+              "observed_coverage": 0.5613217069612786,
+              "expected_coverage_chain0": 0.5588594999781243,
+              "expected_coverage_chain1": 0.5586782748480186,
+              "mean_absolute_pair_coverage_chain_diff": 0.005987140081468506,
+              "mean_absolute_pair_phi_chain_diff": 0.03274516861316698
+            },
+            "changed_proposals": 202506,
+            "total_proposals": 1645056,
+            "chain_background_coefficient_difference": 0.003929085774248997,
+            "chain_mean_coverage_difference": 0.00018122513010576657,
+            "coefficients": {
+              "observed": {
+                "rank_gap": -0.7453497883604945,
+                "rank_mid": -0.37321811173922714,
+                "rank_gap_sq": 0.9900786663576728,
+                "rank_mid_sq": 0.41047279927415536,
+                "same_genus": 0.10267358229900798,
+                "same_family": -0.0303338450927066,
+                "visit_q_min": -1.208684044955771,
+                "visit_q_max": -3.4217760685436156,
+                "visit_q_min_sq": 0.4465063556646773,
+                "visit_q_max_sq": 2.4567738413480056,
+                "visit_q_product": 0.7871342853817832,
+                "geo_q_min": -0.20270234977302187,
+                "geo_q_max": 0.530369732400129,
+                "geo_q_min_sq": -2.4712684949466075,
+                "geo_q_max_sq": -0.5651907208920179,
+                "geo_q_product": 2.8143470488056272,
+                "geo_complementarity": 0.08888819987554542,
+                "bg_q_min": -0.573528300203681,
+                "bg_q_max": -0.09760007954477208,
+                "bg_q_min_sq": 0.10013936052340418,
+                "bg_q_max_sq": -0.04446018172381062,
+                "bg_q_product": 0.4043598039027636,
+                "bg_complementarity": 0.29910942052239103
+              },
+              "reference_expectation": {
+                "rank_gap": -0.4855273677904566,
+                "rank_mid": 0.34038624139967494,
+                "rank_gap_sq": 0.5414056807220259,
+                "rank_mid_sq": -0.47909902597026777,
+                "same_genus": 0.24828193251212646,
+                "same_family": -0.1575543362533271,
+                "visit_q_min": -0.8064169550528526,
+                "visit_q_max": -1.7686459845027356,
+                "visit_q_min_sq": 0.691567144502075,
+                "visit_q_max_sq": 1.4429297529781173,
+                "visit_q_product": -0.11050767839187141,
+                "geo_q_min": -0.32076021132412763,
+                "geo_q_max": 1.3115298990703983,
+                "geo_q_min_sq": -3.177676980259208,
+                "geo_q_max_sq": -2.015532737971477,
+                "geo_q_product": 3.785217421779201,
+                "geo_complementarity": 0.10001191820136048,
+                "bg_q_min": -0.7664388624074304,
+                "bg_q_max": -0.3279225733178406,
+                "bg_q_min_sq": 0.41531868219354806,
+                "bg_q_max_sq": 0.10537085611501236,
+                "bg_q_product": 0.3190778970333273,
+                "bg_complementarity": 0.28690582318074587
+              },
+              "residual": {
+                "rank_gap": -0.2598224205700375,
+                "rank_mid": -0.7136043531389016,
+                "rank_gap_sq": 0.4486729856356464,
+                "rank_mid_sq": 0.8895718252444235,
+                "same_genus": -0.1456083502131185,
+                "same_family": 0.12722049116062087,
+                "visit_q_min": -0.40226708990291504,
+                "visit_q_max": -1.6531300840408778,
+                "visit_q_min_sq": -0.24506078883739968,
+                "visit_q_max_sq": 1.0138440883698874,
+                "visit_q_product": 0.8976419637736537,
+                "geo_q_min": 0.11805786155110234,
+                "geo_q_max": -0.7811601666702684,
+                "geo_q_min_sq": 0.7064084853126084,
+                "geo_q_max_sq": 1.45034201707946,
+                "geo_q_product": -0.9708703729735745,
+                "geo_complementarity": -0.011123718325815369,
+                "bg_q_min": 0.19291056220374905,
+                "bg_q_max": 0.230322493773069,
+                "bg_q_min_sq": -0.3151793216701453,
+                "bg_q_max_sq": -0.14983103783882426,
+                "bg_q_product": 0.08528190686943805,
+                "bg_complementarity": 0.01220359734164486
+              }
+            },
+            "coverage_reference": 0.5587688874130714,
+            "coverage_residual": 0.002552819548207186,
+            "leave_group_valid": 13,
+            "leave_group_total": 13,
+            "leave_group_ranges": {
+              "observed": {
+                "geo_complementarity": [
+                  -0.07163051040644854,
+                  0.1946475007597749
+                ],
+                "bg_complementarity": [
+                  0.2118409306196361,
+                  0.3461072757525388
+                ]
+              },
+              "reference_expectation": {
+                "geo_complementarity": [
+                  -0.027037513155179212,
+                  0.2027931976800669
+                ],
+                "bg_complementarity": [
+                  0.2140818494704042,
+                  0.30384108608085914
+                ]
+              },
+              "residual": {
+                "geo_complementarity": [
+                  -0.044592997251269376,
+                  0.019352767141650403
+                ],
+                "bg_complementarity": [
+                  -0.004255341771546283,
+                  0.0595121428282918
+                ]
+              }
+            }
+          }
+        }
+      },
+      "validation_excluding_discovery_linked": {
+        "status": "reference_diagnostic_completed",
+        "support": {
+          "cells": 166,
+          "studies": 17,
+          "groups": 11,
+          "plants": 90,
+          "plant_genera": 66,
+          "visitor_species": 149,
+          "visitor_genera": 28,
+          "unique_pairs": 1740,
+          "pair_rows": 3947,
+          "same_genus_pair_rows": 1025,
+          "same_family_pair_rows": 1928,
+          "site_year_windows": 423
+        },
+        "flow": {
+          "linked_visits": 438950,
+          "linked_species": 501,
+          "colliding_plant_names": 0,
+          "eligible_sites_original_trait_scope": 463,
+          "plant_study_cells": 1826,
+          "fewer_than_four_windows": 1375,
+          "fewer_than_three_variable_carriers": 223,
+          "fewer_than_three_variable_background_carriers": 62
+        },
+        "panels": {
+          "equal_cell_pair_weights": {
+            "status": "descriptive_reachable_class_reference",
+            "movable_cells": 140,
+            "movable_groups": 10,
+            "variable_pair_rows": 3756,
+            "weighted_diagnostics": {
+              "variable_pair_weight": 0.6240750016232108,
+              "observed_coverage": 0.5994035790478768,
+              "expected_coverage_chain0": 0.5994035790478768,
+              "expected_coverage_chain1": 0.5994035790478768,
+              "mean_absolute_pair_coverage_chain_diff": 0.006300265108224372,
+              "mean_absolute_pair_phi_chain_diff": 0.03305058997473963
+            },
+            "changed_proposals": 169974,
+            "total_proposals": 1237824,
+            "chain_background_coefficient_difference": 0.006703877663841062,
+            "chain_mean_coverage_difference": 0,
+            "coefficients": {
+              "observed": {
+                "rank_gap": -0.5288586470753932,
+                "rank_mid": -0.2704438157398253,
+                "rank_gap_sq": 0.6803448194945347,
+                "rank_mid_sq": 0.29694406366860654,
+                "same_genus": 0.09592502794385623,
+                "same_family": -0.03879580010405699,
+                "visit_q_min": -1.2729857914598997,
+                "visit_q_max": -2.1203208849280886,
+                "visit_q_min_sq": 0.7036593155216935,
+                "visit_q_max_sq": 1.6082066128190746,
+                "visit_q_product": 0.4348178843821759,
+                "geo_q_min": -0.012064119897675033,
+                "geo_q_max": 0.19272320693820785,
+                "geo_q_min_sq": -5.075504631215333,
+                "geo_q_max_sq": -0.10149152496207775,
+                "geo_q_product": 4.664384799137376,
+                "geo_complementarity": -0.011806688206195046,
+                "bg_q_min": -0.32081045297464045,
+                "bg_q_max": -0.4650398358314589,
+                "bg_q_min_sq": -0.15683803677322,
+                "bg_q_max_sq": 0.5458386645480499,
+                "bg_q_product": 0.33724275914022545,
+                "bg_complementarity": 0.2536456603405216
+              },
+              "reference_expectation": {
+                "rank_gap": -0.3681454629161845,
+                "rank_mid": 0.5087547081370002,
+                "rank_gap_sq": 0.2893980640351698,
+                "rank_mid_sq": -0.6770843519005919,
+                "same_genus": 0.25578877428168584,
+                "same_family": -0.1790570788609927,
+                "visit_q_min": -0.7784941258917504,
+                "visit_q_max": -1.3897179975527358,
+                "visit_q_min_sq": 0.8021805391153143,
+                "visit_q_max_sq": 1.2236777022579965,
+                "visit_q_product": -0.3260135414930535,
+                "geo_q_min": -0.04787962148505052,
+                "geo_q_max": 1.2171343872351041,
+                "geo_q_min_sq": -4.9440513255618885,
+                "geo_q_max_sq": -1.7872769982762753,
+                "geo_q_product": 4.6785122496650775,
+                "geo_complementarity": -0.005124303640973997,
+                "bg_q_min": -0.7155062637909497,
+                "bg_q_max": -0.2986397796606145,
+                "bg_q_min_sq": 0.1284599741319655,
+                "bg_q_max_sq": 0.1397135502824173,
+                "bg_q_product": 0.5234964100355013,
+                "bg_complementarity": 0.2880864464990054
+              },
+              "residual": {
+                "rank_gap": -0.16071318415920832,
+                "rank_mid": -0.7791985238768255,
+                "rank_gap_sq": 0.39094675545936475,
+                "rank_mid_sq": 0.9740284155691975,
+                "same_genus": -0.1598637463378293,
+                "same_family": 0.14026127875693575,
+                "visit_q_min": -0.49449166556814794,
+                "visit_q_max": -0.7306028873753548,
+                "visit_q_min_sq": -0.098521223593621,
+                "visit_q_max_sq": 0.38452891056108,
+                "visit_q_product": 0.7608314258752277,
+                "geo_q_min": 0.03581550158737236,
+                "geo_q_max": -1.0244111802968983,
+                "geo_q_min_sq": -0.1314533056534469,
+                "geo_q_max_sq": 1.6857854733142,
+                "geo_q_product": -0.014127450527695325,
+                "geo_complementarity": -0.006682384565220983,
+                "bg_q_min": 0.3946958108163092,
+                "bg_q_max": -0.16640005617084425,
+                "bg_q_min_sq": -0.28529801090518436,
+                "bg_q_max_sq": 0.40612511426563297,
+                "bg_q_product": -0.18625365089527673,
+                "bg_complementarity": -0.03444078615848404
+              }
+            },
+            "coverage_reference": 0.5994035790478768,
+            "coverage_residual": 0,
+            "leave_group_valid": 11,
+            "leave_group_total": 11,
+            "leave_group_ranges": {
+              "observed": {
+                "geo_complementarity": [
+                  -0.1864752365085173,
+                  0.13248662137074885
+                ],
+                "bg_complementarity": [
+                  0.1526127490695233,
+                  0.31654287234728234
+                ]
+              },
+              "reference_expectation": {
+                "geo_complementarity": [
+                  -0.14357612969090283,
+                  0.13066354544215786
+                ],
+                "bg_complementarity": [
+                  0.20901363420176733,
+                  0.31174087738475537
+                ]
+              },
+              "residual": {
+                "geo_complementarity": [
+                  -0.042899106817614566,
+                  0.03079586792112145
+                ],
+                "bg_complementarity": [
+                  -0.05640088513224404,
+                  0.04663125200595557
+                ]
+              }
+            }
+          },
+          "inverse_pair_recurrence_sensitivity": {
+            "status": "descriptive_reachable_class_reference",
+            "movable_cells": 140,
+            "movable_groups": 10,
+            "variable_pair_rows": 3756,
+            "weighted_diagnostics": {
+              "variable_pair_weight": 0.6184482236240206,
+              "observed_coverage": 0.5840836036513679,
+              "expected_coverage_chain0": 0.5813129228601639,
+              "expected_coverage_chain1": 0.5809481841524795,
+              "mean_absolute_pair_coverage_chain_diff": 0.00613164075250862,
+              "mean_absolute_pair_phi_chain_diff": 0.032704843224938385
+            },
+            "changed_proposals": 169974,
+            "total_proposals": 1237824,
+            "chain_background_coefficient_difference": 0.004449264016515964,
+            "chain_mean_coverage_difference": 0.00036473870768438665,
+            "coefficients": {
+              "observed": {
+                "rank_gap": -0.8294215160878508,
+                "rank_mid": -0.27326785240869184,
+                "rank_gap_sq": 1.039194607357866,
+                "rank_mid_sq": 0.29114610277828123,
+                "same_genus": 0.1313177873044764,
+                "same_family": -0.05277628759490069,
+                "visit_q_min": -1.29052103685721,
+                "visit_q_max": -3.0676204710776394,
+                "visit_q_min_sq": 0.5129877445537252,
+                "visit_q_max_sq": 2.226026282638513,
+                "visit_q_product": 0.8028599113922553,
+                "geo_q_min": -0.00894133451829278,
+                "geo_q_max": 0.06046472875663399,
+                "geo_q_min_sq": -4.3362921785654525,
+                "geo_q_max_sq": -0.09876769496400466,
+                "geo_q_product": 4.173277444631231,
+                "geo_complementarity": 0.05560073509152263,
+                "bg_q_min": -0.5355045942108683,
+                "bg_q_max": -0.35401577446686444,
+                "bg_q_min_sq": 0.15830029285458816,
+                "bg_q_max_sq": 0.2721239586524199,
+                "bg_q_product": 0.272973063526251,
+                "bg_complementarity": 0.30790852512364886
+              },
+              "reference_expectation": {
+                "rank_gap": -0.5896692653281549,
+                "rank_mid": 0.5732833870883802,
+                "rank_gap_sq": 0.5898480911579883,
+                "rank_mid_sq": -0.7429764084432618,
+                "same_genus": 0.29513682764105287,
+                "same_family": -0.18224977416941526,
+                "visit_q_min": -0.9203334153410643,
+                "visit_q_max": -1.8049224945528872,
+                "visit_q_min_sq": 0.7753062810776971,
+                "visit_q_max_sq": 1.4460568960519788,
+                "visit_q_product": -0.08461173336059621,
+                "geo_q_min": -0.22873829627806305,
+                "geo_q_max": 1.264752058303004,
+                "geo_q_min_sq": -4.618011568577143,
+                "geo_q_max_sq": -2.1329524679368905,
+                "geo_q_product": 4.951908443031282,
+                "geo_complementarity": 0.07635003506131958,
+                "bg_q_min": -0.6914761477867056,
+                "bg_q_max": -0.4570182810964467,
+                "bg_q_min_sq": 0.38417993999869254,
+                "bg_q_max_sq": 0.267354496162627,
+                "bg_q_product": 0.2278073054776851,
+                "bg_complementarity": 0.30149887679700244
+              },
+              "residual": {
+                "rank_gap": -0.23975225075969514,
+                "rank_mid": -0.8465512394970708,
+                "rank_gap_sq": 0.4493465161998758,
+                "rank_mid_sq": 1.0341225112215426,
+                "same_genus": -0.16381904033657632,
+                "same_family": 0.12947348657451446,
+                "visit_q_min": -0.37018762151613976,
+                "visit_q_max": -1.2626979765247583,
+                "visit_q_min_sq": -0.2623185365239681,
+                "visit_q_max_sq": 0.7799693865865431,
+                "visit_q_product": 0.8874716447528396,
+                "geo_q_min": 0.21979696175977206,
+                "geo_q_max": -1.2042873295463692,
+                "geo_q_min_sq": 0.28171939001168333,
+                "geo_q_max_sq": 2.0341847729728837,
+                "geo_q_product": -0.7786309984000458,
+                "geo_complementarity": -0.02074929996979698,
+                "bg_q_min": 0.15597155357583503,
+                "bg_q_max": 0.10300250662958313,
+                "bg_q_min_sq": -0.22587964714410244,
+                "bg_q_max_sq": 0.004769462489792417,
+                "bg_q_product": 0.04516575804856533,
+                "bg_complementarity": 0.006409648326646632
+              }
+            },
+            "coverage_reference": 0.5811305535063217,
+            "coverage_residual": 0.00295305014504621,
+            "leave_group_valid": 11,
+            "leave_group_total": 11,
+            "leave_group_ranges": {
+              "observed": {
+                "geo_complementarity": [
+                  -0.13995681286483053,
+                  0.17925753205399905
+                ],
+                "bg_complementarity": [
+                  0.20161886129341167,
+                  0.35145582461777886
+                ]
+              },
+              "reference_expectation": {
+                "geo_complementarity": [
+                  -0.0816321689029877,
+                  0.19193597103297613
+                ],
+                "bg_complementarity": [
+                  0.2127356698194349,
+                  0.3221881814048692
+                ]
+              },
+              "residual": {
+                "geo_complementarity": [
+                  -0.0591085857088014,
+                  0.01588118615692604
+                ],
+                "bg_complementarity": [
+                  -0.011116808526023212,
+                  0.05676471388100078
+                ]
+              }
+            }
+          }
+        }
+      },
+      "discovery": {
+        "status": "insufficient_support",
+        "support": {
+          "cells": 25,
+          "studies": 8,
+          "groups": 7,
+          "plants": 24,
+          "plant_genera": 21,
+          "visitor_species": 56,
+          "visitor_genera": 14,
+          "unique_pairs": 138,
+          "pair_rows": 172,
+          "same_genus_pair_rows": 46,
+          "same_family_pair_rows": 79,
+          "site_year_windows": 74
+        },
+        "flow": {
+          "linked_visits": 45164,
+          "linked_species": 484,
+          "colliding_plant_names": 0,
+          "eligible_sites_original_trait_scope": 126,
+          "plant_study_cells": 780,
+          "fewer_than_four_windows": 673,
+          "fewer_than_three_variable_carriers": 49,
+          "fewer_than_three_variable_background_carriers": 8,
+          "below_80pct_species_geo_coverage": 25
+        }
+      }
+    },
+    "support_gates": {
+      "groups": 10,
+      "plants": 50,
+      "visitor_genera": 20,
+      "cells": 60,
+      "unique_pairs": 100
+    },
+    "reference": {
+      "chains": 2,
+      "draws_per_chain": 128,
+      "burn_proposals": "max(128,32*n_windows)",
+      "thin_proposals": "max(8,2*n_windows)",
+      "seed": "20261204-rowmargin-v1",
+      "min_movable_cells": 60,
+      "min_movable_groups": 10,
+      "min_variable_pair_weight": 0.5,
+      "max_chain_beta_diff": 0.025,
+      "max_chain_coverage_diff": 0.005,
+      "reachable_class_not_certified_global_uniform": true
+    },
+    "no_effective_pollination_or_causal_transfer_claim": true,
+    "raw_rows_exported": false
+  }
+}

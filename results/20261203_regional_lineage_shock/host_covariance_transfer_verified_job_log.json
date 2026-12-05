@@ -1,0 +1,238 @@
+{
+  "run": 47277826082,
+  "job": 144855813632,
+  "head": "cccc939ae3b97235174d9f8d7ebbaaeb9993d54d",
+  "artifact_digest_reported": "90c81cdb49afeff873535f0d6b10e77f46d66946758a178110ca9241a8078fb5",
+  "result": {
+    "source_receipt": {
+      "version_id": "229629",
+      "archive_bytes": 101474090,
+      "verified_member_sha256": {
+        "Aggregated_Data.csv": "13db98622515f3db172cf429682f307ce6f7170916d2759f65131932feac8bb2",
+        "Diversity_Env_All.csv": "9c74b779bd11423494583417a17f86b2bb0d058bed41eb409d7dca8e4538d170",
+        "Grid.dbf": "780c3512665737a621720b7ac08c6b8d0b2d8b462fcc7c8f0f064ca8ebca8d6c",
+        "Grid.prj": "da5ba59a3aab0d7f6ee209750f35a3642f308afee1f6313cee3707ef7a62c18b",
+        "Grid.shp": "19a15db3c50fa41e86dd34d40bea8f27dd477595a912bfd1cd25fc8318028f83",
+        "Grid.shx": "63ac00af0d9e8b8bbf3f7c9a98813738ce969c06cf5009760ce4b2af2513e3de"
+      },
+      "extra_pin_source": "publisher file-list job 143391433125, run 46861425048"
+    },
+    "trait_pins": {
+      "archive_sha256": "b6e6b2c0b9f4c348e11185382d3f604610d1aad4181b0088b18a146f6180f782",
+      "dwc_taxon_core_bees_hoverflies.csv": {
+        "sha256": "17e487ecfe775858b786ca0e4e0e60529d5b7adfc670d18bde00d8f2ee193a2c",
+        "encoding": "utf-8-sig"
+      },
+      "dwc_mof_bees_hoverflies.csv": {
+        "sha256": "4c8f13913775483d458ed5e4f7946e6518873ed3b455a209b775bfa9c1cc310d",
+        "encoding": "cp1252"
+      },
+      "trait_metadata.csv": {
+        "sha256": "fae52c364472e36958e49864d509fb3e8c7828aee8b795ae6a4c7ce470292378",
+        "encoding": "utf-8-sig"
+      }
+    },
+    "network_source_pins": {
+      "Interaction_data.csv.gz": {
+        "sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+        "expected_sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+        "bytes": 2374060,
+        "git_blob": "6e639d4af81feee76eefa6804622f8b901c39feb"
+      },
+      "Metadata.csv": {
+        "sha256": "adb396f31e7e7e3257425872b92d56c1051ca05849c6228a39675a71364d4833",
+        "expected_sha256": null,
+        "bytes": 28483,
+        "git_blob": "f9708e2f2b142ab2437a8be9d16e33aaefdef0ed"
+      }
+    },
+    "geo_blocks": 35,
+    "geo_species": 770,
+    "geo_variable_species": 767,
+    "panels": {
+      "validation": {
+        "flow": {
+          "linked_visits": 438950,
+          "linked_species": 501,
+          "colliding_plant_names": 0,
+          "eligible_sites_original_trait_scope": 632,
+          "plant_study_cells": 2303,
+          "fewer_than_four_windows": 1686,
+          "fewer_than_three_variable_carriers": 310,
+          "below_80pct_species_geo_coverage": 11
+        },
+        "support": {
+          "cells": 296,
+          "studies": 24,
+          "groups": 13,
+          "plants": 129,
+          "plant_genera": 87,
+          "visitor_species": 209,
+          "visitor_genera": 33,
+          "unique_pairs": 2566,
+          "pair_rows": 6284,
+          "same_genus_pair_rows": 1726,
+          "same_family_pair_rows": 2970,
+          "site_year_windows": 594
+        },
+        "status": "descriptive",
+        "coefficients": {
+          "rank_gap": -0.03658970820141028,
+          "rank_mid": 0.2572542708069082,
+          "rank_gap_sq": -0.00911629951506014,
+          "rank_mid_sq": -0.24405591094450044,
+          "same_genus": 0.0259286305753133,
+          "same_family": -0.05844242918370451,
+          "visit_q_min": -0.1357761544096356,
+          "visit_q_max": -1.748532526851108,
+          "visit_q_min_sq": 0.47260524076497773,
+          "visit_q_max_sq": 1.5968592553086898,
+          "visit_q_product": -0.5465315104864743,
+          "geo_q_min": -0.40192765904181965,
+          "geo_q_max": -0.12469740960285115,
+          "geo_q_min_sq": 0.4816560994403276,
+          "geo_q_max_sq": 0.48018355813642033,
+          "geo_q_product": -0.2127968556032142,
+          "geo_complementarity": -0.02698487840329699
+        },
+        "inactive_columns": [],
+        "inactive_reduced_columns": [],
+        "geography_slope_per_point1": -0.0026984878403296993,
+        "weighted_within_cell_mse_full": 0.12370631685490271,
+        "weighted_within_cell_mse_baseline": 0.12372907163253746,
+        "incremental_fraction_of_within_cell_error": 0.00018390809317900183,
+        "descriptive_means": {
+          "visit_pair_coverage": 0.6209631307437451,
+          "visit_independent_coverage": 0.6385421025753784,
+          "visit_covariance_gain": -0.0175789718316329,
+          "geo_complementarity": -0.4254306476370972,
+          "visit_complementarity": -0.08091396501375098
+        },
+        "leave_group_valid": 13,
+        "leave_group_total": 13,
+        "leave_group_geo_slope_range": [
+          -0.05546199786503169,
+          0.027193094067383898
+        ],
+        "positive_leave_group_slopes": 1,
+        "heldout_within_cell_error": {
+          "baseline": 0.13149393183386693,
+          "full": 0.1318874085806226,
+          "gain": -0.000393476746755661,
+          "positive_groups": 4,
+          "test_outcome_centering": true,
+          "not_absolute_prediction_or_external_validation": true
+        }
+      },
+      "validation_excluding_discovery_linked": {
+        "flow": {
+          "linked_visits": 438950,
+          "linked_species": 501,
+          "colliding_plant_names": 0,
+          "eligible_sites_original_trait_scope": 463,
+          "plant_study_cells": 1826,
+          "fewer_than_four_windows": 1375,
+          "fewer_than_three_variable_carriers": 223
+        },
+        "support": {
+          "cells": 228,
+          "studies": 17,
+          "groups": 11,
+          "plants": 112,
+          "plant_genera": 79,
+          "visitor_species": 185,
+          "visitor_genera": 32,
+          "unique_pairs": 2162,
+          "pair_rows": 5158,
+          "same_genus_pair_rows": 1391,
+          "same_family_pair_rows": 2477,
+          "site_year_windows": 426
+        },
+        "status": "descriptive",
+        "coefficients": {
+          "rank_gap": 0.039790716246538904,
+          "rank_mid": 0.26544005482898375,
+          "rank_gap_sq": -0.11190049424795384,
+          "rank_mid_sq": -0.24830420709833187,
+          "same_genus": 0.06088181587229542,
+          "same_family": -0.08685136488319206,
+          "visit_q_min": -0.13669856579620807,
+          "visit_q_max": -1.560607119431874,
+          "visit_q_min_sq": 0.5090455371234929,
+          "visit_q_max_sq": 1.447055278484675,
+          "visit_q_product": -0.5737773330987637,
+          "geo_q_min": -0.31327973575460927,
+          "geo_q_max": -0.31429394427648094,
+          "geo_q_min_sq": 0.21526626274307778,
+          "geo_q_max_sq": 0.8514359563063345,
+          "geo_q_product": -0.27247195392592277,
+          "geo_complementarity": -0.03274475725383349
+        },
+        "inactive_columns": [],
+        "inactive_reduced_columns": [],
+        "geography_slope_per_point1": -0.003274475725383349,
+        "weighted_within_cell_mse_full": 0.13012523342848858,
+        "weighted_within_cell_mse_baseline": 0.13015976497878462,
+        "incremental_fraction_of_within_cell_error": 0.0002653012649620544,
+        "descriptive_means": {
+          "visit_pair_coverage": 0.6477358683938217,
+          "visit_independent_coverage": 0.667309147342733,
+          "visit_covariance_gain": -0.01957327894891169,
+          "geo_complementarity": -0.42511208589033694,
+          "visit_complementarity": -0.0887392084982736
+        },
+        "leave_group_valid": 11,
+        "leave_group_total": 11,
+        "leave_group_geo_slope_range": [
+          -0.0699025301230722,
+          0.03064965137177795
+        ],
+        "positive_leave_group_slopes": 1,
+        "heldout_within_cell_error": {
+          "baseline": 0.14154986066634584,
+          "full": 0.14211822473714206,
+          "gain": -0.0005683640707962179,
+          "positive_groups": 4,
+          "test_outcome_centering": true,
+          "not_absolute_prediction_or_external_validation": true
+        }
+      },
+      "discovery": {
+        "flow": {
+          "linked_visits": 45164,
+          "linked_species": 484,
+          "colliding_plant_names": 0,
+          "eligible_sites_original_trait_scope": 126,
+          "plant_study_cells": 780,
+          "fewer_than_four_windows": 673,
+          "fewer_than_three_variable_carriers": 49,
+          "below_80pct_species_geo_coverage": 25
+        },
+        "support": {
+          "cells": 33,
+          "studies": 9,
+          "groups": 8,
+          "plants": 32,
+          "plant_genera": 26,
+          "visitor_species": 84,
+          "visitor_genera": 18,
+          "unique_pairs": 299,
+          "pair_rows": 353,
+          "same_genus_pair_rows": 95,
+          "same_family_pair_rows": 146,
+          "site_year_windows": 81
+        },
+        "status": "insufficient_support"
+      }
+    },
+    "support_gates": {
+      "groups": 10,
+      "plants": 50,
+      "visitor_genera": 20,
+      "cells": 60,
+      "unique_pairs": 100
+    },
+    "no_effective_pollination_or_causal_transfer_claim": true,
+    "raw_rows_exported": false
+  }
+}

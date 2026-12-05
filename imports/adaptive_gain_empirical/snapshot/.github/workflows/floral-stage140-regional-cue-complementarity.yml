@@ -1,0 +1,74 @@
+name: Stage140 regional floral cue complementarity
+on:
+  pull_request:
+    paths:
+      - "research/floral_macro_stage140/**"
+      - ".github/workflows/floral-stage140-regional-cue-complementarity.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  complementarity:
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [recorded, native]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install "numpy==2.3.5" "pandas==2.2.3" "scipy==1.16.3"
+      - name: Restore exact source and original comparator
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MODE: ${{ matrix.mode }}
+        run: |
+          curl --fail --location --silent --show-error --retry 2 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/zuizui0223/adaptive-gain/actions/artifacts/15585893260/zip" -o source.zip
+          echo "b7ad878b64bf24f569acb77469fe3f69935aff28b727ee1b980262774b5fa3d7  source.zip" | sha256sum -c
+          if [ "$MODE" = recorded ]; then
+            id=15666519924
+            sha=d5d7e3cdbb238a20f53bd62e7d2cd7aed1cebbbd8a0645442b069980be5bd174
+          else
+            id=15588223933
+            sha=d8c1e59562b638c2ed22fd35249c2d7a744c90b650ac37f94e4b8da8ca768b50
+          fi
+          curl --fail --location --silent --show-error --retry 2 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/zuizui0223/adaptive-gain/actions/artifacts/$id/zip" -o parent.zip
+          echo "$sha  parent.zip" | sha256sum -c
+      - uses: actions/cache/restore@v4
+        if: matrix.mode == 'native'
+        id: wcvp
+        with:
+          path: wcvp.zip
+          key: stage125-wcvp-d32ea2b3a85e
+      - name: Verify original native distribution
+        if: matrix.mode == 'native'
+        run: |
+          if [ ! -s wcvp.zip ]; then
+            curl --fail --location --silent --show-error --retry 3 --connect-timeout 30 --max-time 1200 https://sftp.kew.org/pub/data-repositories/WCVP/wcvp.zip -o wcvp.zip
+          fi
+          echo "d32ea2b3a85e489b14e83bcc9eae7274532e1d113753f7be290d4b2dfde573fa  wcvp.zip" | sha256sum -c
+      - uses: actions/cache/save@v4
+        if: matrix.mode == 'native' && steps.wcvp.outputs.cache-hit != 'true'
+        with:
+          path: wcvp.zip
+          key: stage125-wcvp-d32ea2b3a85e
+      - name: Exact partition complementarity
+        env:
+          MODE: ${{ matrix.mode }}
+        run: |
+          args=()
+          if [ "$MODE" = native ]; then args+=(--wcvp wcvp.zip); fi
+          python -u research/floral_macro_stage140/complementarity.py --mode "$MODE" --archive source.zip --parent parent.zip --outdir derived "${args[@]}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: stage140-cue-complementarity-${{ matrix.mode }}
+          path: derived/
+          if-no-files-found: error
+          retention-days: 90

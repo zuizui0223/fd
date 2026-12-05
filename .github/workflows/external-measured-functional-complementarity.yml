@@ -1,0 +1,28 @@
+name: Measured functional complementarity and pollen-response similarity
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - "scripts/external_measured_functional_complementarity.py"
+      - ".github/workflows/external-measured-functional-complementarity.yml"
+      - "results/20261203_regional_lineage_shock/functional_bridge_multisource_intake_verified_job_log.json"
+permissions:
+  contents: read
+jobs:
+  functional:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy pandas scipy openpyxl
+      - run: python scripts/check_external_source_boundary.py
+      - run: python scripts/external_measured_functional_complementarity.py --self-test
+      - run: python -u scripts/external_measured_functional_complementarity.py --out /tmp/measured_functional_complementarity.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: measured-functional-complementarity
+          path: /tmp/measured_functional_complementarity.json
+          if-no-files-found: error

@@ -1,0 +1,36 @@
+name: Direct mouthpart coverage and deterministic feature control
+on:
+  pull_request:
+    paths:
+      - 'research/floral_primary_mouthpart/direct_coverage.py'
+      - 'research/floral_primary_mouthpart/duplicate_control.py'
+      - '.github/workflows/floral-direct-mouthpart-coverage.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy==2.3.5 pandas==2.2.3 scipy==1.16.3
+      - name: Restore verified Keasar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl --fail --location --silent --show-error --retry 2 -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/zuizui0223/adaptive-gain/actions/artifacts/15770591632/zip" -o keasar.zip
+      - run: python -u research/floral_primary_mouthpart/direct_coverage.py keasar.zip derived/direct_coverage.json
+      - run: python -u research/floral_primary_mouthpart/duplicate_control.py keasar.zip derived/duplicate.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: direct-mouthpart-coverage
+          path: derived/
+          if-no-files-found: error

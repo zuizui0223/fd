@@ -1,0 +1,68 @@
+name: Stage125 global flower cue portfolios and continental visitor-guild macro pilot
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - "research/floral_macro_stage125/**"
+      - ".github/workflows/floral-stage125-global-receiver-portfolios.yml"
+permissions:
+  contents: read
+  actions: read
+jobs:
+  european-source-macro-replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install "numpy==2.3.5" "pandas==2.2.3" "scipy==1.16.3"
+      - name: Recover immutable original EuPPollNet and NHM archives
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p archives
+          for id in 14313209081 14316616619; do
+            curl --fail --location --silent --show-error --retry 2 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/zuizui0223/adaptive-gain/actions/artifacts/$id/zip" -o "archives/github-actions-artifact-$id.zip"
+          done
+      - run: python -u research/floral_macro_stage125/eupp_guild_tube.py --archives archives --out derived/stage125_eupp_guild_tube.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: stage125-eupp-guild-macro-replay
+          path: derived/
+          if-no-files-found: error
+          retention-days: 90
+  global-source-portfolio:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install "numpy==2.3.5" "pandas==2.2.3" "scipy==1.16.3" "scikit-learn==1.7.2" "openpyxl==3.1.5" "shapely==2.1.2" "pyproj==3.7.2"
+      - run: python -m unittest discover -s research/floral_macro_stage125 -p "test_*.py" -v
+      - name: Restore original NHM archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p archives
+          curl --fail --location --silent --show-error --retry 2 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/zuizui0223/adaptive-gain/actions/artifacts/14313209081/zip" -o archives/github-actions-artifact-14313209081.zip
+      - name: Obtain published global bee-plant original file and pinned morphology/native source
+        run: |
+          curl --fail --location --silent --show-error --retry 2 --retry-all-errors --connect-timeout 30 --max-time 1800 "https://zenodo.org/records/18303036/files/GloBI_Curated.csv?download=1" -o globi.csv
+          echo "a8e280aad62f2f6d99ff00f84ef30cd1  globi.csv" | md5sum -c
+          curl --fail --location --silent --show-error --retry 2 --retry-all-errors --connect-timeout 25 --max-time 180 "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12640470/supplementaryFiles" -o morphology.zip
+          curl --fail --location --silent --show-error --retry 3 --connect-timeout 30 --max-time 1200 https://sftp.kew.org/pub/data-repositories/WCVP/wcvp.zip -o wcvp.zip
+          echo "d32ea2b3a85e489b14e83bcc9eae7274532e1d113753f7be290d4b2dfde573fa  wcvp.zip" | sha256sum -c
+          curl --fail --location --silent --show-error --retry 2 --retry-all-errors --connect-timeout 25 --max-time 180 https://raw.githubusercontent.com/tdwg/wgsrpd/master/geojson/level3.geojson -o tdwg.geojson
+      - name: Actual global native-filtered receiver trait portfolio matching
+        run: python -u research/floral_macro_stage125/global_portfolios.py --source globi.csv --author morphology.zip --archives archives --wcvp wcvp.zip --tdwg tdwg.geojson --outdir derived
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: stage125-global-receiver-portfolio-source-and-macro
+          path: derived/
+          if-no-files-found: warn
+          retention-days: 90

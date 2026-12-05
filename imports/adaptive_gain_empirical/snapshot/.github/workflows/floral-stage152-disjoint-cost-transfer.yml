@@ -1,0 +1,36 @@
+name: Stage152 disjoint reference and cost-sensitive order transfer
+on:
+  pull_request:
+    paths:
+      - "research/floral_macro_stage152/**"
+      - ".github/workflows/floral-stage152-disjoint-cost-transfer.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  transfer:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install "numpy==2.3.5" "pandas==2.2.3" "scipy==1.16.3"
+      - name: Download exact Stage151 source ledger
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl --fail --location --silent --show-error --retry 2 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/zuizui0223/adaptive-gain/actions/artifacts/15791432634/zip" -o stage151.zip
+          echo "2f3d51fed9bd33d11e8f23d23ffad3286236fc9aebe8cd6b4c47ad47577354f9  stage151.zip" | sha256sum -c
+      - run: python -u research/floral_macro_stage152/transfer.py --archive stage151.zip --outdir derived
+      - uses: actions/upload-artifact@v4
+        with:
+          name: stage152-disjoint-cost-transfer
+          path: derived/
+          if-no-files-found: error
+          retention-days: 90
