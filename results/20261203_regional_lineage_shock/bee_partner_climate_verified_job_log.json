@@ -1,0 +1,535 @@
+{
+  "repository": "zuizui0223/fd",
+  "run_id": 47571037244,
+  "job_id": 145833667853,
+  "head": "fb3baa302c0d03b71e40ebeedce254db8cdb32cb",
+  "artifact_id": 15953782334,
+  "reported_artifact_zip_sha256": "24632d286287fd95623c7f02dc9c31631d2fad20e46c525a014eeb81881d17a4",
+  "artifact_zip_bytes_independently_downloaded": false,
+  "result": {
+    "parent_flow": {
+      "original_trait_linked_rows": 438924,
+      "exact_geo_bees": 441,
+      "exact_geo_plants": 223,
+      "original_carrier_eligible_sites": 632,
+      "below_joint_carrier_minimum": 347,
+      "below_three_near_pairs_in_either_role": 59,
+      "joint_supported_sites": 226
+    },
+    "climate_source": {
+      "version_id": "229629",
+      "archive_bytes": 101473845,
+      "verified_member_sha256": {
+        "Aggregated_Data.csv": "13db98622515f3db172cf429682f307ce6f7170916d2759f65131932feac8bb2",
+        "Diversity_Env_All.csv": "9c74b779bd11423494583417a17f86b2bb0d058bed41eb409d7dca8e4538d170",
+        "Grid.dbf": "780c3512665737a621720b7ac08c6b8d0b2d8b462fcc7c8f0f064ca8ebca8d6c",
+        "Grid.prj": "da5ba59a3aab0d7f6ee209750f35a3642f308afee1f6313cee3707ef7a62c18b",
+        "Grid.shp": "19a15db3c50fa41e86dd34d40bea8f27dd477595a912bfd1cd25fc8318028f83",
+        "Grid.shx": "63ac00af0d9e8b8bbf3f7c9a98813738ce969c06cf5009760ce4b2af2513e3de"
+      },
+      "extra_pin_source": "publisher file-list job 143391433125, run 46861425048"
+    },
+    "panels": {
+      "validation": {
+        "flow": {
+          "parent_sites": 226,
+          "pair_rows_below_outside_cells": 546,
+          "sites_below_three_pairs": 2,
+          "matched_sites": 224,
+          "matched_pair_rows": 4452
+        },
+        "support": {
+          "sites": 224,
+          "groups": 11,
+          "studies": 21,
+          "carriers": 240,
+          "genera": 34,
+          "unique_pairs": 1410,
+          "pair_rows": 4452
+        },
+        "status": "matched_frame_sampled",
+        "equal_pair": {
+          "support": {
+            "sites": 224,
+            "groups": 11,
+            "studies": 21,
+            "carriers": 240,
+            "genera": 34,
+            "unique_pairs": 1410,
+            "pair_rows": 4452
+          },
+          "inverse_recurrence": false,
+          "status": "descriptive",
+          "geo_chain_difference": [
+            0.00595162875284002,
+            0.0067345445425498005
+          ],
+          "climate_standardized_chain_difference": [
+            0.0024381705474228873,
+            0.004851853265709708
+          ],
+          "base": {
+            "obs": {
+              "gap": 0.724870551343638,
+              "mid": 0.03772405096350084,
+              "same_genus": 0.05616121201642217,
+              "same_family": 0.06218999974470367,
+              "qlo": -0.11588261080579461,
+              "qhi": 0.06905590553524174,
+              "qproduct": -0.2880294397978269,
+              "degree_lo": 1.6782208185787717,
+              "degree_hi": -0.12546739862432013,
+              "degree_product": -0.9585529531244683,
+              "geo_complementarity": -0.1100234553320329
+            },
+            "ref": {
+              "gap": 0.07422333878050302,
+              "mid": 0.0045934004683294664,
+              "same_genus": -0.0018603043984698748,
+              "same_family": 0.001381465334696103,
+              "qlo": -0.034244028573198,
+              "qhi": -0.012283512254176657,
+              "qproduct": 0.06755061712352654,
+              "degree_lo": 0.8074415506666315,
+              "degree_hi": 0.01126059359267642,
+              "degree_product": 0.03823045441254374,
+              "geo_complementarity": -0.009054258289113878
+            },
+            "res": {
+              "gap": 0.6506472125631342,
+              "mid": 0.03313065049517123,
+              "same_genus": 0.05802151641489202,
+              "same_family": 0.06080853441000758,
+              "qlo": -0.08163858223259575,
+              "qhi": 0.08133941778941885,
+              "qproduct": -0.3555800569213552,
+              "degree_lo": 0.8707792679121412,
+              "degree_hi": -0.13672799221699644,
+              "degree_product": -0.9967834075370127,
+              "geo_complementarity": -0.10096919704291908
+            }
+          },
+          "climate": {
+            "obs": {
+              "gap": 0.7184049014291879,
+              "mid": 0.05511479183596358,
+              "same_genus": 0.05759002407857638,
+              "same_family": 0.06506797034247024,
+              "qlo": -0.09931711849386622,
+              "qhi": 0.1261547348729671,
+              "qproduct": -0.28269083447012944,
+              "degree_lo": 1.7313885065190908,
+              "degree_hi": -0.11526865821534074,
+              "degree_product": -1.0335895872659386,
+              "geo_complementarity": -0.072955310124759,
+              "thermal_w1_c": -0.005592988551622043,
+              "precip_w1_1000mm": -0.2873240321196839
+            },
+            "ref": {
+              "gap": 0.07277616472868031,
+              "mid": 0.0003354616345746636,
+              "same_genus": -0.002554683049769523,
+              "same_family": 0.0012417282655784799,
+              "qlo": -0.03202505976632136,
+              "qhi": -0.027123725051443864,
+              "qproduct": 0.06345360487405667,
+              "degree_lo": 0.8018915924172436,
+              "degree_hi": 0.010215534245489396,
+              "degree_product": 0.04274837089908107,
+              "geo_complementarity": -0.011509255211681467,
+              "thermal_w1_c": -0.0006262316044301462,
+              "precip_w1_1000mm": 0.08127346944288774
+            },
+            "res": {
+              "gap": 0.6456287367005077,
+              "mid": 0.05477933020138911,
+              "same_genus": 0.060144707128345944,
+              "same_family": 0.06382624207689178,
+              "qlo": -0.0672920587275451,
+              "qhi": 0.153278459924411,
+              "qproduct": -0.3461444393441856,
+              "degree_lo": 0.929496914101848,
+              "degree_hi": -0.12548419246082987,
+              "degree_product": -1.0763379581650208,
+              "geo_complementarity": -0.06144605491307752,
+              "thermal_w1_c": -0.0049667569471919006,
+              "precip_w1_1000mm": -0.3685975015625721
+            }
+          },
+          "geo_residual_change": 0.03952314212984156,
+          "climate_centered_sd": [
+            1.4163231811698291,
+            0.05157926147692392
+          ],
+          "leave_group_valid": 11,
+          "delete_group_ranges": {
+            "base_geo": [
+              -0.12650258187085472,
+              -0.07351904600988841
+            ],
+            "climate_adjusted_geo": [
+              -0.09877991430951655,
+              -0.02547562652910069
+            ],
+            "thermal": [
+              -0.00883217894379667,
+              0.0034824057636706715
+            ],
+            "precip": [
+              -0.440673613066168,
+              -0.2197771807130702
+            ],
+            "geo_change": [
+              0.0009896630683258467,
+              0.05668263304439816
+            ]
+          },
+          "heldout_group_equal_mse": {
+            "base": 0.0936923164944647,
+            "climate": 0.09387833346738267,
+            "base_minus_climate": -0.00018601697291793722,
+            "groups_improved": 4,
+            "groups": 11
+          }
+        },
+        "inverse_recurrence": {
+          "support": {
+            "sites": 224,
+            "groups": 11,
+            "studies": 21,
+            "carriers": 240,
+            "genera": 34,
+            "unique_pairs": 1410,
+            "pair_rows": 4452
+          },
+          "inverse_recurrence": true,
+          "status": "descriptive",
+          "geo_chain_difference": [
+            0.015041021834672659,
+            0.015629721072743116
+          ],
+          "climate_standardized_chain_difference": [
+            0.0033091024609042947,
+            0.007726148942425037
+          ],
+          "base": {
+            "obs": {
+              "gap": 1.2829375481290815,
+              "mid": -0.03173107427893743,
+              "same_genus": 0.05474161508775636,
+              "same_family": 0.07415941989724542,
+              "qlo": -0.40870877039841197,
+              "qhi": -0.09165588800338971,
+              "qproduct": 0.29115346817284804,
+              "degree_lo": 2.426361851038953,
+              "degree_hi": 0.24429459133855774,
+              "degree_product": -2.477560790787779,
+              "geo_complementarity": -0.07069036305229122
+            },
+            "ref": {
+              "gap": 0.10433651315019725,
+              "mid": -0.0015213659423536784,
+              "same_genus": -0.008987170607087355,
+              "same_family": 0.004512934853729534,
+              "qlo": -0.004676996710548142,
+              "qhi": -0.02545311793995005,
+              "qproduct": 0.06269074273421499,
+              "degree_lo": 0.9009219849810132,
+              "degree_hi": 0.04040200468762077,
+              "degree_product": -0.08970225560890943,
+              "geo_complementarity": -0.005246082238764475
+            },
+            "res": {
+              "gap": 1.1786010349788834,
+              "mid": -0.030209708336583676,
+              "same_genus": 0.06372878569484373,
+              "same_family": 0.06964648504351592,
+              "qlo": -0.4040317736878631,
+              "qhi": -0.0662027700634391,
+              "qproduct": 0.22846272543863091,
+              "degree_lo": 1.5254398660579411,
+              "degree_hi": 0.2038925866509372,
+              "degree_product": -2.38785853517887,
+              "geo_complementarity": -0.06544428081352671
+            }
+          },
+          "climate": {
+            "obs": {
+              "gap": 1.2432116334007548,
+              "mid": -0.0061127673754247675,
+              "same_genus": 0.05529557000689569,
+              "same_family": 0.07976250116941387,
+              "qlo": -0.3911407045504721,
+              "qhi": -0.023190960262341232,
+              "qproduct": 0.3427716241951508,
+              "degree_lo": 2.523835923089404,
+              "degree_hi": 0.26667249566090245,
+              "degree_product": -2.60349925132575,
+              "geo_complementarity": -0.004968284260488021,
+              "thermal_w1_c": -0.011821919533135586,
+              "precip_w1_1000mm": -0.37926937856474857
+            },
+            "ref": {
+              "gap": 0.10481829439987865,
+              "mid": -0.0028597105250043288,
+              "same_genus": -0.009072180523038454,
+              "same_family": 0.004619944565470057,
+              "qlo": 0.003877150265057211,
+              "qhi": -0.030749038758908213,
+              "qproduct": 0.04946085710508042,
+              "degree_lo": 0.8942758094031369,
+              "degree_hi": 0.03904680061987151,
+              "degree_product": -0.0844426262563315,
+              "geo_complementarity": -0.003208579699583423,
+              "thermal_w1_c": -0.001193897865672621,
+              "precip_w1_1000mm": 0.042055962078441804
+            },
+            "res": {
+              "gap": 1.138393339000875,
+              "mid": -0.00325305685042039,
+              "same_genus": 0.06436775052993413,
+              "same_family": 0.07514255660394384,
+              "qlo": -0.39501785481552887,
+              "qhi": 0.007558078496567093,
+              "qproduct": 0.2933107670900691,
+              "degree_lo": 1.6295601136862659,
+              "degree_hi": 0.22762569504103058,
+              "degree_product": -2.519056625069416,
+              "geo_complementarity": -0.001759704560904681,
+              "thermal_w1_c": -0.010628021667462946,
+              "precip_w1_1000mm": -0.4213253406431903
+            }
+          },
+          "geo_residual_change": 0.06368457625262203,
+          "climate_centered_sd": [
+            1.3300023473315634,
+            0.05098491481939925
+          ],
+          "leave_group_valid": 11,
+          "delete_group_ranges": {
+            "base_geo": [
+              -0.11818144173093703,
+              -0.034622669921034674
+            ],
+            "climate_adjusted_geo": [
+              -0.08701402769695467,
+              0.03280733747149663
+            ],
+            "thermal": [
+              -0.01595039387384774,
+              -0.0020228307604234696
+            ],
+            "precip": [
+              -0.4960034576192982,
+              -0.24076051751903893
+            ],
+            "geo_change": [
+              0.021404052039176003,
+              0.08075154263697437
+            ]
+          },
+          "heldout_group_equal_mse": {
+            "base": 0.09929294764793196,
+            "climate": 0.09961480442826573,
+            "base_minus_climate": -0.00032185678033375007,
+            "groups_improved": 3,
+            "groups": 11
+          }
+        }
+      },
+      "validation_excluding_discovery_linked": {
+        "flow": {
+          "parent_sites": 181,
+          "pair_rows_below_outside_cells": 526,
+          "sites_below_three_pairs": 1,
+          "matched_sites": 180,
+          "matched_pair_rows": 3982
+        },
+        "support": {
+          "sites": 180,
+          "groups": 10,
+          "studies": 15,
+          "carriers": 234,
+          "genera": 33,
+          "unique_pairs": 1344,
+          "pair_rows": 3982
+        },
+        "status": "matched_frame_sampled",
+        "equal_pair": {
+          "support": {
+            "sites": 180,
+            "groups": 10,
+            "studies": 15,
+            "carriers": 234,
+            "genera": 33,
+            "unique_pairs": 1344,
+            "pair_rows": 3982
+          },
+          "inverse_recurrence": false,
+          "status": "descriptive",
+          "geo_chain_difference": [
+            0.008236568400099897,
+            0.011696620600354188
+          ],
+          "climate_standardized_chain_difference": [
+            0.0032074443612911674,
+            0.004624286938121121
+          ],
+          "base": {
+            "obs": {
+              "gap": 0.8592285715412096,
+              "mid": 0.056710377918390176,
+              "same_genus": 0.05320763909861995,
+              "same_family": 0.0689863310990109,
+              "qlo": -0.17879812278927756,
+              "qhi": 0.04611129465602203,
+              "qproduct": -0.16067754357931305,
+              "degree_lo": 1.702723091934353,
+              "degree_hi": -0.12134588323716466,
+              "degree_product": -1.12116649477001,
+              "geo_complementarity": -0.11921355762966905
+            },
+            "ref": {
+              "gap": 0.11067843131935454,
+              "mid": 0.004215859458437078,
+              "same_genus": -0.0030030973828560755,
+              "same_family": 0.002183684792442349,
+              "qlo": -0.024957073906173126,
+              "qhi": -0.008376618579362963,
+              "qproduct": 0.05923638898937641,
+              "degree_lo": 0.9090952499870185,
+              "degree_hi": 0.02682779263752578,
+              "degree_product": -0.10577269926258143,
+              "geo_complementarity": -0.01292425016522577
+            },
+            "res": {
+              "gap": 0.7485501402218554,
+              "mid": 0.05249451845995324,
+              "same_genus": 0.056210736481476,
+              "same_family": 0.06680264630656857,
+              "qlo": -0.15384104888310432,
+              "qhi": 0.054487913235385245,
+              "qproduct": -0.21991393256869013,
+              "degree_lo": 0.7936278419473329,
+              "degree_hi": -0.14817367587469069,
+              "degree_product": -1.0153937955074266,
+              "geo_complementarity": -0.10628930746444323
+            }
+          },
+          "climate": {
+            "obs": {
+              "gap": 0.8520756420672979,
+              "mid": 0.07693182083787511,
+              "same_genus": 0.05476306889077074,
+              "same_family": 0.07268580921224373,
+              "qlo": -0.15893385403558852,
+              "qhi": 0.11083897991677281,
+              "qproduct": -0.15030949105978142,
+              "degree_lo": 1.7791864743143668,
+              "degree_hi": -0.10692102229691007,
+              "degree_product": -1.2308063848391875,
+              "geo_complementarity": -0.07325929938160773,
+              "thermal_w1_c": -0.007461359953840567,
+              "precip_w1_1000mm": -0.321179232622394
+            },
+            "ref": {
+              "gap": 0.10864668103477738,
+              "mid": -0.00045008561880686396,
+              "same_genus": -0.003647579650176704,
+              "same_family": 0.001835799982862796,
+              "qlo": -0.021781500731763208,
+              "qhi": -0.025280202786856283,
+              "qproduct": 0.05467826067748997,
+              "degree_lo": 0.9003027205859626,
+              "degree_hi": 0.025489036438938,
+              "degree_product": -0.09954100015824335,
+              "geo_complementarity": -0.014605836992304652,
+              "thermal_w1_c": -0.0008359592809637923,
+              "precip_w1_1000mm": 0.0867723743613443
+            },
+            "res": {
+              "gap": 0.7434289610325208,
+              "mid": 0.07738190645668205,
+              "same_genus": 0.058410648540947484,
+              "same_family": 0.07085000922938098,
+              "qlo": -0.13715235330382589,
+              "qhi": 0.13611918270362938,
+              "qproduct": -0.20498775173727055,
+              "degree_lo": 0.8788837537284038,
+              "degree_hi": -0.13241005873584827,
+              "degree_product": -1.131265384680944,
+              "geo_complementarity": -0.058653462389302975,
+              "thermal_w1_c": -0.006625400672876778,
+              "precip_w1_1000mm": -0.40795160698373845
+            }
+          },
+          "geo_residual_change": 0.04763584507514026,
+          "climate_centered_sd": [
+            1.4384435117068397,
+            0.05216173071719756
+          ],
+          "leave_group_valid": 10,
+          "delete_group_ranges": {
+            "base_geo": [
+              -0.13496553426468463,
+              -0.07857547031569802
+            ],
+            "climate_adjusted_geo": [
+              -0.1005166819001511,
+              -0.019992808480627774
+            ],
+            "thermal": [
+              -0.011267917921740821,
+              0.0019684588808272117
+            ],
+            "precip": [
+              -0.48998812137360875,
+              -0.23193850740466035
+            ],
+            "geo_change": [
+              0.005979855229918091,
+              0.06884291338375362
+            ]
+          },
+          "heldout_group_equal_mse": {
+            "base": 0.09461799406114432,
+            "climate": 0.09479927849353731,
+            "base_minus_climate": -0.00018128443239298075,
+            "groups_improved": 4,
+            "groups": 10
+          }
+        },
+        "inverse_recurrence": {
+          "support": {
+            "sites": 180,
+            "groups": 10,
+            "studies": 15,
+            "carriers": 234,
+            "genera": 33,
+            "unique_pairs": 1344,
+            "pair_rows": 3982
+          },
+          "inverse_recurrence": true,
+          "status": "chain_agreement_failure",
+          "geo_chain_difference": [
+            0.02040058016795838,
+            0.026074999886918332
+          ],
+          "climate_standardized_chain_difference": [
+            0.00490447963387571,
+            0.0074888699599242265
+          ]
+        }
+      }
+    },
+    "source_pins_replayed": true,
+    "minimum_occupied_cells_outside_buffer": 30,
+    "buffer": "500-km focal block and eight touching blocks excluded from climate samples",
+    "same_pair_rows_between_regressions": true,
+    "same_original_web_degree_reference": true,
+    "not_common_geography_test": true,
+    "no_causal_mediation_or_intrinsic_role_difference_claim": true,
+    "no_independent_dataset_or_true_niche_claim": true,
+    "raw_rows_exported": false
+  }
+}
