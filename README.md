@@ -1,5 +1,7 @@
 # FD — external-source functional diversity and pollinator channels
 
+> **Current external-only empirical review (5 December 2026):** [PR #112](https://github.com/zuizui0223/fd/pull/112) contains the integrated FD/AG author-review draft (Functional Ecology candidate). Earlier [PR #93](https://github.com/zuizui0223/fd/pull/93) is retained as the overlapping visitor-morphology draft/provenance, not a second submission. [Cross-repository publication routes](https://github.com/zuizui0223/island/blob/main/docs/CURRENT_RESEARCH_ROUTES.md). The source-first rule below is unchanged; no own-flora data, derived cohorts, publication approval or merge is implied.
+
 **Source-first boundary (28 November 2026):** this repository owns only verified external biological inputs, independently of analysis technique. Project GBIF island incidence, integrated floral/reproductive trait ledger, derived aggregates or cohorts selected from those data belong to [island](https://github.com/zuizui0223/island), even when mixed with external source pools or animal observations. This supersedes the theme-first assignment in PR #76. Prior shared-source results and code are preserved for provenance only, not active FD research or independent evidence. See [island's source-first contract](https://github.com/zuizui0223/island/blob/docs/source-first-ownership-20261128/docs/source_first_research_ownership_20261128.md).
 
 ## Active research
