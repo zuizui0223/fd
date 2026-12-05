@@ -2,7 +2,7 @@
 
 Running title: Redundancy and context-dependent complementarity
 
-**Exploratory integrated research draft v0.13 — Functional Ecology Research Article working format, 5 December 2026 — for internal author review, not a submission.** FD owns this single integrated draft; adaptive-gain owns the floral source processing, computation and result receipts. This document does not supersede either existing manuscript, does not establish independent replication, and does not authorize duplicate publication. No project-owned flora is used.
+**Exploratory integrated research draft v0.13 — Functional Ecology Research Article working format, 5 December 2026 — for internal author review, not a submission.** FD owns this integrated empirical draft and, following the 5 December source-pinned consolidation, the active empirical processing, computation and result receipts. Historical adaptive-gain references remain provenance; imported candidates require source-specific admission. This document does not supersede either existing manuscript, does not establish independent replication, and does not authorize duplicate publication. No project-owned flora is used.
 
 ## Abstract
 
