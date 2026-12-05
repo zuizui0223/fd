@@ -1,0 +1,90 @@
+{
+  "repository": "zuizui0223/fd",
+  "run_id": 47505806688,
+  "job_id": 145629700775,
+  "head": "6e0560b0bf812ac3a666676090853431d935f4f8",
+  "log_marker": "FD_ERICA_TRANSFER_RESULT",
+  "artifact_id": 15925789531,
+  "reported_artifact_zip_sha256": "17541afbd3a1bf877fe203c35fd88d352740527f57a544ac6ce7a62007fffcc4",
+  "artifact_zip_bytes_independently_downloaded": false,
+  "result": {
+    "source": {
+      "doi": "10.5061/dryad.6djh9w1gz",
+      "version": "421991",
+      "member_sha256": {
+        "Data_Is_bee-avoidance_driven_by_nectar_robbing__Data_Dryad_20Jan2026.xlsx": "08fbd44ad4826ecf9b8caadee8fde992299bc6575089cbe14e95a9b92ee976c9",
+        "Erica.population.spectra.1.csv": "60da3ef8c2fa64eea9282d069c954c1c2a7b1a7e6efad4db35a36cf9cd08b83a",
+        "README.md": "08f7e8ff9c95f012739ffcd5d714e6a1a82fa5f3d9f4c220d3cf2b9cf8b62462"
+      },
+      "archive_sha256": "a89dcad2f320023eb3ef134bfc560a53175cd1cad9a2e99ee4ef6e28aa0bb263"
+    },
+    "population_join": {
+      "source_rows": {
+        "metrics": 108,
+        "flowers": 1516,
+        "pollrob": 640
+      },
+      "valid_survey_rows": 540,
+      "duplicate_plant_key_rows_quarantined": 0,
+      "field_populations": 28,
+      "field_sites": 13,
+      "field_species": 11,
+      "valid_visual_populations": 106,
+      "valid_length_populations": 101,
+      "field_visual_exact_overlap": 24,
+      "field_length_exact_overlap": 25,
+      "joint_exact_population_overlap": 23,
+      "admitted_populations": 21,
+      "admitted_sites": 10,
+      "admitted_species": 10,
+      "survey_counts_range": [
+        8,
+        31
+      ]
+    },
+    "analysis": {
+      "scored_populations": 21,
+      "scored_sites": 10,
+      "scored_species": 10,
+      "unscored_populations": 0,
+      "gates": {
+        "populations": 20,
+        "sites": 8,
+        "species": 8,
+        "training_populations": 8,
+        "training_sites": 4,
+        "training_species": 4
+      },
+      "status": "descriptive_heldout_case",
+      "site_equal_mse": {
+        "baseline": 0.02973805289925472,
+        "morph": 0.035433721075031156,
+        "joint": 0.04009173838940734,
+        "poll_baseline": 0.028188466762104725,
+        "poll_morph": 0.03457949226881786,
+        "poll_joint": 0.04168660574721076,
+        "rob_baseline": 0.031287639036404705,
+        "rob_morph": 0.03628794988124445,
+        "rob_joint": 0.038496871031603944
+      },
+      "morphology_gain": -0.005695668175776436,
+      "added_vision_gain": -0.004658017314376185,
+      "joint_gain": -0.010353685490152621,
+      "sites_positive_morphology": 3,
+      "sites_positive_added_vision": 4,
+      "delete_site_morphology_gain_range": [
+        -0.007371560399604853,
+        -0.004325493992127102
+      ],
+      "delete_site_added_vision_gain_range": [
+        -0.006151738214386869,
+        -0.0025989761227464066
+      ]
+    },
+    "scope": "One genus, single regional case. Field marks are not measured seed set, pollen deposition, visitor identity or causality.",
+    "heldout": "Site and every species in that site's test set removed from training.",
+    "primary": "Training species-equal mean vs nearest three distinct species with log corolla length vs log length and both chromatic contrasts.",
+    "no_raw_rows_exported": true,
+    "no_syndrome_labels_used": true
+  }
+}

@@ -1,0 +1,25 @@
+name: FD Erica measured floral functional transfer
+on:
+  push:
+    branches: [analysis/external-erica-functional-transfer-20261205]
+    paths: ['scripts/external_erica_functional_transfer.py', '.github/workflows/external-erica-functional-transfer.yml']
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install "numpy==2.3.5" "pandas==2.2.3" "openpyxl==3.1.5"
+      - run: python scripts/check_external_source_boundary.py
+      - run: python -u scripts/external_erica_functional_transfer.py --outdir derived
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fd-erica-functional-transfer
+          path: derived/erica_functional_transfer.json
+          if-no-files-found: warn
