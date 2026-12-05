@@ -16,6 +16,7 @@
     ".github/workflows/external-dopi-source-audit.yml",
     ".github/workflows/external-emln-spatial-audit.yml",
     ".github/workflows/external-emln-trait-turnover.yml",
+    ".github/workflows/external-erica-functional-transfer.yml",
     ".github/workflows/external-eupolltrait-bee-genus-composition.yml",
     ".github/workflows/external-eupolltrait-bombus-composition.yml",
     ".github/workflows/external-eupolltrait-bombus-context.yml",
@@ -146,6 +147,7 @@
     "docs/EXTERNAL_DOPI_SOURCE_AUDIT_20261202.md",
     "docs/EXTERNAL_EMLN_SPATIAL_AUDIT_20261128.md",
     "docs/EXTERNAL_EMLN_TRAIT_TURNOVER_20261128.md",
+    "docs/EXTERNAL_ERICA_FUNCTIONAL_TRANSFER_20261205.md",
     "docs/EXTERNAL_EUPOLLTRAIT_BEE_GENUS_COMPOSITION_20261129.md",
     "docs/EXTERNAL_EUPOLLTRAIT_BOMBUS_COMPOSITION_20261130.md",
     "docs/EXTERNAL_EUPOLLTRAIT_BOMBUS_CONTEXT_20261129.md",
@@ -1792,9 +1794,11 @@
     "results/20261203_regional_lineage_shock/pair_covariance_verified_job_log.json",
     "results/20261203_regional_lineage_shock/range_conditioned_distance_verified_job_log.json",
     "results/20261203_regional_lineage_shock/verified_job_log.json",
+    "results/20261205_ag_migration/erica_functional_transfer_verified_job_log.json",
     "results/20261205_ag_migration/erica_schema_from_verified_job_log.json",
     "results/20261205_ag_migration/exact_overlap_and_admission.json",
     "results/20261205_ag_migration/hummingbird_fd_replay_from_verified_job_log.json",
+    "results/20261205_ag_migration/joint_local_partner_overlap_verified_job_log.json",
     "results/20261205_ag_migration/oregon_overlap_from_verified_job_log.json",
     "results/20261205_ag_migration/oregon_transfer_from_verified_job_log.json",
     "results/20261205_ag_migration/stage163_cognition_from_verified_job_log.json",
@@ -1824,6 +1828,7 @@
     "scripts/external_dopi_source_audit.py",
     "scripts/external_emln_spatial_audit.py",
     "scripts/external_emln_trait_turnover.py",
+    "scripts/external_erica_functional_transfer.py",
     "scripts/external_eupolltrait_bee_genus_composition.py",
     "scripts/external_eupolltrait_bombus_composition.py",
     "scripts/external_eupolltrait_bombus_context.py",
@@ -4559,6 +4564,16 @@
       "results/20261205_ag_migration/stage163_cognition_from_verified_job_log.json",
       "results/20261205_ag_migration/stage164_joint_repertoire_from_verified_job_log.json",
       "scripts/external_migrated_hummingbird_repertoire.py"
+    ]
+  },
+  "external_erica_functional_transfer_20261205": {
+    "scope": "Pinned public original Erica field-mark study; separate bounded population-level held-out predictive case, no own biological inputs.",
+    "paths": [
+      ".github/workflows/external-erica-functional-transfer.yml",
+      "docs/EXTERNAL_ERICA_FUNCTIONAL_TRANSFER_20261205.md",
+      "results/20261205_ag_migration/erica_functional_transfer_verified_job_log.json",
+      "results/20261205_ag_migration/joint_local_partner_overlap_verified_job_log.json",
+      "scripts/external_erica_functional_transfer.py"
     ]
   }
 }
