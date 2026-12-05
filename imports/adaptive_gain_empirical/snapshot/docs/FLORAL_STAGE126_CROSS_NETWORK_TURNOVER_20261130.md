@@ -1,0 +1,15 @@
+# Stage126 — cross-network guild functional turnover, European source pilot (2026-11-30)
+
+This is a new exploratory macro test while Stage125 global source repair runs. Actual independent local execution on SHA-verified original 18,798 plant×network×year EuPPollNet records, 59,369 NHM labels and 1,864 original network-coordinate source records. No external source fabrication. Stage125 European source replay succeeded; global source download/MD5 and header verified, but analysis failed on DataFrame.shape dimension collision; repair ea8dd2e5a9ac2a4309b4bdeb1295068e4465477f separately triggered actual new run 46280370645. Stage126 does not rerun expensive global source job.
+
+Original NHM tube max numeric positive <150 cm with min numeric and <=max: 11,252 species/labels; source-outcome-blind quartile breaks .6/1.2/2.2 cm. After original both-bee scope and unique geographic coordinates, 289 joined tube species and only 47 with single hue word. 64 tube networks/14 source groups with >=10 distinct positively recorded bee-host plants and >=5 plants/3 genera per guild. No joint tube/hue network reaches these conditions.
+
+For each network pair of different literal source groups at great-circle distance >=500 or >=1000 km, remove all shared source-observed plant species, and separately remove all shared genera. Apply host support after deletion. Form each guild's histogram of absolute NHM tube bins minus the common local recorded bee-host pool histogram (not measured availability). Compare average same-guild residual dot products to cross-guild dot products. Algebra: difference = 0.5*(Bombus-other)_1 dot (Bombus-other)_2. Thus this tests portability of the *guild contrast*, not absolute host portfolio identity or guild-specific preference. Mean over network pairs within each literal source pair, then equal source pair. Exclusion of whole source groups is leverage only; source pairs and plants recur. No IID significance. This is not the Stage125 same bee species test, nor independent replication of the already known tube-guild association.
+
+Actual local results:
+- 500 km, species-disjoint: 216 network pairs, 59 networks, 39 source pairs, 14 sources, mean +.025696067394, 28/39 positive, leave-one-source-out [.012613380549,.032184338830].
+- 500 km, genus-disjoint: 86 pairs, 47 networks, 20 source pairs, 12 sources, mean +.028808916560, 15/20 positive, leave-one-source-out [.015681849727,.037046710163].
+- 1000 km, species-disjoint: 40 pairs, 28 networks, 13 source pairs, 12 sources, mean +.011874569740, 9/13 positive, leave-one-source-out [.009044672774,.015032205010].
+- 1000 km, genus-disjoint: 7 pairs, 10 networks, 3 source pairs, 4 sources, mean +.041281832879, all three positive, extremely small support. No joint hue/tube cohort under these same gates; not a biological null.
+
+New stage provides reproducible workflow; actual local calculation above already completed; remote reproduction pending at commit. Exploratory analysis and thresholds chosen after preceding Stage125 pilot, not an independent confirmatory test. No new climate/strong-wind effect, true abundance, information processing or causal claim. Main unchanged.

@@ -1,0 +1,77 @@
+name: Stage142-143 regional climate opportunity and floral analogs
+on:
+  pull_request:
+    paths:
+      - "research/floral_macro_stage142/**"
+      - "research/floral_macro_stage143/**"
+      - ".github/workflows/floral-stage142-143-spatial-analogs.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  analysis:
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [spatial, recorded, native]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install "numpy==2.3.5" "pandas==2.2.3" "scipy==1.16.3"
+      - name: Restore exact frozen source archives
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MODE: ${{ matrix.mode }}
+        run: |
+          mkdir -p archives
+          if [ "$MODE" = spatial ]; then
+            ids="15670640526 15670966303 14420920043 14419407872 14595854235 15069908329"
+          else
+            ids="15585893260 14420920043 14595854235"
+          fi
+          for id in $ids; do
+            curl --fail --location --silent --show-error --retry 2 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/zuizui0223/adaptive-gain/actions/artifacts/$id/zip" -o "archives/github-actions-artifact-$id.zip"
+          done
+      - uses: actions/cache/restore@v4
+        if: matrix.mode == 'native'
+        id: wcvp
+        with:
+          path: wcvp.zip
+          key: stage125-wcvp-d32ea2b3a85e
+      - name: Verify original native source
+        if: matrix.mode == 'native'
+        run: |
+          if [ ! -s wcvp.zip ]; then
+            curl --fail --location --silent --show-error --retry 3 --connect-timeout 30 --max-time 1200 https://sftp.kew.org/pub/data-repositories/WCVP/wcvp.zip -o wcvp.zip
+          fi
+          echo "d32ea2b3a85e489b14e83bcc9eae7274532e1d113753f7be290d4b2dfde573fa  wcvp.zip" | sha256sum -c
+      - uses: actions/cache/save@v4
+        if: matrix.mode == 'native' && steps.wcvp.outputs.cache-hit != 'true'
+        with:
+          path: wcvp.zip
+          key: stage125-wcvp-d32ea2b3a85e
+      - name: Reproduce actual Stage142 and Stage143 pilot or execute native analog test
+        env:
+          MODE: ${{ matrix.mode }}
+        run: |
+          if [ "$MODE" = spatial ]; then
+            python -u research/floral_macro_stage142/spatial_opportunity.py --archives archives --out derived/stage142_spatial_results.json
+          else
+            args=()
+            if [ "$MODE" = native ]; then args+=(--wcvp wcvp.zip); fi
+            python -u research/floral_macro_stage143/climate_analogs.py --archives archives --out derived --mode "$MODE" "${args[@]}"
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: stage142-143-spatial-analogs-${{ matrix.mode }}
+          path: derived/
+          if-no-files-found: error
+          retention-days: 90

@@ -1,0 +1,7 @@
+# Heathland: separate common resource ranking from receiver-dependent information
+
+Stage136 exact census site-holdout completed in 46890735362. 132 census-matched recorded visits; only author shape met gates (53 contexts, 14 sites, 107 visits, 10 bee species, 23 plants). Equal-site log losses: availability 3.010708002173397, taxon (plant genus/family and receiver genus x plant taxonomy) .8380850961278823, plus shape .8601135951033132; 8/14 site increments positive. All four within-genus cohorts have no varying trait contexts.
+
+Stage138 original Oregon hue transfer (run 46893363675) reproduces +.074365 accuracy, but coherent genus-label null tail .300 vs family .010; no independent within-genus cue evidence. UK matched composition after family standardization is nearly entirely accounted for by family (shape TV .510347 to .001717). These do not establish conditional cue acquisition.
+
+New diagnostic, fixed successful UK shape cohort only. Replay the three original losses to 1e-8 before admitting outputs. Fit five nested feature sets with original availability offsets, ridge penalty and identical site folds. Separate shared plant ranking, receiver-by-taxon, shared shape, receiver-by-shape. Report equal-site and leave-one-site summaries and training coverage of held-out observed plant and receiver genera. This is a retrospective model contrast, not preregistered independent evidence. Taxonomy labels are not cues measured in animal sensory systems. No thresholds changed; no source/lineage-disjoint claim. No main changes.

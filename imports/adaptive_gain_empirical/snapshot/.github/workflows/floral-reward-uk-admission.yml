@@ -1,0 +1,42 @@
+name: UK paired nectar pollen source admission
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'research/floral_reward_uk/**'
+      - '.github/workflows/floral-reward-uk-admission.yml'
+permissions:
+  contents: read
+jobs:
+  source-admission:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install "numpy==2.3.5" "pandas==2.2.3" "scipy==1.16.3" "scikit-learn==1.7.2" "openpyxl==3.1.5"
+      - name: Retrieve OGL originals twice, preserve actual bytes
+        run: |
+          for i in 1 2; do
+            curl --fail --location --silent --show-error --retry 2 --retry-all-errors --connect-timeout 25 --max-time 180 "https://data-package.ceh.ac.uk/data/0b454d53-dfe7-48fd-9e18-b683d004b159.zip" -o "pollen-$i.zip"
+            curl --fail --location --silent --show-error --retry 2 --retry-all-errors --connect-timeout 25 --max-time 180 "https://data-package.ceh.ac.uk/data/69402002-1676-4de9-a04e-d17e827db93c.zip" -o "nectar-$i.zip"
+            unzip -tq "pollen-$i.zip"
+            unzip -tq "nectar-$i.zip"
+          done
+          curl --fail --location --silent --show-error --retry 2 --retry-all-errors --connect-timeout 25 --max-time 180 "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12640470/supplementaryFiles" -o reward-original.zip
+      - name: Audit both original sources and old reward overlap
+        run: |
+          mkdir -p derived
+          python -u research/floral_reward_uk/source_admission.py --pollen pollen-1.zip --pollen-repeat pollen-2.zip --nectar nectar-1.zip --nectar-repeat nectar-2.zip --author reward-original.zip --out derived/uk_paired_admission.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: uk-paired-source-admission
+          path: |
+            derived/
+            pollen-1.zip
+            nectar-1.zip
+          if-no-files-found: warn
+          retention-days: 90

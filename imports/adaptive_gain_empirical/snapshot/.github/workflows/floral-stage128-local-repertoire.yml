@@ -1,0 +1,37 @@
+name: Stage128 global recorded floral repertoire local dispersion
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - "research/floral_macro_stage128/**"
+      - ".github/workflows/floral-stage128-local-repertoire.yml"
+permissions:
+  contents: read
+  actions: read
+jobs:
+  local-repertoire:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install "numpy==2.3.5" "pandas==2.2.3"
+      - name: Download exact successful Stage125 checkpoint
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl --fail --location --silent --show-error --retry 2 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/zuizui0223/adaptive-gain/actions/artifacts/15582427853/zip" -o stage125.zip
+          echo "7483332ca3ff20df86902ba4278f976a7a9633246bf7ade5f263f990c3903b32  stage125.zip" | sha256sum -c
+      - name: Actual source-stratified degree and lineage reference
+        run: python -u research/floral_macro_stage128/local_partner.py --archive stage125.zip --out derived/stage128_local_partner.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: stage128-global-local-floral-repertoire
+          path: derived/
+          if-no-files-found: error
+          retention-days: 90

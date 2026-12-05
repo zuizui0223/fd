@@ -1,0 +1,20 @@
+# Stage144 — limit climatic comparison-donor concentration (2026-12-04)
+
+Stage142–143 run 47142360848 all three science jobs successful. Native artifact 15744767891 independently downloaded and exact SHA256 c67ec53873735e9b8849b455c1f7c5d4926f51f08faab39b4816cc789357afec verified locally. Recorded artifact 15744059605 reported SHA256 659262270b04f0e139400b9f80ab27a1a39b6c05f770cee11b0b15d8fc8ebf7e; spatial artifact 15744248054 reported SHA256 a56515120c5326f0dbbffbecdecde14ca67307764ffa687d653fd5382ee1812f. Original native hue 265 focal triples +.014328881, tube256 +.008772387, shape228 -.004068902, symmetry228 +.006982156. Tube alone positive beyond genus x native-range breadth conditional label reference: mean .001676771, central 95% [-.004240779,.008190171], upper tail .020, centered .026 (exploratory, four traits, multiple references). Hue upper .282/centered .587, shape .791/.428, symmetry .570/.860. Tube all-role geographic block deletion range [-.001463622,.011570448], max donor use 110. Thus do not claim robust convergence. Family-level nulls do not adjust genus membership.
+
+## Actual local donor leverage, same exact parent comparisons
+
+Independently read native_triples.csv (all 977 rows; no source or membership modifications), reproduce mean D(far)-D(near). Equal donor role means, equal donor-pair means, inverse maximum of combined near+far donor-use counts (normalized), leave one donor and top donor in all roles. Effective sample size is only a concentration diagnostic. No IID sampling inference.
+
+| Trait | Equal focal | Equal far donor | Inverse max combined reuse | Exclude most reused donor in all roles |
+|---|---:|---:|---:|---:|
+| hue | .014328880966 | .016696564816 | .019147948719 | .022173776735 |
+| tube | .008772387082 | -.001194613485 | -.000589313679 | -.000060540562 |
+| shape | -.004068902121 | -.002848148263 | -.002882836346 | -.003010897592 |
+| symmetry | .006982156043 | .006302607713 | .005894579946 | .004773512620 |
+
+Greenland (GNL) is the most-used comparison donor for every trait: hue107, tube110, shape66, symmetry70. Exclude GNL as donor only: tube -.000002362866, hue +.0222086712. Original near/far donor pairs not independent. Reweighting demonstrates tube estimate's sensitivity, not a new lineage-conditioned test, no evidence that Greenland is ecologically unrepresentative beyond the concentration itself.
+
+## New donor-capped design
+
+Use original Stage143 pinned sources, same 294 climate regions, 37 prior holdout IDs excluded in ALL roles. Same standardized five-variable climate distance, representative-coordinate distance >=1000km, near/far distance ratio <=1.25, original and retained donor plant counts ratio <=2, minimum 20 plants/5 genera in each genus-disjoint roster, climate distance contrast >=.5. Same focal set excludes all genera present in either original donor, both donor sets exclude all genera present in original focal. New single cap: each donor can be used at most three times TOTAL across near and far roles. At most one triple per focal. Precompute all non-outcome geographic, richness and climate-feasible donor pairs; try four deterministic greedy orderings (fewest candidate pairs first, plus three seeded permutations). Each takes highest climate contrast feasible with remaining donor capacity and common focal support. Select maximum number of triples then maximum total climate contrast; no trait-state labels or distance outcomes in any ordering/selection. This is a bounded heuristic, NOT a globally optimal assignment. Cap 3 and four orderings chosen after observed high reuse; explicitly exploratory. New support may differ from parent; no claim of paired difference in estimates. Report retained counts, unique donors, max reuse, actual climate/geographic distance contrast, all-role region and geographic block deletions. Original 999 coherent active-species label permutations within family/genus/genus x native range breadth and support gates unchanged. Same trait definitions and conditional model assumptions, no post-outcome capacity tuning. Do not assert new empirical effect before real run. No FD manuscript or main branch changes.
