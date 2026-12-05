@@ -74,6 +74,7 @@
     ".github/workflows/external-hummingbird-v2-intake.yml",
     ".github/workflows/external-izu-figshare-intake.yml",
     ".github/workflows/external-joint-common-record-grid.yml",
+    ".github/workflows/external-joint-common-tdwg-geography.yml",
     ".github/workflows/external-joint-local-partner-overlap.yml",
     ".github/workflows/external-macro-backup-trait-specificity.yml",
     ".github/workflows/external-macro-climate-distribution-intake.yml",
@@ -1889,6 +1890,7 @@
     "scripts/external_hummingbird_v2_intake.py",
     "scripts/external_izu_figshare_intake.py",
     "scripts/external_joint_common_record_grid.py",
+    "scripts/external_joint_common_tdwg_geography.py",
     "scripts/external_joint_local_partner_overlap.py",
     "scripts/external_macro_backup_trait_specificity.py",
     "scripts/external_macro_climate_distribution.py",
@@ -3148,7 +3150,10 @@
       "docs/FD_MIGRATED_EMPIRICAL_ADMISSION_20261205.md",
       "results/20261203_regional_lineage_shock/joint_local_partner_overlap_verified_job_log.json",
       "scripts/external_joint_common_record_grid.py",
-      ".github/workflows/external-joint-common-record-grid.yml"
+      ".github/workflows/external-joint-common-record-grid.yml",
+      "results/20261203_regional_lineage_shock/joint_common_record_grid_verified_job_log.json",
+      "scripts/external_joint_common_tdwg_geography.py",
+      ".github/workflows/external-joint-common-tdwg-geography.yml"
     ]
   },
   "adaptive_gain_empirical_intake_20261205": {
@@ -4588,8 +4593,6 @@
   "external_bee_partner_climate_20261206": {
     "scope": "Pinned public external European bee climate source, frozen common-web analysis; descriptive bee-only explanatory diagnostic, no source independence or role contrast.",
     "paths": [
-      "results/20261203_regional_lineage_shock/joint_common_record_grid_verified_job_log.json",
-      "docs/EXTERNAL_JOINT_LOCAL_PARTNER_OVERLAP_20261205.md",
       "scripts/external_bee_partner_climate.py",
       ".github/workflows/external-bee-partner-climate.yml",
       "docs/EXTERNAL_BEE_PARTNER_CLIMATE_20261206.md"
