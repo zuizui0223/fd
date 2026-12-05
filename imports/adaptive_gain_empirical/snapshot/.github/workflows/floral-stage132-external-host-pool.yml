@@ -1,0 +1,57 @@
+name: Stage132 external recorded host pool and floral palette decomposition
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - "research/floral_macro_stage132/**"
+      - ".github/workflows/floral-stage132-external-host-pool.yml"
+permissions:
+  contents: read
+  actions: read
+jobs:
+  native-host-pools:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install "numpy==2.3.5" "pandas==2.2.3" "scipy==1.16.3"
+      - run: python research/floral_macro_stage132/external_host_pool.py --self-test
+      - name: Restore exact expanded source and previous native comparison
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for id in 15585893260 15588223933; do
+            curl --fail --location --silent --show-error --retry 2 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/zuizui0223/adaptive-gain/actions/artifacts/$id/zip" -o "$id.zip"
+          done
+          echo "b7ad878b64bf24f569acb77469fe3f69935aff28b727ee1b980262774b5fa3d7  15585893260.zip" | sha256sum -c
+          echo "d8c1e59562b638c2ed22fd35249c2d7a744c90b650ac37f94e4b8da8ca768b50  15588223933.zip" | sha256sum -c
+      - uses: actions/cache/restore@v4
+        id: wcvp
+        with:
+          path: wcvp.zip
+          key: stage125-wcvp-d32ea2b3a85e
+      - name: Restore exact original accepted native distribution
+        run: |
+          if [ ! -s wcvp.zip ]; then
+            curl --fail --location --silent --show-error --retry 3 --connect-timeout 30 --max-time 1200 https://sftp.kew.org/pub/data-repositories/WCVP/wcvp.zip -o wcvp.zip
+          fi
+          echo "d32ea2b3a85e489b14e83bcc9eae7274532e1d113753f7be290d4b2dfde573fa  wcvp.zip" | sha256sum -c
+      - uses: actions/cache/save@v4
+        if: steps.wcvp.outputs.cache-hit != 'true'
+        with:
+          path: wcvp.zip
+          key: stage125-wcvp-d32ea2b3a85e
+      - name: Reconstruct native and region-excluded recorded candidate pools, exact palette decomposition
+        run: python -u research/floral_macro_stage132/external_host_pool.py --archive 15585893260.zip --parent 15588223933.zip --wcvp wcvp.zip --outdir derived
+      - uses: actions/upload-artifact@v4
+        with:
+          name: stage132-external-host-pool-palette
+          path: derived/
+          if-no-files-found: error
+          retention-days: 90

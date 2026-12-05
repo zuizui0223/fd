@@ -1,0 +1,27 @@
+# Stage155 — repeat confirmation under correlated observation errors (2026-12-04)
+
+## Completed prior result and actual local execution
+Stage154 run 47253346239 completed successfully; original exact artifact 15803302058 SHA256 625a13010d83acf0cea7d12b461ff5844818cb2ae0620d72045aceed6a2ef5fd independently downloaded. Stage153 genus artifact 15802346670 SHA256 96628f4dce6ecdfae6005a613d6cf4f88b160f24775e174cb5248cb6d9326bde. Both verified in local run. Stage155 actual local code SHA256 28b149558667816e20ed4a425c33f183e45c6abb5f00c1e946b9814832403af5, JSON 6e55b85fb89afa3158ff49cf35d529d3c45a314fceb23d0b95129ebda7f29457, type CSV 2048c4a66f4f320ccda5a98f954444e5b8591d4f29915e34460bf14fa712079a. New remote code adds 10 numerical anchors. All 1225 original type rows, 81 regions, 5110 repeated incidences; no new geography or outcome selection. All prior 37 holdout IDs excluded by parent; no new use of those regions.
+
+## Model
+Known target hue/tube states, same random unrevisited species order, 20 unit-cost binary checks, stop at first accepted flower or exhausted budget. Fixed initial order weights from Stage153 non-genus-filtered blocked transfer. Alternatives: no confirmation; after both initial perceived positives confirm first cue; confirm second; confirm both in same original order. Any perceived negative rejects immediately. For a cue with initial positive probability p conditional on true type, confirm-positive probability after a first positive is rho+(1-rho)p: repeat original percept with probability rho, otherwise redraw independently. For one repeat, conditional correlation of the two Bernoulli observations is rho when 0<p<1. Different cues are independent conditional on true type, and copy indicators/redraws independent across cues and species. rho=1 is a sham check with identical result, not information acquisition. Utility = correct acceptance minus false acceptance; abstention is zero; neither error nor penalty calibrated. Repeating both requires four positives, with up to four query costs. This is a deliberately restricted family of policies, not a general optimal Bayesian stopping or learning model.
+
+Exact finite random-order coefficient recurrence: for candidate acceptance of true class j, remove one j from the species pool; let f_tc be probability a class t encounter rejects after c checks, a_j probability of all-positive path of length L. Coefficients of product over remaining species of (1+x sum_c f_tc z^c) encode unordered prefixes of k failed plants with total cost C. Divide coefficient by choose(N-1,k), multiply by n_j/N*a_j and sum C<=20-L. Exhaustively check all unique class permutations plus rejection/acceptance path budgets on four small count configurations, four error/correlation cases, two orders, four confirmation modes and four budgets. All match 1e-12. All Stage154 per-type correct and false scores for no confirmation reproduced at each error pair. Parent strict-genus order weights are ambiguous for 571 types; carry all compatible weights. Bound paired utility contrast using the same latent weight in both arms, not unrelated bounds or guessed order. Bounds are not confidence intervals.
+
+## Actual local results
+Species-weighted equal-region means. Positive values favor first-acceptance utility, not fitness. Main outcome both-cue confirmation versus no confirmation, same frozen order, same budget.
+
+| Error hue/tube | rho | No repeat U | Both repeat U | Delta | strict paired bounds | Both repeat vs best fixed same repeat |
+|---|---:|---:|---:|---:|---|---:|
+| 0/0 |0| .630988 |.609906|-.021082|[-.021580,-.021580]|.014318|
+| .05/.05 |0|.367482|.540296|.172815|[.161578,.172050]|.011881|
+| .10/.10 |0|.144028|.448081|.304053|[.290590,.303082]|.008606|
+| .20/.20 |0|-.208814|.229320|.438135|[.430084,.437313]|.002054|
+| .05/.20 |0|.059179|.361945|.302766|[.289924,.302512]|.010972|
+| .20/.05 |0|.069978|.368599|.298622|[.289755,.298744]|.002347|
+| .10/.10 |.5|.144028|.299389|.155361|[.149371,.154850]|.001208|
+| .10/.10 |1|.144028|.147852|.003823|[.003122,.003703]|-.004815|
+| .20/.20 |.5|-.208814|.014933|.223747|[.221933,.223510]|-.004910|
+| .20/.20 |1|-.208814|-.196751|.012063|[.011992,.012410]|-.008167|
+
+Independent repeat improves utility in 81/81 regions for all five nonzero error pairs. At .10/.10, correct and false probabilities .478706/.030625 vs .464527/.320499 without repeat. Both-repeat minus no-repeat leave-block range [.296833,.313239]; equal-combination delta .329766. At .20/.20 independent repeat correct/false .332340/.103020 and utility .229320; class-balanced .1138845. At rho=.5, .20/.20 class-balanced both-repeat U=-.121701, and best fixed/abstention can outperform transferred order. At rho=1 repeated checks add no new evidence; a small utility improvement comes only from consuming budget and reducing encounter opportunities. At .10 and .20 the extra difference independent-confirmation minus sham-confirmation is .300229 and .426071. No universal error threshold or real adaptive fitness claimed. All modes and both weighting schemes retained in outputs. Region/block deletion uses frozen scores (eight blocks), not independent inference. At nonzero errors the improvement may partly arise from altered stopping behavior and depends on acceptance/rejection utility. The useful next validation is independent sensory error and dependence/cost measurement, not arbitrary additional grids. Main, FD-owned complementarity manuscript and routeability manuscript unchanged. New GitHub replay pending.

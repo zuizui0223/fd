@@ -1,0 +1,20 @@
+# Stage152 — species-disjoint local reference and unequal query costs
+
+## Verified Stage151
+Run 47240463011 both jobs and generic test successful. Exact artifact 15791432634 independently downloaded, SHA256 2f3d51fed9bd33d11e8f23d23ffad3286236fc9aebe8cd6b4c47ad47577354f9. All exact parent probabilities and bounds replayed. Candidate species-weighted m20-query always-both .5272577668, hue .6186253705, tube .6187601515, target-specific best fixed order .6386194373, native-derived order .6375676881, structural ceiling .7450796644. Native-derived rule overlaps candidate membership, not independent training.
+
+## Distinct reference and cost model
+Use frozen 98 regions, 1521 target types, 6244 target incidences. Reference species = native excluding focal minus every candidate species. Subtract exact marginal/joint counts and N from Stage151 exact ledger. Assert reference size equals noncandidate target species minus one, count feasibility and exact replay at equal costs. Every reference is nonempty. Region and species trait data still shared with evaluation; this is species-disjoint local representation, NOT independent geographic validation or real knowledge acquired by an animal. The target state is known, perfect binary checks and random unrevisited order assumed. Ratios hue:tube 1:4,1:2,1:1,2:1,4:1 chosen for exploratory cost stress test, not empirical costs. Budget 10*(c_h+c_t) fixes 10 complete checks baseline per ratio, not common absolute cost across ratios. For k nonjoint encounters before first joint, hypergeometric additional second checks X; success if k*c_first+X*c_second+c_first+c_second<=B. Independently exhaustive permutation checked 5-plant example at all 5 ratios, 3 budgets, both orders. Reference-derived policy uses hue-first when c_t*(N-A)>c_h*(N-T), reverse if less, random half on ties. This minimizes mean complete-screen cost per plant on reference, NOT a general finite-budget optimality theorem. Target-specific oracle means only the better of two fixed first-trait choices. Target-cost-rule regret measured separately. No estimated actual cognition or fitness.
+
+## Actual local computation
+Executed /mnt/data/stage152/transfer.py against exact SHA-verified ledger, all 1521 equal-cost parent scores match to 1e-12. Same target species and combination weights as Stage151. The remote code adds independent numerical anchors. Candidate results (equal regions, equal target species):
+
+| h:t | always both | hue first | tube first | disjoint reference | oracle | disjoint minus best global fixed |
+|---|---:|---:|---:|---:|---:|---:|
+|1:4|.5272578|.7010383|.5534050|.7010383|.7010669|0|
+|1:2|.5272578|.6652413|.5801949|.6653328|.6676304|.00009143465|
+|1:1|.5272578|.6186254|.6187602|.6336177|.6386194|.01485751888|
+|2:1|.5272578|.5772396|.6604258|.6600913|.6604375|-.00033449513|
+|4:1|.5272578|.5518573|.6941218|.6941218|.6941218|0|
+
+Equal cost 88/98 regions positive, 9 negative and 1 zero relative to best fixed global tube-first; all single-region deletion means [.01453125,.01515728]. Equal-combination difference from its own best fixed global order +.009279746. Equal-cost species-weighted oracle regret .00500175 and rule agreement .8195342 (agreement includes randomized ties). Other cost ratios disjoint minus best fixed <=.000092 in magnitude except -.0003345 at 2:1. Even when selecting the rule using target candidate marginal counts, cost-per-rejection rule is not exactly optimal at unequal costs: 1:2 regret .0000173, 2:1 .0000029. Do not generalize near parity effect to all possible costs. Always-two screening dominance follows from assumptions; data-dependent conditional-order advantage is distinct and cost-sensitive. All repeated regional incidences and same-source data retained, no IID significance. Main and FD-owned geographic complementarity draft unchanged; do not conflate this search model with actual geographic insurance or prediction-transfer endpoints.

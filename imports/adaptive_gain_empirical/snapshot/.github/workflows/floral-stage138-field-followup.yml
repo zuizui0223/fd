@@ -1,0 +1,55 @@
+name: Stage138 Oregon hue falsification and field follow-up
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - "research/floral_macro_stage138/**"
+      - ".github/workflows/floral-stage138-field-followup.yml"
+permissions:
+  contents: read
+  actions: read
+jobs:
+  field:
+    strategy:
+      fail-fast: false
+      matrix:
+        source: [oregon, heathland, aride]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install "numpy==2.3.5" "pandas==2.2.3" "openpyxl==3.1.5"
+      - name: Restore exact source checkpoint and original successful Oregon receipt
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for id in 15585893260 15609043056; do
+            curl --fail --location --silent --show-error --retry 2 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/zuizui0223/adaptive-gain/actions/artifacts/$id/zip" -o "$id.zip"
+          done
+          echo "b7ad878b64bf24f569acb77469fe3f69935aff28b727ee1b980262774b5fa3d7  15585893260.zip" | sha256sum -c
+          echo "23bd8d1f643db88f30fb6fbd5dee25e29f87620d3b0748c6bf7e93f3eb6c919f  15609043056.zip" | sha256sum -c
+      - name: Frozen field follow-up
+        env:
+          SOURCE: ${{ matrix.source }}
+        run: |
+          case "$SOURCE" in
+            oregon)
+              python -u research/floral_macro_stage138/oregon_hue.py --archive 15585893260.zip --parent 15609043056.zip --outdir derived ;;
+            heathland)
+              python -u research/floral_macro_stage138/uk_conditional.py --archive 15585893260.zip --outdir derived ;;
+            aride)
+              python -u research/floral_macro_stage137/field_semantics.py --source aride --archive 15585893260.zip --out derived/aride.json ;;
+          esac
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: stage138-field-${{ matrix.source }}
+          path: derived/
+          if-no-files-found: warn
+          retention-days: 90

@@ -1,0 +1,41 @@
+name: Stage157 empirical error heterogeneity and serial clustering
+on:
+  pull_request:
+    paths:
+      - "research/floral_macro_stage157/**"
+      - ".github/workflows/floral-stage157-error-heterogeneity.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  analysis:
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [receipt, olfaction, visual_gloss, visual_caste]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install "numpy==2.3.5" "pandas==2.2.3" "scipy==1.16.3" "openpyxl==3.1.5"
+      - name: Restore verified aggregate receipt
+        if: matrix.mode == 'receipt'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl --fail --location --silent --show-error --retry 2 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/zuizui0223/adaptive-gain/actions/artifacts/15812313073/zip" -o source.zip
+          echo "7dddeac1b1be57775ce5fcba1b796890d2e30156efdc47e3d7dc199f044ee931  source.zip" | sha256sum -c
+      - run: python -u research/floral_macro_stage157/heterogeneity.py --mode "${{ matrix.mode }}" --receipt source.zip --outdir derived
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: stage157-error-heterogeneity-${{ matrix.mode }}
+          path: derived/
+          if-no-files-found: warn
+          retention-days: 90

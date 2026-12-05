@@ -1,0 +1,50 @@
+name: Keasar non-imputed receiver length pilot replay
+on:
+  pull_request:
+    paths:
+      - 'research/floral_measured_sources/keasar_nonimputed.py'
+      - '.github/workflows/floral-keasar-nonimputed.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy==2.3.5 pandas==2.2.3 scipy==1.16.3
+      - name: Restore verified originals
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for id in 15770591632 15585893260; do
+            curl --fail --location --silent --show-error --retry 2 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/zuizui0223/adaptive-gain/actions/artifacts/$id/zip" -o "$id.zip"
+          done
+          mkdir -p derived
+      - run: python -u research/floral_measured_sources/keasar_nonimputed.py 15770591632.zip 15585893260.zip derived/pilot.json
+      - name: Check local numerical anchors
+        run: |
+          python - <<'PY'
+          import json
+          d=json.load(open('derived/pilot.json'))
+          assert d['source_audit']['dedup_edges']==10821
+          assert d['eligible_sites']==285 and d['hue_coverage']['sites']==0
+          for k,n,g in [('author_group_holdout',285,.01135211696054051),('plant_species_disjoint',285,.012509261104579117),('strict_genus',168,.03953372641085112)]:
+              x=d['results'][k]
+              assert x['sites']==n and not x['support_gate']
+              assert abs(x['equal_group_means']['proboscis_increment']-g)<1e-7
+          print('KEASAR_LOCAL_ANCHOR_PASS')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: keasar-nonimputed-pilot
+          path: derived/
+          if-no-files-found: error

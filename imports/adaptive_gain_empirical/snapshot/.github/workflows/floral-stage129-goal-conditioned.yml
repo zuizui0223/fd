@@ -1,0 +1,54 @@
+name: Stage129 goal-conditioned reward cue acquisition
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'research/floral_macro_stage129/**'
+      - '.github/workflows/floral-stage129-goal-conditioned.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  archive-replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Recover pinned Stage120 output
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl --fail --location --silent --show-error --retry 2 -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/zuizui0223/adaptive-gain/actions/artifacts/15089720778/zip" -o stage120.zip
+          mkdir -p derived
+          python research/floral_macro_stage129/reward_goal_receipt.py stage120.zip derived/receipt.json
+          echo "0050c9a66b75813451b8345edd63e54999933e4ad1529d87ca93870b1e32b649  derived/receipt.json" | sha256sum -c
+      - uses: actions/upload-artifact@v4
+        with:
+          name: stage129-archived-loss-replay
+          path: derived/
+  original-source-nested:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install "numpy==2.3.5" "pandas==2.2.3" "scipy==1.16.3" "scikit-learn==1.7.2" "openpyxl==3.1.5"
+      - run: python -m unittest discover -s research/floral_macro_stage129 -p 'test_*.py' -v
+      - name: Retrieve original author appendix, checked by member digest
+        run: |
+          curl --fail --location --silent --show-error --retry 2 --retry-all-errors --connect-timeout 25 --max-time 180 "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12640470/supplementaryFiles" -o reward-original.zip
+          unzip -tq reward-original.zip
+      - name: Execute paired nested policies
+        run: |
+          mkdir -p derived
+          python -u research/floral_macro_stage129/goal_conditioned.py reward-original.zip derived/stage129_goal_conditioned.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: stage129-original-paired-goal-conditioned
+          path: derived/
+          if-no-files-found: error

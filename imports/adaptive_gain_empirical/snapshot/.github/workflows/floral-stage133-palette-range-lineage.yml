@@ -1,0 +1,57 @@
+name: Stage133 regional palette lineage and range conditioned reference
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - "research/floral_macro_stage133/**"
+      - ".github/workflows/floral-stage133-palette-range-lineage.yml"
+permissions:
+  contents: read
+  actions: read
+jobs:
+  palette:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install "numpy==2.3.5" "pandas==2.2.3" "scipy==1.16.3"
+      - run: python research/floral_macro_stage133/palette_range_lineage.py --self-test
+      - name: Restore verified expanded source, Stage132 parent and earlier GIFT aggregate
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for id in 15585893260 15589699627 14485554038; do
+            curl --fail --location --silent --show-error --retry 2 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "https://api.github.com/repos/zuizui0223/adaptive-gain/actions/artifacts/$id/zip" -o "$id.zip"
+          done
+          echo "b7ad878b64bf24f569acb77469fe3f69935aff28b727ee1b980262774b5fa3d7  15585893260.zip" | sha256sum -c
+          echo "56334da76986a02a21944ee752120228ebf1e86aca0df04a9e915159ab913275  15589699627.zip" | sha256sum -c
+          echo "26ffa12c78a583743735d89575b6b8d4c4066a01da5b2a7e54aea531915bb7a8  14485554038.zip" | sha256sum -c
+      - uses: actions/cache/restore@v4
+        id: wcvp
+        with:
+          path: wcvp.zip
+          key: stage125-wcvp-d32ea2b3a85e
+      - name: Verify original native source
+        run: |
+          if [ ! -s wcvp.zip ]; then
+            curl --fail --location --silent --show-error --retry 3 --connect-timeout 30 --max-time 1200 https://sftp.kew.org/pub/data-repositories/WCVP/wcvp.zip -o wcvp.zip
+          fi
+          echo "d32ea2b3a85e489b14e83bcc9eae7274532e1d113753f7be290d4b2dfde573fa  wcvp.zip" | sha256sum -c
+      - uses: actions/cache/save@v4
+        if: steps.wcvp.outputs.cache-hit != 'true'
+        with:
+          path: wcvp.zip
+          key: stage125-wcvp-d32ea2b3a85e
+      - name: Exact lineage and range conditioned native rarefaction
+        run: python -u research/floral_macro_stage133/palette_range_lineage.py --archive 15585893260.zip --parent 15589699627.zip --wcvp wcvp.zip --gift 14485554038.zip --outdir derived
+      - uses: actions/upload-artifact@v4
+        with:
+          name: stage133-palette-lineage-range
+          path: derived/
+          if-no-files-found: error
+          retention-days: 90

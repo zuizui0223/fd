@@ -1,5 +1,7 @@
 # FD — external-source functional diversity and pollinator channels
 
+> **Adaptive-gain empirical consolidation (candidate):** [migration intake](imports/adaptive_gain_empirical/README.md). Empirical snapshots are quarantined provenance; existing FD publication and source-first rules remain unchanged.
+
 **Source-first boundary (28 November 2026):** this repository owns only verified external biological inputs, independently of analysis technique. Project GBIF island incidence, integrated floral/reproductive trait ledger, derived aggregates or cohorts selected from those data belong to [island](https://github.com/zuizui0223/island), even when mixed with external source pools or animal observations. This supersedes the theme-first assignment in PR #76. Prior shared-source results and code are preserved for provenance only, not active FD research or independent evidence. See [island's source-first contract](https://github.com/zuizui0223/island/blob/docs/source-first-ownership-20261128/docs/source_first_research_ownership_20261128.md).
 
 ## Active research

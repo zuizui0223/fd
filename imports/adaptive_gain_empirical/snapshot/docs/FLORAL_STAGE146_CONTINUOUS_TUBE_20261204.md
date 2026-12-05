@@ -1,0 +1,19 @@
+# Stage146 — continuous floral tube representation at fixed donor budget (2026-12-04)
+
+## Stage145 actual successful result
+Run 47197842963, both science jobs succeeded. Native artifact 15771675966 reported SHA256 1b0a5c5978fb727184eccd8f5e5b28fb563805976aab37dccd450b1c2d73eb3a; recorded 15770378453 reported SHA256 1dc2168f3c0831888f0fa4cb94ae743d024cc5850096e6eb8580acdd5f07b9a0. Exact Stage144 D and coherent null replay succeeded in all four traits. Native class coverage20 near/far: hue .653184496/.625896258 (gain .027288238, null mean .024642069, centered tail .481); tube .991466657/.992370417 (gain -.000903761, tail .483); shape .872347758/.885895272 (gain -.013547515, tail .542); symmetry .996370471/.995166961 (gain .001203510, tail .690). Holm all 1.0. All-role geo-block deletion hue coverage gain [.02005437,.03702755]. No lineage/range-independent climate benefit demonstrated. Coarse categories, especially tube4 and symmetry2, approach coverage ceiling. No further threshold tuning of the categorical metric.
+
+## New continuous analogue to FD absolute nearest trait distance
+Restore exact original NHM compact table artifact 14313209081 SHA256 efa944763aa5971f7642f063295436119c9cafae204325922e9979f3214d1d85 (59,369 rows). Use the previously audited PR232 numeric parser: positive explicit cm values below 150, strict binomial, min<=max. 11,252 source taxa, 10,685 exact Stage129 accepted tube matches, all original four-bin states replay with source cutpoints .6,1.2,2.2 cm. No replacement or imputation for missing numerical descriptions. Native frozen Stage144 256 triples or recorded Stage143 40 triples, same original plant membership exclusions, counts and every four-bin D value checked to 1e-12. For each focal plant use distances |log10 maximum tube cm difference| to donor taxa; if sorted distances d_k for k=0..N-1, exact expectation of closest among m=20 distinct uniformly sampled donor taxa is sum d_k choose(N-k-1,m-1)/choose(N,m), k<=N-m. Averaging focal species equally and then focal regions equally. Compare expected far-minus-near; positive is lower mismatch for climate-similar donor. This is absolute log-length similarity, NOT actual access or plant/bee functional interchangeability, and maximum reported length is not local mean. Separate min, log-geometric midpoint, global percentile sensitivity, no threshold selection. Two-sided sorted-distance expansion compiled with numba, exact finite-subset order weights. Exhaustive small tests include ties, m=1 and m=N.
+
+## Actual local source-backed recorded pilot
+Independently executed /tmp/stage146_local.py on SHA-verified original Stage129, NHM, Stage143 recorded, climate and split artifacts. All 40 recorded tube triples, exact roster counts and four-bin D replay. Exact order-statistic dot product independently verified against exhaustive small subsets, no random subset simulation.
+
+| Quantity | Expected nearest near | Expected nearest far | Far-minus-near | Positive focals |
+|---|---:|---:|---:|---:|
+| logmax | .053339439149 | .052808954109 | -.000530485039 | 19 |
+| logmin | .042541484725 | .041576817921 | -.000964666805 | 21 |
+| logmid | .048690427217 | .043369377582 | -.005321049635 | 21 |
+| source rank | .025783599457 | .024921884182 | -.000861715275 | 22 |
+
+No consistent advantage on recorded cohort, which fails geographic block support. New native result pending actual execution. Primary native null 999 coherent global numerical logmax label shuffles within family/genus × original native region incidence breadth bins, conditional on exact fixed rosters. New movable strata include equal binned state but unequal continuous lengths; NOT the old categorical permutation. Preserve observed cohort, geography deletion in all three roles; no inference from region IID. Same prior 37 holdout IDs excluded. New continuous endpoint post-result diagnostic, no measured sensory ability, fitness or actual replacement. No main/FD manuscript edits.
