@@ -10,6 +10,8 @@ The later fixed-marginal all-bee diagnostic is included as a limiting control. T
 
 Villavicencio's completed temporal geometry comparison and Somerset's bounded pollen-identity prediction case have separate SI entries. The latter retains both the positive identity contrast and the worse prediction from the tested supply addition. Source failures and insufficient sampling remain unestimated questions. The original source attribution and the separation from actual functional compensation are retained throughout.
 
+The focused local-morphology integration adds short Methods, Results and Discussion passages and Supporting Information S14 with Table S10A–C. The bee genus expectation reproduces 86.2% of the local signed gain (84.7% after source exclusion), with the archived descriptive residual and its source sensitivity preserved. Hummingbird genus-conditioned quantities remain unestimated after the recorded source-acquisition block. This is morphological context for the resource-portfolio interpretation, not an additional validation of its mechanism or a formal bird–bee difference. The canonical text, Word/PDF and supporting-material builder output are synchronized from saved results only.
+
 ## Review materials
 
 - [Editable Word manuscript](manuscript_v0_18_20261206/FD_AG_manuscript_v0_18.docx) and [review PDF](manuscript_v0_18_20261206/FD_AG_manuscript_v0_18.pdf).

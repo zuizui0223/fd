@@ -1,0 +1,527 @@
+{
+  "receipt": {
+    "run_id": 46604631707,
+    "job_id": 142494173515,
+    "head_sha": "aacc0e87d125da21c828fd12fb18d6caf96a50fb",
+    "artifact_id": 15463944978,
+    "reported_archive_digest": "sha256:5d6de9a35760b51e6623f8eae17b211747fdb9819617d4af2ca57b6d3b2533fb",
+    "archive_bytes_independently_checked": false,
+    "boundary_run": 46604631684
+  },
+  "result": {
+    "source_doi": "10.5281/zenodo.16760450",
+    "receipts": {
+      "1_networks.zip": {
+        "url": "https://zenodo.org/records/16760450/files/1_networks.zip?download=1",
+        "bytes": 101750,
+        "md5": "800e55de91b56938a9184af0a766e7b3",
+        "sha256": "18a7a5e42d0dfe0a32858bdd4569d7bb3b66b0567249f8ec51aa565584a55622"
+      },
+      "hummingbirdTraits.csv": {
+        "url": "https://zenodo.org/records/16760450/files/hummingbirdTraits.csv?download=1",
+        "bytes": 12974,
+        "md5": "a7f485c593447d69d2d334e0e5e1abe1",
+        "sha256": "f9137be677f9496ca68c27b625ad310eda02da1ccb43aadba7107e674378ebdc"
+      },
+      "networkMetadata.csv": {
+        "url": "https://zenodo.org/records/16760450/files/networkMetadata.csv?download=1",
+        "bytes": 10314,
+        "md5": "f89b94f202a5e2f3fbd1236998466b05",
+        "sha256": "80e4c572de8ddb6110dbb3789e956fe69d991f07d8d3142b9bef6dc4b3617359"
+      },
+      "plantTraitsIntroduced.csv": {
+        "url": "https://zenodo.org/records/16760450/files/plantTraitsIntroduced.csv?download=1",
+        "bytes": 108910,
+        "md5": "d701edcb13956e51002efc3bc4e5706c",
+        "sha256": "593c59de8e6a5bb365935fb3bb7fe0cf35fb8364e7a4b375fc91e4188d181991"
+      }
+    },
+    "trait_audit": {
+      "source_species": 181,
+      "positive_finite_lengths": 180,
+      "exact_species_carriers": 180,
+      "nonexact_positive_lengths": 0,
+      "length_range_source_units": [
+        7.2,
+        97.5
+      ]
+    },
+    "support": {
+      "counts": {
+        "matrices": 103,
+        "all_positive_links": 4797,
+        "carrier_links": 4784,
+        "small_carrier_networks": 33,
+        "eligible_carrier_networks": 70
+      },
+      "extra_metadata_ids": [
+        94,
+        105,
+        106
+      ],
+      "matched_network_ids": 103,
+      "regional": {
+        "Andes": {
+          "matrices": 21,
+          "all_positive_links": 1592,
+          "carrier_links": 1592,
+          "max_carrier_birds": 20,
+          "active_bird_counts_6": 3,
+          "eligible_carrier_networks": 21,
+          "active_bird_counts_12": 3,
+          "active_bird_counts_9": 4,
+          "active_bird_counts_13": 1,
+          "active_bird_counts_8": 3,
+          "active_bird_counts_14": 2,
+          "active_bird_counts_19": 1,
+          "active_bird_counts_7": 1,
+          "active_bird_counts_20": 1,
+          "active_bird_counts_15": 1,
+          "active_bird_counts_10": 1
+        },
+        "Caribbean islands": {
+          "matrices": 19,
+          "all_positive_links": 174,
+          "carrier_links": 168,
+          "max_carrier_birds": 4,
+          "active_bird_counts_2": 13,
+          "small_carrier_networks": 19,
+          "active_bird_counts_1": 2,
+          "active_bird_counts_3": 3,
+          "active_bird_counts_4": 1
+        },
+        "Lowland South America": {
+          "matrices": 41,
+          "all_positive_links": 2331,
+          "carrier_links": 2324,
+          "max_carrier_birds": 16,
+          "active_bird_counts_9": 4,
+          "eligible_carrier_networks": 35,
+          "active_bird_counts_7": 7,
+          "active_bird_counts_15": 1,
+          "active_bird_counts_5": 4,
+          "active_bird_counts_8": 6,
+          "active_bird_counts_13": 2,
+          "active_bird_counts_3": 1,
+          "small_carrier_networks": 6,
+          "active_bird_counts_6": 6,
+          "active_bird_counts_4": 3,
+          "active_bird_counts_2": 1,
+          "active_bird_counts_12": 2,
+          "active_bird_counts_11": 2,
+          "active_bird_counts_10": 1,
+          "active_bird_counts_16": 1
+        },
+        "North & Central America": {
+          "matrices": 22,
+          "all_positive_links": 700,
+          "carrier_links": 700,
+          "max_carrier_birds": 13,
+          "active_bird_counts_11": 2,
+          "small_carrier_networks": 8,
+          "active_bird_counts_6": 1,
+          "active_bird_counts_10": 1,
+          "eligible_carrier_networks": 14,
+          "active_bird_counts_2": 3,
+          "active_bird_counts_8": 2,
+          "active_bird_counts_9": 3,
+          "active_bird_counts_4": 2,
+          "active_bird_counts_5": 3,
+          "active_bird_counts_3": 1,
+          "active_bird_counts_13": 1,
+          "active_bird_counts_12": 2,
+          "active_bird_counts_7": 1
+        }
+      }
+    },
+    "primary": {
+      "name_audit": {
+        "input_pairs": 946,
+        "exact_name_pairs": 946,
+        "colliding_exact_names": 0
+      },
+      "comparisons": 946,
+      "site_units": 70,
+      "study_count": 36,
+      "component_count": 36,
+      "plant_species": 639,
+      "plant_genera": 259,
+      "contributing_component_sizes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "largest_component_weight_fraction": 0.027777777777777776,
+      "study_equal_with_component_bootstrap": true,
+      "estimate": 0.06307628429994723,
+      "observed": 0.49997333750918815,
+      "null": 0.5630496218091353,
+      "gate": true,
+      "supported": true,
+      "crossed_component_plant_genus_valid_draws": 9999,
+      "crossed_component_plant_genus_ci": [
+        0.02362367151830586,
+        0.10652878495902393
+      ],
+      "component_valid_draws": 9999,
+      "component_ci": [
+        0.039951003143855336,
+        0.08950908918607367
+      ],
+      "plant_genus_valid_draws": 9999,
+      "plant_genus_ci": [
+        0.03888985746892341,
+        0.08736773965463791
+      ],
+      "leave_component_range": [
+        0.05417179507403506,
+        0.06581509753538525
+      ],
+      "leave_plant_genus_range": [
+        0.06019478483054462,
+        0.06812139202818127
+      ],
+      "contributing_networks": 70,
+      "relative_reduction": 0.11202615516777502
+    },
+    "equal_component_descriptive": {
+      "name_audit": {
+        "input_pairs": 946,
+        "exact_name_pairs": 946,
+        "colliding_exact_names": 0
+      },
+      "comparisons": 946,
+      "site_units": 70,
+      "study_count": 36,
+      "component_count": 36,
+      "plant_species": 639,
+      "plant_genera": 259,
+      "contributing_component_sizes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "largest_component_weight_fraction": 0.027777777777777776,
+      "study_equal_with_component_bootstrap": false,
+      "estimate": 0.06307628429994723,
+      "observed": 0.49997333750918815,
+      "null": 0.5630496218091353,
+      "gate": true,
+      "supported": true,
+      "crossed_component_plant_genus_valid_draws": 9999,
+      "crossed_component_plant_genus_ci": [
+        0.02362367151830586,
+        0.10652878495902393
+      ],
+      "component_valid_draws": 9999,
+      "component_ci": [
+        0.039951003143855336,
+        0.08950908918607367
+      ],
+      "plant_genus_valid_draws": 9999,
+      "plant_genus_ci": [
+        0.03888985746892341,
+        0.08736773965463791
+      ],
+      "leave_component_range": [
+        0.05417179507403506,
+        0.06581509753538525
+      ],
+      "leave_plant_genus_range": [
+        0.06019478483054462,
+        0.06812139202818127
+      ],
+      "contributing_networks": 70,
+      "relative_reduction": 0.11202615516777502
+    },
+    "region_descriptive": {
+      "Andes": {
+        "name_audit": {
+          "input_pairs": 292,
+          "exact_name_pairs": 292,
+          "colliding_exact_names": 0
+        },
+        "comparisons": 292,
+        "site_units": 21,
+        "study_count": 10,
+        "component_count": 10,
+        "plant_species": 201,
+        "plant_genera": 85,
+        "contributing_component_sizes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "largest_component_weight_fraction": 0.1,
+        "study_equal_with_component_bootstrap": true,
+        "estimate": 0.104579326299302,
+        "observed": 0.6031353868095005,
+        "null": 0.7077147131088026,
+        "gate": false,
+        "crossed_component_plant_genus_valid_draws": 9999,
+        "crossed_component_plant_genus_ci": [
+          0.016422585961205223,
+          0.20933408644200407
+        ],
+        "component_valid_draws": 9999,
+        "component_ci": [
+          0.0474677708922133,
+          0.1780114804515148
+        ],
+        "plant_genus_valid_draws": 9999,
+        "plant_genus_ci": [
+          0.056235587385266295,
+          0.15449674804162772
+        ],
+        "leave_component_range": [
+          0.07456220619846071,
+          0.11547253385792947
+        ],
+        "leave_plant_genus_range": [
+          0.09512615876941792,
+          0.11443673327446767
+        ],
+        "contributing_networks": 21,
+        "relative_reduction": 0.1477704566009555,
+        "local_gate_passed": false,
+        "status_scope": "descriptive_region_not_island_effect",
+        "diagnostics": {
+          "nonfrozen_networks": 21
+        },
+        "reference_groups": 10
+      },
+      "Caribbean islands": {
+        "status": "no_rows",
+        "contributing_networks": 0,
+        "local_gate_passed": false,
+        "status_scope": "descriptive_region_not_island_effect",
+        "diagnostics": {},
+        "reference_groups": 2
+      },
+      "Lowland South America": {
+        "name_audit": {
+          "input_pairs": 534,
+          "exact_name_pairs": 534,
+          "colliding_exact_names": 0
+        },
+        "comparisons": 534,
+        "site_units": 35,
+        "study_count": 23,
+        "component_count": 23,
+        "plant_species": 355,
+        "plant_genera": 176,
+        "contributing_component_sizes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "largest_component_weight_fraction": 0.043478260869565216,
+        "study_equal_with_component_bootstrap": true,
+        "estimate": 0.044747364644640804,
+        "observed": 0.46072269998912563,
+        "null": 0.5054700646337665,
+        "gate": true,
+        "crossed_component_plant_genus_valid_draws": 9999,
+        "crossed_component_plant_genus_ci": [
+          0.007458310357965878,
+          0.08611857543849363
+        ],
+        "component_valid_draws": 9999,
+        "component_ci": [
+          0.023703416570508094,
+          0.06930197982801613
+        ],
+        "plant_genus_valid_draws": 9999,
+        "plant_genus_ci": [
+          0.02281115822964606,
+          0.06830160119880584
+        ],
+        "leave_component_range": [
+          0.03698554197939103,
+          0.048271434807596464
+        ],
+        "leave_plant_genus_range": [
+          0.04160467870312034,
+          0.048207013942100044
+        ],
+        "contributing_networks": 35,
+        "relative_reduction": 0.08852624077167077,
+        "local_gate_passed": true,
+        "status_scope": "descriptive_region_not_island_effect",
+        "diagnostics": {
+          "nonfrozen_networks": 35
+        },
+        "reference_groups": 26
+      },
+      "North & Central America": {
+        "name_audit": {
+          "input_pairs": 120,
+          "exact_name_pairs": 120,
+          "colliding_exact_names": 0
+        },
+        "comparisons": 120,
+        "site_units": 14,
+        "study_count": 6,
+        "component_count": 6,
+        "plant_species": 102,
+        "plant_genera": 66,
+        "contributing_component_sizes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "largest_component_weight_fraction": 0.16666666666666663,
+        "study_equal_with_component_bootstrap": true,
+        "estimate": 0.050838661188498474,
+        "observed": 0.4240651805970373,
+        "null": 0.4749038417855358,
+        "gate": false,
+        "crossed_component_plant_genus_valid_draws": 9999,
+        "crossed_component_plant_genus_ci": [
+          -0.0607881777097994,
+          0.15937087893249505
+        ],
+        "component_valid_draws": 9999,
+        "component_ci": [
+          0.014559932450750155,
+          0.08931342812826633
+        ],
+        "plant_genus_valid_draws": 9999,
+        "plant_genus_ci": [
+          -0.023929918618877246,
+          0.12430576443885008
+        ],
+        "leave_component_range": [
+          0.037018917394507356,
+          0.06164913238206373
+        ],
+        "leave_plant_genus_range": [
+          0.03317306330074106,
+          0.07337173106956739
+        ],
+        "contributing_networks": 14,
+        "relative_reduction": 0.10705043150915793,
+        "local_gate_passed": false,
+        "status_scope": "descriptive_region_not_island_effect",
+        "diagnostics": {
+          "nonfrozen_networks": 14
+        },
+        "reference_groups": 9
+      }
+    },
+    "diagnostics": {
+      "nonfrozen_networks": 70,
+      "single_visitor_focal_rows": 650,
+      "nonexact_focal_rows": 109
+    },
+    "name_audit": {
+      "input_pairs": 946,
+      "exact_name_pairs": 946,
+      "colliding_exact_names": 0
+    },
+    "source_groups": {
+      "reference_labels": 43,
+      "connected_reference_components": 43,
+      "unique_recorded_coordinates": 101
+    },
+    "median_sample_changes": 5236.5,
+    "median_null_split_half_gap": 0.014302980907144935,
+    "scope": "Same local degree-conditioned estimand in another visitor group; region estimates descriptive, no island effect, actual pollination or causal claim; exact reference/coordinate components not certified independent studies."
+  }
+}

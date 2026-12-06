@@ -128,3 +128,13 @@ PR #125–127の主要数値と図は保持し、後続の保存結果を本文�
 - [PR127：遠隔地記録リンクの保存結果](https://github.com/zuizui0223/fd/blob/a0748e666fa0f554491307b54b5eee85b03e5abf/results/20261203_regional_lineage_shock/resource_niche_remote_link_transfer_verified_job_log.json)
 - [Adaptive-gain：訂正後の植物側ペア共分散](https://github.com/zuizui0223/adaptive-gain/blob/f6442b1aefca3c18f9966f5565ccb92d82fdb371/results/20261203_regional_lineage_shock/pair_covariance_verified_job_log.json)
 - [照合した統合原稿v0.16](https://github.com/zuizui0223/fd/blob/a0748e666fa0f554491307b54b5eee85b03e5abf/docs/FD_ADAPTIVE_GAIN_GEOGRAPHIC_COMPLEMENTARITY_DRAFT_20261204.md)
+
+## 局所形態比較の本文・補遺への統合（同日追加改訂）
+
+PR142で整理した保存済みの局所形態比較を、本文のMethods・Results・Discussionへ短く追加し、補遺の生成元にS14節とTable S10A–Cを組み込んだ。節番号S14と表番号S10を区別した。ハチの全検証標本、発見標本と結びつく出典群を除外した標本、ハチドリの元の局所比較を保持している。
+
+ハチでは科×訪花者属の期待値が元の局所的なまとまりの86.2%を再現し、厳しい出典除外後は84.7%となる。残差の点推定は0.01824から0.01707へ近い値を保つが、出典除外後の記述的な区間は0をまたぐ。raw gainの出典群×植物属の区間と、ハチ残差の研究×植物属の区間を区別した。Strict標本は元の行・元の期待値を保持した部分抽出であり、縮小した標本から属期待値を再推定していない。
+
+ハチドリの属条件付き期待・残差・置換確率は未推定のままである。局所ハチには今回予定した全ネットワーク共通の属内ラベル置換検定がなく、動物群間の正式な差として扱わない。資源ポートフォリオ機構の独立検証や機能的補償の実測結果には数えない。
+
+PR125–127の要旨・主結果・全24感度設定と既存8図は変更していない。補遺S1–S13の既存内容は完全保持し、S14を末尾に追加した。本文正本とpackage内Markdown、編集可能Word、レビューPDFを同じ内容にそろえた。成功済み解析、元データ取得、経験的workflowの再実行は行っていない。更新記録と固定sourceはaudit/local_morphology_integration.jsonに記載する。

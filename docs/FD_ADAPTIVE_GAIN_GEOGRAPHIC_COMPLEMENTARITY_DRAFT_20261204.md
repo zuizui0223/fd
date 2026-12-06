@@ -82,6 +82,8 @@ Earlier geographic portfolios compared uniform pairs of distinct congeners with 
 
 Earlier local-network diagnostics compared broad geographic and same-window other-flower complementarity with focal-plant visit complementarity, and evaluated conditional references preserving increasingly detailed record structure. A separate reciprocal, common-web analysis quantified shared partners on induced bee–plant webs. Their full methods, numerical outcomes and support failures are preserved in the supporting information. They provide context for interpretation; they are not additional replicates of the remote portfolio contrast.
 
+We also retain a local morphology diagnostic based on mean absolute log2 differences in bee intertegular distance or hummingbird bill length among distinct visitors recorded on the same plant. Raw gain is the fixed-degree reference distance minus the observed distance. The archived bee genus expectation, source-exclusion sensitivity and differing bootstrap units are described in Supporting Information S14; this endpoint is separate from resource-link coverage.
+
 ## Results
 
 ### Regional portfolios supplied geographically complementary candidates
@@ -153,6 +155,8 @@ The inherited repeated-window analysis found a positive same-window other-flower
 
 The reciprocal plant-carrier repeated-window test remained below its fixed focal-bee gate (41/50 species on common support), and measured temporal or functional-proxy cases did not supply a supported validation of this portfolio estimand. In a separate common-web analysis, the initially positive plant overlap association was not retained on common geographic carrier support; the aligned bee association was negative but attenuated. These outcomes are retained as interpretation boundaries, rather than omitted or treated as zero biological effects. Neither the new remote-link contrast nor the geographic plant result resolves those separate unsupported endpoints.
 
+An inherited local comparison found lower within-plant visitor trait dispersion than degree-preserving references in 630 bee and 70 hummingbird networks (Table S10; Supporting Information S14). In bees, an exact label expectation within visitor genera nested in families reproduced 86.2% of the signed gain of 0.13234. The descriptive residual was 0.01824 (95% study × plant-genus bootstrap interval 0.00127–0.03507); excluding discovery-linked source components retained 0.01707, with an interval spanning zero (−0.00268 to 0.03537). The unconditioned hummingbird gain was 0.06308, corresponding to 11.2% lower dispersion ([bee local results][EBeeLocal]; [hummingbird local results][EBirdLocal]). Its genus-conditioned expectation and residual remain unestimated because the pinned original files could not be reacquired; the conditional calculation did not run ([acquisition record][EBirdAcquisition]).
+
 ## Discussion
 
 ### Resource-use redundancy depends on which recorded context is being covered
@@ -183,6 +187,8 @@ This contribution complements existing spatial-insurance work rather than propos
 
 For a bee, a recorded plant association describes one observed component of resource use. For the plant, that same visit does not establish effective pollen delivery or reproductive output. The new result therefore supports conditional alternatives in recorded resource use, not equality of the candidates' functional contributions. Demonstrating compensation would require evidence that a loss or decline is followed by responses of remaining species that maintain a defined outcome, such as pollen deposition, seed production or another measured process. The current comparisons contain neither an imposed loss nor such a before–after functional endpoint.
 
+The local morphology comparison provides context for these portfolio results: similarity among recorded visitors alone does not establish shared resource links or compensation after loss (Table S10). The genus accounting is arithmetic and does not quantify explained variance or a causal effect of phylogeny. Different traits, source frames and uncertainty estimates, together with the unestimated hummingbird residual, mean that these results do not constitute a matched statistical test of a bird–bee difference.
+
 Likewise, an anchor's lack of a donor record is not proof of extinction or ecological absence, and a candidate's donor record does not demonstrate colonization of a focal community. The study establishes no dispersal-mediated rescue, temporal asynchrony, resistance or recovery. Earlier network results reinforce this boundary: a positive local complementarity coefficient was reproduced by a reference preserving recorded structure, and several reciprocal and measured-data extensions lacked fixed support. The positive remote contrast is still ecologically informative because it locates a mismatch between local and regional recorded alternatives; it does not bypass the additional evidence needed for functional insurance.
 
 The measured-resource cases further separate portability of identity associations from conservation of a resource-trait mechanism. Somerset retained cross-farm information in carried-pollen composition, but the tested supply addition did not improve the best fixed predictor. Villavicencio supplied no robust positive temporal geometry contrast. The former concerns three farms and conditional read composition; the latter reuses the Adaptive-gain field source and does not analyse its separate functional endpoint. Neither independently validates the candidate-portfolio mechanism. Together with the unestimated resource-trait panels, they specify where the present evidence reaches: recorded associations can carry ecological structure, while its persistence, mechanism and functional consequences require their own measurements.
@@ -203,7 +209,7 @@ These limits define the ecological use of the finding. A study concerned with ov
 
 **Figure 4. All eight remote sensitivity configurations and record accounting.** Joint-minus-morphology differences for focal coverage, recorded donor links and links absent from the focal projection, with provenance- and block-deletion ranges. The unrounded identity R = M + N − M_only accompanies the contrasts, with displayed values rounded separately. Ranges are sensitivity diagnostics, not confidence intervals.
 
-**Supporting material.** Figure S1 retains all eight PR #125 configurations and adverse local outcomes. Figure S2 retains all eight PR #126 configurations with geographic-margin labels and zero-crossing deletion ranges. The previous diagnostic figure is retained as Figure S3, and the previous conditional-record accounting figure as Figure S4. Tables S1–S3 and the full source CSVs retain all primary selection rules, contrasts, support counts and ranges. Tables S4–S5b add the original joint-minus-individual comparison and all 12 fixed-marginal configurations, including four unestimated cases. Tables S6–S9 retain the measured-resource cases and source/support failures with distinct units and evidence roles. Detailed inherited methods and failed support gates remain available in the supporting information. Complete English captions accompany the figure files.
+**Supporting material.** Figure S1 retains all eight PR #125 configurations and adverse local outcomes. Figure S2 retains all eight PR #126 configurations with geographic-margin labels and zero-crossing deletion ranges. The previous diagnostic figure is retained as Figure S3, and the previous conditional-record accounting figure as Figure S4. Tables S1–S3 and the full source CSVs retain all primary selection rules, contrasts, support counts and ranges. Tables S4–S5b add the original joint-minus-individual comparison and all 12 fixed-marginal configurations, including four unestimated cases. Tables S6–S9 retain the measured-resource cases and source/support failures with distinct units and evidence roles. Table S10 adds the archived bee–hummingbird local morphology comparison, with its distinct resampling units and unestimated bird-genus quantities. Detailed inherited methods and failed support gates remain available in the supporting information. Complete English captions accompany the figure files.
 
 ## Data, reproducibility and author-review boundaries
 
@@ -249,6 +255,9 @@ FD remains the home of the integrated empirical manuscript. The native-plant geo
 - [PR #136 Villavicencio measured-geometry comparison][E136]
 - [PR #141 Somerset held-out-farm pollen comparison][E141]
 - [PR #139 consolidated resource-source support status][E139]
+- [Archived bee local morphology and genus expectation][EBeeLocal]
+- [Archived hummingbird local bill-dispersion benchmark][EBirdLocal]
+- [Original-file acquisition failure before bird-genus calculation][EBirdAcquisition]
 
 [Eold]: https://github.com/zuizui0223/fd/blob/a0748e666fa0f554491307b54b5eee85b03e5abf/docs/FD_ADAPTIVE_GAIN_GEOGRAPHIC_COMPLEMENTARITY_DRAFT_20261204.md
 [E125]: https://github.com/zuizui0223/fd/blob/c54e285604e022e61d92d5c17657b5fb4d3e3ef2/results/20261203_regional_lineage_shock/resource_niche_portfolio_transfer_verified_job_log.json
@@ -266,3 +275,7 @@ FD remains the home of the integrated empirical manuscript. The native-plant geo
 [E136]: https://github.com/zuizui0223/fd/blob/b4ff5805f28d85541d09159ff9dcf4261b7cccbe/results/20261203_regional_lineage_shock/measured_resource_villavicencio_temporal_verified_job_log.json
 [E141]: https://github.com/zuizui0223/fd/blob/b609a24f2493d0f83829e608d7cc5670010f8de5/results/20261203_regional_lineage_shock/somerset_genus_supply_transfer_verified_job_log.json
 [E139]: https://github.com/zuizui0223/fd/blob/148b5e8c5ec19a63b6368ff6577702c80ea1c735/docs/FD_RESOURCE_NICHE_VERIFIED_SYNTHESIS_20261206.md
+
+[EBeeLocal]: https://github.com/zuizui0223/fd/blob/9df4a26a475a5e4be833bc6633346dd6242a894c/results/20261128_external_euppollnet/eupolltrait_local_dispersion_verified.json
+[EBirdLocal]: https://github.com/zuizui0223/fd/blob/9df4a26a475a5e4be833bc6633346dd6242a894c/results/20261201_external_hummingbird/local_bill_from_verified_job_log.json
+[EBirdAcquisition]: https://github.com/zuizui0223/fd/blob/2170e628efe2a5b0273b8bfa984931b986193920/results/20261206_external_hummingbird_visitor_genus/source_recovery_content_api_from_verified_job_log.json

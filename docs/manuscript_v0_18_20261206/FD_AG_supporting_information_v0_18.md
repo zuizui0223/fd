@@ -481,3 +481,67 @@ For the EuPollTrait-dependent tests, the archived recovery attempt failed before
 [S11-author-audit]: https://github.com/zuizui0223/fd/blob/b609a24f2493d0f83829e608d7cc5670010f8de5/results/20261203_regional_lineage_shock/somerset_author_panel_provenance_audit.json
 [S13-synthesis]: https://github.com/zuizui0223/fd/blob/148b5e8c5ec19a63b6368ff6577702c80ea1c735/docs/FD_RESOURCE_NICHE_VERIFIED_SYNTHESIS_20261206.md
 
+## S14. Local morphological concentration and visitor-genus expectations
+
+This supporting comparison uses archived local visitor-dispersion results from European bees and hummingbirds. It concerns morphological distances among distinct visitor species recorded on the same plant within a network. It supplies context for interpreting morphology, rather than independent validation of the resource-portfolio mechanism. The three panels retain the full bee validation sample, its discovery-linked source-exclusion sensitivity, and the original hummingbird benchmark. No empirical analysis, source acquisition or new uncertainty calculation was performed for this integration.
+
+### Endpoint and taxonomic reference
+
+For each eligible plant roster, distance is the mean absolute difference in log2 intertegular distance (ITD) for bees or log2 bill length for hummingbirds, over distinct visitor pairs. Positive raw gain is the degree-reference mean minus the observed mean. The original fixed-margin Curveball draws preserve both plant and visitor degrees. Eligible local carrier networks contain at least five plants and five visitors; focal plants require at least two distinct visitors. These local comparisons do not condition on cross-site species turnover.
+
+The archived bee expectation is exact for trait-label allocation within **family × visitor-genus** groups in the linked validation carrier pool, established before local network-size screening. Between different groups, the expected distance averages all cross-group trait pairs. Within a group, it averages distinct species pairs, excluding self-pairs; the species-level diagonal remains zero. Applying these expected pair distances to the same observed rosters and fixed-degree draws yields the genus-expected gain. The residual is raw gain minus that expectation, with the same averaging and weights. The [fixed implementation][S14-code] computes this expectation analytically; the local bee endpoint has no coherent global genus-label permutation test.
+
+Site values are averaged within plant–year–study cells before weighting studies equally, years within studies equally and plants within years equally. The strict bee panel removes discovery-linked source-component rows from the original validation results and recomputes aggregate weights. It retains those rows' original observed distances, degree-reference values and genus expectations; it does not reconstruct the reference using a reduced trait-label pool.
+
+### Table S10. Local morphological concentration and its taxonomic accounting
+
+**A. Contributing sample.** Counts describe supported observations, not independent experiments.
+
+| Panel | Plant–site records | Site/network units | Studies/reference labels | Source components | Plant species | Plant genera |
+|---|---:|---:|---:|---:|---:|---:|
+| Bee, full validation | 4,390 | 630 | 33 | 15 | 571 | 285 |
+| Bee, discovery-linked components excluded | 3,405 | 461 | 26 | 13 | 525 | 270 |
+| Hummingbird, original local benchmark | 946 | 70 | 36 | 36 | 639 | 259 |
+
+**B. Observed distances and raw gain.** Distances and gains are in mean absolute log2 trait-difference units.
+
+| Panel | Observed distance | Degree-reference distance | Raw gain | 95% source-component × plant-genus bootstrap interval |
+|---|---:|---:|---:|---|
+| Bee, full validation | 0.48665 | 0.61898 | 0.13234 | [0.06192, 0.20374] |
+| Bee, source exclusion | 0.48048 | 0.59202 | 0.11153 | [0.04392, 0.19312] |
+| Hummingbird | 0.49997 | 0.56305 | 0.06308 | [0.02362, 0.10653] |
+
+**C. Visitor-genus expectation and descriptive residual.**
+
+| Panel | Genus-expected gain | Genus expectation / raw gain | Residual gain | 95% study × plant-genus bootstrap interval for residual |
+|---|---:|---:|---:|---|
+| Bee, full validation | 0.11410 | 86.2% | 0.01824 | [0.00127, 0.03507] |
+| Bee, source exclusion | 0.09446 | 84.7% | 0.01707 | [−0.00268, 0.03537] |
+| Hummingbird | Not estimated | Not estimated | Not estimated | Not estimated |
+
+**Table notes**
+
+1. Panel B intervals resample source components and plant genera. Panel C instead reports the archived bee residual's descriptive **study × plant-genus** intervals. Each uses 9,999 valid bootstrap draws. Component-based residual intervals and intervals for genus-expected gain are unavailable in these archives; no such intervals or permutation P values are inferred.
+2. The ratios in C are arithmetic shares of a signed contrast, not explained variance, causal phylogenetic contributions or fractions of pollination function. The 93.4% reported for the separate bee cross-site reciprocal endpoint is not a local-dispersion result.
+3. Bee components connect studies through DOI or valid ORCID provenance; hummingbird components use original reference labels and exact recorded coordinates. Their counts do not certify equivalent independent replication. Final unique visitor counts are omitted because the saved trait-frame counts do not establish the unique visitors contributing to each panel.
+4. The strict bee row is a subset sensitivity, not independent replication. Hummingbird missing entries denote unestimated quantities, not zero effects, nonsignificant findings or failed biological-support gates. Full-precision values and source JSON paths are in the [comparison CSV](data/local_bee_hummingbird_saved_aggregate_comparison.csv).
+
+### Interpretation and unestimated extension
+
+Both source frames show lower local morphological dispersion than their degree references. For bees, family × genus label expectations reproduce most of the signed gain. The residual point estimate changes little after source exclusion, while its descriptive interval becomes compatible with zero. This does not show that the residual disappeared or that the two estimates differ. The hummingbird raw gain corresponds to an 11.2% reduction from its degree-reference distance.
+
+The planned hummingbird genus-conditioned extension remains unexecuted. The latest bounded recovery attempted the four original pinned files once each; all timed out, zero files were verified and the biological-analysis step was skipped. The genus-information census, conditional expectation, residual and permutation probability were not calculated ([protocol][S14-protocol]; [acquisition receipt][S14-recovery]).
+
+Consequently, the table establishes no bird–bee difference in information beyond genus. Traits, source frames and residual inference differ. Neither local concentration nor its taxonomic remainder directly measures bill–corolla matching, adaptive choice, effective pollen transfer or compensation after species loss. These observations remain separate from candidate-portfolio resource coverage.
+
+### Sources and fixed evidence lineage
+
+The biological values are copied from the [bee receipt][S14-bee] and [hummingbird receipt][S14-bird] at FD commit `9df4a26a475a5e4be833bc6633346dd6242a894c`. The three aggregate receipts are also preserved under `source_followup/142/results/`. Source datasets are [EuPPollNet v1.3.0](https://doi.org/10.5281/zenodo.15183272), [EuPollTrait v1.0](https://doi.org/10.5281/zenodo.18032357), and [the hummingbird interactions and traits, version 2](https://doi.org/10.5281/zenodo.16760450). These datasets support their original observational frames; the archived comparison introduces no additional biological sampling.
+
+[S14-code]: https://github.com/zuizui0223/fd/blob/9df4a26a475a5e4be833bc6633346dd6242a894c/scripts/external_eupolltrait_local_dispersion.py
+[S14-bee]: https://github.com/zuizui0223/fd/blob/9df4a26a475a5e4be833bc6633346dd6242a894c/results/20261128_external_euppollnet/eupolltrait_local_dispersion_verified.json
+[S14-bird]: https://github.com/zuizui0223/fd/blob/9df4a26a475a5e4be833bc6633346dd6242a894c/results/20261201_external_hummingbird/local_bill_from_verified_job_log.json
+[S14-protocol]: https://github.com/zuizui0223/fd/blob/2170e628efe2a5b0273b8bfa984931b986193920/docs/EXTERNAL_HUMMINGBIRD_VISITOR_GENUS_20261206.md
+[S14-recovery]: https://github.com/zuizui0223/fd/blob/2170e628efe2a5b0273b8bfa984931b986193920/results/20261206_external_hummingbird_visitor_genus/source_recovery_content_api_from_verified_job_log.json
+
+
