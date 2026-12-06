@@ -5,3 +5,18 @@
 Fixed four source plant-table variables: corolla length/opening (mm), nectar volume and concentration (°Brix), finite nonnegative, positive opening, concentration <=100; exact 58-carrier replay. Source-level means are not local or consumed rewards. Record agreement with interaction-table nectar values, but do not switch grain or average them after inspection. Standardize source-wide midranks of each axis; morphology and reward equally weighted two-axis Gaussian kernel blocks (exp(-.25 sum squared standardized rank distances)). Joint similarity = product of blocks. Compare same bird codes versus exchanged codes in two different sites, removing all plants shared across the two bird host unions between sites; >=2 remaining hosts in each of four rosters, >=5 plants and birds per site before exclusion. Every eligible pair, no outcome-based cap or selection. Equal distinct plant weights, equal bird pair weights within site pair and equal site pair weights. Inverse bird-pair recurrence sensitivity. Secondary genus-disjoint exclusion on same source support; morphology-only, reward-only and product of marginal-block similarities are descriptive on common rosters, not causal partitions.
 
 Primary gate frozen before empirical effect: >=100 quartets, >=6 sites, >=10 site pairs, >=10 bird labels, >=20 distinct bird pairs, >=15 plant carriers. All four scores retained only if primary support passes. Secondary gate identical, never rescues primary. Both-role leave-one-site ranges are descriptive, not independent confidence intervals. No inference of preserved intrinsic physiological niches or actual compensation/pollination, no independent macro replication; one mountain region, static source-averaged traits, detection and local opportunity unresolved. If primary insufficient, archive support only and freeze this source. Earlier Villavicencio null and macro gate failures unchanged. No own data, main or manuscript edit.
+
+## Verified deposited-case outcome — 6 December 2026
+
+[Run 47640517695](https://github.com/zuizui0223/fd/actions/runs/47640517695), job 146053607230, completed successfully. Exact selected member hashes of Dryad v6 reproduced, original published census failure preserved. [Aggregate receipt](../results/20261203_regional_lineage_shock/costa_resource_deposited_case_verified_job_log.json) saved from stdout; artifact ZIP digest recorded, ZIP bytes not independently retrieved. Literal bird code genus prefix agrees for all 213 rows; fixed plant delimiter crosswalk retains 211 rows, 58 plants and 22 bird codes. Binary union retains 194 links (not a full reconstruction of published visit counts). Raw source count 6,917 vs published 6,925 remains unresolved. Species-level reward values agree with interaction-row values in 141 of the 211 matched rows; do not infer which aggregation is biologically preferable.
+
+| Fixed case gate | Required | Species-disjoint | Genus-disjoint |
+|---|---:|---:|---:|
+| Eligible quartets | 100 | 19 | 9 |
+| Sites | 6 | 5 | 5 |
+| Site pairs | 10 | 7 | 7 |
+| Bird codes | 10 | 7 | 6 |
+| Bird pair types | 20 | 12 | 6 |
+| Plant codes | 15 | 46 | 46 |
+
+Both panels fail the frozen deposited-case support gate. No biological effect, score or null effect estimated. Treat as an unavailable case, not evidence against resource-niche conservation. No further normalization or threshold tuning, no macro or function claim. Preserve the original published-census failure and Villavicencio completed negative result. Main/manuscript unchanged.
