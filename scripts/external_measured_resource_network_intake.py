@@ -7,7 +7,14 @@ from urllib.error import HTTPError,URLError
 import numpy as np
 import pandas as pd
 from external_north_american_measured_intake import API,get,metadata,public_file_list
-from external_resource_reward_intake import binomial
+# Identical exact-binomial predicate as the previous resource intake;
+# keep this independent-source job free of prior network/geo dependencies.
+def binomial(v):
+    if pd.isna(v):return None
+    x=" ".join(str(v).strip().split()).casefold()
+    if not re.fullmatch(r"[a-z][a-z-]+ [a-z][a-z-]+",x):return None
+    if x.split()[-1] in {"sp","spp","species","unknown","indet","hybrid"}:return None
+    return x
 
 MAX=25_000_000
 SPECS={
