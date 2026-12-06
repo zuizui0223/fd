@@ -101,6 +101,7 @@ def self_test():
     assert t=={"rosa canina":0.,"viola odorata":5.} and a["conflicting_numeric_species"]==1
     z,q=rank_traits(t,t,f,f);assert len(z)==2 and abs(q["rank_axis_correlation"]-1)<EPS
     assert parse_key("Rosa_canina_L") is None
+    assert parse_key("Rosa__canina") is None and binomial("Rosa__canina".replace("_"," "))=="rosa canina"
     print("FD_RESOURCE_PRODUCTION_NICHE_SELF_TEST_PASS",flush=True)
 
 def main():
@@ -124,10 +125,19 @@ def main():
     for role,(f,sheet,cols,head,n,o,nrow,ncol) in SPEC.items():
         d=table(b[f],sheet);assert d.shape==(nrow,ncol)
         t,fam,ns,a=parse(d,role,cols,head)
-        # Source key counts after the known header. Exact prior overlap
-        # must be recovered; otherwise do not estimate a biological effect.
-        assert len(ns)==n and len(ns&plants)==o,(role,len(ns),len(ns&plants),n,o)
-        a["candidate_network_overlap"]=o;a["valid_network_overlap"]=len(set(t)&plants)
+        # Replay the prior discovery audit with its actual broader rule;
+        # preserve the stricter exactly-one-underscore admission rule.
+        audit_keys={binomial(str(v).replace("_"," ")) for v in d.iloc[:,cols[0]]
+                    if pd.notna(v) and "_" in str(v)}
+        audit_keys.discard(None)
+        assert len(audit_keys)==n and len(audit_keys&plants)==o,(role,len(audit_keys),len(audit_keys&plants),n,o)
+        assert ns<=audit_keys
+        a["original_broad_candidate_keys"]=len(audit_keys)
+        a["original_broad_network_overlap"]=len(audit_keys&plants)
+        a["broad_only_keys_excluded"]=len(audit_keys-ns)
+        a["broad_only_network_keys_excluded"]=len((audit_keys-ns)&plants)
+        a["candidate_network_overlap"]=len(ns&plants);a["valid_network_overlap"]=len(set(t)&plants)
+        print("FD_RESOURCE_PRODUCTION_VALUE_AUDIT",role,json.dumps(a,allow_nan=False),flush=True)
         tables[role]=t;fams[role]=fam;audits[role]=a
     triple=set.intersection(*(set(v) for v in tables.values()))
     triple={s for s in triple if len({v[s] for v in fams.values()})==1}
