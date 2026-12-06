@@ -2,21 +2,20 @@
 
 6 December 2026. Manuscript-ready supporting material prepared from previously archived aggregate results. No successful biological analysis was rerun, no raw source was reconstructed, and no new hummingbird genus-conditioned estimate was calculated.
 
-## Placement in the current integrated paper
+## Integrated placement in the current paper
 
-The current integrated draft is v0.18 in [PR143](https://github.com/zuizui0223/fd/pull/143), frozen here at [8215daa4783b7dfebba8ad0e826f50a62846f5dc](https://github.com/zuizui0223/fd/blob/8215daa4783b7dfebba8ad0e826f50a62846f5dc/docs/FD_ADAPTIVE_GAIN_GEOGRAPHIC_COMPLEMENTARITY_DRAFT_20261204.md). Its main question concerns local versus recorded remote resource-link coverage. This local morphology comparison provides context for the functional interpretation; it does not independently validate the portfolio mechanism.
+This comparison is now incorporated into the v0.18 manuscript in [PR143](https://github.com/zuizui0223/fd/pull/143), at commit [823920a93854bc563d8090fadd96fbe2436ac9f1](https://github.com/zuizui0223/fd/commit/823920a93854bc563d8090fadd96fbe2436ac9f1). The integrated paper retains resource-link coverage as its main question; the local morphology comparison supplies supporting context.
 
-The v0.18 supporting information currently contains sections S1–S13. The table below can be added as **Supplementary Table S14**, with numbering confirmed during integration. This sidecar does not overwrite the canonical manuscript or the concurrent PR143 revision.
+The final placement is **Supporting Information S14 and Table S10A–C**. The earlier provisional “Table S14” label referred to the supplementary section count and has been corrected to the separate table numbering. The canonical and package manuscript copies, editable Word, 18-page review PDF, supporting-material builder input and generated SI were synchronized.
 
-Suggested reference at the end of Results, **“Earlier local diagnostics constrain the functional interpretation”**:
+- Methods: “Retained geographic and network diagnostics”.
+- Results: “Earlier local diagnostics constrain the functional interpretation”.
+- Discussion: “Recorded alternatives remain distinct from functional compensation”.
+- Supporting information: “S14. Local morphological concentration and visitor-genus expectations”.
 
-> A separate local-morphology comparison found smaller within-plant visitor distances than their degree-preserving references in bees and hummingbirds (Table S14). In bees, visitor-genus label expectations reproduced most of the signed gain, while the descriptive residual became uncertain after discovery-linked source exclusion. The corresponding bird-genus residual remains unestimated.
+[Integrated supporting information](https://github.com/zuizui0223/fd/blob/823920a93854bc563d8090fadd96fbe2436ac9f1/docs/manuscript_v0_18_20261206/FD_AG_supporting_information_v0_18.md) and [integration record](https://github.com/zuizui0223/fd/blob/823920a93854bc563d8090fadd96fbe2436ac9f1/docs/manuscript_v0_18_20261206/audit/local_morphology_integration.json) retain the distinct uncertainty structures and source identities. No successful analysis or original-source acquisition was rerun. Hummingbird genus-conditioned quantities remain unestimated.
 
-Suggested reference in Discussion, **“Recorded alternatives remain distinct from functional compensation”**:
-
-> The local morphology comparison similarly distinguishes similarity among recorded visitors from evidence beyond a taxonomic reference; neither its raw gain nor its genus-conditioned remainder measures maintenance of pollination after species loss (Table S14).
-
-## Proposed Supplementary Table S14
+## Supplementary Table S10, integrated in S14
 
 **Local morphological concentration and its visitor-genus expectation.** Positive raw gain is the degree-reference mean distance minus the observed mean distance among distinct visitor species recorded on a focal plant. Distances are mean absolute differences in log2 morphology: bee intertegular distance (ITD) or hummingbird bill length. Full-precision estimates and source paths are supplied in the [machine-readable table](../results/20261206_external_hummingbird_visitor_genus/local_bee_hummingbird_saved_aggregate_comparison.csv).
 
@@ -49,7 +48,7 @@ Suggested reference in Discussion, **“Recorded alternatives remain distinct fr
 1. The ratio in panel C is arithmetic accounting of a signed distance contrast. It is not explained variance, a causal phylogenetic contribution, or the percentage of pollination function attributable to a genus. The previously reported 93.4% belongs to the distinct bee cross-site reciprocal endpoint and is not a value for this local comparison.
 2. Raw-gain intervals in panel B use source-component × plant-genus bootstrap resampling. The archived bee residual intervals in panel C instead use study × plant-genus resampling and are descriptive. Each reported interval uses 9,999 valid bootstrap draws. Source-component residual intervals and intervals for the genus-expected gain are not available in these archived results.
 3. Source-component definitions are source-specific: bee studies are linked through shared DOI or valid ORCID provenance; the hummingbird frame uses original source-reference labels and exact recorded coordinates. These counts do not establish identical definitions of independent biological replication across the two animal groups.
-4. The archived bee local analysis uses an exact within-genus label expectation. It did **not** run the coherent global species-label permutation test proposed for the new hummingbird diagnostic. No comparable permutation P values are supplied or inferred from bootstrap intervals.
+4. The archived bee local analysis uses an exact trait-label expectation within visitor genera nested in families. The strict sensitivity subsets the original validation rows and retains their original genus-reference expectations; it does not refit the reference distribution. It did **not** run the coherent global species-label permutation test proposed for the new hummingbird diagnostic. No comparable permutation P values are supplied or inferred from bootstrap intervals.
 5. The strict bee row is a subset sensitivity analysis, not independent replication. Its residual point estimate is close to the full-sample value, but its interval spans zero. That change in interval support is not evidence that the residual itself disappeared or that the two estimates differ.
 6. Hummingbird genus-conditioned quantities remain unestimated because the original pinned files could not be reacquired. These missing entries are not zero effects, nonsignificant findings or failed biological-support gates. The planned conditional test must retain its original support requirements.
 7. Visitor species counts are deliberately omitted: the archived trait-frame counts (501 bees and 180 hummingbird carriers) are not documented as the final unique visitor counts in the contributing rows, and the strict bee count is not saved.
