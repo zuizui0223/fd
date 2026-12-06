@@ -114,6 +114,7 @@
     ".github/workflows/external-macro-trait-loss-shape.yml",
     ".github/workflows/external-macro-within-site-tradeoff.yml",
     ".github/workflows/external-measured-functional-complementarity.yml",
+    ".github/workflows/external-measured-resource-network-intake.yml",
     ".github/workflows/external-migrated-hummingbird-repertoire.yml",
     ".github/workflows/external-north-american-measured-intake.yml",
     ".github/workflows/external-nz-plant-label-audit.yml",
@@ -237,6 +238,7 @@
     "docs/EXTERNAL_MACRO_TRAIT_LOSS_BUFFERING_20261202.md",
     "docs/EXTERNAL_MACRO_TRAIT_LOSS_SHAPE_20261202.md",
     "docs/EXTERNAL_MACRO_WITHIN_SITE_TRADEOFF_20261202.md",
+    "docs/EXTERNAL_MEASURED_RESOURCE_NETWORK_INTAKE_20261206.md",
     "docs/EXTERNAL_NORMALIZED_PLANT_ALIGNMENT_20261201.md",
     "docs/EXTERNAL_NORTH_AMERICAN_MEASURED_INTAKE_20261202.md",
     "docs/EXTERNAL_NZ_SEED_CASE_20261130.md",
@@ -1834,6 +1836,9 @@
     "results/20261203_regional_lineage_shock/masked_region_portfolio_verified_job_log.json",
     "results/20261203_regional_lineage_shock/matched_geographic_backup_verified_job_log.json",
     "results/20261203_regional_lineage_shock/measured_functional_complementarity_verified_job_log.json",
+    "results/20261203_regional_lineage_shock/measured_resource_costa_rica_intake_verified_job_log.json",
+    "results/20261203_regional_lineage_shock/measured_resource_hengduan_intake_verified_job_log.json",
+    "results/20261203_regional_lineage_shock/measured_resource_villavicencio_intake_verified_job_log.json",
     "results/20261203_regional_lineage_shock/pair_covariance_verified_job_log.json",
     "results/20261203_regional_lineage_shock/range_conditioned_distance_verified_job_log.json",
     "results/20261203_regional_lineage_shock/resource_niche_geographic_coverage_verified_job_log.json",
@@ -1973,6 +1978,7 @@
     "scripts/external_macro_trait_loss_shape.py",
     "scripts/external_macro_within_site_tradeoff.py",
     "scripts/external_measured_functional_complementarity.py",
+    "scripts/external_measured_resource_network_intake.py",
     "scripts/external_migrated_hummingbird_repertoire.py",
     "scripts/external_north_american_measured_intake.py",
     "scripts/external_nz_plant_label_audit.py",
@@ -4788,6 +4794,17 @@
       "docs/EXTERNAL_RESOURCE_PRODUCTION_NICHE_ALIGNMENT_20261206.md",
       ".github/workflows/external-resource-production-niche-alignment.yml",
       "results/20261203_regional_lineage_shock/resource_production_niche_alignment_verified_job_log.json"
+    ]
+  },
+  "external_measured_resource_network_intake_20261206": {
+    "scope": "Verified three dated public measured resource survey sources, exact publisher digests and schema. Costa Rica header correction and census unresolved; Villavicencio and Hengduan source-only. No new biological effect, raw redistribution or independent replication claim.",
+    "paths": [
+      "scripts/external_measured_resource_network_intake.py",
+      "docs/EXTERNAL_MEASURED_RESOURCE_NETWORK_INTAKE_20261206.md",
+      ".github/workflows/external-measured-resource-network-intake.yml",
+      "results/20261203_regional_lineage_shock/measured_resource_hengduan_intake_verified_job_log.json",
+      "results/20261203_regional_lineage_shock/measured_resource_costa_rica_intake_verified_job_log.json",
+      "results/20261203_regional_lineage_shock/measured_resource_villavicencio_intake_verified_job_log.json"
     ]
   }
 }
