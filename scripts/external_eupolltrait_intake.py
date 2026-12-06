@@ -24,9 +24,43 @@ def binomial(s):
     return name(x[0].upper()+x[1:]) if x else None
 
 def get():
-    with urllib.request.urlopen(urllib.request.Request(URL,headers={"User-Agent":"FD publisher source audit"}),timeout=90) as r:
+    # Same public record/version and file. The human download route returned
+    # HTTP 504 on two full workflow attempts; use the publisher's official
+    # record API file link, not a different dataset, mirror or version.
+    from urllib.parse import urlparse
+    import urllib.error
+    headers={"User-Agent":"FD publisher source audit"}
+    record="https://zenodo.org/api/records/18032357"
+    key="pollinator_traits_bees_hoverflies_repository.zip"
+    with urllib.request.urlopen(urllib.request.Request(record,headers=headers|{"Accept":"application/json"}),timeout=90) as r:
+        raw_meta=r.read(2_000_001)
+    assert len(raw_meta)<=2_000_000
+    meta=json.loads(raw_meta);assert str(meta["id"])=="18032357"
+    files=[f for f in meta["files"] if f.get("key")==key]
+    assert len(files)==1
+    entry=files[0];assert entry["checksum"]=="md5:"+MD5
+    size=int(entry["size"]);assert 0<size<=12_000_000
+    links=entry["links"]
+    def valid_link(url):
+        u=urlparse(url)
+        return u.scheme=="https" and u.hostname=="zenodo.org" and not u.username and not u.password
+    # Legacy records expose a file-content self link; newer records
+    # can expose a distinct content link in the file metadata.
+    url=links.get("content") or links.get("download") or links.get("self")
+    assert isinstance(url,str) and valid_link(url)
+    u=urlparse(url)
+    if not (u.path.startswith("/api/files/") or u.path.endswith("/content") or "/records/18032357/files/" in u.path and not u.path.startswith("/api/")):
+        with urllib.request.urlopen(urllib.request.Request(url,headers=headers|{"Accept":"application/json"}),timeout=90) as r:
+            detail=r.read(2_000_001)
+        assert len(detail)<=2_000_000
+        item=json.loads(detail)
+        assert item.get("key")==key and item.get("checksum")=="md5:"+MD5
+        url=item["links"]["content"];assert isinstance(url,str) and valid_link(url)
+    with urllib.request.urlopen(urllib.request.Request(url,headers=headers),timeout=90) as r:
         raw=r.read(12_000_001)
-    assert len(raw)<=12_000_000 and hashlib.md5(raw).hexdigest()==MD5
+    assert len(raw)==size and hashlib.md5(raw).hexdigest()==MD5
+    assert hashlib.sha256(raw).hexdigest()=="b6e6b2c0b9f4c348e11185382d3f604610d1aad4181b0088b18a146f6180f782"
+    print("FD_EUPOLLTRAIT_OFFICIAL_RECORD_API_PIN_OK",len(raw),flush=True)
     return raw
 
 def csv(z,f):
