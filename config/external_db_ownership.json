@@ -8,6 +8,7 @@
   "allowed_paths": [
     ".github/workflows/ag-empirical-intake-20261205.yml",
     ".github/workflows/external-absolute-alignment-geometry.yml",
+    ".github/workflows/external-bee-bridge-reference-precision.yml",
     ".github/workflows/external-bee-flora-host-bridge.yml",
     ".github/workflows/external-bee-flora-opportunity.yml",
     ".github/workflows/external-bee-flora-phylogeny.yml",
@@ -145,6 +146,7 @@
     "docs/DOPI_ORIGINAL_METHODS_REVIEW_20261202.md",
     "docs/DOPI_SOURCE_READINESS_RESULT_20261202.md",
     "docs/EXTERNAL_ABSOLUTE_ALIGNMENT_GEOMETRY_20261201.md",
+    "docs/EXTERNAL_BEE_BRIDGE_REFERENCE_PRECISION_20261206.md",
     "docs/EXTERNAL_BEE_EVIDENCE_SYNTHESIS_20261130.md",
     "docs/EXTERNAL_BEE_FLORA_HOST_BRIDGE_20261206.md",
     "docs/EXTERNAL_BEE_FLORA_OPPORTUNITY_20261206.md",
@@ -1845,6 +1847,7 @@
     "scripts/exact_regional_state_retention.py",
     "scripts/export_mdd_bat_ranges.R",
     "scripts/external_absolute_alignment_geometry.py",
+    "scripts/external_bee_bridge_reference_precision.py",
     "scripts/external_bee_flora_host_bridge.py",
     "scripts/external_bee_flora_opportunity.py",
     "scripts/external_bee_flora_phylogeny.py",
@@ -4673,6 +4676,14 @@
       ".github/workflows/external-bee-flora-host-bridge.yml",
       "docs/EXTERNAL_BEE_FLORA_HOST_BRIDGE_20261206.md",
       "results/20261203_regional_lineage_shock/bee_flora_host_bridge_verified_job_log.json"
+    ]
+  },
+  "external_bee_bridge_reference_precision_20261206": {
+    "scope": "One fixed longer-reference sensitivity to original finite-reference gate failure. External-only pinned inputs; original result and all gates preserved; no biological promotion.",
+    "paths": [
+      "scripts/external_bee_bridge_reference_precision.py",
+      ".github/workflows/external-bee-bridge-reference-precision.yml",
+      "docs/EXTERNAL_BEE_BRIDGE_REFERENCE_PRECISION_20261206.md"
     ]
   }
 }
