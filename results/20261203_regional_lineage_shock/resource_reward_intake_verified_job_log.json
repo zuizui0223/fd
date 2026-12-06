@@ -1,0 +1,229 @@
+{
+  "run": 47633261744,
+  "job": 146030451729,
+  "head": "ed11dec33e17858a97b55a9489cf79712bdb9b0e",
+  "artifact_digest_reported": "5eddc44a4e88453c0112cd592d4e0205cb2e7ab78cc21f55819b98c7364db445",
+  "result": {
+    "network_pins": {
+      "Interaction_data.csv.gz": {
+        "sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+        "expected_sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+        "bytes": 2374060,
+        "git_blob": "6e639d4af81feee76eefa6804622f8b901c39feb"
+      },
+      "Metadata.csv": {
+        "sha256": "adb396f31e7e7e3257425872b92d56c1051ca05849c6228a39675a71364d4833",
+        "expected_sha256": null,
+        "bytes": 28483,
+        "git_blob": "f9708e2f2b142ab2437a8be9d16e33aaefdef0ed"
+      }
+    },
+    "eligible_web_resource_labels": 803,
+    "source_results": {
+      "Liu2024": {
+        "status": "source_schema_verified",
+        "article_doi": "10.1038/s41598-024-64755-5",
+        "pmc": "PMC11180116",
+        "article_xml_sha256": "c67c36b00247c6da869666376b470469d1f3f90031fe55409f8368c6dab6f45a",
+        "download_sha256": "b3b987b28425177ae9dc3e23652ad383b2af009087cb009c9167798342ce7478",
+        "download_bytes": 744647,
+        "members": {
+          "41598_2024_64755_MOESM2_ESM.xlsx": {
+            "sha256": "815e128a35a0dd3540f23c342e2759da5863fecc62ed8b3ca000512f913b0f64",
+            "bytes": 45799,
+            "tables": {
+              "nectar": {
+                "rows_including_headers": 94,
+                "columns": 4,
+                "candidate_name_columns": [
+                  {
+                    "column_index": 0,
+                    "possible_header_cells": [
+                      "species"
+                    ],
+                    "exact_binomial_rows": 92,
+                    "distinct_binomials": 92,
+                    "duplicate_binomial_rows": 0,
+                    "network_plant_overlap": 81
+                  }
+                ],
+                "header_rows": [
+                  {
+                    "row_index": 0,
+                    "labels": [
+                      "species",
+                      "sucrose(%)",
+                      "fructose(%)",
+                      "glucose(%)"
+                    ]
+                  }
+                ]
+              },
+              "corolla_tube_length": {
+                "rows_including_headers": 389,
+                "columns": 2,
+                "candidate_name_columns": [
+                  {
+                    "column_index": 0,
+                    "possible_header_cells": [
+                      "species"
+                    ],
+                    "exact_binomial_rows": 388,
+                    "distinct_binomials": 388,
+                    "duplicate_binomial_rows": 0,
+                    "network_plant_overlap": 211
+                  }
+                ],
+                "header_rows": [
+                  {
+                    "row_index": 0,
+                    "labels": [
+                      "species",
+                      "corolla_tube_length(mm)"
+                    ]
+                  }
+                ]
+              },
+              "visitation_metanetwork": {
+                "rows_including_headers": 967,
+                "columns": 3,
+                "candidate_name_columns": [],
+                "header_rows": [
+                  {
+                    "row_index": 0,
+                    "labels": [
+                      "plant",
+                      "poll",
+                      "int"
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      "KeasarBodner2025": {
+        "status": "source_schema_verified",
+        "article_doi": "10.1002/ajb2.70125",
+        "pmc": "PMC12640470",
+        "article_xml_sha256": "ff6aaf2903f60a7565dd897068744c9087450f21f05bbe05f694dd47df42a737",
+        "download_sha256": "9db3b561ebe9b3088c061658d2be8420272ffaeeb37fec927f2c3bffb927467d",
+        "download_bytes": 323749,
+        "members": {
+          "AJB2-112-e70125-s001.csv": {
+            "sha256": "e42b1d0a8a0b6f332e6843c4a16bd5af9c3afa6f0270cd9b9a867df7ad7c3bd3",
+            "bytes": 384391,
+            "tables": {
+              "csv": {
+                "rows_including_headers": 5336,
+                "columns": 8,
+                "candidate_name_columns": [],
+                "header_rows": [
+                  {
+                    "row_index": 0,
+                    "labels": [
+                      "Keasar and Bodner - American Journal of Botany 2025 - Appendix S1",
+                      null,
+                      null,
+                      null,
+                      null,
+                      null,
+                      null,
+                      null
+                    ]
+                  },
+                  {
+                    "row_index": 2,
+                    "labels": [
+                      "Appendix S1: Flower traits",
+                      null,
+                      null,
+                      null,
+                      null,
+                      null,
+                      null,
+                      null
+                    ]
+                  }
+                ]
+              }
+            },
+            "encoding": "cp1252"
+          },
+          "AJB2-112-e70125-s003.xlsx": {
+            "sha256": "6f25de3ca8057581b823d15ad31acf23291071c9be95c17bd65bced2b0245441",
+            "bytes": 78194,
+            "tables": {
+              "Appendix S1": {
+                "rows_including_headers": 1294,
+                "columns": 7,
+                "candidate_name_columns": [],
+                "header_rows": [
+                  {
+                    "row_index": 0,
+                    "labels": [
+                      "Keasar and Bodner - American Journal of Botany 2025 - Appendix S2",
+                      null,
+                      null,
+                      null,
+                      null,
+                      null,
+                      null
+                    ]
+                  },
+                  {
+                    "row_index": 2,
+                    "labels": [
+                      "Appendix S2: Nectar production",
+                      null,
+                      null,
+                      null,
+                      null,
+                      null,
+                      null
+                    ]
+                  }
+                ]
+              }
+            }
+          },
+          "AJB2-112-e70125-s002.xlsx": {
+            "sha256": "bce3e448e44c175ad95409ac01a6bff955f331a2e0cd895157b32256bb2f0556",
+            "bytes": 87940,
+            "tables": {
+              "Sheet 1 - AJB-Keasar-D-24-00386": {
+                "rows_including_headers": 1499,
+                "columns": 5,
+                "candidate_name_columns": [],
+                "header_rows": [
+                  {
+                    "row_index": 0,
+                    "labels": [
+                      "Keasar and Bodner - American Journal of Botany 2025 - Appendix S3",
+                      null,
+                      null,
+                      null,
+                      null
+                    ]
+                  },
+                  {
+                    "row_index": 2,
+                    "labels": [
+                      "Appendix S3: Pollen production",
+                      null,
+                      null,
+                      null,
+                      null
+                    ]
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "scope": "Schema and exact-label coverage only. No reward unit harmonization, trait selection, inferred nectar use, or biological outcome analysis."
+  }
+}
