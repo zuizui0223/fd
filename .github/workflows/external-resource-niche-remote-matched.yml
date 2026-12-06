@@ -1,0 +1,28 @@
+name: FD matched remote resource identity
+on:
+  push:
+    branches: [analysis/external-resource-niche-remote-matched-20261206]
+    paths: ['scripts/external_eupolltrait_intake.py', 'scripts/external_resource_niche_remote_matched.py', '.github/workflows/external-resource-niche-remote-matched.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  macro:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy pandas scipy pyshp pyproj "shapely>=2,<3" biopython
+      - run: python scripts/check_external_source_boundary.py
+      - run: python scripts/external_resource_niche_remote_matched.py --self-test
+      - run: python -u scripts/external_resource_niche_remote_matched.py --out /tmp/resource_niche_remote_matched.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: resource-niche-remote-matched
+          path: /tmp/resource_niche_remote_matched.json
+          if-no-files-found: error
