@@ -1802,6 +1802,7 @@
     "results/20261203_regional_lineage_shock/cantwell_temporal_backup_source_gate_verified_job_log.json",
     "results/20261203_regional_lineage_shock/cantwell_temporal_backup_verified_job_log.json",
     "results/20261203_regional_lineage_shock/continuous_exclusive_distance_verified_job_log.json",
+    "results/20261203_regional_lineage_shock/eupolltrait_exact_source_recovery_verified_job_log.json",
     "results/20261203_regional_lineage_shock/exact_state_retention_verified_job_log.json",
     "results/20261203_regional_lineage_shock/fixed_geographic_portfolio_verified_job_log.json",
     "results/20261203_regional_lineage_shock/functional_backup_source_intake_attempt1_verified_job_log.json",
@@ -4741,13 +4742,14 @@
     ]
   },
   "external_resource_niche_exact_source_recovery_20261206": {
-    "scope": "One bounded official direct-content source check; exact original archive and member pins required; frozen PR128/129 only on success. No raw export or new biological claim.",
+    "scope": "Completed bounded direct-content source attempt; TimeoutError before source integrity check, frozen models skipped. Archive source failure; no further immediate retries.",
     "paths": [
       "scripts/external_eupolltrait_exact_source_recovery.py",
       "scripts/external_eupolltrait_intake.py",
       "scripts/external_resource_niche_remote_matched.py",
       ".github/workflows/external-resource-niche-exact-source-recovery.yml",
-      "docs/EXTERNAL_RESOURCE_NICHE_EXACT_SOURCE_RECOVERY_20261206.md"
+      "docs/EXTERNAL_RESOURCE_NICHE_EXACT_SOURCE_RECOVERY_20261206.md",
+      "results/20261203_regional_lineage_shock/eupolltrait_exact_source_recovery_verified_job_log.json"
     ]
   }
 }
