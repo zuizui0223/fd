@@ -119,6 +119,7 @@
     ".github/workflows/external-nz-zenodo-seed.yml",
     ".github/workflows/external-olympus-original-overlap.yml",
     ".github/workflows/external-reciprocal-visitor-genus.yml",
+    ".github/workflows/external-resource-niche-portfolio-transfer.yml",
     ".github/workflows/external-wang-nhm-trait-bridge.yml",
     ".github/workflows/external-zurich-envidat-intake.yml",
     ".github/workflows/external-zurich-european-provenance.yml",
@@ -232,6 +233,7 @@
     "docs/EXTERNAL_NZ_SEED_CASE_20261130.md",
     "docs/EXTERNAL_OLYMPUS_ORIGINAL_OVERLAP_20261202.md",
     "docs/EXTERNAL_RECIPROCAL_VISITOR_GENUS_20261202.md",
+    "docs/EXTERNAL_RESOURCE_NICHE_PORTFOLIO_TRANSFER_20261206.md",
     "docs/EXTERNAL_SOURCE_RESEARCH_INDEX.md",
     "docs/EXTERNAL_ZURICH_EUROPEAN_PROVENANCE_20261201.md",
     "docs/EXTERNAL_ZURICH_MEASURED_PLANT_IDENTITY_20261201.md",
@@ -1818,6 +1820,7 @@
     "results/20261203_regional_lineage_shock/measured_functional_complementarity_verified_job_log.json",
     "results/20261203_regional_lineage_shock/pair_covariance_verified_job_log.json",
     "results/20261203_regional_lineage_shock/range_conditioned_distance_verified_job_log.json",
+    "results/20261203_regional_lineage_shock/resource_niche_portfolio_transfer_verified_job_log.json",
     "results/20261203_regional_lineage_shock/verified_job_log.json",
     "results/20261205_ag_migration/erica_functional_transfer_verified_job_log.json",
     "results/20261205_ag_migration/erica_schema_from_verified_job_log.json",
@@ -1954,6 +1957,7 @@
     "scripts/external_nz_zenodo_seed_run.py",
     "scripts/external_olympus_original_overlap.py",
     "scripts/external_reciprocal_visitor_genus.py",
+    "scripts/external_resource_niche_portfolio_transfer.py",
     "scripts/external_wang_nhm_trait_bridge.py",
     "scripts/external_zurich_envidat_intake.py",
     "scripts/external_zurich_european_provenance.py",
@@ -4684,6 +4688,15 @@
       "docs/EXTERNAL_BEE_MULTITRAIT_RESOURCE_NICHE_20261206.md",
       ".github/workflows/external-bee-multitrait-resource-niche.yml",
       "results/20261203_regional_lineage_shock/bee_multitrait_resource_niche_verified_job_log.json"
+    ]
+  },
+  "external_resource_niche_portfolio_transfer_20261206": {
+    "scope": "Verified conditional held-provenance two-candidate resource identity coverage on pinned external sources. Primary superiority of resource-union selection unsupported; all original sensitivities preserved. No own data or actual replacement/function claim.",
+    "paths": [
+      "scripts/external_resource_niche_portfolio_transfer.py",
+      "docs/EXTERNAL_RESOURCE_NICHE_PORTFOLIO_TRANSFER_20261206.md",
+      ".github/workflows/external-resource-niche-portfolio-transfer.yml",
+      "results/20261203_regional_lineage_shock/resource_niche_portfolio_transfer_verified_job_log.json"
     ]
   }
 }
