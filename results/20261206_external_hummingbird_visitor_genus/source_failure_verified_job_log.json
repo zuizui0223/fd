@@ -40,5 +40,29 @@
     "2026-12-06T11:35:20.0226064Z ##[warning]No files were found with the provided path: /tmp/hummingbird_visitor_genus.json. No artifacts will be uploaded."
   ],
   "inference": "A source-access failure, not a nonsignificant biological effect, a support failure or evidence for/against bird-genus residual organization.",
-  "continuation": "Use only the same original pinned bytes with unchanged MD5 and SHA256 checks. No outcome, estimator, support threshold or biological-source substitution was performed. No immediate repeat of this failed source request."
+  "continuation": "The original source requests have stopped. Resume manually only with the original pinned bytes and unchanged estimator/support. Two source-blocked attempts produced zero biological estimates; the second was automatically triggered by the receipt commit and is explicitly retained.",
+  "automatic_followup_attempt": {
+    "run_id": 47644854119,
+    "job_id": 146067316606,
+    "head_sha": "8b6d99689853a656d6a1a41d99d695f6c1999bae",
+    "trigger": "PR synchronize after aggregate receipt/documentation commit; the PR path filter uses the full PR diff.",
+    "outcome": "Same original-source HTTP 504 before source preparation/effects; self-test and 2055-path screen passed; no artifact.",
+    "empirical_effect_estimated": false,
+    "selected_exact_log_lines": [
+      "2026-12-06T11:38:08.8792577Z HEAD is now at 1d08145 Merge 8b6d99689853a656d6a1a41d99d695f6c1999bae into 9df4a26a475a5e4be833bc6633346dd6242a894c",
+      "2026-12-06T11:38:16.4824019Z External-only file allowlist and own-DB marker screen passed 2055",
+      "2026-12-06T11:38:17.0601289Z FD_HUMMINGBIRD_VISITOR_GENUS_SELF_TEST_PASS",
+      "2026-12-06T11:38:17.5391319Z FD_HUMMINGBIRD_VISITOR_GENUS_SELF_TEST_PASS",
+      "2026-12-06T11:39:18.0293073Z     contents, receipt = get(name)",
+      "2026-12-06T11:39:18.0295032Z     b=fetch(url,MAX)",
+      "2026-12-06T11:39:18.0615291Z urllib.error.HTTPError: HTTP Error 504: Gateway Time-out",
+      "2026-12-06T11:39:18.1310494Z ##[error]Process completed with exit code 1.",
+      "2026-12-06T11:39:18.3168423Z ##[warning]No files were found with the provided path: /tmp/hummingbird_visitor_genus.json. No artifacts will be uploaded."
+    ]
+  },
+  "execution_trigger_fix": {
+    "commit_sha": "9489cea9d9c1ae59e61e7b1e3cc695b2c0d1a7d8",
+    "change": "Removed automatic pull_request trigger; workflow_dispatch only.",
+    "verification": "Only the ownership-boundary workflow started for this commit; no third biological-source job."
+  }
 }
