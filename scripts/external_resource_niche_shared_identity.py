@@ -193,7 +193,7 @@ def self_test():
     assert np.isclose(e,np.mean(sims)) and m==1.
     e,m=expected(frozenset("abc"),reference(un,u,deg));assert np.isclose(e,.5) and m==0.
     assert expected(frozenset(),reference(un,u,deg))==(0.,0.)
-    assert expected(un,reference(un,u,deg))==(1.,0.)
+    e,m=expected(un,reference(un,u,deg));assert abs(e-1.)<1e-12 and m==0.
     print("FD_SHARED_RESOURCE_IDENTITY_SELF_TEST_PASS",flush=True)
 
 def main():
