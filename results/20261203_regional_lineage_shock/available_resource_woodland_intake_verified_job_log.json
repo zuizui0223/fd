@@ -1,0 +1,1508 @@
+{
+  "verification": {
+    "repository": "zuizui0223/fd",
+    "pr_number": 140,
+    "run_id": 47641687320,
+    "run_url": "https://github.com/zuizui0223/fd/actions/runs/47641687320",
+    "run_attempt": 1,
+    "head_sha": "6677289546b90a28dcaf370b9436f1c968391d63",
+    "workflow": ".github/workflows/external-available-resource-use-intake.yml",
+    "job_id": 146057279473,
+    "job_name": "source (woodland)",
+    "job_url": "https://github.com/zuizui0223/fd/actions/runs/47641687320/job/146057279473",
+    "job_conclusion": "success",
+    "job_started_at": "2026-12-06T11:03:01Z",
+    "job_completed_at": "2026-12-06T11:03:24Z",
+    "checkout_sha_present_in_log": true,
+    "boundary_check_passed": true,
+    "self_test_passed": true,
+    "result_marker_count": 1,
+    "extraction": "Exact parsed FD_AVAILABLE_RESOURCE_INTAKE_RESULT JSON from completed job log; no reconstructed observations or effect estimates."
+  },
+  "result": {
+    "source": "woodland",
+    "requested": {
+      "doi": "10.5061/dryad.1zcrjdfwr",
+      "published_version_date": "2023-12-24",
+      "files": [
+        "beenet.csv",
+        "beeBL.csv",
+        "flower.density.visited.plants.csv",
+        "flowerenergy.csv",
+        "nectar.csv",
+        "pollen.flower.csv",
+        "sites.area.csv",
+        "README.md",
+        "README_beenet.csv.txt",
+        "README_beeBL.csv.txt",
+        "README_flower.density.visited.plants.csv.txt",
+        "README_flowerenergy.csv.txt",
+        "README_nectar.csv.txt",
+        "README_pollen.flower.csv.txt",
+        "README_sites.area.csv.txt"
+      ]
+    },
+    "scope": "Source-only survey resource availability and use readiness. No candidate host ranking, effect, biological key admission, raw data export or functional compensation claim.",
+    "pins": {
+      "doi": "10.5061/dryad.1zcrjdfwr",
+      "version_id": "270262",
+      "version_number": 6,
+      "published_date": "2023-12-24",
+      "metadata_sha256": "cb32feb420f4276c6ed0d5b7fef1ba9091f405e879fd85042c7207234ca8d578",
+      "version_metadata_sha256": "266ee87cee4513bda0394b60d4f9770dc49cd56f431dd81dba60f28e4b276d24",
+      "files_metadata_sha256": "1358508082a58a5bafcd6a04a951d4caa0acd6dddca5d757a451c753a13f165e",
+      "license": "https://spdx.org/licenses/CC0-1.0.html",
+      "archive_sha256": "e3c46d3693b7fa0dff6af7270e083f58dcebe7fc33cc89b3dcd2611196674f39",
+      "archive_bytes": 330420,
+      "selected_members": {
+        "beenet.csv": {
+          "bytes": 76214,
+          "sha256": "7cc7e11890fd18052d76397b3f8b37370f6b2b088027ac9e9540b88cffba5ad5",
+          "publisher_digest": "7cc7e11890fd18052d76397b3f8b37370f6b2b088027ac9e9540b88cffba5ad5",
+          "publisher_digest_type": "sha-256"
+        },
+        "beeBL.csv": {
+          "bytes": 35462,
+          "sha256": "d96137102d57ef35b18bc4c818cb6914d69f8cb8376881236bd0a06a1755d275",
+          "publisher_digest": "d96137102d57ef35b18bc4c818cb6914d69f8cb8376881236bd0a06a1755d275",
+          "publisher_digest_type": "sha-256"
+        },
+        "flower.density.visited.plants.csv": {
+          "bytes": 12822,
+          "sha256": "95453e307b79370ee4196a7010922b3facaf68814b35961df98fb21e8577aa2d",
+          "publisher_digest": "95453e307b79370ee4196a7010922b3facaf68814b35961df98fb21e8577aa2d",
+          "publisher_digest_type": "sha-256"
+        },
+        "flowerenergy.csv": {
+          "bytes": 3997,
+          "sha256": "b3d2096c3043d84d9eddc1cb49a7a1a50cce85bf92389d9babe9e5879af9fe5b",
+          "publisher_digest": "b3d2096c3043d84d9eddc1cb49a7a1a50cce85bf92389d9babe9e5879af9fe5b",
+          "publisher_digest_type": "sha-256"
+        },
+        "nectar.csv": {
+          "bytes": 43481,
+          "sha256": "81b6246e7d7b134bcbdd25dbe85efbd29bdc04aa78eeb6ea63c101c7818f55fc",
+          "publisher_digest": "81b6246e7d7b134bcbdd25dbe85efbd29bdc04aa78eeb6ea63c101c7818f55fc",
+          "publisher_digest_type": "sha-256"
+        },
+        "pollen.flower.csv": {
+          "bytes": 48519,
+          "sha256": "4f51a91d8398ce7551e577b4f1cde8ee82e3ac4a5072c1c2ca4b63ca9357c809",
+          "publisher_digest": "4f51a91d8398ce7551e577b4f1cde8ee82e3ac4a5072c1c2ca4b63ca9357c809",
+          "publisher_digest_type": "sha-256"
+        },
+        "sites.area.csv": {
+          "bytes": 1211,
+          "sha256": "54a199a181eb08b1feca43a8aa83bbd9fffbabceb3556ac2cb3a487b1f100ba5",
+          "publisher_digest": "54a199a181eb08b1feca43a8aa83bbd9fffbabceb3556ac2cb3a487b1f100ba5",
+          "publisher_digest_type": "sha-256"
+        },
+        "README.md": {
+          "bytes": 3321,
+          "sha256": "209c527a5503e33aee1156a4d05ccd58f47ade1819f4b331996e590cd4410708",
+          "publisher_digest": "209c527a5503e33aee1156a4d05ccd58f47ade1819f4b331996e590cd4410708",
+          "publisher_digest_type": "sha-256"
+        },
+        "README_beenet.csv.txt": {
+          "bytes": 1435,
+          "sha256": "137816cbbae32661a78a658550dd39ea5f3ea9fcb0be141c5d83dfaad7ecbbaa",
+          "publisher_digest": "137816cbbae32661a78a658550dd39ea5f3ea9fcb0be141c5d83dfaad7ecbbaa",
+          "publisher_digest_type": "sha-256"
+        },
+        "README_beeBL.csv.txt": {
+          "bytes": 1442,
+          "sha256": "64a897e36c6c77c424ee94e3d5f73a1459f2e52499f596e1a4b140d43dcc19db",
+          "publisher_digest": "64a897e36c6c77c424ee94e3d5f73a1459f2e52499f596e1a4b140d43dcc19db",
+          "publisher_digest_type": "sha-256"
+        },
+        "README_flower.density.visited.plants.csv.txt": {
+          "bytes": 1487,
+          "sha256": "6d2debd82164716cf41b66becadf99167207bff53e842b147bdeae46a3fa5abc",
+          "publisher_digest": "6d2debd82164716cf41b66becadf99167207bff53e842b147bdeae46a3fa5abc",
+          "publisher_digest_type": "sha-256"
+        },
+        "README_flowerenergy.csv.txt": {
+          "bytes": 1498,
+          "sha256": "cc0931a26476fac620616bd1ee412366e9afb0d8f77be1b1bf597d1c1282886b",
+          "publisher_digest": "cc0931a26476fac620616bd1ee412366e9afb0d8f77be1b1bf597d1c1282886b",
+          "publisher_digest_type": "sha-256"
+        },
+        "README_nectar.csv.txt": {
+          "bytes": 4093,
+          "sha256": "9aeec7ca69d93cfac1673c0c10f321f18580302e187f0aeb1f2733fe890e3c25",
+          "publisher_digest": "9aeec7ca69d93cfac1673c0c10f321f18580302e187f0aeb1f2733fe890e3c25",
+          "publisher_digest_type": "sha-256"
+        },
+        "README_pollen.flower.csv.txt": {
+          "bytes": 1211,
+          "sha256": "b511b491e3bdecadaa6d2e6afa16de5c35f46cca00df788bb791da82be0e798b",
+          "publisher_digest": "b511b491e3bdecadaa6d2e6afa16de5c35f46cca00df788bb791da82be0e798b",
+          "publisher_digest_type": "sha-256"
+        },
+        "README_sites.area.csv.txt": {
+          "bytes": 1333,
+          "sha256": "0f5752cb27e0a6ad1a6a59d83de9c09b84f63c8b829bc4de57cbd0da4b9b87c2",
+          "publisher_digest": "0f5752cb27e0a6ad1a6a59d83de9c09b84f63c8b829bc4de57cbd0da4b9b87c2",
+          "publisher_digest_type": "sha-256"
+        }
+      }
+    },
+    "audit": {
+      "status": "schema_and_candidate_literal_keys_only",
+      "tables": {
+        "beenet.csv": {
+          "rows": 776,
+          "headers": [
+            "site.code",
+            "bee.family",
+            "bee.name",
+            "bee.species",
+            "sex",
+            "interaction",
+            "plant.family",
+            "plant.code",
+            "plant.species"
+          ],
+          "nonempty": {
+            "site.code": 776,
+            "bee.family": 776,
+            "bee.name": 776,
+            "bee.species": 776,
+            "sex": 776,
+            "interaction": 776,
+            "plant.family": 776,
+            "plant.code": 776,
+            "plant.species": 776
+          },
+          "candidate_columns": [
+            {
+              "index": 0,
+              "header": "site.code",
+              "distinct_nonempty": 23,
+              "numeric": {
+                "finite": 0,
+                "positive": 0,
+                "zero": 0,
+                "negative": 0,
+                "integer_nonnegative": 0
+              }
+            },
+            {
+              "index": 1,
+              "header": "bee.family",
+              "distinct_nonempty": 4,
+              "numeric": {
+                "finite": 0,
+                "positive": 0,
+                "zero": 0,
+                "negative": 0,
+                "integer_nonnegative": 0
+              }
+            },
+            {
+              "index": 2,
+              "header": "bee.name",
+              "distinct_nonempty": 53,
+              "numeric": {
+                "finite": 0,
+                "positive": 0,
+                "zero": 0,
+                "negative": 0,
+                "integer_nonnegative": 0
+              }
+            },
+            {
+              "index": 3,
+              "header": "bee.species",
+              "distinct_nonempty": 53,
+              "numeric": {
+                "finite": 0,
+                "positive": 0,
+                "zero": 0,
+                "negative": 0,
+                "integer_nonnegative": 0
+              }
+            },
+            {
+              "index": 4,
+              "header": "sex",
+              "distinct_nonempty": 2,
+              "numeric": {
+                "finite": 0,
+                "positive": 0,
+                "zero": 0,
+                "negative": 0,
+                "integer_nonnegative": 0
+              }
+            },
+            {
+              "index": 5,
+              "header": "interaction",
+              "distinct_nonempty": 1,
+              "numeric": {
+                "finite": 776,
+                "positive": 776,
+                "zero": 0,
+                "negative": 0,
+                "integer_nonnegative": 776
+              }
+            },
+            {
+              "index": 6,
+              "header": "plant.family",
+              "distinct_nonempty": 20,
+              "numeric": {
+                "finite": 0,
+                "positive": 0,
+                "zero": 0,
+                "negative": 0,
+                "integer_nonnegative": 0
+              }
+            },
+            {
+              "index": 7,
+              "header": "plant.code",
+              "distinct_nonempty": 56,
+              "numeric": {
+                "finite": 0,
+                "positive": 0,
+                "zero": 0,
+                "negative": 0,
+                "integer_nonnegative": 0
+              }
+            },
+            {
+              "index": 8,
+              "header": "plant.species",
+              "distinct_nonempty": 56,
+              "numeric": {
+                "finite": 0,
+                "positive": 0,
+                "zero": 0,
+                "negative": 0,
+                "integer_nonnegative": 0
+              }
+            }
+          ]
+        },
+        "beeBL.csv": {
+          "rows": 435,
+          "headers": [
+            "bee.code",
+            "species",
+            "family",
+            "BL",
+            "sex",
+            "region",
+            "country",
+            "bodymass"
+          ],
+          "nonempty": {
+            "bee.code": 435,
+            "species": 435,
+            "family": 435,
+            "BL": 435,
+            "sex": 435,
+            "region": 435,
+            "country": 435,
+            "bodymass": 435
+          },
+          "candidate_columns": [
+            {
+              "index": 0,
+              "header": "bee.code",
+              "distinct_nonempty": 53,
+              "numeric": {
+                "finite": 0,
+                "positive": 0,
+                "zero": 0,
+                "negative": 0,
+                "integer_nonnegative": 0
+              }
+            },
+            {
+              "index": 1,
+              "header": "species",
+              "distinct_nonempty": 53,
+              "numeric": {
+                "finite": 0,
+                "positive": 0,
+                "zero": 0,
+                "negative": 0,
+                "integer_nonnegative": 0
+              }
+            },
+            {
+              "index": 2,
+              "header": "family",
+              "distinct_nonempty": 4,
+              "numeric": {
+                "finite": 0,
+                "positive": 0,
+                "zero": 0,
+                "negative": 0,
+                "integer_nonnegative": 0
+              }
+            },
+            {
+              "index": 3,
+              "header": "BL",
+              "distinct_nonempty": 169,
+              "numeric": {
+                "finite": 435,
+                "positive": 435,
+                "zero": 0,
+                "negative": 0,
+                "integer_nonnegative": 49
+              }
+            },
+            {
+              "index": 4,
+              "header": "sex",
+              "distinct_nonempty": 2,
+              "numeric": {
+                "finite": 0,
+                "positive": 0,
+                "zero": 0,
+                "negative": 0,
+                "integer_nonnegative": 0
+              }
+            },
+            {
+              "index": 5,
+              "header": "region",
+              "distinct_nonempty": 1,
+              "numeric": {
+                "finite": 0,
+                "positive": 0,
+                "zero": 0,
+                "negative": 0,
+                "integer_nonnegative": 0
+              }
+            },
+            {
+              "index": 6,
+              "header": "country",
+              "distinct_nonempty": 1,
+              "numeric": {
+                "finite": 0,
+                "positive": 0,
+                "zero": 0,
+                "negative": 0,
+                "integer_nonnegative": 0
+              }
+            },
+            {
+              "index": 7,
+              "header": "bodymass",
+              "distinct_nonempty": 278,
+              "numeric": {
+                "finite": 435,
+                "positive": 435,
+                "zero": 0,
+                "negative": 0,
+                "integer_nonnegative": 2
+              }
+            }
+          ]
+        },
+        "flower.density.visited.plants.csv": {
+          "rows": 72,
+          "candidate_columns": [
+            {
+              "index": 0,
+              "header": "site",
+              "distinct_nonempty": 24,
+              "numeric": {
+                "finite": 0,
+                "positive": 0,
+                "zero": 0,
+                "negative": 0,
+                "integer_nonnegative": 0
+              }
+            },
+            {
+              "index": 1,
+              "header": "land.use",
+              "distinct_nonempty": 6,
+              "numeric": {
+                "finite": 0,
+                "positive": 0,
+                "zero": 0,
+                "negative": 0,
+                "integer_nonnegative": 0
+              }
+            },
+            {
+              "index": 2,
+              "header": "unit.transect",
+              "distinct_nonempty": 5,
+              "numeric": {
+                "finite": 0,
+                "positive": 0,
+                "zero": 0,
+                "negative": 0,
+                "integer_nonnegative": 0
+              }
+            },
+            {
+              "index": 3,
+              "header": "area.m2",
+              "distinct_nonempty": 5,
+              "numeric": {
+                "finite": 72,
+                "positive": 72,
+                "zero": 0,
+                "negative": 0,
+                "integer_nonnegative": 72
+              }
+            },
+            {
+              "index": 4,
+              "header": "Adenanthos.cyg",
+              "distinct_nonempty": 3,
+              "numeric": {
+                "finite": 72,
+                "positive": 2,
+                "zero": 70,
+                "negative": 0,
+                "integer_nonnegative": 72
+              }
+            },
+            {
+              "index": 5,
+              "header": "Anigozanthos.hum",
+              "distinct_nonempty": 23,
+              "numeric": {
+                "finite": 72,
+                "positive": 28,
+                "zero": 44,
+                "negative": 0,
+                "integer_nonnegative": 72
+              }
+            },
+            {
+              "index": 6,
+              "header": "Bossiaea.eri",
+              "distinct_nonempty": 5,
+              "numeric": {
+                "finite": 72,
+                "positive": 11,
+                "zero": 61,
+                "negative": 0,
+                "integer_nonnegative": 72
+              }
+            },
+            {
+              "index": 7,
+              "header": "Burchardia.con",
+              "distinct_nonempty": 40,
+              "numeric": {
+                "finite": 72,
+                "positive": 45,
+                "zero": 27,
+                "negative": 0,
+                "integer_nonnegative": 72
+              }
+            },
+            {
+              "index": 8,
+              "header": "Calothamnus.qua",
+              "distinct_nonempty": 6,
+              "numeric": {
+                "finite": 72,
+                "positive": 5,
+                "zero": 67,
+                "negative": 0,
+                "integer_nonnegative": 72
+              }
+            },
+            {
+              "index": 9,
+              "header": "Carpobrotus.edu",
+              "distinct_nonempty": 14,
+              "numeric": {
+                "finite": 72,
+                "positive": 16,
+                "zero": 56,
+                "negative": 0,
+                "integer_nonnegative": 72
+              }
+            },
+            {
+              "index": 10,
+              "header": "Cassytha.rac",
+              "distinct_nonempty": 2,
+              "numeric": {
+                "finite": 72,
+                "positive": 1,
+                "zero": 71,
+                "negative": 0,
+                "integer_nonnegative": 72
+              }
+            },
+            {
+              "index": 11,
+              "header": "Conostylis.acu",
+              "distinct_nonempty": 14,
+              "numeric": {
+                "finite": 72,
+                "positive": 13,
+                "zero": 59,
+                "negative": 0,
+                "integer_nonnegative": 72
+              }
+            }
+          ],
+          "columns": 60,
+          "nonempty_column_count": 60,
+          "first_12_headers": [
+            "site",
+            "land.use",
+            "unit.transect",
+            "area.m2",
+            "Adenanthos.cyg",
+            "Anigozanthos.hum",
+            "Bossiaea.eri",
+            "Burchardia.con",
+            "Calothamnus.qua",
+            "Carpobrotus.edu",
+            "Cassytha.rac",
+            "Conostylis.acu"
+          ],
+          "numeric_header_count": 0
+        },
+        "flowerenergy.csv": {
+          "rows": 54,
+          "headers": [
+            "species",
+            "family",
+            "total.energy.cal",
+            "nectar.energy.cal",
+            "pollen.energy.cal",
+            "nectar.energy",
+            "pollen.energy",
+            "total.energy"
+          ],
+          "nonempty": {
+            "species": 54,
+            "family": 54,
+            "total.energy.cal": 54,
+            "nectar.energy.cal": 54,
+            "pollen.energy.cal": 54,
+            "nectar.energy": 54,
+            "pollen.energy": 54,
+            "total.energy": 54
+          },
+          "candidate_columns": [
+            {
+              "index": 0,
+              "header": "species",
+              "distinct_nonempty": 54,
+              "numeric": {
+                "finite": 0,
+                "positive": 0,
+                "zero": 0,
+                "negative": 0,
+                "integer_nonnegative": 0
+              }
+            },
+            {
+              "index": 1,
+              "header": "family",
+              "distinct_nonempty": 20,
+              "numeric": {
+                "finite": 0,
+                "positive": 0,
+                "zero": 0,
+                "negative": 0,
+                "integer_nonnegative": 0
+              }
+            },
+            {
+              "index": 2,
+              "header": "total.energy.cal",
+              "distinct_nonempty": 38,
+              "numeric": {
+                "finite": 54,
+                "positive": 54,
+                "zero": 0,
+                "negative": 0,
+                "integer_nonnegative": 0
+              }
+            },
+            {
+              "index": 3,
+              "header": "nectar.energy.cal",
+              "distinct_nonempty": 32,
+              "numeric": {
+                "finite": 54,
+                "positive": 47,
+                "zero": 7,
+                "negative": 0,
+                "integer_nonnegative": 8
+              }
+            },
+            {
+              "index": 4,
+              "header": "pollen.energy.cal",
+              "distinct_nonempty": 30,
+              "numeric": {
+                "finite": 54,
+                "positive": 54,
+                "zero": 0,
+                "negative": 0,
+                "integer_nonnegative": 0
+              }
+            },
+            {
+              "index": 5,
+              "header": "nectar.energy",
+              "distinct_nonempty": 32,
+              "numeric": {
+                "finite": 54,
+                "positive": 47,
+                "zero": 7,
+                "negative": 0,
+                "integer_nonnegative": 7
+              }
+            },
+            {
+              "index": 6,
+              "header": "pollen.energy",
+              "distinct_nonempty": 30,
+              "numeric": {
+                "finite": 54,
+                "positive": 54,
+                "zero": 0,
+                "negative": 0,
+                "integer_nonnegative": 0
+              }
+            },
+            {
+              "index": 7,
+              "header": "total.energy",
+              "distinct_nonempty": 38,
+              "numeric": {
+                "finite": 54,
+                "positive": 54,
+                "zero": 0,
+                "negative": 0,
+                "integer_nonnegative": 0
+              }
+            }
+          ]
+        },
+        "nectar.csv": {
+          "rows": 330,
+          "headers": [
+            "method",
+            "site",
+            "species.name",
+            "plant.code",
+            "plant.id",
+            "nectar.id",
+            "vol.nectar.ul",
+            "total.nectar.solution.collected.ul",
+            "vol.nectar.analysed.ul",
+            "calc.flower.mass.fruct.ug",
+            "calc.flower.mass.gluc.ug",
+            "calc.flower.mass.sucr.ug",
+            "calc.flower.mass.unknown.1.ug",
+            "calc.flower.mass.unknown.2.ug",
+            "calc.flower.mass.unknown.3.ug",
+            "obs.prop.fructose",
+            "obs.prop.gluc",
+            "obs.prop.sucr",
+            "obs.sucr.vs.fruct.gluc.ratio"
+          ],
+          "nonempty": {
+            "method": 330,
+            "site": 330,
+            "species.name": 330,
+            "plant.code": 330,
+            "plant.id": 330,
+            "nectar.id": 330,
+            "vol.nectar.ul": 330,
+            "total.nectar.solution.collected.ul": 330,
+            "vol.nectar.analysed.ul": 330,
+            "calc.flower.mass.fruct.ug": 330,
+            "calc.flower.mass.gluc.ug": 330,
+            "calc.flower.mass.sucr.ug": 330,
+            "calc.flower.mass.unknown.1.ug": 330,
+            "calc.flower.mass.unknown.2.ug": 330,
+            "calc.flower.mass.unknown.3.ug": 330,
+            "obs.prop.fructose": 330,
+            "obs.prop.gluc": 330,
+            "obs.prop.sucr": 330,
+            "obs.sucr.vs.fruct.gluc.ratio": 330
+          },
+          "candidate_columns": [
+            {
+              "index": 0,
+              "header": "method",
+              "distinct_nonempty": 3,
+              "numeric": {
+                "finite": 0,
+                "positive": 0,
+                "zero": 0,
+                "negative": 0,
+                "integer_nonnegative": 0
+              }
+            },
+            {
+              "index": 1,
+              "header": "site",
+              "distinct_nonempty": 18,
+              "numeric": {
+                "finite": 0,
+                "positive": 0,
+                "zero": 0,
+                "negative": 0,
+                "integer_nonnegative": 0
+              }
+            },
+            {
+              "index": 2,
+              "header": "species.name",
+              "distinct_nonempty": 61,
+              "numeric": {
+                "finite": 0,
+                "positive": 0,
+                "zero": 0,
+                "negative": 0,
+                "integer_nonnegative": 0
+              }
+            },
+            {
+              "index": 3,
+              "header": "plant.code",
+              "distinct_nonempty": 61,
+              "numeric": {
+                "finite": 0,
+                "positive": 0,
+                "zero": 0,
+                "negative": 0,
+                "integer_nonnegative": 0
+              }
+            },
+            {
+              "index": 4,
+              "header": "plant.id",
+              "distinct_nonempty": 62,
+              "numeric": {
+                "finite": 204,
+                "positive": 204,
+                "zero": 0,
+                "negative": 0,
+                "integer_nonnegative": 204
+              }
+            },
+            {
+              "index": 5,
+              "header": "nectar.id",
+              "distinct_nonempty": 330,
+              "numeric": {
+                "finite": 0,
+                "positive": 0,
+                "zero": 0,
+                "negative": 0,
+                "integer_nonnegative": 0
+              }
+            },
+            {
+              "index": 6,
+              "header": "vol.nectar.ul",
+              "distinct_nonempty": 96,
+              "numeric": {
+                "finite": 330,
+                "positive": 138,
+                "zero": 192,
+                "negative": 0,
+                "integer_nonnegative": 192
+              }
+            },
+            {
+              "index": 7,
+              "header": "total.nectar.solution.collected.ul",
+              "distinct_nonempty": 144,
+              "numeric": {
+                "finite": 330,
+                "positive": 330,
+                "zero": 0,
+                "negative": 0,
+                "integer_nonnegative": 132
+              }
+            },
+            {
+              "index": 8,
+              "header": "vol.nectar.analysed.ul",
+              "distinct_nonempty": 140,
+              "numeric": {
+                "finite": 330,
+                "positive": 324,
+                "zero": 6,
+                "negative": 0,
+                "integer_nonnegative": 13
+              }
+            },
+            {
+              "index": 9,
+              "header": "calc.flower.mass.fruct.ug",
+              "distinct_nonempty": 273,
+              "numeric": {
+                "finite": 330,
+                "positive": 318,
+                "zero": 12,
+                "negative": 0,
+                "integer_nonnegative": 43
+              }
+            },
+            {
+              "index": 10,
+              "header": "calc.flower.mass.gluc.ug",
+              "distinct_nonempty": 276,
+              "numeric": {
+                "finite": 330,
+                "positive": 305,
+                "zero": 25,
+                "negative": 0,
+                "integer_nonnegative": 54
+              }
+            },
+            {
+              "index": 11,
+              "header": "calc.flower.mass.sucr.ug",
+              "distinct_nonempty": 241,
+              "numeric": {
+                "finite": 330,
+                "positive": 277,
+                "zero": 53,
+                "negative": 0,
+                "integer_nonnegative": 79
+              }
+            },
+            {
+              "index": 12,
+              "header": "calc.flower.mass.unknown.1.ug",
+              "distinct_nonempty": 10,
+              "numeric": {
+                "finite": 330,
+                "positive": 9,
+                "zero": 321,
+                "negative": 0,
+                "integer_nonnegative": 322
+              }
+            },
+            {
+              "index": 13,
+              "header": "calc.flower.mass.unknown.2.ug",
+              "distinct_nonempty": 7,
+              "numeric": {
+                "finite": 330,
+                "positive": 6,
+                "zero": 324,
+                "negative": 0,
+                "integer_nonnegative": 324
+              }
+            },
+            {
+              "index": 14,
+              "header": "calc.flower.mass.unknown.3.ug",
+              "distinct_nonempty": 7,
+              "numeric": {
+                "finite": 330,
+                "positive": 6,
+                "zero": 324,
+                "negative": 0,
+                "integer_nonnegative": 326
+              }
+            },
+            {
+              "index": 15,
+              "header": "obs.prop.fructose",
+              "distinct_nonempty": 10,
+              "numeric": {
+                "finite": 330,
+                "positive": 311,
+                "zero": 19,
+                "negative": 0,
+                "integer_nonnegative": 24
+              }
+            },
+            {
+              "index": 16,
+              "header": "obs.prop.gluc",
+              "distinct_nonempty": 7,
+              "numeric": {
+                "finite": 330,
+                "positive": 293,
+                "zero": 37,
+                "negative": 0,
+                "integer_nonnegative": 37
+              }
+            },
+            {
+              "index": 17,
+              "header": "obs.prop.sucr",
+              "distinct_nonempty": 10,
+              "numeric": {
+                "finite": 330,
+                "positive": 239,
+                "zero": 91,
+                "negative": 0,
+                "integer_nonnegative": 91
+              }
+            },
+            {
+              "index": 18,
+              "header": "obs.sucr.vs.fruct.gluc.ratio",
+              "distinct_nonempty": 58,
+              "numeric": {
+                "finite": 330,
+                "positive": 240,
+                "zero": 90,
+                "negative": 0,
+                "integer_nonnegative": 101
+              }
+            }
+          ]
+        },
+        "pollen.flower.csv": {
+          "rows": 779,
+          "headers": [
+            "plantID",
+            "family",
+            "plant.code",
+            "species",
+            "N.flowers",
+            "pollen.mg"
+          ],
+          "nonempty": {
+            "plantID": 779,
+            "family": 779,
+            "plant.code": 779,
+            "species": 779,
+            "N.flowers": 779,
+            "pollen.mg": 779
+          },
+          "candidate_columns": [
+            {
+              "index": 0,
+              "header": "plantID",
+              "distinct_nonempty": 42,
+              "numeric": {
+                "finite": 666,
+                "positive": 612,
+                "zero": 54,
+                "negative": 0,
+                "integer_nonnegative": 666
+              }
+            },
+            {
+              "index": 1,
+              "header": "family",
+              "distinct_nonempty": 20,
+              "numeric": {
+                "finite": 0,
+                "positive": 0,
+                "zero": 0,
+                "negative": 0,
+                "integer_nonnegative": 0
+              }
+            },
+            {
+              "index": 2,
+              "header": "plant.code",
+              "distinct_nonempty": 42,
+              "numeric": {
+                "finite": 0,
+                "positive": 0,
+                "zero": 0,
+                "negative": 0,
+                "integer_nonnegative": 0
+              }
+            },
+            {
+              "index": 3,
+              "header": "species",
+              "distinct_nonempty": 42,
+              "numeric": {
+                "finite": 0,
+                "positive": 0,
+                "zero": 0,
+                "negative": 0,
+                "integer_nonnegative": 0
+              }
+            },
+            {
+              "index": 4,
+              "header": "N.flowers",
+              "distinct_nonempty": 11,
+              "numeric": {
+                "finite": 779,
+                "positive": 779,
+                "zero": 0,
+                "negative": 0,
+                "integer_nonnegative": 779
+              }
+            },
+            {
+              "index": 5,
+              "header": "pollen.mg",
+              "distinct_nonempty": 52,
+              "numeric": {
+                "finite": 779,
+                "positive": 779,
+                "zero": 0,
+                "negative": 0,
+                "integer_nonnegative": 25
+              }
+            }
+          ]
+        },
+        "sites.area.csv": {
+          "rows": 23,
+          "headers": [
+            "site",
+            "banksia.patch.m2",
+            "cleared.m2",
+            "pine.m2",
+            "banksia.m2",
+            "total.buffer.area.m2"
+          ],
+          "nonempty": {
+            "site": 23,
+            "banksia.patch.m2": 23,
+            "cleared.m2": 23,
+            "pine.m2": 23,
+            "banksia.m2": 23,
+            "total.buffer.area.m2": 23
+          },
+          "candidate_columns": [
+            {
+              "index": 0,
+              "header": "site",
+              "distinct_nonempty": 23,
+              "numeric": {
+                "finite": 0,
+                "positive": 0,
+                "zero": 0,
+                "negative": 0,
+                "integer_nonnegative": 0
+              }
+            },
+            {
+              "index": 1,
+              "header": "banksia.patch.m2",
+              "distinct_nonempty": 23,
+              "numeric": {
+                "finite": 23,
+                "positive": 23,
+                "zero": 0,
+                "negative": 0,
+                "integer_nonnegative": 2
+              }
+            },
+            {
+              "index": 2,
+              "header": "cleared.m2",
+              "distinct_nonempty": 23,
+              "numeric": {
+                "finite": 23,
+                "positive": 23,
+                "zero": 0,
+                "negative": 0,
+                "integer_nonnegative": 2
+              }
+            },
+            {
+              "index": 3,
+              "header": "pine.m2",
+              "distinct_nonempty": 16,
+              "numeric": {
+                "finite": 23,
+                "positive": 15,
+                "zero": 8,
+                "negative": 0,
+                "integer_nonnegative": 11
+              }
+            },
+            {
+              "index": 4,
+              "header": "banksia.m2",
+              "distinct_nonempty": 23,
+              "numeric": {
+                "finite": 23,
+                "positive": 22,
+                "zero": 1,
+                "negative": 0,
+                "integer_nonnegative": 4
+              }
+            },
+            {
+              "index": 5,
+              "header": "total.buffer.area.m2",
+              "distinct_nonempty": 23,
+              "numeric": {
+                "finite": 23,
+                "positive": 23,
+                "zero": 0,
+                "negative": 0,
+                "integer_nonnegative": 4
+              }
+            }
+          ]
+        }
+      },
+      "candidate_exact_key_overlaps": [
+        {
+          "a": "beenet.csv",
+          "a_column": "bee.name",
+          "a_index": 2,
+          "a_unique": 53,
+          "b": "beeBL.csv",
+          "b_column": "bee.code",
+          "b_index": 0,
+          "b_unique": 53,
+          "exact_overlap": 53
+        },
+        {
+          "a": "beenet.csv",
+          "a_column": "site.code",
+          "a_index": 0,
+          "a_unique": 23,
+          "b": "flower.density.visited.plants.csv",
+          "b_column": "site",
+          "b_index": 0,
+          "b_unique": 24,
+          "exact_overlap": 23
+        },
+        {
+          "a": "beenet.csv",
+          "a_column": "plant.family",
+          "a_index": 6,
+          "a_unique": 20,
+          "b": "flowerenergy.csv",
+          "b_column": "family",
+          "b_index": 1,
+          "b_unique": 20,
+          "exact_overlap": 20
+        },
+        {
+          "a": "beenet.csv",
+          "a_column": "plant.species",
+          "a_index": 8,
+          "a_unique": 56,
+          "b": "flowerenergy.csv",
+          "b_column": "species",
+          "b_index": 0,
+          "b_unique": 54,
+          "exact_overlap": 51
+        },
+        {
+          "a": "beenet.csv",
+          "a_column": "site.code",
+          "a_index": 0,
+          "a_unique": 23,
+          "b": "nectar.csv",
+          "b_column": "site",
+          "b_index": 1,
+          "b_unique": 18,
+          "exact_overlap": 15
+        },
+        {
+          "a": "beenet.csv",
+          "a_column": "plant.code",
+          "a_index": 7,
+          "a_unique": 56,
+          "b": "nectar.csv",
+          "b_column": "plant.code",
+          "b_index": 3,
+          "b_unique": 61,
+          "exact_overlap": 32
+        },
+        {
+          "a": "beenet.csv",
+          "a_column": "plant.species",
+          "a_index": 8,
+          "a_unique": 56,
+          "b": "nectar.csv",
+          "b_column": "species.name",
+          "b_index": 2,
+          "b_unique": 61,
+          "exact_overlap": 32
+        },
+        {
+          "a": "beenet.csv",
+          "a_column": "plant.family",
+          "a_index": 6,
+          "a_unique": 20,
+          "b": "pollen.flower.csv",
+          "b_column": "family",
+          "b_index": 1,
+          "b_unique": 20,
+          "exact_overlap": 20
+        },
+        {
+          "a": "beenet.csv",
+          "a_column": "plant.code",
+          "a_index": 7,
+          "a_unique": 56,
+          "b": "pollen.flower.csv",
+          "b_column": "plant.code",
+          "b_index": 2,
+          "b_unique": 42,
+          "exact_overlap": 35
+        },
+        {
+          "a": "beenet.csv",
+          "a_column": "plant.species",
+          "a_index": 8,
+          "a_unique": 56,
+          "b": "pollen.flower.csv",
+          "b_column": "species",
+          "b_index": 3,
+          "b_unique": 42,
+          "exact_overlap": 29
+        },
+        {
+          "a": "beenet.csv",
+          "a_column": "site.code",
+          "a_index": 0,
+          "a_unique": 23,
+          "b": "sites.area.csv",
+          "b_column": "site",
+          "b_index": 0,
+          "b_unique": 23,
+          "exact_overlap": 23
+        },
+        {
+          "a": "flower.density.visited.plants.csv",
+          "a_column": "site",
+          "a_index": 0,
+          "a_unique": 24,
+          "b": "nectar.csv",
+          "b_column": "site",
+          "b_index": 1,
+          "b_unique": 18,
+          "exact_overlap": 15
+        },
+        {
+          "a": "flower.density.visited.plants.csv",
+          "a_column": "site",
+          "a_index": 0,
+          "a_unique": 24,
+          "b": "sites.area.csv",
+          "b_column": "site",
+          "b_index": 0,
+          "b_unique": 23,
+          "exact_overlap": 23
+        },
+        {
+          "a": "flowerenergy.csv",
+          "a_column": "species",
+          "a_index": 0,
+          "a_unique": 54,
+          "b": "nectar.csv",
+          "b_column": "species.name",
+          "b_index": 2,
+          "b_unique": 61,
+          "exact_overlap": 32
+        },
+        {
+          "a": "flowerenergy.csv",
+          "a_column": "species",
+          "a_index": 0,
+          "a_unique": 54,
+          "b": "pollen.flower.csv",
+          "b_column": "species",
+          "b_index": 3,
+          "b_unique": 42,
+          "exact_overlap": 28
+        },
+        {
+          "a": "flowerenergy.csv",
+          "a_column": "family",
+          "a_index": 1,
+          "a_unique": 20,
+          "b": "pollen.flower.csv",
+          "b_column": "family",
+          "b_index": 1,
+          "b_unique": 20,
+          "exact_overlap": 20
+        },
+        {
+          "a": "nectar.csv",
+          "a_column": "species.name",
+          "a_index": 2,
+          "a_unique": 61,
+          "b": "pollen.flower.csv",
+          "b_column": "species",
+          "b_index": 3,
+          "b_unique": 42,
+          "exact_overlap": 27
+        },
+        {
+          "a": "nectar.csv",
+          "a_column": "plant.code",
+          "a_index": 3,
+          "a_unique": 61,
+          "b": "pollen.flower.csv",
+          "b_column": "plant.code",
+          "b_index": 2,
+          "b_unique": 42,
+          "exact_overlap": 32
+        },
+        {
+          "a": "nectar.csv",
+          "a_column": "site",
+          "a_index": 1,
+          "a_unique": 18,
+          "b": "sites.area.csv",
+          "b_column": "site",
+          "b_index": 0,
+          "b_unique": 23,
+          "exact_overlap": 15
+        }
+      ],
+      "published_scope": {
+        "network_sites": 23,
+        "bee_species": 53,
+        "partner_plants": 56,
+        "nectar_raw_all_species_claim": 60,
+        "pollen_raw_species_claim": 43,
+        "energy_partner_species_claim": 54,
+        "nectar_measured_network_species_paper": 33,
+        "imputed_partner_density_species_paper": 13
+      },
+      "note": "Strict directly sampled nectar and pollen carriers must be distinguished from derived/filled energy values; local transect grain and availability frame unresolved."
+    },
+    "readme": {
+      "README.md": {
+        "definition_lines": [
+          "# Body-size dependent effects of landscape-level resource energetics on pollinator abundance in woodland remnants",
+          "**Plant-pollinator networks data (beenet.csv)**",
+          "Description: This csv file contains the full dataset of plant-pollinator networks depicting 56 plant species and 53 bee species. Network links between bee and partner plant pecies were recorded in 23 fragments of banksia woodlands in the Swan Coastal Plain, Western Australia.\\",
+          "**Bee body mass data (beeBL.csv)**\\",
+          "Description: This csv file contains the full dataset of body lenght (mm) and body mass (as dry mass, mg) for 53 bee species recorded in 23 fragments of banksia woodlands in the Swan Coastal Plain, Western Australia. See the article’s Methods and Supplementary Information for details on estimation of bee body mass.",
+          "**Flower density data (flower.density.visited.plants.csv)**",
+          "**Study sites area data (sites.area.csv)**",
+          "Description: This csv file contains the study sites area of the sampled 23 fragments of banksia woodlands and their surrounding matrix (1-km buffer radius from the fragment edge) in the Swan Coastal Plain, Western Australia.",
+          "**Nectar sugars data (nectar.csv)**",
+          "**Pollen mass data (pollen.flower.csv)**",
+          "Description: This csv file contains the full dataset of pollen mass (mg) per flower for 43 plant species (native and non-native) common to banksia woodlands in the Swan Coastal Plain, Western Australia. See the article’s Methods and Supplementary Information for details on pollen collection and analysis.",
+          "**Flower energy resources per flower data (flowerenergy.csv)**",
+          "## Code/Software",
+          "R code and raw / processed data used in the analysis are found in a compressed data file at: PRSB.code.processed.data.7z"
+        ]
+      },
+      "README_beenet.csv.txt": {
+        "definition_lines": [
+          "\"Body-size dependent effects of landscape-level resource energetics on pollinator abundance in woodland remnants\"",
+          "Description: This csv file contains the full dataset of plant-pollinator networks depicting 56 plant species and 53 bee species. Network links between bee and partner plant pecies were recorded in 23 fragments of banksia woodlands in the Swan Coastal Plain, Western Australia.",
+          "Column headings:",
+          "site.code: Code of study site where plant-bee interaction was recorded",
+          "bee.family: Bee species family",
+          "bee.name: Bee species code",
+          "bee.species: Bee species scientific name",
+          "interaction: Network link between bee and partner plant species",
+          "plant.family: Plant species family",
+          "plant.code: Plant species code",
+          "plant.species: Plant species scientific name"
+        ]
+      },
+      "README_beeBL.csv.txt": {
+        "definition_lines": [
+          "\"Body-size dependent effects of landscape-level resource energetics on pollinator abundance in woodland remnants\"",
+          "File name: beeBL.csv",
+          "Description: This csv file contains the full dataset of body mass (as dry mass, mg) and body length (mm) for 53 bee species recorded in 23 fragments of banksia woodlands in the Swan Coastal Plain, Western Australia.",
+          "See the article's Methods and Supplementary Information for details on estimation of bee body mass.",
+          "Column headings:",
+          "bee.code: Species code",
+          "species: Species scientific name",
+          "family: Species family",
+          "country: Country where specimens were collected",
+          "bodymass: Body dry mass (mg) estimated using the package pollimetry (Kendall 2018), where a predictive model estimated log(body mass) based on measured values of log(body length), taxonomic family and sex."
+        ]
+      },
+      "README_flower.density.visited.plants.csv.txt": {
+        "definition_lines": [
+          "\"Body-size dependent effects of landscape-level resource energetics on pollinator abundance in woodland remnants\"",
+          "File name: flower.density.visited.plants.csv",
+          "Column headings:",
+          "site: site surveyed",
+          "land.use: land cover type where plant species was recorded",
+          "unit.transect: unit of measure per transect (number of flowers/m2)",
+          "area.m2: transect area surveyed",
+          "other columns: plant species recorded"
+        ]
+      },
+      "README_flowerenergy.csv.txt": {
+        "definition_lines": [
+          "\"Body-size dependent effects of landscape-level resource energetics on pollinator abundance in woodland remnants\"",
+          "File name: flowerenergy.csv",
+          "Column headings:",
+          "species: Species scientific name",
+          "family: Species family",
+          "total.energy.cal: Total energy resources (nectar + pollen) per flower (cal)",
+          "nectar.energy.cal: Nectar energy per flower (cal)",
+          "pollen.energy.cal: Pollen energy per flower (cal)",
+          "nectar.energy: Nectar energy per flower (Kcal)",
+          "pollen.energy: Pollen energy per flower (Kcal)",
+          "total.energy: Total energy resources (nectar + pollen) per flower (Kcal)"
+        ]
+      },
+      "README_nectar.csv.txt": {
+        "definition_lines": [
+          "\"Body-size dependent effects of landscape-level resource energetics on pollinator abundance in woodland remnants\"",
+          "File name: nectar.csv",
+          "Column headings:",
+          "site: Study site where flowers were collected",
+          "species.name: Species scientific name",
+          "plant.code: Species name code",
+          "plant.id: Species number code",
+          "nectar.id: Sample code",
+          "vol.nectar.ul: Total nectar volume per flower (µl) collected directly using microcapillary tubes (only applicable to cap.tube method)",
+          "total.nectar.solution.collected.ul: Total nectar volume (µl)  or nectar solution (µl) per flower collected by the three different methods used",
+          "vol.nectar.analysed.ul: Nectar or nectar solution volume (µl) analysed per flower",
+          "calc.flower.mass.fruct.ug: Sugar mass (µg) of fructose per flower based on sugar concentration estimated by HPLC",
+          "calc.flower.mass.gluc.ug: Sugar mass (µg) of glucose per flower based on sugar concentration estimated by HPLC",
+          "calc.flower.mass.sucr.ug: Sugar mass (µg) of sucrose per flower based on sugar concentration estimated by HPLC",
+          "obs.prop.fructose: Proportion of fructose (µg) per flower relative to glucose (µg) and sucrose (µg)",
+          "obs.prop.gluc: Proportion of glucose (µg) per flower relative to glucose (µg) and sucrose (µg)",
+          "obs.prop.sucr: Proportion of sucrose (µg) per flower relative to glucose (µg) and sucrose (µg)",
+          "obs.sucr.vs.fruct.gluc.ratio: Sucrose/hexose ratio (sucrose/(fructose + glucose) based on sugar mass (µg) per flower"
+        ]
+      },
+      "README_pollen.flower.csv.txt": {
+        "definition_lines": [
+          "\"Body-size dependent effects of landscape-level resource energetics on pollinator abundance in woodland remnants\"",
+          "File name: pollen.flower.csv",
+          "Description: This csv file contains the full dataset of pollen mass (mg) per flower for 43 plant species (native and non-native) common to banksia woodlands in the Swan Coastal Plain, Western Australia. See the article’s Methods and Supplementary Information for details on pollen collection and analysis.",
+          "Column headings:",
+          "plantID: Species unique number",
+          "family: Species family",
+          "plant.code: Species code - abbreviated species name",
+          "species: Species scientific name",
+          "N.flowers: Number of flowers sampled",
+          "pollen.mg: Mean pollen mass per flower (mg)"
+        ]
+      },
+      "README_sites.area.csv.txt": {
+        "definition_lines": [
+          "\"Body-size dependent effects of landscape-level resource energetics on pollinator abundance in woodland remnants\"",
+          "File name: sites.area.csv",
+          "Description: This csv file contains the study sites area of the sampled 23 fragments of banksia woodlands and their surrounding matrix (1-km buffer radius from the fragment edge) in the Swan Coastal Plain, Western Australia.",
+          "Column headings:",
+          "site: Study site name",
+          "banksia.patch.m2: Area of the banksia woodland fragment (m2)",
+          "cleared.m2: Area within the 1-km buffer area covered by cleared land only (m2)",
+          "pine.m2: Area within the 1-km buffer area covered by pine plantation only (m2)",
+          "banksia.m2: Area within the 1-km buffer area covered by native banksia woodland only (m2)",
+          "total.buffer.area.m2:\tTotal area of the 1-km buffer surrounding the banksia woodland fragment (m2)"
+        ]
+      }
+    }
+  }
+}
