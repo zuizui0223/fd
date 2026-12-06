@@ -1,0 +1,186 @@
+{
+  "status": "verified_successful_job_stdout_case_support_failed",
+  "run_id": 47640517695,
+  "job_id": 146053607230,
+  "head_sha": "cc85847d30224422efb2916d92c95bb1ece31f71",
+  "run_url": "https://github.com/zuizui0223/fd/actions/runs/47640517695",
+  "workflow_conclusion": "success",
+  "artifact": {
+    "id": 15983314307,
+    "name": "costa-deposited-case",
+    "digest_reported_by_github": "sha256:f942973d20f672f339f391dc58eb8b5e40d7491fbb55889117d172e22faf191e",
+    "size_in_bytes": 1594,
+    "zip_bytes_independently_downloaded": false
+  },
+  "result": {
+    "pins": {
+      "doi": "10.5061/dryad.w9ghx3fw9",
+      "version_id": "307957",
+      "version_number": 6,
+      "published_date": "2024-07-26",
+      "metadata_sha256": "87505d0fd00d2136939e4567dbac814ae5de5f37da942543ea22defc2ec72a21",
+      "version_metadata_sha256": "062f6f2de6e82780bebfc5296b9aa2bf1131659f34a45947cd6ce1c30ffd8973",
+      "files_metadata_sha256": "ac540c0d2cbdc926323caebba39d18327f24ea555a92a821f7fe5fed209962e1",
+      "license": "https://spdx.org/licenses/CC0-1.0.html",
+      "archive_sha256": "8358aa73e18cc3f31a3402ede449a56844b6123c5147faf6a7d373a0015d1d40",
+      "archive_bytes": 1644530,
+      "selected_members": {
+        "1_Plant_level.csv": {
+          "bytes": 11557,
+          "sha256": "cbc4b954c84707b20ae6ca74f15f4a4a76569c188e949cbb28f5298e290846b0",
+          "publisher_digest": "cbc4b954c84707b20ae6ca74f15f4a4a76569c188e949cbb28f5298e290846b0",
+          "publisher_digest_type": "sha-256"
+        },
+        "2_Interactions_level.csv": {
+          "bytes": 32784,
+          "sha256": "4f9597b50d548eaad7e9464ed0e3f8f41de0a5943fa0c13e5c75ae4109c1e028",
+          "publisher_digest": "4f9597b50d548eaad7e9464ed0e3f8f41de0a5943fa0c13e5c75ae4109c1e028",
+          "publisher_digest_type": "sha-256"
+        },
+        "README.md": {
+          "bytes": 3460,
+          "sha256": "1c0972ecec56754a713794203a8fc2e0c5d8d689094b72cc284064d8bafdab9c",
+          "publisher_digest": "1c0972ecec56754a713794203a8fc2e0c5d8d689094b72cc284064d8bafdab9c",
+          "publisher_digest_type": "sha-256"
+        }
+      }
+    },
+    "source_audit": {
+      "literal_bird_genus_agreement_rows": 213,
+      "raw_rows": 213,
+      "matched_rows": 211,
+      "raw_recorded_count_sum": 6917,
+      "matched_recorded_count_sum": 6728,
+      "published_target": 6925,
+      "plant_codes": 58,
+      "matched_bird_codes": 22,
+      "binary_links_after_union": 194,
+      "eligible_sites": 5,
+      "site_support": [
+        {
+          "plants": 12,
+          "bird_codes": 5,
+          "binary_links": 38,
+          "eligible": true
+        },
+        {
+          "plants": 4,
+          "bird_codes": 4,
+          "binary_links": 8,
+          "eligible": false
+        },
+        {
+          "plants": 3,
+          "bird_codes": 6,
+          "binary_links": 10,
+          "eligible": false
+        },
+        {
+          "plants": 13,
+          "bird_codes": 8,
+          "binary_links": 29,
+          "eligible": true
+        },
+        {
+          "plants": 3,
+          "bird_codes": 3,
+          "binary_links": 6,
+          "eligible": false
+        },
+        {
+          "plants": 11,
+          "bird_codes": 9,
+          "binary_links": 28,
+          "eligible": true
+        },
+        {
+          "plants": 7,
+          "bird_codes": 11,
+          "binary_links": 27,
+          "eligible": true
+        },
+        {
+          "plants": 2,
+          "bird_codes": 6,
+          "binary_links": 9,
+          "eligible": false
+        },
+        {
+          "plants": 1,
+          "bird_codes": 3,
+          "binary_links": 3,
+          "eligible": false
+        },
+        {
+          "plants": 10,
+          "bird_codes": 8,
+          "binary_links": 36,
+          "eligible": true
+        }
+      ],
+      "species_level_reward_values_agree_with_interaction_rows": 141,
+      "source_rank_correlation": [
+        [
+          0.9999999999999998,
+          0.3339075332984712,
+          0.2505460026454212,
+          -0.043710972346119474
+        ],
+        [
+          0.3339075332984712,
+          1,
+          0.14411393767879666,
+          -0.08025469869882189
+        ],
+        [
+          0.2505460026454212,
+          0.14411393767879663,
+          0.9999999999999998,
+          0.0629671783198499
+        ],
+        [
+          -0.04371097234611948,
+          -0.08025469869882187,
+          0.0629671783198499,
+          1
+        ]
+      ]
+    },
+    "species_disjoint_flow": {
+      "recurring_bird_pair_site_pairs": 52,
+      "below_two_hosts_after_exclusion": 33,
+      "retained_quartets": 19
+    },
+    "genus_disjoint_flow": {
+      "recurring_bird_pair_site_pairs": 52,
+      "below_two_hosts_after_exclusion": 43,
+      "retained_quartets": 9
+    },
+    "original_published_census_reconstruction": "failed_and_preserved",
+    "panels": {
+      "species_disjoint": {
+        "status": "primary_case_support_failed_no_effect",
+        "support": {
+          "quartets": 19,
+          "sites": 5,
+          "site_pairs": 7,
+          "bird_codes": 7,
+          "bird_pair_types": 12,
+          "plant_codes": 46
+        }
+      },
+      "genus_disjoint": {
+        "status": "primary_case_support_failed_no_effect",
+        "support": {
+          "quartets": 9,
+          "sites": 5,
+          "site_pairs": 7,
+          "bird_codes": 6,
+          "bird_pair_types": 6,
+          "plant_codes": 46
+        }
+      }
+    },
+    "scope": "One deposited version and one mountain region, literal documented bird labels and one-to-one plant crosswalk, binary union, static source-level traits, no actual consumption, true absence, causal preference or macro replication."
+  }
+}
