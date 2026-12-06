@@ -1,0 +1,301 @@
+{
+  "status": "verified_successful_job_stdout_aggregate_support_failed",
+  "run_id": 47596173521,
+  "job_id": 145913549525,
+  "head_sha": "e18bb7f98d405d25bba869af2bc2bf705c47ee06",
+  "run_url": "https://github.com/zuizui0223/fd/actions/runs/47596173521",
+  "artifact": {
+    "id": 15964992777,
+    "name": "bee-joint-host",
+    "digest_reported_by_github": "sha256:c0287fe5a426d4fbad72b30013963ba6ac7aeb225f2c380bf25b9bf8112d262a",
+    "size_in_bytes": 2925,
+    "zip_bytes_independently_downloaded": false
+  },
+  "result": {
+    "tree_source": {
+      "tip_count": 4586,
+      "unique_binomials": 4586,
+      "duplicate_binomials": 0,
+      "zero_nonroot_edges": 0,
+      "nonroot_edges": 9170,
+      "branch_length_range": [
+        0.161252,
+        96.089284
+      ],
+      "root_to_tip_range": [
+        119.999992,
+        120.00000200000001
+      ],
+      "tips_with_recognized_family_suffix": 4586,
+      "record_id": 20525240,
+      "metadata_sha256": "102f5171dd0b42c3a44eb6577ee42df9660561cc5a65fc23c253229c8687c1e0",
+      "member": "data/BEE_mat7_fulltree_tplo35_sf20lp.nwk",
+      "member_sha256": "7bd21fe796209e9108baf989ff3bc9f05d127aa64e67bbf8255ade93b0c74525",
+      "member_bytes": 262511,
+      "member_crc32": 249145012,
+      "archive_declared_md5": "md5:4bfd250a66d21c791d0a55db08b5ada6",
+      "source_tree_doi": "10.5061/dryad.80gb5mkw1",
+      "source_copy_doi": "10.5281/zenodo.20525239"
+    },
+    "trait_qc": {
+      "source": {
+        "sha256": "7548836b788ad5c9a3a6eaf382c05646ac2b0be73d889092228a3fba9dea5e0b",
+        "expected_sha256": "7548836b788ad5c9a3a6eaf382c05646ac2b0be73d889092228a3fba9dea5e0b",
+        "bytes": 17279412,
+        "git_blob": "e1cfd2d5c518c2061ec91d1a9e8b64fc7ca69389"
+      },
+      "rows": 59369,
+      "numeric_tubes": 11252,
+      "joint_nonblank_by_field": {
+        "corolla colour": 8926,
+        "petal max. width [cm]": 90,
+        "petal colour": 253,
+        "flower colour": 1840,
+        "flower symmetry": 18,
+        "flower shape": 176
+      },
+      "literal_single_colour_complete": 3334,
+      "accepted_native_frame_complete": 3152,
+      "complete_colour_counts": {
+        "yellow": 947,
+        "white": 956,
+        "purple": 467,
+        "blue": 303,
+        "red": 228,
+        "pink": 126,
+        "green": 41,
+        "orange": 21,
+        "violet": 53,
+        "black": 5,
+        "brown": 5
+      },
+      "complete_tube_bin_counts": {
+        "0": 714,
+        "1": 846,
+        "2": 874,
+        "3": 718
+      },
+      "joint_state_count": 42,
+      "genera": 781,
+      "genera_with_multiple_joint_states": 308
+    },
+    "source_pins": {
+      "plant": {
+        "NHM": {
+          "sha256": "7548836b788ad5c9a3a6eaf382c05646ac2b0be73d889092228a3fba9dea5e0b",
+          "expected_sha256": "7548836b788ad5c9a3a6eaf382c05646ac2b0be73d889092228a3fba9dea5e0b",
+          "bytes": 17279412,
+          "git_blob": "e1cfd2d5c518c2061ec91d1a9e8b64fc7ca69389"
+        },
+        "WCVP": {
+          "sha256": "d32ea2b3a85e489b14e83bcc9eae7274532e1d113753f7be290d4b2dfde573fa",
+          "expected_sha256": "d32ea2b3a85e489b14e83bcc9eae7274532e1d113753f7be290d4b2dfde573fa",
+          "bytes": 88179649,
+          "git_blob": null
+        },
+        "numeric_tubes": 11252,
+        "family_matched": 10685,
+        "native_regions": 318,
+        "native_carrier_species": 10663
+      },
+      "bee": {
+        "source": {
+          "version_id": "229629",
+          "archive_bytes": 101473850,
+          "verified_member_sha256": {
+            "Aggregated_Data.csv": "13db98622515f3db172cf429682f307ce6f7170916d2759f65131932feac8bb2",
+            "Diversity_Env_All.csv": "9c74b779bd11423494583417a17f86b2bb0d058bed41eb409d7dca8e4538d170",
+            "Grid.dbf": "780c3512665737a621720b7ac08c6b8d0b2d8b462fcc7c8f0f064ca8ebca8d6c",
+            "Grid.prj": "da5ba59a3aab0d7f6ee209750f35a3642f308afee1f6313cee3707ef7a62c18b",
+            "Grid.shp": "19a15db3c50fa41e86dd34d40bea8f27dd477595a912bfd1cd25fc8318028f83",
+            "Grid.shx": "63ac00af0d9e8b8bbf3f7c9a98813738ce969c06cf5009760ce4b2af2513e3de"
+          },
+          "extra_pin_source": "publisher file-list job 143391433125, run 46861425048"
+        },
+        "trait_pins": {
+          "archive_sha256": "b6e6b2c0b9f4c348e11185382d3f604610d1aad4181b0088b18a146f6180f782",
+          "dwc_taxon_core_bees_hoverflies.csv": {
+            "sha256": "17e487ecfe775858b786ca0e4e0e60529d5b7adfc670d18bde00d8f2ee193a2c",
+            "encoding": "utf-8-sig"
+          },
+          "dwc_mof_bees_hoverflies.csv": {
+            "sha256": "4c8f13913775483d458ed5e4f7946e6518873ed3b455a209b775bfa9c1cc310d",
+            "encoding": "cp1252"
+          },
+          "trait_metadata.csv": {
+            "sha256": "fae52c364472e36958e49864d509fb3e8c7828aee8b795ae6a4c7ce470292378",
+            "encoding": "utf-8-sig"
+          }
+        },
+        "blocks": 35,
+        "species": 770
+      },
+      "network": {
+        "Interaction_data.csv.gz": {
+          "sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+          "expected_sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+          "bytes": 2374060,
+          "git_blob": "6e639d4af81feee76eefa6804622f8b901c39feb"
+        },
+        "Metadata.csv": {
+          "sha256": "adb396f31e7e7e3257425872b92d56c1051ca05849c6228a39675a71364d4833",
+          "expected_sha256": null,
+          "bytes": 28483,
+          "git_blob": "f9708e2f2b142ab2437a8be9d16e33aaefdef0ed"
+        }
+      },
+      "climate": {
+        "version_id": "229629",
+        "archive_bytes": 101473820,
+        "verified_member_sha256": {
+          "Aggregated_Data.csv": "13db98622515f3db172cf429682f307ce6f7170916d2759f65131932feac8bb2",
+          "Diversity_Env_All.csv": "9c74b779bd11423494583417a17f86b2bb0d058bed41eb409d7dca8e4538d170",
+          "Grid.dbf": "780c3512665737a621720b7ac08c6b8d0b2d8b462fcc7c8f0f064ca8ebca8d6c",
+          "Grid.prj": "da5ba59a3aab0d7f6ee209750f35a3642f308afee1f6313cee3707ef7a62c18b",
+          "Grid.shp": "19a15db3c50fa41e86dd34d40bea8f27dd477595a912bfd1cd25fc8318028f83",
+          "Grid.shx": "63ac00af0d9e8b8bbf3f7c9a98813738ce969c06cf5009760ce4b2af2513e3de"
+        },
+        "extra_pin_source": "publisher file-list job 143391433125, run 46861425048"
+      },
+      "geometry": {
+        "source": {
+          "sha256": "c172bcf6aba20e19477adc60aebf0023068f0175dca8480f0760b090dcf64840",
+          "expected_sha256": null,
+          "bytes": 1846370,
+          "git_blob": "91104e5159e31f88154833a51d3b0d1c9271083f"
+        },
+        "valid_features": 350,
+        "invalid_features_excluded": 19
+      }
+    },
+    "donor_support": {
+      "validation": {
+        "source_link_rows": 391967,
+        "distinct_component_bee_plant_links": 4438,
+        "bee_species": 331,
+        "plant_species": 221,
+        "donor_groups": 15
+      },
+      "strict": {
+        "source_link_rows": 388436,
+        "distinct_component_bee_plant_links": 3798,
+        "bee_species": 313,
+        "plant_species": 211,
+        "donor_groups": 13
+      }
+    },
+    "panels": {
+      "validation": {
+        "status": "support_failed",
+        "parent_support": {
+          "sites": 138,
+          "groups": 10,
+          "studies": 15,
+          "carriers": 121,
+          "genera": 26,
+          "unique_pairs": 736,
+          "pair_rows": 2505
+        },
+        "tree_support": {
+          "sites": 135,
+          "groups": 10,
+          "studies": 15,
+          "carriers": 117,
+          "genera": 25,
+          "unique_pairs": 676,
+          "pair_rows": 2227
+        },
+        "tree_matching": {
+          "exact_family_checked": 117,
+          "missing": 4
+        },
+        "parent_flow": {
+          "parent_sites": 224,
+          "pair_donor_group": 506,
+          "pair_donor_hosts": 275,
+          "site_region_unresolved": 80,
+          "sites_below_three_pairs": 6,
+          "matched_sites": 138,
+          "matched_pair_rows": 2505
+        },
+        "joint_flow": {
+          "parent_sites": 135,
+          "pair_complete_donor_groups": 1008,
+          "pair_complete_hosts": 471,
+          "sites_below_three_pairs": 39,
+          "pair_complete_native_hosts": 9,
+          "matched_sites": 96,
+          "matched_pair_rows": 700
+        },
+        "joint_support": {
+          "sites": 96,
+          "groups": 10,
+          "studies": 14,
+          "carriers": 35,
+          "genera": 10,
+          "unique_pairs": 92,
+          "pair_rows": 700
+        },
+        "species_fraction_of_original_host_panel": 0.2892561983471074,
+        "pair_fraction_of_original_host_panel": 0.125
+      },
+      "validation_excluding_discovery_linked": {
+        "status": "support_failed",
+        "parent_support": {
+          "sites": 134,
+          "groups": 9,
+          "studies": 13,
+          "carriers": 108,
+          "genera": 25,
+          "unique_pairs": 619,
+          "pair_rows": 2308
+        },
+        "tree_support": {
+          "sites": 131,
+          "groups": 9,
+          "studies": 13,
+          "carriers": 105,
+          "genera": 24,
+          "unique_pairs": 572,
+          "pair_rows": 2048
+        },
+        "tree_matching": {
+          "exact_family_checked": 105,
+          "missing": 3
+        },
+        "parent_flow": {
+          "parent_sites": 180,
+          "pair_donor_group": 666,
+          "pair_donor_hosts": 275,
+          "site_region_unresolved": 41,
+          "sites_below_three_pairs": 5,
+          "matched_sites": 134,
+          "matched_pair_rows": 2308
+        },
+        "joint_flow": {
+          "parent_sites": 131,
+          "pair_complete_donor_groups": 1079,
+          "pair_complete_hosts": 418,
+          "sites_below_three_pairs": 54,
+          "pair_complete_native_hosts": 10,
+          "matched_sites": 77,
+          "matched_pair_rows": 489
+        },
+        "joint_support": {
+          "sites": 77,
+          "groups": 9,
+          "studies": 12,
+          "carriers": 30,
+          "genera": 9,
+          "unique_pairs": 70,
+          "pair_rows": 489
+        },
+        "species_fraction_of_original_host_panel": 0.2777777777777778,
+        "pair_fraction_of_original_host_panel": 0.11308562197092084
+      }
+    },
+    "no_function_cognition_causal_or_prospective_transfer_claim": true,
+    "new_label_null_not_run": true,
+    "raw_rows_exported": false
+  }
+}

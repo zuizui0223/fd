@@ -13,3 +13,18 @@ Stack on PR118 to use the exact chronogram and verified receipt; implements the 
 Frozen admission: >=3 pairs per web, original PR118 gate (>=30 webs, 10 components, 50 carriers, 20 genera, 100 pairs), >=70% original PR116 carriers and >=50% original PR116 pairs, >=30 movable webs in >=10 groups, chain agreement <=.025, required predictors vary and full rank. Strict discovery exclusion stays separate even though parent nine groups already fail. No support rescue or alternate trait search. Check source and cohort support before generating fixed-degree references. Do not sample new reduced matrices. No new conditional trait-label randomization in this stage; any later label-reference analysis would be a distinct prospective sensitivity requiring sufficient mobility. No prediction, cognitive mechanism, actual loss, realized replacement, causal or effective pollination claim.
 
 New source analysis registered with executable workflow and synthetic checks. Runner outcome must be inspected separately; no coefficient claimed. Existing source study and manuscript remain unchanged.
+
+## Verified outcome: support failure, 6 December 2026
+
+[Run 47596173521](https://github.com/zuizui0223/fd/actions/runs/47596173521), job 145913549525, completed successfully and reproduced the pinned tree and original source support. The [aggregate receipt](../results/20261203_regional_lineage_shock/bee_joint_host_verified_job_log.json) is from successful job stdout, not independent retrieval of artifact ZIP bytes. The source has 3,334 literal single-colour/tube complete species, of which 3,152 are admitted to the original accepted/native frame; 42 distinct joint states across 781 genera. This does not imply that donor plant records cover these taxa.
+
+| Support | PR116 original | PR118 tree matched | Joint complete traits |
+|---|---:|---:|---:|
+| Webs | 138 | 135 | 96 |
+| Bee species | 121 | 117 | 35 |
+| Bee genera | 26 | 25 | 10 |
+| Distinct pairs | 736 | 676 | 92 |
+| Pair rows | 2,505 | 2,227 | 700 |
+| Provenance components | 10 | 10 | 10 |
+
+The complete-case donor panel retains only 28.93% of original species and 12.50% of original pairs, failing the prespecified 70%/50% coverage and 50-species/20-genera/100-pair gates. Pair-row attrition counters report 1,008 failures of complete-trait donor-component support, 471 of complete host richness and nine of complete native host richness; 39 webs fall below the three-pair gate. Strict exclusion also fails (77 webs, nine groups, 30 species, nine genera, 70 pairs). No coefficients, model scores, new reference draws or biological test outcomes were produced. This is unavailable evidence, NOT a null effect, and not a reason to reduce thresholds or search alternate traits. The original 3,152 species trait frame cannot substitute for actual donor coverage. Reopening the joint-state biological test would require independently improved source coverage, evaluated outcome-blind against the existing gate. Retain PR118's weighting-sensitive donor association and PR120's separate descriptive regional-flora association; no claim of functional equivalence, cognitive mechanism or adaptive replacement. No manuscript/main change.
