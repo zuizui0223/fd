@@ -9,6 +9,7 @@
     ".github/workflows/ag-empirical-intake-20261205.yml",
     ".github/workflows/external-absolute-alignment-geometry.yml",
     ".github/workflows/external-bee-flora-opportunity.yml",
+    ".github/workflows/external-bee-flora-phylogeny.yml",
     ".github/workflows/external-bee-host-opportunity.yml",
     ".github/workflows/external-bee-host-phylogeny.yml",
     ".github/workflows/external-bee-manuscript-bundle.yml",
@@ -145,6 +146,7 @@
     "docs/EXTERNAL_ABSOLUTE_ALIGNMENT_GEOMETRY_20261201.md",
     "docs/EXTERNAL_BEE_EVIDENCE_SYNTHESIS_20261130.md",
     "docs/EXTERNAL_BEE_FLORA_OPPORTUNITY_20261206.md",
+    "docs/EXTERNAL_BEE_FLORA_PHYLOGENY_20261206.md",
     "docs/EXTERNAL_BEE_HOST_OPPORTUNITY_20261206.md",
     "docs/EXTERNAL_BEE_HOST_PHYLOGENY_20261206.md",
     "docs/EXTERNAL_BEE_INTEGRATED_MANUSCRIPT_20261201.md",
@@ -1777,6 +1779,7 @@
     "results/20261203_regional_lineage_shock/ag_american_direct_link_support_verified_job_log.json",
     "results/20261203_regional_lineage_shock/backup_trait_specificity_verified_job_log.json",
     "results/20261203_regional_lineage_shock/bee_flora_opportunity_verified_job_log.json",
+    "results/20261203_regional_lineage_shock/bee_flora_phylogeny_verified_job_log.json",
     "results/20261203_regional_lineage_shock/bee_host_opportunity_verified_job_log.json",
     "results/20261203_regional_lineage_shock/bee_host_phylogeny_verified_job_log.json",
     "results/20261203_regional_lineage_shock/bee_partner_climate_verified_job_log.json",
@@ -1840,6 +1843,7 @@
     "scripts/export_mdd_bat_ranges.R",
     "scripts/external_absolute_alignment_geometry.py",
     "scripts/external_bee_flora_opportunity.py",
+    "scripts/external_bee_flora_phylogeny.py",
     "scripts/external_bee_host_opportunity.py",
     "scripts/external_bee_host_phylogeny.py",
     "scripts/external_bee_partner_climate.py",
@@ -4647,6 +4651,15 @@
       ".github/workflows/external-bee-host-phylogeny.yml",
       "docs/EXTERNAL_BEE_HOST_PHYLOGENY_20261206.md",
       "results/20261203_regional_lineage_shock/bee_host_phylogeny_verified_job_log.json"
+    ]
+  },
+  "external_bee_flora_phylogeny_20261206": {
+    "scope": "Completed external-only matched regional flora and pinned tree sensitivity, successful aggregate receipt. Negative descriptive flora association in both weights, held-out improvement not supported against core, strict support fails; no causal/predictive/function promotion.",
+    "paths": [
+      "scripts/external_bee_flora_phylogeny.py",
+      ".github/workflows/external-bee-flora-phylogeny.yml",
+      "docs/EXTERNAL_BEE_FLORA_PHYLOGENY_20261206.md",
+      "results/20261203_regional_lineage_shock/bee_flora_phylogeny_verified_job_log.json"
     ]
   }
 }
