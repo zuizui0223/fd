@@ -68,7 +68,7 @@ Support counts are shared by E and I within each scope/matching pair. Repeated a
 
 ## S2. Set accounting and pooled record-occurrence accounting
 
-The unrounded identity is R = M + N − M_only. For the primary between-rule contrast, +6.0364 ≈ +3.4840 +4.3558 −1.8035 pp; each printed term is rounded independently. Therefore the +4.36-point absent-from-projection term is included in the +6.04-point total, and the additional donor-record contrast over the projection is +2.5523 pp.
+The unrounded identity is R = M + N − M_only. For the primary between-rule contrast, +6.0364 ≈ +3.4840 +4.3558 −1.8035 pp; each printed term is rounded independently. Therefore the +4.36-point absent-from-projection term is included in the +6.04-point total, and the additional donor-record contrast over the projection is +2.55 pp.
 
 The following is the already archived pooled factorization R = A(R/A), with the symmetric contrast decomposition. A denotes at least one candidate record anywhere in a donor network, not ecological availability measured independently of observation. R/A is a ratio of pooled summaries, not an equal-roster causal or conditional experiment. The terms must not be described as causal mediation.
 

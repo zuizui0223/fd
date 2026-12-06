@@ -86,7 +86,7 @@ A 'new' link is new relative to focal-link projection, not newly evolved, tempor
 
 Exact accounting: observed remote minus mask = new minus mask-only.
 For the joint−morphology CONTRAST: +6.0364 = +3.4840 +4.3558 -1.8035pp.
-Thus +4.36pp is PART OF +6.04pp and must not be added to it as a second benefit. Additional observed-vs-mask contrast is +2.5523pp.
+Thus +4.36pp is PART OF +6.04pp and must not be added to it as a second benefit. Additional observed-vs-mask contrast is +2.55pp.
 
 Candidate-any advantage +15.4750pp is large. Saved pooled symmetric decomposition R=A*(R/A): 'availability' term+4.9211pp and conditional-coverage term+1.1153pp. A is probability of a candidate record, not true ecological availability. Terms are arithmetic, NOT causal mediation or controlled same-roster comparison; broad ranges/recording intensity and niche information are not separated.
 

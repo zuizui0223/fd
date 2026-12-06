@@ -2,6 +2,16 @@
 
 2026年12月6日。既存の統合原稿 v0.16 と、FD PR #125–127の保存済み集計を照合した改訂です。
 
+## 今回の読者向け改訂
+
+PR143の同じv0.18原稿を推敲しました。Results冒頭で、局所Fの−1.95ポイントと遠隔地Uの＋6.04ポイントを主結果として提示しています。Discussionでは「候補2種の利用植物が異なっていても、その和集合が基準種の資源集合を覆えば、基準種に対する記録上の冗長性になる」と明記しました。候補間の相補性・基準種に対する冗長性・実際の機能的補償を区別しています。
+
+主図の順序は維持し、本文末に4図の簡潔な説明文を収録しました。反復の表をTable 1として追加し、一次結果の表はTable 2へ変更しました。ネットワーク・種・来歴群・空間ブロック・反復利用される集計行の数を示し、独立反復の数と混同しないようにしています。＋2.55ポイントの投影対記録差はPR127内の同じ比較から得られる内訳と明記し、PR126からの連続的な処置効果とはしていません。
+
+要旨は本文303語（番号込み308語）、Wordの表示本文は表・文献・主図説明を含めて7,413語です。行番号、ページ番号、本文2行間隔を備えた31ページの著者確認用PDFへ更新しました。開発履歴や実行IDはREADME・補遺に保持しています。補足図S2の“unweighted”は、実際の階層重みを反映する“equal-anchor”へ訂正しました。並行して追加された局所形態比較の3段落、補遺S14・Table S10と元の保存値を保持しています。投影対記録の派生差は、未丸め値からの差2.552362…ポイントに基づいて、本文・補遺を＋2.55ポイントへ統一しました。
+
+現行の[Functional Ecology著者ガイド](https://besjournals.onlinelibrary.wiley.com/hub/journal/13652435/author-guidelines)を2026年12月6日に確認しました。この一式は著者確認用であり、著者・所属・貢献などの投稿用宣言を確定した匿名査読一式ではありません。
+
 ## v0.18で追加した後続結果
 
 PR #125–127の主要数値と図は保持し、後続の保存結果を本文・補遺へ追加しました。
@@ -20,7 +30,7 @@ PR #125–127の主要数値と図は保持し、後続の保存結果を本文�
 
 この違いを「資源利用ニッチの冗長性は、どの基準種・植物集合・地域を対象に評価するかによって変わる」と位置づけました。形態の近さ、地域的な候補種の存在、記録された植物利用、実際の送粉・繁殖への寄与を分けたうえで、最初の三つの関係を論文の中心にしています。
 
-英語タイトルは **Local resource overlap and cross-region link coverage favour different pollinator portfolios** に変更しました。和訳は「局所資源の重なりと地域間のリンクカバーでは、適した送粉者の組合せが異なる」です。
+英語タイトルは **Local resource overlap and cross-region link coverage favour different pollinator pairs** に変更しました。和訳は「局所資源の重なりと地域間のリンクカバーでは、適した送粉者の組合せが異なる」です。
 
 ## 1. 新しいResultsの構成
 
@@ -128,6 +138,7 @@ PR #125–127の主要数値と図は保持し、後続の保存結果を本文�
 - [PR127：遠隔地記録リンクの保存結果](https://github.com/zuizui0223/fd/blob/a0748e666fa0f554491307b54b5eee85b03e5abf/results/20261203_regional_lineage_shock/resource_niche_remote_link_transfer_verified_job_log.json)
 - [Adaptive-gain：訂正後の植物側ペア共分散](https://github.com/zuizui0223/adaptive-gain/blob/f6442b1aefca3c18f9966f5565ccb92d82fdb371/results/20261203_regional_lineage_shock/pair_covariance_verified_job_log.json)
 - [照合した統合原稿v0.16](https://github.com/zuizui0223/fd/blob/a0748e666fa0f554491307b54b5eee85b03e5abf/docs/FD_ADAPTIVE_GAIN_GEOGRAPHIC_COMPLEMENTARITY_DRAFT_20261204.md)
+
 
 ## 局所形態比較の本文・補遺への統合（同日追加改訂）
 

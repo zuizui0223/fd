@@ -147,7 +147,7 @@ def setup_document():
         style = d.styles[name]
         set_style_font(style, size, bold)
         pf = style.paragraph_format
-        pf.line_spacing = 1.1
+        pf.line_spacing = 2.0
         pf.space_before = Pt(0)
         pf.space_after = Pt(6)
         pf.widow_control = True
@@ -178,8 +178,14 @@ def setup_document():
     run.append(t)
     field.append(run)
     p._p.append(field)
-    d.core_properties.title = "Local resource overlap and cross-region link coverage favour different pollinator portfolios"
-    d.core_properties.subject = "FD and Adaptive-gain integrated ecological manuscript, v0.18"
+    line_numbers = OxmlElement("w:lnNumType")
+    line_numbers.set(qn("w:countBy"), "5")
+    line_numbers.set(qn("w:start"), "1")
+    line_numbers.set(qn("w:restart"), "continuous")
+    line_numbers.set(qn("w:distance"), "180")
+    s._sectPr.insert_element_before(line_numbers, "w:pgNumType", "w:cols", "w:formProt", "w:vAlign", "w:noEndnote", "w:titlePg", "w:textDirection", "w:bidi", "w:rtlGutter", "w:docGrid", "w:printerSettings")
+    d.core_properties.title = "Local resource overlap and cross-region link coverage favour different pollinator pairs"
+    d.core_properties.subject = "Integrated ecological manuscript, v0.18 editorial revision"
     d.core_properties.author = ""
     d.core_properties.last_modified_by = ""
     d.core_properties.comments = "Editable export from the accompanying versioned Markdown manuscript."
@@ -211,7 +217,12 @@ def add_table(d, rows, refs, expected):
     table = d.add_table(rows=1, cols=ncols)
     table.alignment = WD_TABLE_ALIGNMENT.CENTER
     table.autofit = False
-    widths = [2.3, 1.15, 1.1, .95, 1.0] if ncols == 5 else [6.5 / ncols] * ncols
+    if ncols == 5:
+        widths = [2.3, 1.15, 1.1, .95, 1.0]
+    elif ncols == 3:
+        widths = [1.6, 2.1, 2.8]
+    else:
+        widths = [6.5 / ncols] * ncols
     for col, width in zip(table.columns, widths):
         col.width = Inches(width)
     borders = OxmlElement("w:tblBorders")
@@ -233,10 +244,10 @@ def add_table(d, rows, refs, expected):
             c.width = Inches(widths[j])
             cell_options(c, i == 0, "E9EEF2" if i == 0 else ("F7F9FA" if i % 2 == 0 else None))
             p = c.paragraphs[0]
-            p.paragraph_format.line_spacing = 1.05
+            p.paragraph_format.line_spacing = 1.5
             p.paragraph_format.space_after = Pt(0)
             p.paragraph_format.keep_with_next = i == 0
-            p.alignment = WD_ALIGN_PARAGRAPH.RIGHT if j >= 2 else WD_ALIGN_PARAGRAPH.LEFT
+            p.alignment = WD_ALIGN_PARAGRAPH.RIGHT if ncols == 5 and j >= 2 else WD_ALIGN_PARAGRAPH.LEFT
             expected.append(add_text(p, text, refs, 11, i == 0))
 
 
@@ -281,7 +292,7 @@ def main():
         if m:
             p = d.add_paragraph(style="List Bullet" if m[1] else "List Number")
             if section_heading in ("References", "Archived evidence links"):
-                p.paragraph_format.line_spacing = 1.0
+                p.paragraph_format.line_spacing = 2.0
                 p.paragraph_format.space_after = Pt(0)
             expected.append(add_text(p, m[3], refs))
             i += 1
@@ -316,12 +327,16 @@ def main():
         "source": str(source), "output": str(target),
         "source_sha256": hashlib.sha256(raw.encode()).hexdigest(),
         "source_whitespace_word_count": len(raw.split()),
+        "visible_whitespace_word_count": sum(len(block.split()) for block in actual),
         "visible_blocks_verified": len(actual),
         "distinct_external_links": len(relationships),
         "native_hyperlink_instances": len(d.element.xpath(".//w:hyperlink")),
         "table_count": len(d.tables),
         "table_shape": [[len(t.rows), len(t.columns)] for t in d.tables],
         "native_page_field": True,
+        "native_continuous_line_numbers": {"increment": 5, "start": 1},
+        "body_line_spacing": 2.0,
+        "table_line_spacing": 1.5,
         "font_declared": FONT,
         "render_font_note": "Times New Roman is unavailable in the runtime; LibreOffice uses Liberation Serif as its metrically compatible substitute.",
         "content_check": "Exact visible-text equality against parsed source blocks, including all table cells and hyperlink labels.",

@@ -19,3 +19,7 @@ The focused local-morphology integration adds short Methods, Results and Discuss
 - [Complete supporting information](manuscript_v0_18_20261206/FD_AG_supporting_information_v0_18.md), [Japanese revision notes](manuscript_v0_18_20261206/FD_AG_revision_notes_ja.md) and [source manifest](manuscript_v0_18_20261206/audit/post127_source_manifest.json).
 
 The review branch is based on PR127's receipt head and targets that branch, keeping the manuscript change separate from the unmerged analysis stack. Only reviewed documentation artifacts and explicit ownership-path entries are added. Empirical source scripts and workflows at their canonical paths are unchanged. Successful ecological analyses were not rerun. The separate Adaptive-gain mathematical manuscript is outside this revision.
+
+## Reader-facing editorial revision
+
+The same v0.18 manuscript now foregrounds the primary F/U ranking contrast, includes the explicit observational replication table and concise main figure legends, and explains anchor-relative redundancy arising from complementary candidate repertoires. The 31-page review PDF has continuous line numbers and double-spaced body text. All numerical figures, source tables and successful analyses remain unchanged. Detailed editorial and formatting checks are in the package README and audit/v018_editorial_review.md.
