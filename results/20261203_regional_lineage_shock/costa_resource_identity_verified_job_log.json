@@ -1,0 +1,383 @@
+{
+  "status": "verified_successful_job_stdout_identity_diagnostic_only",
+  "run_id": 47639682957,
+  "job_id": 146050968173,
+  "head_sha": "787ec488af1321a57e40e2a52c7f657c9e462382",
+  "run_url": "https://github.com/zuizui0223/fd/actions/runs/47639682957",
+  "artifact": {
+    "id": 15982957904,
+    "name": "costa-resource-identity-audit",
+    "digest_reported_by_github": "sha256:2b4e3c56e0e05ef722c9196d6fa9f1e26f46612fc671f9899be1d569e5416920",
+    "size_in_bytes": 2075,
+    "zip_bytes_independently_downloaded": false
+  },
+  "result": {
+    "pins": {
+      "doi": "10.5061/dryad.w9ghx3fw9",
+      "version_id": "307957",
+      "version_number": 6,
+      "published_date": "2024-07-26",
+      "metadata_sha256": "87505d0fd00d2136939e4567dbac814ae5de5f37da942543ea22defc2ec72a21",
+      "version_metadata_sha256": "062f6f2de6e82780bebfc5296b9aa2bf1131659f34a45947cd6ce1c30ffd8973",
+      "files_metadata_sha256": "ac540c0d2cbdc926323caebba39d18327f24ea555a92a821f7fe5fed209962e1",
+      "license": "https://spdx.org/licenses/CC0-1.0.html",
+      "archive_sha256": "f312ce23ebcac7c8703af7bbeb00a2d85d4a093e6c79ca393e42c248d350d99e",
+      "archive_bytes": 1644520,
+      "selected_members": {
+        "1_Plant_level.csv": {
+          "bytes": 11557,
+          "sha256": "cbc4b954c84707b20ae6ca74f15f4a4a76569c188e949cbb28f5298e290846b0",
+          "publisher_digest": "cbc4b954c84707b20ae6ca74f15f4a4a76569c188e949cbb28f5298e290846b0",
+          "publisher_digest_type": "sha-256"
+        },
+        "2_Interactions_level.csv": {
+          "bytes": 32784,
+          "sha256": "4f9597b50d548eaad7e9464ed0e3f8f41de0a5943fa0c13e5c75ae4109c1e028",
+          "publisher_digest": "4f9597b50d548eaad7e9464ed0e3f8f41de0a5943fa0c13e5c75ae4109c1e028",
+          "publisher_digest_type": "sha-256"
+        },
+        "README.md": {
+          "bytes": 3460,
+          "sha256": "1c0972ecec56754a713794203a8fc2e0c5d8d689094b72cc284064d8bafdab9c",
+          "publisher_digest": "1c0972ecec56754a713794203a8fc2e0c5d8d689094b72cc284064d8bafdab9c",
+          "publisher_digest_type": "sha-256"
+        }
+      }
+    },
+    "audit": {
+      "raw_census": {
+        "interaction_rows": 213,
+        "positive_integer_visits_all_rows": 6917,
+        "complete_literal_identity_rows": 213,
+        "visits_complete_literal_identities": 6917,
+        "literal_plants": 59,
+        "literal_birds": 22,
+        "literal_sites": 10,
+        "duplicate_literal_key_rows": 34,
+        "positive_finite_effort_rows": 213
+      },
+      "identity_profiles": {
+        "plant_table": {
+          "rows": 58,
+          "nonempty": 58,
+          "literal_unique": 58,
+          "unique_label_shapes": {
+            "Aa_a": 58
+          },
+          "rule_counts": {
+            "literal": {
+              "accepted_rows": 58,
+              "unique_keys": 58
+            },
+            "case_whitespace": {
+              "accepted_rows": 58,
+              "unique_keys": 58
+            },
+            "exact_binomial": {
+              "accepted_rows": 0,
+              "unique_keys": 0
+            },
+            "underscore_binomial": {
+              "accepted_rows": 58,
+              "unique_keys": 58
+            },
+            "underscore_dot_binomial": {
+              "accepted_rows": 58,
+              "unique_keys": 58
+            }
+          }
+        },
+        "interaction_plant": {
+          "rows": 213,
+          "nonempty": 213,
+          "literal_unique": 59,
+          "unique_label_shapes": {
+            "Aa.a": 59
+          },
+          "rule_counts": {
+            "literal": {
+              "accepted_rows": 213,
+              "unique_keys": 59
+            },
+            "case_whitespace": {
+              "accepted_rows": 213,
+              "unique_keys": 59
+            },
+            "exact_binomial": {
+              "accepted_rows": 0,
+              "unique_keys": 0
+            },
+            "underscore_binomial": {
+              "accepted_rows": 0,
+              "unique_keys": 0
+            },
+            "underscore_dot_binomial": {
+              "accepted_rows": 211,
+              "unique_keys": 58
+            }
+          }
+        },
+        "interaction_bird": {
+          "rows": 213,
+          "nonempty": 213,
+          "literal_unique": 22,
+          "unique_label_shapes": {
+            "Aa,a": 22
+          },
+          "rule_counts": {
+            "literal": {
+              "accepted_rows": 213,
+              "unique_keys": 22
+            },
+            "case_whitespace": {
+              "accepted_rows": 213,
+              "unique_keys": 22
+            },
+            "exact_binomial": {
+              "accepted_rows": 0,
+              "unique_keys": 0
+            },
+            "underscore_binomial": {
+              "accepted_rows": 0,
+              "unique_keys": 0
+            },
+            "underscore_dot_binomial": {
+              "accepted_rows": 0,
+              "unique_keys": 0
+            }
+          }
+        },
+        "plant_genus": {
+          "rows": 213,
+          "nonempty": 213,
+          "literal_unique": 42,
+          "unique_label_shapes": {
+            "Aa": 42
+          },
+          "rule_counts": {
+            "literal": {
+              "accepted_rows": 213,
+              "unique_keys": 42
+            },
+            "case_whitespace": {
+              "accepted_rows": 213,
+              "unique_keys": 42
+            },
+            "exact_binomial": {
+              "accepted_rows": 0,
+              "unique_keys": 0
+            },
+            "underscore_binomial": {
+              "accepted_rows": 0,
+              "unique_keys": 0
+            },
+            "underscore_dot_binomial": {
+              "accepted_rows": 0,
+              "unique_keys": 0
+            }
+          }
+        },
+        "bird_genus": {
+          "rows": 213,
+          "nonempty": 213,
+          "literal_unique": 19,
+          "unique_label_shapes": {
+            "Aa": 19
+          },
+          "rule_counts": {
+            "literal": {
+              "accepted_rows": 213,
+              "unique_keys": 19
+            },
+            "case_whitespace": {
+              "accepted_rows": 213,
+              "unique_keys": 19
+            },
+            "exact_binomial": {
+              "accepted_rows": 0,
+              "unique_keys": 0
+            },
+            "underscore_binomial": {
+              "accepted_rows": 0,
+              "unique_keys": 0
+            },
+            "underscore_dot_binomial": {
+              "accepted_rows": 0,
+              "unique_keys": 0
+            }
+          }
+        },
+        "site": {
+          "rows": 213,
+          "nonempty": 213,
+          "literal_unique": 10,
+          "unique_label_shapes": {
+            "A": 10
+          },
+          "rule_counts": {
+            "literal": {
+              "accepted_rows": 213,
+              "unique_keys": 10
+            },
+            "case_whitespace": {
+              "accepted_rows": 213,
+              "unique_keys": 10
+            },
+            "exact_binomial": {
+              "accepted_rows": 0,
+              "unique_keys": 0
+            },
+            "underscore_binomial": {
+              "accepted_rows": 0,
+              "unique_keys": 0
+            },
+            "underscore_dot_binomial": {
+              "accepted_rows": 0,
+              "unique_keys": 0
+            }
+          }
+        }
+      },
+      "formatting_only_diagnostics": {
+        "literal": {
+          "plant_crosswalk": {
+            "plant_table_keys": 58,
+            "interaction_keys": 59,
+            "shared_keys": 0,
+            "unambiguous_shared_keys": 0,
+            "plant_colliding_keys": 0,
+            "interaction_colliding_keys": 0,
+            "interaction_unmatched_keys": 59,
+            "plant_unmatched_keys": 58
+          },
+          "unambiguous_plant_matched_rows": 0,
+          "unambiguous_plant_matched_visits": 0
+        },
+        "case_whitespace": {
+          "plant_crosswalk": {
+            "plant_table_keys": 58,
+            "interaction_keys": 59,
+            "shared_keys": 0,
+            "unambiguous_shared_keys": 0,
+            "plant_colliding_keys": 0,
+            "interaction_colliding_keys": 0,
+            "interaction_unmatched_keys": 59,
+            "plant_unmatched_keys": 58
+          },
+          "unambiguous_plant_matched_rows": 0,
+          "unambiguous_plant_matched_visits": 0
+        },
+        "exact_binomial": {
+          "plant_crosswalk": {
+            "plant_table_keys": 0,
+            "interaction_keys": 0,
+            "shared_keys": 0,
+            "unambiguous_shared_keys": 0,
+            "plant_colliding_keys": 0,
+            "interaction_colliding_keys": 0,
+            "interaction_unmatched_keys": 0,
+            "plant_unmatched_keys": 0
+          },
+          "plant_genus_agreement": {
+            "comparable_rows": 0,
+            "agree_rows": 0,
+            "distinct_keys": 0,
+            "conflicting_keys": 0
+          },
+          "bird_genus_agreement": {
+            "comparable_rows": 0,
+            "agree_rows": 0,
+            "distinct_keys": 0,
+            "conflicting_keys": 0
+          },
+          "unambiguous_plant_matched_rows": 0,
+          "unambiguous_plant_matched_visits": 0
+        },
+        "underscore_binomial": {
+          "plant_crosswalk": {
+            "plant_table_keys": 58,
+            "interaction_keys": 0,
+            "shared_keys": 0,
+            "unambiguous_shared_keys": 0,
+            "plant_colliding_keys": 0,
+            "interaction_colliding_keys": 0,
+            "interaction_unmatched_keys": 0,
+            "plant_unmatched_keys": 58
+          },
+          "plant_genus_agreement": {
+            "comparable_rows": 0,
+            "agree_rows": 0,
+            "distinct_keys": 0,
+            "conflicting_keys": 0
+          },
+          "bird_genus_agreement": {
+            "comparable_rows": 0,
+            "agree_rows": 0,
+            "distinct_keys": 0,
+            "conflicting_keys": 0
+          },
+          "unambiguous_plant_matched_rows": 0,
+          "unambiguous_plant_matched_visits": 0
+        },
+        "underscore_dot_binomial": {
+          "plant_crosswalk": {
+            "plant_table_keys": 58,
+            "interaction_keys": 58,
+            "shared_keys": 58,
+            "unambiguous_shared_keys": 58,
+            "plant_colliding_keys": 0,
+            "interaction_colliding_keys": 0,
+            "interaction_unmatched_keys": 0,
+            "plant_unmatched_keys": 0
+          },
+          "plant_genus_agreement": {
+            "comparable_rows": 211,
+            "agree_rows": 211,
+            "distinct_keys": 58,
+            "conflicting_keys": 0
+          },
+          "bird_genus_agreement": {
+            "comparable_rows": 0,
+            "agree_rows": 0,
+            "distinct_keys": 0,
+            "conflicting_keys": 0
+          },
+          "unambiguous_plant_matched_rows": 211,
+          "unambiguous_plant_matched_visits": 6728
+        }
+      },
+      "original_target": {
+        "plants": 59,
+        "birds": 22,
+        "sites": 10,
+        "visits": 6925
+      },
+      "raw_count_matches_target": {
+        "plants": true,
+        "birds": true,
+        "sites": true,
+        "visits": false
+      }
+    },
+    "readme": {
+      "bytes": 3460,
+      "sha256": "1c0972ecec56754a713794203a8fc2e0c5d8d689094b72cc284064d8bafdab9c",
+      "documented_column_definition_lines": [
+        "# Species morphology better predicts plant-hummingbird interactions across elevations than nectar traits",
+        "3. Interactions.level.R: This script analyzes the relative importance of species morphology and nectar traits in shaping plant-hummingbird interactions across elevations.",
+        "* “Concent” : nectar concentration in °Brix",
+        "* “sugarmass” : nectar concentration in grams of sugar",
+        "* “Fl_length”: corolla length in millimeters",
+        "* “Fl_opening”:corolla opening in millimeters",
+        "* “plant_revised_name”: plant species",
+        "* “Genus_h”: hummingbird genus",
+        "* “hummingbird”: hummingbird species",
+        "* “NoInterac”: number of interactions between a hummingbird species and a plant species at a given site",
+        "* “Sampling.hours”: Number of hours that the cameras filmed the plant species at a given site",
+        "* “Concent”: nectar concentration in °Brix"
+      ]
+    },
+    "status": "identity_diagnostic_only",
+    "scope": "No taxonomic crosswalk admitted, no niche score, no original census gate change. Literal counts and fixed formatting-only audit, not proof of species identity."
+  }
+}
