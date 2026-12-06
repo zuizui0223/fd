@@ -18,6 +18,7 @@
     ".github/workflows/external-bee-partner-climate.yml",
     ".github/workflows/external-bee-reciprocal-identity.yml",
     ".github/workflows/external-cantwell-temporal-backup.yml",
+    ".github/workflows/external-costa-resource-identity-audit.yml",
     ".github/workflows/external-db-boundary.yml",
     ".github/workflows/external-dopi-registry-repair.yml",
     ".github/workflows/external-dopi-source-audit.yml",
@@ -168,6 +169,7 @@
     "docs/EXTERNAL_BEE_RECIPROCAL_ALIGNMENT_IDENTITY_20261201.md",
     "docs/EXTERNAL_BEE_SIZE_MANUSCRIPT_EVIDENCE_20261128.md",
     "docs/EXTERNAL_BEE_SIZE_MANUSCRIPT_RESULTS_20261129.md",
+    "docs/EXTERNAL_COSTA_RESOURCE_IDENTITY_AUDIT_20261206.md",
     "docs/EXTERNAL_DOPI_REGISTRY_REPAIR_20261202.md",
     "docs/EXTERNAL_DOPI_SOURCE_AUDIT_20261202.md",
     "docs/EXTERNAL_EMLN_SPATIAL_AUDIT_20261128.md",
@@ -1811,6 +1813,7 @@
     "results/20261203_regional_lineage_shock/cantwell_temporal_backup_source_gate_verified_job_log.json",
     "results/20261203_regional_lineage_shock/cantwell_temporal_backup_verified_job_log.json",
     "results/20261203_regional_lineage_shock/continuous_exclusive_distance_verified_job_log.json",
+    "results/20261203_regional_lineage_shock/costa_resource_identity_verified_job_log.json",
     "results/20261203_regional_lineage_shock/exact_state_retention_verified_job_log.json",
     "results/20261203_regional_lineage_shock/fixed_geographic_portfolio_verified_job_log.json",
     "results/20261203_regional_lineage_shock/floral_resource_niche_alignment_verified_job_log.json",
@@ -1888,6 +1891,7 @@
     "scripts/external_bee_multitrait_resource_niche.py",
     "scripts/external_bee_partner_climate.py",
     "scripts/external_cantwell_temporal_backup.py",
+    "scripts/external_costa_resource_identity_audit.py",
     "scripts/external_dopi_registry_repair.py",
     "scripts/external_dopi_source_audit.py",
     "scripts/external_emln_spatial_audit.py",
@@ -4820,6 +4824,15 @@
       ".github/workflows/external-measured-resource-temporal-alignment.yml",
       "results/20261203_regional_lineage_shock/measured_resource_villavicencio_temporal_verified_job_log.json",
       "results/20261203_regional_lineage_shock/measured_resource_costa_rica_temporal_verified_job_log.json"
+    ]
+  },
+  "external_costa_resource_identity_audit_20261206": {
+    "scope": "Completed source-only pinned Costa Rica identity diagnostic; delimiter crosswalk 58 plant keys, raw count target mismatch and bird identity unresolved, no biological effect or admission.",
+    "paths": [
+      "scripts/external_costa_resource_identity_audit.py",
+      "docs/EXTERNAL_COSTA_RESOURCE_IDENTITY_AUDIT_20261206.md",
+      ".github/workflows/external-costa-resource-identity-audit.yml",
+      "results/20261203_regional_lineage_shock/costa_resource_identity_verified_job_log.json"
     ]
   }
 }
