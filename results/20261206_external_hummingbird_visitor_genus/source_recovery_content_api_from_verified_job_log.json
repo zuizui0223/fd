@@ -1,0 +1,155 @@
+{
+  "receipt": {
+    "verified_from": "Completed GitHub Actions job log, job-step API and artifact metadata API. Artifact ZIP bytes were not independently downloaded.",
+    "run_url": "https://github.com/zuizui0223/fd/actions/runs/47648994488",
+    "run_id": 47648994488,
+    "job_id": 146080457341,
+    "head_sha": "c226ad62711bc4875aff628ff25d6ffce1f8f3c1",
+    "event": "push",
+    "run_number": 3,
+    "run_conclusion": "failure",
+    "source_boundary_allowed_paths": 2056,
+    "source_boundary_passed": true,
+    "statistic_self_test_passed": true,
+    "source_recovery_self_test_passed": true,
+    "acquisition_exit_code": 2,
+    "analysis_step": "skipped",
+    "parent_baseline_replayed": false,
+    "bird_genus_support_census_calculated": false,
+    "biological_effect_estimated": false,
+    "successful_files": 0,
+    "attempted_files": 4,
+    "previous_attempts": {
+      "run_ids": [
+        47644496802,
+        47644854119
+      ],
+      "receipt_path": "results/20261206_external_hummingbird_visitor_genus/source_failure_verified_job_log.json",
+      "preserved_unchanged": true
+    },
+    "artifact": {
+      "id": 15987368079,
+      "name": "external-hummingbird-visitor-genus",
+      "size_in_bytes": 1103,
+      "digest": "sha256:a15e00ed17d26cb0ed7e935122ede43c050c48d7169e0fcfaef3ab267c9f122c",
+      "uploaded_files": [
+        "hummingbird_source_recovery.json"
+      ],
+      "raw_source_files_uploaded": false
+    },
+    "interpretation": "All four fixed original API-content acquisitions timed out. No ecological null, zero residual, absent trait function or bird-versus-bee difference follows."
+  },
+  "source_recovery": {
+    "schema": "fd.hummingbird.original-source-recovery.v1",
+    "record_id": 16760450,
+    "source_doi": "10.5281/zenodo.16760450",
+    "started_at": "2026-12-06T12:23:52.935+00:00",
+    "finished_at": "2026-12-06T12:26:54.146+00:00",
+    "source_only": true,
+    "no_biological_estimation": true,
+    "timeout_seconds_per_attempt": 45,
+    "maximum_bytes_per_file": 5000000,
+    "manifest_filename": "verified_source_manifest.json",
+    "all_sources_verified": false,
+    "files": {
+      "1_networks.zip": {
+        "filename": "1_networks.zip",
+        "url": "https://zenodo.org/api/records/16760450/files/1_networks.zip/content",
+        "response_url": null,
+        "https_redirects": [],
+        "started_at": "2026-12-06T12:23:52.935+00:00",
+        "finished_at": "2026-12-06T12:24:38.248+00:00",
+        "attempts": 1,
+        "http_status": null,
+        "expected": {
+          "bytes": 101750,
+          "md5": "800e55de91b56938a9184af0a766e7b3",
+          "sha256": "18a7a5e42d0dfe0a32858bdd4569d7bb3b66b0567249f8ec51aa565584a55622"
+        },
+        "bytes": null,
+        "md5": null,
+        "sha256": null,
+        "success": false,
+        "error": {
+          "type": "TimeoutError",
+          "http_status": null,
+          "message": "The read operation timed out"
+        }
+      },
+      "hummingbirdTraits.csv": {
+        "filename": "hummingbirdTraits.csv",
+        "url": "https://zenodo.org/api/records/16760450/files/hummingbirdTraits.csv/content",
+        "response_url": null,
+        "https_redirects": [],
+        "started_at": "2026-12-06T12:24:38.249+00:00",
+        "finished_at": "2026-12-06T12:25:23.546+00:00",
+        "attempts": 1,
+        "http_status": null,
+        "expected": {
+          "bytes": 12974,
+          "md5": "a7f485c593447d69d2d334e0e5e1abe1",
+          "sha256": "f9137be677f9496ca68c27b625ad310eda02da1ccb43aadba7107e674378ebdc"
+        },
+        "bytes": null,
+        "md5": null,
+        "sha256": null,
+        "success": false,
+        "error": {
+          "type": "TimeoutError",
+          "http_status": null,
+          "message": "The read operation timed out"
+        }
+      },
+      "networkMetadata.csv": {
+        "filename": "networkMetadata.csv",
+        "url": "https://zenodo.org/api/records/16760450/files/networkMetadata.csv/content",
+        "response_url": null,
+        "https_redirects": [],
+        "started_at": "2026-12-06T12:25:23.546+00:00",
+        "finished_at": "2026-12-06T12:26:08.842+00:00",
+        "attempts": 1,
+        "http_status": null,
+        "expected": {
+          "bytes": 10314,
+          "md5": "f89b94f202a5e2f3fbd1236998466b05",
+          "sha256": "80e4c572de8ddb6110dbb3789e956fe69d991f07d8d3142b9bef6dc4b3617359"
+        },
+        "bytes": null,
+        "md5": null,
+        "sha256": null,
+        "success": false,
+        "error": {
+          "type": "TimeoutError",
+          "http_status": null,
+          "message": "The read operation timed out"
+        }
+      },
+      "plantTraitsIntroduced.csv": {
+        "filename": "plantTraitsIntroduced.csv",
+        "url": "https://zenodo.org/api/records/16760450/files/plantTraitsIntroduced.csv/content",
+        "response_url": null,
+        "https_redirects": [],
+        "started_at": "2026-12-06T12:26:08.843+00:00",
+        "finished_at": "2026-12-06T12:26:54.146+00:00",
+        "attempts": 1,
+        "http_status": null,
+        "expected": {
+          "bytes": 108910,
+          "md5": "d701edcb13956e51002efc3bc4e5706c",
+          "sha256": "593c59de8e6a5bb365935fb3bb7fe0cf35fb8364e7a4b375fc91e4188d181991"
+        },
+        "bytes": null,
+        "md5": null,
+        "sha256": null,
+        "success": false,
+        "error": {
+          "type": "TimeoutError",
+          "http_status": null,
+          "message": "The read operation timed out"
+        }
+      }
+    },
+    "attempted_files": 4,
+    "verified_files": 0
+  }
+}

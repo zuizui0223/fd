@@ -8,23 +8,37 @@
       ".github/workflows/external-hummingbird-visitor-genus.yml",
       "docs/EXTERNAL_HUMMINGBIRD_VISITOR_GENUS_20261206.md",
       "results/20261206_external_hummingbird_visitor_genus/source_failure_verified_job_log.json",
-      "scripts/external_hummingbird_source_recovery.py"
+      "scripts/external_hummingbird_source_recovery.py",
+      "results/20261206_external_hummingbird_visitor_genus/source_recovery_content_api_from_verified_job_log.json"
     ],
     "execution": {
-      "run_id": 47644496802,
-      "job_id": 146066189817,
-      "status": "original_source_http_504_before_effect",
-      "empirical_effect_estimated": false
+      "run_id": 47648994488,
+      "job_id": 146080457341,
+      "head_sha": "c226ad62711bc4875aff628ff25d6ffce1f8f3c1",
+      "status": "same_record_content_api_all_four_read_timeouts_before_analysis",
+      "empirical_effect_estimated": false,
+      "analysis_step": "skipped",
+      "artifact_id": 15987368079,
+      "previous_run_ids_preserved": [
+        47644496802,
+        47644854119
+      ]
     },
     "source_recovery": {
-      "status": "bounded_same_record_content_api_attempt_prepared",
+      "status": "completed_all_four_read_timeouts_zero_verified_files",
       "source_doi": "10.5281/zenodo.16760450",
       "integrity": "original byte count, MD5 and SHA256 all required",
       "raw_sources_saved_to_repository": false,
       "biological_estimate_before_recovery": false,
       "endpoint_and_support_unchanged": true,
       "one_retrieval_attempt_per_original_file": true,
-      "standard_https_redirects_allowed_and_recorded": true
+      "standard_https_redirects_allowed_and_recorded": true,
+      "run_id": 47648994488,
+      "job_id": 146080457341,
+      "attempted_files": 4,
+      "verified_files": 0,
+      "workflow_trigger": "workflow_dispatch_only",
+      "receipt_path": "results/20261206_external_hummingbird_visitor_genus/source_recovery_content_api_from_verified_job_log.json"
     }
   },
   "contract": "fd_source_first_20261128",
@@ -1847,6 +1861,7 @@
     "results/20261205_ag_migration/stage163_cognition_from_verified_job_log.json",
     "results/20261205_ag_migration/stage164_joint_repertoire_from_verified_job_log.json",
     "results/20261206_external_hummingbird_visitor_genus/source_failure_verified_job_log.json",
+    "results/20261206_external_hummingbird_visitor_genus/source_recovery_content_api_from_verified_job_log.json",
     "scripts/audit_mdd_bat_diet_metadata.py",
     "scripts/backup_trait_specificity.py",
     "scripts/bat_mdd_synonym_audit.py",

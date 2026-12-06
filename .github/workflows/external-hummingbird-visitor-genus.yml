@@ -1,22 +1,10 @@
 name: External hummingbird bird-genus-conditioned dispersion
 on:
   workflow_dispatch:
-  push:
-    branches:
-      - analysis/external-hummingbird-visitor-genus-20261206
-    paths:
-      - scripts/external_hummingbird_source_recovery.py
-      - scripts/external_hummingbird_visitor_genus.py
-      - .github/workflows/external-hummingbird-visitor-genus.yml
 permissions:
   contents: read
 jobs:
   external:
-    if: >-
-      github.event_name == 'workflow_dispatch' ||
-      (github.event_name == 'push' &&
-       github.ref == 'refs/heads/analysis/external-hummingbird-visitor-genus-20261206' &&
-       github.event.head_commit.message == 'Run one pinned hummingbird source recovery [fd-hummingbird-source-recovery-20261206]')
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
