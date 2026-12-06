@@ -13,7 +13,7 @@ This protocol is committed before the new bird-genus outcome is calculated. The 
 
 Base: FD commit 9df4a26a475a5e4be833bc6633346dd6242a894c.
 
-Use only the four original Zenodo record 16760450 files through the existing source loader. Verify its publisher MD5 and the original SHA256 pins:
+Use only the four original Zenodo record 16760450 files through the existing source loader or the bounded same-record content-API recovery described below. Verify the publisher MD5 and the original SHA256 pins:
 
 | File | SHA256 |
 |---|---|
@@ -87,4 +87,16 @@ Immutable existing sources: [bee reciprocal](https://github.com/zuizui0223/fd/bl
 
 The receipt-only PR update automatically started run [47644854119](https://github.com/zuizui0223/fd/actions/runs/47644854119), job 146067316606, because GitHub evaluates the workflow path filter against the full PR difference, not only the latest commit. That attempt also passed the self-test and the 2,055-path ownership screen, then failed with the same HTTP 504 before source preparation or any biological estimate. It produced no artifact. Both attempts are preserved in the receipt; neither yielded a result to select between.
 
-Commit [9489cea](https://github.com/zuizui0223/fd/commit/9489cea9d9c1ae59e61e7b1e3cc695b2c0d1a7d8) removes the automatic pull-request trigger and leaves manual dispatch only. The commit started only the ownership-boundary job. There are no more automatic source retries. The statistical script, source pins, endpoint and support rules are unchanged.
+Commit [9489cea](https://github.com/zuizui0223/fd/commit/9489cea9d9c1ae59e61e7b1e3cc695b2c0d1a7d8) removed the automatic pull-request trigger and left manual dispatch only. The commit started only the ownership-boundary job. No further automatic source retry followed that correction. The statistical script, source pins, endpoint and support rules were unchanged.
+
+## Bounded same-version source recovery — 6 December 2026
+
+The author explicitly requested continuation after the source block. Before any new attempt, the original local-bill, v2-intake, migrated Stage165 and migrated joint-summary artifacts were checked against their fixed workflows and completed job logs. They contain aggregate JSON outputs only, and the repository tree contains none of the four original byte files. No recovery from those artifacts or a registered official mirror was available. Direct local requests to the same record's metadata API and the original bird-trait download URL also timed out before content was received. These were acquisition checks, not additional biological analyses.
+
+The official [InvenioRDM published-record API documentation](https://github.com/inveniosoftware/docs-invenio-rdm/blob/1604859425db41092fe3163790c366dcf2b6c700/docs/reference/rest_api_drafts_records.md) specifies `GET /api/records/{id}/files/{filename}/content`. The new source-only helper uses that documented route on `https://zenodo.org`, with record **16760450** and the same four filenames fixed in code. It makes exactly one retrieval attempt per file, with a 45-second socket timeout and a 5 MB response bound. Standard HTTPS redirects are allowed and the final response URL is recorded; they do not change the pinned file identity. There is no retry, other record, manual URL fallback, alternative biological source, new taxonomy or source selection after inspecting outcomes.
+
+Acceptance requires all three original identifiers: byte count, publisher MD5 and SHA256. The fixed byte counts are 101750 (`1_networks.zip`), 12974 (`hummingbirdTraits.csv`), 10314 (`networkMetadata.csv`) and 108910 (`plantTraitsIntroduced.csv`). A hash or size mismatch blocks the analysis. Downloaded bytes remain in a temporary directory only. The helper records each request and its outcome, including failures, in an aggregate acquisition receipt. No source rows are uploaded.
+
+Only if all four original files pass does the unchanged conditional calculation run. The added `--source-dir` input option reads the recovered files through the same pinned verification again, checks the all-file recovery manifest, and otherwise leaves the calculation, random seeds, support gates, parent replay and inference untouched. The original loader remains the default for calls without that option. The receipt also records the actual acquisition URL so the alternate route is visible.
+
+For this one attempt, the workflow permits a push on the dedicated PR142 branch only when source-related paths change **and** the head commit message is exactly `Run one pinned hummingbird source recovery [fd-hummingbird-source-recovery-20261206]`. It does not use a pull-request trigger. The trigger will return to manual-only after the attempt; receipt and interpretation updates cannot launch it. Both acquisition failures and any biological result are retained. An acquisition failure leaves the genus-conditioned endpoint unestimated.

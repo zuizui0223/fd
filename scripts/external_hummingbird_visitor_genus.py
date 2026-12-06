@@ -414,6 +414,8 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--self-test", action="store_true")
     parser.add_argument("--out", type=Path)
+    parser.add_argument("--source-dir", type=Path,
+                        help="Original pinned files recovered through the official record-content API")
     args = parser.parse_args()
     self_test()
     if args.self_test:
@@ -423,7 +425,11 @@ def main():
     assert DRAWS == 399 and SEED == 20261128
     source, receipts = {}, {}
     for name, expected_sha in PINS.items():
-        contents, receipt = get(name)
+        if args.source_dir is None:
+            contents, receipt = get(name)
+        else:
+            from external_hummingbird_source_recovery import read_verified_source
+            contents, receipt = read_verified_source(args.source_dir, name)
         assert receipt["sha256"] == expected_sha
         source[name], receipts[name] = contents, receipt
     metadata = source_metadata(table(source["networkMetadata.csv"])[0])

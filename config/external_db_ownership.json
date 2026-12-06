@@ -7,13 +7,24 @@
       "scripts/external_hummingbird_visitor_genus.py",
       ".github/workflows/external-hummingbird-visitor-genus.yml",
       "docs/EXTERNAL_HUMMINGBIRD_VISITOR_GENUS_20261206.md",
-      "results/20261206_external_hummingbird_visitor_genus/source_failure_verified_job_log.json"
+      "results/20261206_external_hummingbird_visitor_genus/source_failure_verified_job_log.json",
+      "scripts/external_hummingbird_source_recovery.py"
     ],
     "execution": {
       "run_id": 47644496802,
       "job_id": 146066189817,
       "status": "original_source_http_504_before_effect",
       "empirical_effect_estimated": false
+    },
+    "source_recovery": {
+      "status": "bounded_same_record_content_api_attempt_prepared",
+      "source_doi": "10.5281/zenodo.16760450",
+      "integrity": "original byte count, MD5 and SHA256 all required",
+      "raw_sources_saved_to_repository": false,
+      "biological_estimate_before_recovery": false,
+      "endpoint_and_support_unchanged": true,
+      "one_retrieval_attempt_per_original_file": true,
+      "standard_https_redirects_allowed_and_recorded": true
     }
   },
   "contract": "fd_source_first_20261128",
@@ -23,9 +34,6 @@
   "source_migration": "https://github.com/zuizui0223/island/pull/347",
   "source_pins": "https://github.com/zuizui0223/island/blob/64a58cd4817ccf1c54c179aa7fd1c5585f57dd43/config/fd_data_ownership_20261125.json",
   "allowed_paths": [
-    "scripts/external_hummingbird_visitor_genus.py",
-    ".github/workflows/external-hummingbird-visitor-genus.yml",
-    "docs/EXTERNAL_HUMMINGBIRD_VISITOR_GENUS_20261206.md",
     ".github/workflows/ag-empirical-intake-20261205.yml",
     ".github/workflows/external-absolute-alignment-geometry.yml",
     ".github/workflows/external-bee-flora-opportunity.yml",
@@ -94,6 +102,7 @@
     ".github/workflows/external-hummingbird-local-bill.yml",
     ".github/workflows/external-hummingbird-two-bird-orientation.yml",
     ".github/workflows/external-hummingbird-v2-intake.yml",
+    ".github/workflows/external-hummingbird-visitor-genus.yml",
     ".github/workflows/external-izu-figshare-intake.yml",
     ".github/workflows/external-joint-common-record-grid.yml",
     ".github/workflows/external-joint-common-tdwg-geography.yml",
@@ -222,6 +231,7 @@
     "docs/EXTERNAL_HUMMINGBIRD_LOCAL_BILL_DISPERSION_20261201.md",
     "docs/EXTERNAL_HUMMINGBIRD_TWO_BIRD_FLORAL_ORIENTATION_20261201.md",
     "docs/EXTERNAL_HUMMINGBIRD_V2_INTAKE_20261201.md",
+    "docs/EXTERNAL_HUMMINGBIRD_VISITOR_GENUS_20261206.md",
     "docs/EXTERNAL_IZU_MORPHOLOGY_BRIDGE_20261201.md",
     "docs/EXTERNAL_JOINT_LOCAL_PARTNER_OVERLAP_20261205.md",
     "docs/EXTERNAL_MACRO_CLIMATE_DISTRIBUTION_20261202.md",
@@ -1836,6 +1846,7 @@
     "results/20261205_ag_migration/oregon_transfer_from_verified_job_log.json",
     "results/20261205_ag_migration/stage163_cognition_from_verified_job_log.json",
     "results/20261205_ag_migration/stage164_joint_repertoire_from_verified_job_log.json",
+    "results/20261206_external_hummingbird_visitor_genus/source_failure_verified_job_log.json",
     "scripts/audit_mdd_bat_diet_metadata.py",
     "scripts/backup_trait_specificity.py",
     "scripts/bat_mdd_synonym_audit.py",
@@ -1916,8 +1927,10 @@
     "scripts/external_hiraiwa_link_provenance.py",
     "scripts/external_hummingbird_finite_pool_capacity.py",
     "scripts/external_hummingbird_local_bill_dispersion.py",
+    "scripts/external_hummingbird_source_recovery.py",
     "scripts/external_hummingbird_two_bird_orientation.py",
     "scripts/external_hummingbird_v2_intake.py",
+    "scripts/external_hummingbird_visitor_genus.py",
     "scripts/external_izu_figshare_intake.py",
     "scripts/external_joint_common_record_grid.py",
     "scripts/external_joint_common_tdwg_geography.py",
@@ -2076,8 +2089,7 @@
     "tests/test_elton_globi_guild_bridge.py",
     "tests/test_eltontraits_bird_nectar.py",
     "tests/test_emln_island_visitor_turnover.py",
-    "tests/test_fd_depth_conditional_architecture.py",
-    "results/20261206_external_hummingbird_visitor_genus/source_failure_verified_job_log.json"
+    "tests/test_fd_depth_conditional_architecture.py"
   ],
   "retained_main": [
     {
