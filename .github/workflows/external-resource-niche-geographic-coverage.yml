@@ -1,0 +1,28 @@
+name: FD geographic masking of resource niche coverage
+on:
+  push:
+    branches: [analysis/external-resource-niche-geographic-coverage-20261206]
+    paths: ['scripts/external_resource_niche_geographic_coverage.py', '.github/workflows/external-resource-niche-geographic-coverage.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  macro:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy pandas scipy pyshp pyproj "shapely>=2,<3" biopython
+      - run: python scripts/check_external_source_boundary.py
+      - run: python scripts/external_resource_niche_geographic_coverage.py --self-test
+      - run: python -u scripts/external_resource_niche_geographic_coverage.py --out /tmp/resource_niche_geographic_coverage.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: resource-niche-geographic-coverage
+          path: /tmp/resource_niche_geographic_coverage.json
+          if-no-files-found: error
