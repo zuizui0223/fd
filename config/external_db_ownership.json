@@ -63,6 +63,7 @@
     ".github/workflows/external-fd-editorial-audit.yml",
     ".github/workflows/external-fd-review-package.yml",
     ".github/workflows/external-floral-replication-intake.yml",
+    ".github/workflows/external-floral-resource-niche-alignment.yml",
     ".github/workflows/external-functional-backup-source-intake.yml",
     ".github/workflows/external-functional-bridge-multisource-intake.yml",
     ".github/workflows/external-gift-continuous-flower-space.yml",
@@ -204,6 +205,7 @@
     "docs/EXTERNAL_EUPPOLLNET_SPATIAL_SCALING_20261128.md",
     "docs/EXTERNAL_EUPPOLLNET_SYMMETRY_GRADIENT_20261129.md",
     "docs/EXTERNAL_FLORAL_REPLICATION_INTAKE_20261126.md",
+    "docs/EXTERNAL_FLORAL_RESOURCE_NICHE_ALIGNMENT_20261206.md",
     "docs/EXTERNAL_FUNCTIONAL_BACKUP_SOURCE_INTAKE_20261204.md",
     "docs/EXTERNAL_GLOBAL_BEE_LOCAL_DISPERSION_20261129.md",
     "docs/EXTERNAL_GLOBAL_BEE_PRIMARY_SOURCE_AUDIT_20261129.md",
@@ -1911,6 +1913,7 @@
     "scripts/external_euppollnet_spatial_scaling.py",
     "scripts/external_euppollnet_symmetry_gradient.py",
     "scripts/external_floral_replication_intake.py",
+    "scripts/external_floral_resource_niche_alignment.py",
     "scripts/external_functional_backup_source_intake.py",
     "scripts/external_functional_bridge_multisource_intake.py",
     "scripts/external_gift_continuous_flower_space.py",
@@ -1972,6 +1975,7 @@
     "scripts/external_resource_niche_geographic_coverage.py",
     "scripts/external_resource_niche_portfolio_transfer.py",
     "scripts/external_resource_niche_remote_link_transfer.py",
+    "scripts/external_resource_reward_intake.py",
     "scripts/external_wang_nhm_trait_bridge.py",
     "scripts/external_zurich_envidat_intake.py",
     "scripts/external_zurich_european_provenance.py",
@@ -4745,6 +4749,15 @@
       "docs/EXTERNAL_HOST_PORTFOLIO_FIXED_MARGINALS_20261206.md",
       ".github/workflows/external-host-portfolio-fixed-marginals.yml",
       "results/20261203_regional_lineage_shock/host_portfolio_fixed_marginals_verified_job_log.json"
+    ]
+  },
+  "external_floral_resource_niche_alignment_20261206": {
+    "scope": "New reciprocal resource trait alignment using verified external EuPPollNet and pinned NHM corolla/petal geometry, species/genus-disjoint host rosters. Separate public article supplement schema-only reward intake; no project inputs, prior gate rescue, actual function or reward imputation.",
+    "paths": [
+      "scripts/external_floral_resource_niche_alignment.py",
+      "scripts/external_resource_reward_intake.py",
+      "docs/EXTERNAL_FLORAL_RESOURCE_NICHE_ALIGNMENT_20261206.md",
+      ".github/workflows/external-floral-resource-niche-alignment.yml"
     ]
   }
 }

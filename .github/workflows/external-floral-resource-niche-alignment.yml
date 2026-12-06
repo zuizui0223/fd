@@ -1,0 +1,50 @@
+name: FD floral resource niche alignment and reward intake
+on:
+  push:
+    branches: [analysis/external-floral-resource-niche-alignment-20261206]
+    paths:
+      - scripts/external_floral_resource_niche_alignment.py
+      - scripts/external_resource_reward_intake.py
+      - .github/workflows/external-floral-resource-niche-alignment.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  geometry:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy pandas scipy pyproj pyshp "shapely>=2,<3" biopython
+      - run: python scripts/check_external_source_boundary.py
+      - run: python scripts/external_floral_resource_niche_alignment.py --self-test
+      - run: python -u scripts/external_floral_resource_niche_alignment.py --out /tmp/floral_resource_niche_alignment.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: floral-resource-niche-alignment
+          path: /tmp/floral_resource_niche_alignment.json
+          if-no-files-found: error
+  reward_intake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy pandas scipy pyproj pyshp "shapely>=2,<3" biopython openpyxl
+      - run: python scripts/check_external_source_boundary.py
+      - run: python scripts/external_resource_reward_intake.py --self-test
+      - run: python -u scripts/external_resource_reward_intake.py --out /tmp/resource_reward_intake.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: resource-reward-intake
+          path: /tmp/resource_reward_intake.json
+          if-no-files-found: error
