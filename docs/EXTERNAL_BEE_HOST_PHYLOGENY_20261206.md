@@ -7,3 +7,25 @@ Compare original full model on identical tree-matched rows, full plus patristic 
 ## Verified source and execution correction
 
 Run [47575365142](https://github.com/zuizui0223/fd/actions/runs/47575365142), job 145847335537, passed ownership and synthetic checks and acquired the exact pinned 262,511-byte Newick (CRC32 249145012, SHA256 as specified). Bio.Phylo verified 4,586 distinct normalized binomials, all with recognized family suffixes, 9,170 nonroot edges, no zero/negative/missing lengths, edge range 0.161252–96.089284, root-to-tip range 119.999992–120.000002. Parent climate/source replay proceeded to the host panel. Execution then failed before matching because main reused the local variable tree for the TDWG spatial STRtree. Commit a81fc8f7aa98227ed1f9385fe9bf0ce417e975d3 separates phylogeny and geotree and corrects the output description: no nested held-out prediction in this stage. No data-selection rule, model, or gate changed. This receipt establishes the actual source bytes and QC, not focal species coverage or a biological coefficient. Corrected execution must be checked separately.
+
+
+## Corrected execution: verified 6 December 2026
+
+[Run 47579426971](https://github.com/zuizui0223/fd/actions/runs/47579426971), job 145860223906, at a81fc8f7aa98227ed1f9385fe9bf0ce417e975d3 completed the original source replay, ownership check, fixed support and chain checks, and uploaded the result. The structured log aggregate is archived in [the receipt](../results/20261203_regional_lineage_shock/bee_host_phylogeny_verified_job_log.json). Artifact ZIP bytes were not independently downloaded. No new source rerun was performed for this receipt.
+
+The original 138-web/121-species/736-pair host panel retains 135 webs, 117 exact species (96.69%), 676 pairs (91.85%), 10 provenance groups and 2,227 pair rows. Four species were absent from the tree; no ambiguous or family-conflicting matches. The strict discovery-linked exclusion retains 131 webs, 105 species, 572 pairs but only nine provenance groups, below the fixed gate: no estimate.
+
+| Weighting and matched model | Donor host overlap slope | Leave-component range | Patristic slope per tree distance unit | Leave-component range |
+|---|---:|---:|---:|---:|
+| Equal pair, parent | .068807 | [-.022555, .278766] | — | — |
+| Equal pair, distance added | .065979 | [-.026147, .280423] | -.000167155 | [-.000409161, .000411993] |
+| Equal pair, distance replaces genus/family | .074813 | [-.028341, .277944] | -.000576282 | [-.000774133, -.000399400] |
+| Inverse recurrence, parent | .142300 | [.150564, .305062] | — | — |
+| Inverse recurrence, distance added | .132901 | [.143575, .297655] | -.000647599 | [-.000952977, .000141502] |
+| Inverse recurrence, distance replaces genus/family | .139142 | [.144616, .308880] | -.000549258 | [-.000765946, -.000214799] |
+
+All eight model/weight combinations passed the fixed chain agreement gate and all ten deletion fits were valid. On matched support, adding distance attenuates the host coefficient by 4.11% (equal pair) or 6.61% (inverse recurrence), but the equal-pair deletion range already crosses zero before adding distance. Do not compare the unrestricted PR116 coefficient with the tree-matched coefficient as a phylogeny effect. Patristic slopes are consistently negative under taxonomic replacement, but not under addition to the genus/family model. The latter model's within-web standardized residual slopes for donor overlap are +.01124/+ .01552 and for distance -.01133/-.04005 (equal/inverse recurrence). The result supports a weighting-sensitive conditional association, not a robust taxon-independent host mechanism. Precipitation slopes remain negative in all deletion fits for these models; these are associations, not causal filtering.
+
+## Integrated FD/AG implication
+
+Keep the geographic candidate coverage result distinct from focal-partner overlap. Exact tree distances do not erase the point-estimate host association, but source restriction and pair weighting limit it. Neither geographic coverage, observed morphological continuity, nor the multi-trait virtual-repertoire results prove realized replacement or pollination function. AG Stage164 joint hue/tube and FD's Stage166 hummingbird replay both failed geographic support; do not promote the joint-trait endpoint as a positive mechanism. Retain the current manuscript claims and report this as a secondary sensitivity with the strict gate failure. No main merge or external submission.
