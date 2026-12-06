@@ -258,6 +258,7 @@
     "docs/EXTERNAL_RESOURCE_NICHE_REMOTE_LINK_TRANSFER_20261206.md",
     "docs/EXTERNAL_RESOURCE_PRODUCTION_NICHE_ALIGNMENT_20261206.md",
     "docs/EXTERNAL_SOMERSET_GENUS_SUPPLY_TRANSFER_20261206.md",
+    "docs/EXTERNAL_SOMERSET_GENUS_SUPPLY_TRANSFER_RESULTS_20261206.md",
     "docs/EXTERNAL_SOURCE_RESEARCH_INDEX.md",
     "docs/EXTERNAL_ZURICH_EUROPEAN_PROVENANCE_20261201.md",
     "docs/EXTERNAL_ZURICH_MEASURED_PLANT_IDENTITY_20261201.md",
@@ -1863,6 +1864,8 @@
     "results/20261203_regional_lineage_shock/resource_niche_verified_synthesis_20261206.json",
     "results/20261203_regional_lineage_shock/resource_production_niche_alignment_verified_job_log.json",
     "results/20261203_regional_lineage_shock/resource_reward_intake_verified_job_log.json",
+    "results/20261203_regional_lineage_shock/somerset_author_panel_provenance_audit.json",
+    "results/20261203_regional_lineage_shock/somerset_genus_supply_transfer_verified_job_log.json",
     "results/20261203_regional_lineage_shock/verified_job_log.json",
     "results/20261205_ag_migration/erica_functional_transfer_verified_job_log.json",
     "results/20261205_ag_migration/erica_schema_from_verified_job_log.json",
@@ -4879,6 +4882,9 @@
     "paths": [
       ".github/workflows/external-somerset-genus-supply-transfer.yml",
       "docs/EXTERNAL_SOMERSET_GENUS_SUPPLY_TRANSFER_20261206.md",
+      "docs/EXTERNAL_SOMERSET_GENUS_SUPPLY_TRANSFER_RESULTS_20261206.md",
+      "results/20261203_regional_lineage_shock/somerset_author_panel_provenance_audit.json",
+      "results/20261203_regional_lineage_shock/somerset_genus_supply_transfer_verified_job_log.json",
       "scripts/external_somerset_genus_supply.py",
       "scripts/external_somerset_genus_supply_transfer.py"
     ],
@@ -4889,6 +4895,15 @@
       "published_date": "2024-06-19",
       "pins_receipt": "results/20261203_regional_lineage_shock/available_resource_pollen_loads_intake_verified_job_log.json"
     },
-    "specification": "Fixed pre-effect additive simplex prediction; equal farm/bee weights; FU primary, nectar/pollen and retained-RRA-fraction weighting sensitivities; 36 whole-group identity correspondences. Previous gates unchanged."
+    "specification": "Fixed pre-effect additive simplex prediction; equal farm/bee weights; FU primary, nectar/pollen and retained-RRA-fraction weighting sensitivities; 36 whole-group identity correspondences. Previous gates unchanged.",
+    "verified_result": {
+      "run_id": 47643823148,
+      "job_id": 146064054413,
+      "analysis_head_sha": "b7228fb095a8387488d4fb124c4c54ebefeab305",
+      "status": "bounded_spatial_prediction_completed_and_reproduced",
+      "frozen_plan_sha256": "5673ab28775c4399c24632068e0794906ad018b5dd8b77bcfca17ce29c4d2ed9",
+      "numeric_result_fields_compared": 2106,
+      "maximum_absolute_reproduction_difference": 0
+    }
   }
 }
