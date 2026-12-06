@@ -1,0 +1,130 @@
+{
+  "run": 47636498552,
+  "job": 146040792697,
+  "head": "44273359e2e034ef2be6c63a33bb82904f10f743",
+  "artifact_digest_reported": "5cbb555e3174e1c4844a9061b62dcc47fe5ff557c8012ae6cf0bd4202f62e64c",
+  "result": {
+    "source": "costa_rica",
+    "requested": {
+      "doi": "10.5061/dryad.w9ghx3fw9",
+      "published_version_date": "2024-07-26",
+      "files": [
+        "1_Plant_level.csv",
+        "2_Interactions_level.csv",
+        "README.md"
+      ]
+    },
+    "scope": "Source/version/member integrity, schema and necessary support only; no biological effect, no actual consumption or pollination claim.",
+    "pins": {
+      "doi": "10.5061/dryad.w9ghx3fw9",
+      "version_id": "307957",
+      "version_number": 6,
+      "published_date": "2024-07-26",
+      "metadata_sha256": "87505d0fd00d2136939e4567dbac814ae5de5f37da942543ea22defc2ec72a21",
+      "version_metadata_sha256": "062f6f2de6e82780bebfc5296b9aa2bf1131659f34a45947cd6ce1c30ffd8973",
+      "files_metadata_sha256": "ac540c0d2cbdc926323caebba39d18327f24ea555a92a821f7fe5fed209962e1",
+      "license": "https://spdx.org/licenses/CC0-1.0.html",
+      "archive_sha256": "15ca99f37fd8f7a22ec9560f279a9a4c1aabba0e8ae5cb31b400eb305a1b849b",
+      "archive_bytes": 1644525,
+      "selected_members": {
+        "1_Plant_level.csv": {
+          "bytes": 11557,
+          "sha256": "cbc4b954c84707b20ae6ca74f15f4a4a76569c188e949cbb28f5298e290846b0",
+          "publisher_digest": "cbc4b954c84707b20ae6ca74f15f4a4a76569c188e949cbb28f5298e290846b0",
+          "publisher_digest_type": "sha-256"
+        },
+        "2_Interactions_level.csv": {
+          "bytes": 32784,
+          "sha256": "4f9597b50d548eaad7e9464ed0e3f8f41de0a5943fa0c13e5c75ae4109c1e028",
+          "publisher_digest": "4f9597b50d548eaad7e9464ed0e3f8f41de0a5943fa0c13e5c75ae4109c1e028",
+          "publisher_digest_type": "sha-256"
+        },
+        "README.md": {
+          "bytes": 3460,
+          "sha256": "1c0972ecec56754a713794203a8fc2e0c5d8d689094b72cc284064d8bafdab9c",
+          "publisher_digest": "1c0972ecec56754a713794203a8fc2e0c5d8d689094b72cc284064d8bafdab9c",
+          "publisher_digest_type": "sha-256"
+        }
+      }
+    },
+    "audit": {
+      "plant_schema": {
+        "rows": 58,
+        "headers": [
+          "species",
+          "Volumen",
+          "Concent",
+          "SugarMass",
+          "Fl_length",
+          "Fl_curva",
+          "Fl_opening",
+          "MeanElev",
+          "Abund_nectar",
+          "Abund_transect",
+          "d.mean",
+          "cent.mean",
+          "cent.w.mean"
+        ],
+        "nonempty": {
+          "species": 58,
+          "Volumen": 58,
+          "Concent": 58,
+          "SugarMass": 58,
+          "Fl_length": 58,
+          "Fl_curva": 58,
+          "Fl_opening": 58,
+          "MeanElev": 58,
+          "Abund_nectar": 58,
+          "Abund_transect": 58,
+          "d.mean": 58,
+          "cent.mean": 58,
+          "cent.w.mean": 58
+        }
+      },
+      "interaction_schema": {
+        "rows": 213,
+        "headers": [
+          "Site",
+          "Genus",
+          "plant_revised_name",
+          "Genus_h",
+          "hummingbird",
+          "NoInterac",
+          "Sampling.hours",
+          "bill_diff",
+          "barrier",
+          "curva_diff",
+          "Volumen",
+          "Concent",
+          "Abund_transect",
+          "MeanElev",
+          "Abund_nectar"
+        ],
+        "nonempty": {
+          "Site": 213,
+          "Genus": 213,
+          "plant_revised_name": 213,
+          "Genus_h": 213,
+          "hummingbird": 213,
+          "NoInterac": 213,
+          "Sampling.hours": 213,
+          "bill_diff": 213,
+          "barrier": 213,
+          "curva_diff": 213,
+          "Volumen": 213,
+          "Concent": 213,
+          "Abund_transect": 213,
+          "MeanElev": 213,
+          "Abund_nectar": 213
+        }
+      },
+      "status": "documented_headers_unresolved",
+      "missing_plant": [
+        "Volume"
+      ],
+      "missing_interaction": [
+        "Volume"
+      ]
+    }
+  }
+}
