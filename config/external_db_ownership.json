@@ -131,6 +131,7 @@
     ".github/workflows/external-resource-niche-portfolio-transfer.yml",
     ".github/workflows/external-resource-niche-remote-link-transfer.yml",
     ".github/workflows/external-resource-production-niche-alignment.yml",
+    ".github/workflows/external-somerset-genus-supply-transfer.yml",
     ".github/workflows/external-wang-nhm-trait-bridge.yml",
     ".github/workflows/external-zurich-envidat-intake.yml",
     ".github/workflows/external-zurich-european-provenance.yml",
@@ -256,6 +257,7 @@
     "docs/EXTERNAL_RESOURCE_NICHE_PORTFOLIO_TRANSFER_20261206.md",
     "docs/EXTERNAL_RESOURCE_NICHE_REMOTE_LINK_TRANSFER_20261206.md",
     "docs/EXTERNAL_RESOURCE_PRODUCTION_NICHE_ALIGNMENT_20261206.md",
+    "docs/EXTERNAL_SOMERSET_GENUS_SUPPLY_TRANSFER_20261206.md",
     "docs/EXTERNAL_SOURCE_RESEARCH_INDEX.md",
     "docs/EXTERNAL_ZURICH_EUROPEAN_PROVENANCE_20261201.md",
     "docs/EXTERNAL_ZURICH_MEASURED_PLANT_IDENTITY_20261201.md",
@@ -2010,6 +2012,8 @@
     "scripts/external_resource_niche_remote_link_transfer.py",
     "scripts/external_resource_production_niche_alignment.py",
     "scripts/external_resource_reward_intake.py",
+    "scripts/external_somerset_genus_supply.py",
+    "scripts/external_somerset_genus_supply_transfer.py",
     "scripts/external_wang_nhm_trait_bridge.py",
     "scripts/external_zurich_envidat_intake.py",
     "scripts/external_zurich_european_provenance.py",
@@ -4869,5 +4873,22 @@
       "pollen_loads_job": 146057279172,
       "status": "both_source_integrity_and_schema_audits_passed_no_effect"
     }
+  },
+  "external_somerset_genus_supply_transfer_20261206": {
+    "scope": "Bounded July-worker carried-pollen prediction across three Somerset farms. Exact original Dryad members; common source-literal genus frame defined only from independent floral survey rows; exact capture-date modeled supply. No author-processed seasonal inputs, own biological inputs, temporal/joint-trait conservation, intake or functional-compensation claim.",
+    "paths": [
+      ".github/workflows/external-somerset-genus-supply-transfer.yml",
+      "docs/EXTERNAL_SOMERSET_GENUS_SUPPLY_TRANSFER_20261206.md",
+      "scripts/external_somerset_genus_supply.py",
+      "scripts/external_somerset_genus_supply_transfer.py"
+    ],
+    "source": {
+      "doi": "10.5061/dryad.3ffbg79s7",
+      "version_id": "300285",
+      "version_number": 4,
+      "published_date": "2024-06-19",
+      "pins_receipt": "results/20261203_regional_lineage_shock/available_resource_pollen_loads_intake_verified_job_log.json"
+    },
+    "specification": "Fixed pre-effect additive simplex prediction; equal farm/bee weights; FU primary, nectar/pollen and retained-RRA-fraction weighting sensitivities; 36 whole-group identity correspondences. Previous gates unchanged."
   }
 }
