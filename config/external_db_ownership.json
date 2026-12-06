@@ -18,6 +18,7 @@
     ".github/workflows/external-bee-partner-climate.yml",
     ".github/workflows/external-bee-reciprocal-identity.yml",
     ".github/workflows/external-cantwell-temporal-backup.yml",
+    ".github/workflows/external-costa-resource-deposited-case.yml",
     ".github/workflows/external-costa-resource-identity-audit.yml",
     ".github/workflows/external-db-boundary.yml",
     ".github/workflows/external-dopi-registry-repair.yml",
@@ -169,6 +170,7 @@
     "docs/EXTERNAL_BEE_RECIPROCAL_ALIGNMENT_IDENTITY_20261201.md",
     "docs/EXTERNAL_BEE_SIZE_MANUSCRIPT_EVIDENCE_20261128.md",
     "docs/EXTERNAL_BEE_SIZE_MANUSCRIPT_RESULTS_20261129.md",
+    "docs/EXTERNAL_COSTA_RESOURCE_DEPOSITED_CASE_20261206.md",
     "docs/EXTERNAL_COSTA_RESOURCE_IDENTITY_AUDIT_20261206.md",
     "docs/EXTERNAL_DOPI_REGISTRY_REPAIR_20261202.md",
     "docs/EXTERNAL_DOPI_SOURCE_AUDIT_20261202.md",
@@ -1891,6 +1893,7 @@
     "scripts/external_bee_multitrait_resource_niche.py",
     "scripts/external_bee_partner_climate.py",
     "scripts/external_cantwell_temporal_backup.py",
+    "scripts/external_costa_resource_deposited_case.py",
     "scripts/external_costa_resource_identity_audit.py",
     "scripts/external_dopi_registry_repair.py",
     "scripts/external_dopi_source_audit.py",
@@ -4833,6 +4836,14 @@
       "docs/EXTERNAL_COSTA_RESOURCE_IDENTITY_AUDIT_20261206.md",
       ".github/workflows/external-costa-resource-identity-audit.yml",
       "results/20261203_regional_lineage_shock/costa_resource_identity_verified_job_log.json"
+    ]
+  },
+  "external_costa_resource_deposited_case_20261206": {
+    "scope": "Distinct one-region deposited subset case with source-documented literal bird codes, already audited plant crosswalk, binary union and unchanged macro/census failures. Fixed four-trait alignment case gate, no source normalization search, actual function or own inputs.",
+    "paths": [
+      "scripts/external_costa_resource_deposited_case.py",
+      "docs/EXTERNAL_COSTA_RESOURCE_DEPOSITED_CASE_20261206.md",
+      ".github/workflows/external-costa-resource-deposited-case.yml"
     ]
   }
 }
