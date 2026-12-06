@@ -7,6 +7,8 @@ Does the smaller-than-degree-reference bill-length dispersion among birds record
 
 This is the local visitor-dispersion endpoint. It is not bill–corolla matching, the bee cross-site reciprocal four-set endpoint, a phylogenetic comparative model, effective pollination, compensatory replacement or a spatial insurance test. Its appropriate bee comparator is the already archived local ITD dispersion, whose descriptive genus residual is positive on the full validation sample but not robust to discovery-linked source exclusion. A significant bird result and a nonsignificant bee result do not establish a between-group difference.
 
+The archived bee local residual uses study × plant-genus resampling and does not include the coherent global species-label permutation test planned here. Thus the same local endpoint does not imply identical archived inference. The [saved-result comparison](FD_LOCAL_BEE_HUMMINGBIRD_COMPARISON_20261206.md) makes this distinction explicit and supplies manuscript-ready supporting text.
+
 This protocol is committed before the new bird-genus outcome is calculated. The original unconditioned result is already known, and the source and endpoint were selected in a sequential research program; no preregistration or independent replication claim is made.
 
 ## Frozen source and baseline
@@ -108,3 +110,7 @@ The new [run 47648994488](https://github.com/zuizui0223/fd/actions/runs/47648994
 The helper exited with code 2 and the analysis step was **skipped**. Source preparation, parent replay, the bird-genus information census, permutations and biological effect estimation did not run. Artifact **15987368079** contains the acquisition receipt only (1,103-byte ZIP; reported SHA256 `a15e00ed17d26cb0ed7e935122ede43c050c48d7169e0fcfaef3ab267c9f122c`). The complete receipt printed in the completed job log was reconciled with the job-step and artifact metadata APIs; the ZIP bytes were not independently downloaded.
 
 The [content-API receipt](../results/20261206_external_hummingbird_visitor_genus/source_recovery_content_api_from_verified_job_log.json) preserves all four file-specific failures and the exact source pins. The earlier two failure records are unchanged. The new statistical result remains **unestimated**, rather than zero, nonsignificant or a failed biological-support gate. The verified input pathway is ready to resume when the original pinned bytes become available. No repeated automatic polling or alternative-source substitution is installed.
+
+### Archived-result manuscript continuation
+
+After the acquisition block, the original full and source-excluded bee local results and the unconditioned hummingbird benchmark were extracted from their saved aggregate receipts, without rerunning a successful analysis. The [comparison and Results/Discussion text](FD_LOCAL_BEE_HUMMINGBIRD_COMPARISON_20261206.md) and [full-precision table](../results/20261206_external_hummingbird_visitor_genus/local_bee_hummingbird_saved_aggregate_comparison.csv) retain all three panels, their distinct uncertainty levels, and the missing bird-genus quantities. They identify a supporting-information placement in the current v0.18 integrated draft and do not overwrite its ongoing revision. No new biological evidence is claimed for reformatting these values.
