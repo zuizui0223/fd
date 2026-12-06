@@ -129,8 +129,8 @@ def support(rosters):
 def costa(members):
     p=csv_table(members["1_Plant_level.csv"]);q=csv_table(members["2_Interactions_level.csv"])
     out={"plant_schema":inventory(p),"interaction_schema":inventory(q)}
-    r={"species","Fl_length","Fl_opening","Volume","Concent"}
-    s={"Site","plant_revised_name","hummingbird","NoInterac","Sampling.hours","Volume","Concent","MeanElev"}
+    r={"species","Fl_length","Fl_opening","Volumen","Concent"}
+    s={"Site","plant_revised_name","hummingbird","NoInterac","Sampling.hours","Volumen","Concent","MeanElev"}
     if not r<=set(p) or not s<=set(q):
         return out|{"status":"documented_headers_unresolved","missing_plant":sorted(r-set(p)),"missing_interaction":sorted(s-set(q))}
     p=p.copy();q=q.copy();p["plant"]=p["species"].map(name)
@@ -151,7 +151,7 @@ def costa(members):
     out["published_census_exact"]=bool(out["interaction_audit"]["positive_exact_visits"]==6925 and positive.plant.nunique()==59 and positive.bird.nunique()==22 and positive.site.nunique()==10 and not positive.duplicated(allkeys).any())
     # Plant table is documented species-level. Do not pool conflicting
     # repeated trait vectors; separately audit site-level nectar variables.
-    dims=("Fl_length","Fl_opening","Volume","Concent")
+    dims=("Fl_length","Fl_opening","Volumen","Concent")
     t={}
     invalid=set();conflicts=set()
     for k,g in p.dropna(subset=["plant"]).groupby("plant"):
@@ -170,7 +170,7 @@ def costa(members):
     # level, but don't silently use mixed grain or average discrepancies.
     agree=0;complete=0
     for row in joined.itertuples(index=False):
-        v=pd.to_numeric(pd.Series([row.Volume,row.Concent]),errors="coerce").to_numpy(float)
+        v=pd.to_numeric(pd.Series([row.Volumen,row.Concent]),errors="coerce").to_numpy(float)
         if np.isfinite(v).all():
             complete+=1;agree+=int(np.allclose(v,t[row.plant][2:],atol=1e-8,rtol=1e-8))
     out["nectar_grain_audit"]={"joined_rows_with_numeric_volume_concentration":complete,

@@ -1,0 +1,159 @@
+{
+  "run": 47639323502,
+  "job": 146049808523,
+  "head": "7f2c748fc4bc7e003bd63d24ccd2d4fb7b184fe6",
+  "artifact_digest_reported": "6a8f9c376e2880d05c9c32284be8a0d2206b0835a820e9088e0c3ef502828e84",
+  "result": {
+    "source": "costa_rica",
+    "pins": {
+      "doi": "10.5061/dryad.w9ghx3fw9",
+      "version_id": "307957",
+      "version_number": 6,
+      "published_date": "2024-07-26",
+      "metadata_sha256": "87505d0fd00d2136939e4567dbac814ae5de5f37da942543ea22defc2ec72a21",
+      "version_metadata_sha256": "062f6f2de6e82780bebfc5296b9aa2bf1131659f34a45947cd6ce1c30ffd8973",
+      "files_metadata_sha256": "ac540c0d2cbdc926323caebba39d18327f24ea555a92a821f7fe5fed209962e1",
+      "license": "https://spdx.org/licenses/CC0-1.0.html",
+      "archive_sha256": "a0171d345762fac93d5101e4bd2bf58804715c3f206003527c690de352947add",
+      "archive_bytes": 1644525,
+      "selected_members": {
+        "1_Plant_level.csv": {
+          "bytes": 11557,
+          "sha256": "cbc4b954c84707b20ae6ca74f15f4a4a76569c188e949cbb28f5298e290846b0",
+          "publisher_digest": "cbc4b954c84707b20ae6ca74f15f4a4a76569c188e949cbb28f5298e290846b0",
+          "publisher_digest_type": "sha-256"
+        },
+        "2_Interactions_level.csv": {
+          "bytes": 32784,
+          "sha256": "4f9597b50d548eaad7e9464ed0e3f8f41de0a5943fa0c13e5c75ae4109c1e028",
+          "publisher_digest": "4f9597b50d548eaad7e9464ed0e3f8f41de0a5943fa0c13e5c75ae4109c1e028",
+          "publisher_digest_type": "sha-256"
+        },
+        "README.md": {
+          "bytes": 3460,
+          "sha256": "1c0972ecec56754a713794203a8fc2e0c5d8d689094b72cc284064d8bafdab9c",
+          "publisher_digest": "1c0972ecec56754a713794203a8fc2e0c5d8d689094b72cc284064d8bafdab9c",
+          "publisher_digest_type": "sha-256"
+        }
+      }
+    },
+    "audit": {
+      "plant_schema": {
+        "rows": 58,
+        "headers": [
+          "species",
+          "Volumen",
+          "Concent",
+          "SugarMass",
+          "Fl_length",
+          "Fl_curva",
+          "Fl_opening",
+          "MeanElev",
+          "Abund_nectar",
+          "Abund_transect",
+          "d.mean",
+          "cent.mean",
+          "cent.w.mean"
+        ],
+        "nonempty": {
+          "species": 58,
+          "Volumen": 58,
+          "Concent": 58,
+          "SugarMass": 58,
+          "Fl_length": 58,
+          "Fl_curva": 58,
+          "Fl_opening": 58,
+          "MeanElev": 58,
+          "Abund_nectar": 58,
+          "Abund_transect": 58,
+          "d.mean": 58,
+          "cent.mean": 58,
+          "cent.w.mean": 58
+        }
+      },
+      "interaction_schema": {
+        "rows": 213,
+        "headers": [
+          "Site",
+          "Genus",
+          "plant_revised_name",
+          "Genus_h",
+          "hummingbird",
+          "NoInterac",
+          "Sampling.hours",
+          "bill_diff",
+          "barrier",
+          "curva_diff",
+          "Volumen",
+          "Concent",
+          "Abund_transect",
+          "MeanElev",
+          "Abund_nectar"
+        ],
+        "nonempty": {
+          "Site": 213,
+          "Genus": 213,
+          "plant_revised_name": 213,
+          "Genus_h": 213,
+          "hummingbird": 213,
+          "NoInterac": 213,
+          "Sampling.hours": 213,
+          "bill_diff": 213,
+          "barrier": 213,
+          "curva_diff": 213,
+          "Volumen": 213,
+          "Concent": 213,
+          "Abund_transect": 213,
+          "MeanElev": 213,
+          "Abund_nectar": 213
+        }
+      },
+      "published_census": {
+        "published_plants": 59,
+        "published_birds": 22,
+        "published_sites": 10,
+        "published_visits": 6925
+      },
+      "interaction_audit": {
+        "numeric_nonnegative_integer_rows": 213,
+        "zero_rows": 0,
+        "exact_identity_rows": 0,
+        "positive_exact_rows": 0,
+        "positive_exact_visits": 0,
+        "plant_labels": 0,
+        "bird_labels": 0,
+        "sites": 0,
+        "duplicate_positive_key_rows": 0,
+        "positive_rows_with_positive_hours": 0
+      },
+      "published_census_exact": false,
+      "plant_join_audit": {
+        "plant_exact_labels": 58,
+        "valid_consensus_joint_trait_labels": 58,
+        "invalid_trait_label_count": 0,
+        "conflicting_trait_label_count": 0,
+        "overlap_positive_interaction_plants": 0,
+        "joint_trait_positive_rows": 0,
+        "joint_trait_visits": 0
+      },
+      "nectar_grain_audit": {
+        "joined_rows_with_numeric_volume_concentration": 0,
+        "rows_exact_numeric_agreement_with_species_table": 0
+      },
+      "joint_resource_quartet_support": {
+        "site_webs": 0,
+        "turnover_only_quartets_ge2_each": 0,
+        "genus_disjoint_quartets_ge2_each": 0,
+        "site_pairs": 0,
+        "sites_in_quartets": 0,
+        "bird_species_in_quartets": 0,
+        "bird_pair_types": 0,
+        "plant_species_in_quartets": 0,
+        "minimum_roster_histogram": {},
+        "status": "support_only_no_effect"
+      },
+      "status": "published_census_unresolved"
+    },
+    "scope": "Technical Volumen header repair only, no biological effect; retain published census gate."
+  }
+}

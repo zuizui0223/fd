@@ -1,0 +1,1255 @@
+{
+  "run": 47639323502,
+  "job": 146049808326,
+  "head": "7f2c748fc4bc7e003bd63d24ccd2d4fb7b184fe6",
+  "artifact_digest_reported": "8a4d10402579ce47692e3807d4dd2f210270783f36a8c1887cf8a6fd8435fe53",
+  "result": {
+    "source": "villavicencio",
+    "pins": {
+      "doi": "10.5061/dryad.8cz8w9gm1",
+      "version_id": "87009",
+      "version_number": 5,
+      "published_date": "2020-10-14",
+      "metadata_sha256": "72482b41085cea17dea9ba7552fd7366a6439fb5262053cc271784eae073e978",
+      "version_metadata_sha256": "5980d88926618f78047e8ca2474268922891b0f4ea1399eed45e557736d28541",
+      "files_metadata_sha256": "6be422a3b8c5a86089be9872ccc0406d44dc061ed9053656456d981aa2c74771",
+      "license": "https://spdx.org/licenses/CC0-1.0.html",
+      "archive_sha256": "48cb9da86ed92566f00d315c8c28cfcab1394b5e5e19082e93ce87b2bf951fc6",
+      "archive_bytes": 230929,
+      "selected_members": {
+        "plant_pollinator_data.xlsx": {
+          "bytes": 230652,
+          "sha256": "182366f6742f874144a76b44cb0b0e766c315352201e84acadeb9e49036ce459",
+          "publisher_digest": "182366f6742f874144a76b44cb0b0e766c315352201e84acadeb9e49036ce459",
+          "publisher_digest_type": "sha-256"
+        }
+      }
+    },
+    "trait_audit": {
+      "plant_codes": 45,
+      "visitor_codes": 135,
+      "joint_plant_traits": 43,
+      "source_rank_correlation": -0.047796030386919874,
+      "annual": {
+        "2006": {
+          "positive_cells": 150,
+          "sum_published_weight": 4033,
+          "plant_trait_links": 143,
+          "visitor_codes": 59,
+          "plant_codes": 19,
+          "noninteger_positive_cells": 0
+        },
+        "2007": {
+          "positive_cells": 206,
+          "sum_published_weight": 2125,
+          "plant_trait_links": 201,
+          "visitor_codes": 65,
+          "plant_codes": 30,
+          "noninteger_positive_cells": 0
+        },
+        "2008": {
+          "positive_cells": 342,
+          "sum_published_weight": 3468,
+          "plant_trait_links": 334,
+          "visitor_codes": 87,
+          "plant_codes": 38,
+          "noninteger_positive_cells": 0
+        },
+        "2009": {
+          "positive_cells": 300,
+          "sum_published_weight": 6634,
+          "plant_trait_links": 293,
+          "visitor_codes": 87,
+          "plant_codes": 34,
+          "noninteger_positive_cells": 0
+        },
+        "2010": {
+          "positive_cells": 215,
+          "sum_published_weight": 3841,
+          "plant_trait_links": 206,
+          "visitor_codes": 62,
+          "plant_codes": 31,
+          "noninteger_positive_cells": 0
+        },
+        "2011": {
+          "positive_cells": 440,
+          "sum_published_weight": 6973,
+          "plant_trait_links": 439,
+          "visitor_codes": 80,
+          "plant_codes": 41,
+          "noninteger_positive_cells": 0
+        }
+      }
+    },
+    "flow": {
+      "recurring_visitor_pair_comparisons": 19022,
+      "below_turnover_host_support": 18399,
+      "retained_quartets": 623
+    },
+    "panels": {
+      "all_year_pairs": {
+        "False": {
+          "support": {
+            "quartets": 623,
+            "years": 6,
+            "year_pairs": 15,
+            "visitor_codes": 42,
+            "visitor_pair_types": 330,
+            "plant_codes": 43
+          },
+          "status": "descriptive",
+          "means": {
+            "joint_same": 0.32800628571196105,
+            "joint_swapped": 0.32632959730938943,
+            "joint_gain": 0.0016766884025715947,
+            "length_gain": -0.004459394188333219,
+            "aperture_gain": 0.0018466667250579545,
+            "product_marginal_gain": -0.00034827488237144656,
+            "joint_minus_product_gain": 0.002024963284943044
+          },
+          "year_deletions": 6,
+          "required_year_deletions": 6,
+          "year_pair_means": [
+            {
+              "years": [
+                2006,
+                2007
+              ],
+              "quartets": 12,
+              "means": {
+                "joint_same": 0.3711319573446295,
+                "joint_swapped": 0.359474780096046,
+                "joint_gain": 0.011657177248583542,
+                "length_gain": -0.0079639268927787,
+                "aperture_gain": 0.0005308052922502471,
+                "product_marginal_gain": 0.0024280273440111244,
+                "joint_minus_product_gain": 0.00922914990457242
+              }
+            },
+            {
+              "years": [
+                2006,
+                2008
+              ],
+              "quartets": 9,
+              "means": {
+                "joint_same": 0.42255093264452687,
+                "joint_swapped": 0.2946184871096038,
+                "joint_gain": 0.127932445534923,
+                "length_gain": 0.09170707805508228,
+                "aperture_gain": 0.08920101611745715,
+                "product_marginal_gain": 0.12314458697811867,
+                "joint_minus_product_gain": 0.004787858556804343
+              }
+            },
+            {
+              "years": [
+                2006,
+                2009
+              ],
+              "quartets": 16,
+              "means": {
+                "joint_same": 0.31136087813577,
+                "joint_swapped": 0.34639717749816623,
+                "joint_gain": -0.03503629936239626,
+                "length_gain": -0.003052400314307221,
+                "aperture_gain": -0.024599462011690092,
+                "product_marginal_gain": -0.014022815733543305,
+                "joint_minus_product_gain": -0.02101348362885295
+              }
+            },
+            {
+              "years": [
+                2006,
+                2010
+              ],
+              "quartets": 47,
+              "means": {
+                "joint_same": 0.3544927446252283,
+                "joint_swapped": 0.36577747924302784,
+                "joint_gain": -0.011284734617799538,
+                "length_gain": 0.008740462240131358,
+                "aperture_gain": -0.01869588235315631,
+                "product_marginal_gain": -0.00928422875665252,
+                "joint_minus_product_gain": -0.002000505861147012
+              }
+            },
+            {
+              "years": [
+                2006,
+                2011
+              ],
+              "quartets": 14,
+              "means": {
+                "joint_same": 0.35316664837265976,
+                "joint_swapped": 0.3488278184199551,
+                "joint_gain": 0.004338829952704686,
+                "length_gain": 0.003736269543522553,
+                "aperture_gain": -0.008240025153442835,
+                "product_marginal_gain": 0.001484546331754304,
+                "joint_minus_product_gain": 0.0028542836209503814
+              }
+            },
+            {
+              "years": [
+                2007,
+                2008
+              ],
+              "quartets": 51,
+              "means": {
+                "joint_same": 0.30047890840875496,
+                "joint_swapped": 0.29247555197218694,
+                "joint_gain": 0.008003356436568092,
+                "length_gain": -0.023747285278645745,
+                "aperture_gain": 0.015162218066784175,
+                "product_marginal_gain": -0.00240529927376684,
+                "joint_minus_product_gain": 0.010408655710334934
+              }
+            },
+            {
+              "years": [
+                2007,
+                2009
+              ],
+              "quartets": 41,
+              "means": {
+                "joint_same": 0.33472136461090707,
+                "joint_swapped": 0.3478796354535382,
+                "joint_gain": -0.013158270842631223,
+                "length_gain": -0.035529467470021864,
+                "aperture_gain": 0.02147539906257922,
+                "product_marginal_gain": -0.008019159708396345,
+                "joint_minus_product_gain": -0.005139111134234878
+              }
+            },
+            {
+              "years": [
+                2007,
+                2010
+              ],
+              "quartets": 18,
+              "means": {
+                "joint_same": 0.30054884837878093,
+                "joint_swapped": 0.29445051352158313,
+                "joint_gain": 0.006098334857197872,
+                "length_gain": -0.029032135203802798,
+                "aperture_gain": -0.003246625779869573,
+                "product_marginal_gain": -0.025160386002570936,
+                "joint_minus_product_gain": 0.0312587208597688
+              }
+            },
+            {
+              "years": [
+                2007,
+                2011
+              ],
+              "quartets": 35,
+              "means": {
+                "joint_same": 0.30426048701983466,
+                "joint_swapped": 0.32107484045482454,
+                "joint_gain": -0.016814353434989788,
+                "length_gain": -0.018141451102725192,
+                "aperture_gain": -0.018692106137329512,
+                "product_marginal_gain": -0.016624323062602822,
+                "joint_minus_product_gain": -0.00019003037238696588
+              }
+            },
+            {
+              "years": [
+                2008,
+                2009
+              ],
+              "quartets": 77,
+              "means": {
+                "joint_same": 0.3110070925069441,
+                "joint_swapped": 0.3244317610959474,
+                "joint_gain": -0.013424668589003388,
+                "length_gain": 0.014447342057649103,
+                "aperture_gain": -0.022542932399840485,
+                "product_marginal_gain": -0.007126769758802529,
+                "joint_minus_product_gain": -0.006297898830200857
+              }
+            },
+            {
+              "years": [
+                2008,
+                2010
+              ],
+              "quartets": 40,
+              "means": {
+                "joint_same": 0.31389176919342104,
+                "joint_swapped": 0.2897598825734639,
+                "joint_gain": 0.02413188661995719,
+                "length_gain": -0.010638353308032944,
+                "aperture_gain": 0.04191442723676213,
+                "product_marginal_gain": 0.010950988893748473,
+                "joint_minus_product_gain": 0.01318089772620871
+              }
+            },
+            {
+              "years": [
+                2008,
+                2011
+              ],
+              "quartets": 63,
+              "means": {
+                "joint_same": 0.2751313820828768,
+                "joint_swapped": 0.29667199483912055,
+                "joint_gain": -0.02154061275624377,
+                "length_gain": -0.015636764386626794,
+                "aperture_gain": -0.02454829259176277,
+                "product_marginal_gain": -0.027049575233504444,
+                "joint_minus_product_gain": 0.005508962477260672
+              }
+            },
+            {
+              "years": [
+                2009,
+                2010
+              ],
+              "quartets": 31,
+              "means": {
+                "joint_same": 0.32894839383085384,
+                "joint_swapped": 0.31634618355539784,
+                "joint_gain": 0.012602210275455886,
+                "length_gain": -0.0025847339710671786,
+                "aperture_gain": 0.03093779336040733,
+                "product_marginal_gain": 0.015173770931644927,
+                "joint_minus_product_gain": -0.0025715606561890416
+              }
+            },
+            {
+              "years": [
+                2009,
+                2011
+              ],
+              "quartets": 87,
+              "means": {
+                "joint_same": 0.2928657108175289,
+                "joint_swapped": 0.33769930500351736,
+                "joint_gain": -0.044833594185988423,
+                "length_gain": -0.02247508155057158,
+                "aperture_gain": -0.034429243970586075,
+                "product_marginal_gain": -0.030902985292040164,
+                "joint_minus_product_gain": -0.013930608893948268
+              }
+            },
+            {
+              "years": [
+                2010,
+                2011
+              ],
+              "quartets": 82,
+              "means": {
+                "joint_same": 0.34553716770669857,
+                "joint_swapped": 0.35905854880446253,
+                "joint_gain": -0.013521381097763937,
+                "length_gain": -0.01672046524280358,
+                "aperture_gain": -0.016527087862693274,
+                "product_marginal_gain": -0.017810500892969303,
+                "joint_minus_product_gain": 0.0042891197952053635
+              }
+            }
+          ],
+          "year_deletion_ranges": {
+            "joint_same": [
+              0.3107391124556601,
+              0.3349132889679816
+            ],
+            "joint_swapped": [
+              0.3179848217274042,
+              0.33969862820505187
+            ],
+            "joint_gain": [
+              -0.00999520812076272,
+              0.011900094874313736
+            ],
+            "length_gain": [
+              -0.016005839545664858,
+              0.0047523353122976
+            ],
+            "aperture_gain": [
+              -0.007148643555353088,
+              0.013013675659168378
+            ],
+            "product_marginal_gain": [
+              -0.010897423939925998,
+              0.008567871491379072
+            ],
+            "joint_minus_product_gain": [
+              -0.0015192935693908657,
+              0.007932711241757165
+            ]
+          }
+        },
+        "True": {
+          "support": {
+            "quartets": 623,
+            "years": 6,
+            "year_pairs": 15,
+            "visitor_codes": 42,
+            "visitor_pair_types": 330,
+            "plant_codes": 43
+          },
+          "status": "descriptive",
+          "means": {
+            "joint_same": 0.32777226185803593,
+            "joint_swapped": 0.32238106867317146,
+            "joint_gain": 0.005391193184864476,
+            "length_gain": -0.004325413382522247,
+            "aperture_gain": 0.013416889653308858,
+            "product_marginal_gain": 0.005524133602039728,
+            "joint_minus_product_gain": -0.0001329404171752494
+          },
+          "year_deletions": 6,
+          "required_year_deletions": 6,
+          "year_pair_means": [
+            {
+              "years": [
+                2006,
+                2007
+              ],
+              "quartets": 12,
+              "means": {
+                "joint_same": 0.3711319573446295,
+                "joint_swapped": 0.359474780096046,
+                "joint_gain": 0.011657177248583542,
+                "length_gain": -0.0079639268927787,
+                "aperture_gain": 0.0005308052922502471,
+                "product_marginal_gain": 0.0024280273440111244,
+                "joint_minus_product_gain": 0.00922914990457242
+              }
+            },
+            {
+              "years": [
+                2006,
+                2008
+              ],
+              "quartets": 9,
+              "means": {
+                "joint_same": 0.42255093264452687,
+                "joint_swapped": 0.2946184871096038,
+                "joint_gain": 0.127932445534923,
+                "length_gain": 0.09170707805508228,
+                "aperture_gain": 0.08920101611745715,
+                "product_marginal_gain": 0.12314458697811867,
+                "joint_minus_product_gain": 0.004787858556804343
+              }
+            },
+            {
+              "years": [
+                2006,
+                2009
+              ],
+              "quartets": 16,
+              "means": {
+                "joint_same": 0.31136087813577,
+                "joint_swapped": 0.34639717749816623,
+                "joint_gain": -0.03503629936239626,
+                "length_gain": -0.003052400314307221,
+                "aperture_gain": -0.024599462011690092,
+                "product_marginal_gain": -0.014022815733543305,
+                "joint_minus_product_gain": -0.02101348362885295
+              }
+            },
+            {
+              "years": [
+                2006,
+                2010
+              ],
+              "quartets": 47,
+              "means": {
+                "joint_same": 0.3544927446252283,
+                "joint_swapped": 0.36577747924302784,
+                "joint_gain": -0.011284734617799538,
+                "length_gain": 0.008740462240131358,
+                "aperture_gain": -0.01869588235315631,
+                "product_marginal_gain": -0.00928422875665252,
+                "joint_minus_product_gain": -0.002000505861147012
+              }
+            },
+            {
+              "years": [
+                2006,
+                2011
+              ],
+              "quartets": 14,
+              "means": {
+                "joint_same": 0.35316664837265976,
+                "joint_swapped": 0.3488278184199551,
+                "joint_gain": 0.004338829952704686,
+                "length_gain": 0.003736269543522553,
+                "aperture_gain": -0.008240025153442835,
+                "product_marginal_gain": 0.001484546331754304,
+                "joint_minus_product_gain": 0.0028542836209503814
+              }
+            },
+            {
+              "years": [
+                2007,
+                2008
+              ],
+              "quartets": 51,
+              "means": {
+                "joint_same": 0.30047890840875496,
+                "joint_swapped": 0.29247555197218694,
+                "joint_gain": 0.008003356436568092,
+                "length_gain": -0.023747285278645745,
+                "aperture_gain": 0.015162218066784175,
+                "product_marginal_gain": -0.00240529927376684,
+                "joint_minus_product_gain": 0.010408655710334934
+              }
+            },
+            {
+              "years": [
+                2007,
+                2009
+              ],
+              "quartets": 41,
+              "means": {
+                "joint_same": 0.33472136461090707,
+                "joint_swapped": 0.3478796354535382,
+                "joint_gain": -0.013158270842631223,
+                "length_gain": -0.035529467470021864,
+                "aperture_gain": 0.02147539906257922,
+                "product_marginal_gain": -0.008019159708396345,
+                "joint_minus_product_gain": -0.005139111134234878
+              }
+            },
+            {
+              "years": [
+                2007,
+                2010
+              ],
+              "quartets": 18,
+              "means": {
+                "joint_same": 0.30054884837878093,
+                "joint_swapped": 0.29445051352158313,
+                "joint_gain": 0.006098334857197872,
+                "length_gain": -0.029032135203802798,
+                "aperture_gain": -0.003246625779869573,
+                "product_marginal_gain": -0.025160386002570936,
+                "joint_minus_product_gain": 0.0312587208597688
+              }
+            },
+            {
+              "years": [
+                2007,
+                2011
+              ],
+              "quartets": 35,
+              "means": {
+                "joint_same": 0.30426048701983466,
+                "joint_swapped": 0.32107484045482454,
+                "joint_gain": -0.016814353434989788,
+                "length_gain": -0.018141451102725192,
+                "aperture_gain": -0.018692106137329512,
+                "product_marginal_gain": -0.016624323062602822,
+                "joint_minus_product_gain": -0.00019003037238696588
+              }
+            },
+            {
+              "years": [
+                2008,
+                2009
+              ],
+              "quartets": 77,
+              "means": {
+                "joint_same": 0.3110070925069441,
+                "joint_swapped": 0.3244317610959474,
+                "joint_gain": -0.013424668589003388,
+                "length_gain": 0.014447342057649103,
+                "aperture_gain": -0.022542932399840485,
+                "product_marginal_gain": -0.007126769758802529,
+                "joint_minus_product_gain": -0.006297898830200857
+              }
+            },
+            {
+              "years": [
+                2008,
+                2010
+              ],
+              "quartets": 40,
+              "means": {
+                "joint_same": 0.31389176919342104,
+                "joint_swapped": 0.2897598825734639,
+                "joint_gain": 0.02413188661995719,
+                "length_gain": -0.010638353308032944,
+                "aperture_gain": 0.04191442723676213,
+                "product_marginal_gain": 0.010950988893748473,
+                "joint_minus_product_gain": 0.01318089772620871
+              }
+            },
+            {
+              "years": [
+                2008,
+                2011
+              ],
+              "quartets": 63,
+              "means": {
+                "joint_same": 0.2751313820828768,
+                "joint_swapped": 0.29667199483912055,
+                "joint_gain": -0.02154061275624377,
+                "length_gain": -0.015636764386626794,
+                "aperture_gain": -0.02454829259176277,
+                "product_marginal_gain": -0.027049575233504444,
+                "joint_minus_product_gain": 0.005508962477260672
+              }
+            },
+            {
+              "years": [
+                2009,
+                2010
+              ],
+              "quartets": 31,
+              "means": {
+                "joint_same": 0.32894839383085384,
+                "joint_swapped": 0.31634618355539784,
+                "joint_gain": 0.012602210275455886,
+                "length_gain": -0.0025847339710671786,
+                "aperture_gain": 0.03093779336040733,
+                "product_marginal_gain": 0.015173770931644927,
+                "joint_minus_product_gain": -0.0025715606561890416
+              }
+            },
+            {
+              "years": [
+                2009,
+                2011
+              ],
+              "quartets": 87,
+              "means": {
+                "joint_same": 0.2928657108175289,
+                "joint_swapped": 0.33769930500351736,
+                "joint_gain": -0.044833594185988423,
+                "length_gain": -0.02247508155057158,
+                "aperture_gain": -0.034429243970586075,
+                "product_marginal_gain": -0.030902985292040164,
+                "joint_minus_product_gain": -0.013930608893948268
+              }
+            },
+            {
+              "years": [
+                2010,
+                2011
+              ],
+              "quartets": 82,
+              "means": {
+                "joint_same": 0.34553716770669857,
+                "joint_swapped": 0.35905854880446253,
+                "joint_gain": -0.013521381097763937,
+                "length_gain": -0.01672046524280358,
+                "aperture_gain": -0.016527087862693274,
+                "product_marginal_gain": -0.017810500892969303,
+                "joint_minus_product_gain": 0.0042891197952053635
+              }
+            }
+          ],
+          "year_deletion_ranges": {
+            "joint_same": [
+              0.30753865180186174,
+              0.33437026119790686
+            ],
+            "joint_swapped": [
+              0.31628354481668,
+              0.3356546704551354
+            ],
+            "joint_gain": [
+              -0.008744893014818258,
+              0.01503543231966765
+            ],
+            "length_gain": [
+              -0.019494862090432233,
+              0.0036686034659258377
+            ],
+            "aperture_gain": [
+              0.0008403123705557506,
+              0.021848348761720433
+            ],
+            "product_marginal_gain": [
+              -0.010457281985240685,
+              0.014064639686939967
+            ],
+            "joint_minus_product_gain": [
+              -0.002848268874873181,
+              0.008610791089469487
+            ]
+          }
+        }
+      },
+      "adjacent_years": {
+        "False": {
+          "support": {
+            "quartets": 253,
+            "years": 6,
+            "year_pairs": 5,
+            "visitor_codes": 33,
+            "visitor_pair_types": 207,
+            "plant_codes": 43
+          },
+          "status": "descriptive",
+          "means": {
+            "joint_same": 0.3314207039595762,
+            "joint_swapped": 0.3303573651048081,
+            "joint_gain": 0.0010633388547680392,
+            "length_gain": -0.00731381386552922,
+            "aperture_gain": 0.0015121592913815984,
+            "product_marginal_gain": -0.001948154329976524,
+            "joint_minus_product_gain": 0.003011493184744564
+          },
+          "year_deletions": 6,
+          "required_year_deletions": 6,
+          "year_pair_means": [
+            {
+              "years": [
+                2006,
+                2007
+              ],
+              "quartets": 12,
+              "means": {
+                "joint_same": 0.3711319573446295,
+                "joint_swapped": 0.359474780096046,
+                "joint_gain": 0.011657177248583542,
+                "length_gain": -0.0079639268927787,
+                "aperture_gain": 0.0005308052922502471,
+                "product_marginal_gain": 0.0024280273440111244,
+                "joint_minus_product_gain": 0.00922914990457242
+              }
+            },
+            {
+              "years": [
+                2007,
+                2008
+              ],
+              "quartets": 51,
+              "means": {
+                "joint_same": 0.30047890840875496,
+                "joint_swapped": 0.29247555197218694,
+                "joint_gain": 0.008003356436568092,
+                "length_gain": -0.023747285278645745,
+                "aperture_gain": 0.015162218066784175,
+                "product_marginal_gain": -0.00240529927376684,
+                "joint_minus_product_gain": 0.010408655710334934
+              }
+            },
+            {
+              "years": [
+                2008,
+                2009
+              ],
+              "quartets": 77,
+              "means": {
+                "joint_same": 0.3110070925069441,
+                "joint_swapped": 0.3244317610959474,
+                "joint_gain": -0.013424668589003388,
+                "length_gain": 0.014447342057649103,
+                "aperture_gain": -0.022542932399840485,
+                "product_marginal_gain": -0.007126769758802529,
+                "joint_minus_product_gain": -0.006297898830200857
+              }
+            },
+            {
+              "years": [
+                2009,
+                2010
+              ],
+              "quartets": 31,
+              "means": {
+                "joint_same": 0.32894839383085384,
+                "joint_swapped": 0.31634618355539784,
+                "joint_gain": 0.012602210275455886,
+                "length_gain": -0.0025847339710671786,
+                "aperture_gain": 0.03093779336040733,
+                "product_marginal_gain": 0.015173770931644927,
+                "joint_minus_product_gain": -0.0025715606561890416
+              }
+            },
+            {
+              "years": [
+                2010,
+                2011
+              ],
+              "quartets": 82,
+              "means": {
+                "joint_same": 0.34553716770669857,
+                "joint_swapped": 0.35905854880446253,
+                "joint_gain": -0.013521381097763937,
+                "length_gain": -0.01672046524280358,
+                "aperture_gain": -0.016527087862693274,
+                "product_marginal_gain": -0.017810500892969303,
+                "joint_minus_product_gain": 0.0042891197952053635
+              }
+            }
+          ],
+          "year_deletion_ranges": {
+            "joint_same": [
+              0.3214928906133129,
+              0.3485391729607273
+            ],
+            "joint_swapped": [
+              0.32307801135699865,
+              0.34495983748530207
+            ],
+            "joint_gain": [
+              -0.004781279803770479,
+              0.004709518842901033
+            ],
+            "length_gain": [
+              -0.016143892471409342,
+              -0.001619285718740552
+            ],
+            "aperture_gain": [
+              -0.0027107423007088093,
+              0.0060219710799003165
+            ],
+            "product_marginal_gain": [
+              -0.005929257607575005,
+              0.0020174323107716705
+            ],
+            "joint_minus_product_gain": [
+              -0.0015267798970615117,
+              0.007975641803370907
+            ]
+          }
+        },
+        "True": {
+          "support": {
+            "quartets": 253,
+            "years": 6,
+            "year_pairs": 5,
+            "visitor_codes": 33,
+            "visitor_pair_types": 207,
+            "plant_codes": 43
+          },
+          "status": "descriptive",
+          "means": {
+            "joint_same": 0.3304248901734472,
+            "joint_swapped": 0.3286581395972896,
+            "joint_gain": 0.0017667505761576302,
+            "length_gain": -0.006301713159710287,
+            "aperture_gain": 0.003169039023389151,
+            "product_marginal_gain": -0.0003316791715467001,
+            "joint_minus_product_gain": 0.0020984297477043335
+          },
+          "year_deletions": 6,
+          "required_year_deletions": 6,
+          "year_pair_means": [
+            {
+              "years": [
+                2006,
+                2007
+              ],
+              "quartets": 12,
+              "means": {
+                "joint_same": 0.3711319573446295,
+                "joint_swapped": 0.359474780096046,
+                "joint_gain": 0.011657177248583542,
+                "length_gain": -0.0079639268927787,
+                "aperture_gain": 0.0005308052922502471,
+                "product_marginal_gain": 0.0024280273440111244,
+                "joint_minus_product_gain": 0.00922914990457242
+              }
+            },
+            {
+              "years": [
+                2007,
+                2008
+              ],
+              "quartets": 51,
+              "means": {
+                "joint_same": 0.30047890840875496,
+                "joint_swapped": 0.29247555197218694,
+                "joint_gain": 0.008003356436568092,
+                "length_gain": -0.023747285278645745,
+                "aperture_gain": 0.015162218066784175,
+                "product_marginal_gain": -0.00240529927376684,
+                "joint_minus_product_gain": 0.010408655710334934
+              }
+            },
+            {
+              "years": [
+                2008,
+                2009
+              ],
+              "quartets": 77,
+              "means": {
+                "joint_same": 0.3110070925069441,
+                "joint_swapped": 0.3244317610959474,
+                "joint_gain": -0.013424668589003388,
+                "length_gain": 0.014447342057649103,
+                "aperture_gain": -0.022542932399840485,
+                "product_marginal_gain": -0.007126769758802529,
+                "joint_minus_product_gain": -0.006297898830200857
+              }
+            },
+            {
+              "years": [
+                2009,
+                2010
+              ],
+              "quartets": 31,
+              "means": {
+                "joint_same": 0.32894839383085384,
+                "joint_swapped": 0.31634618355539784,
+                "joint_gain": 0.012602210275455886,
+                "length_gain": -0.0025847339710671786,
+                "aperture_gain": 0.03093779336040733,
+                "product_marginal_gain": 0.015173770931644927,
+                "joint_minus_product_gain": -0.0025715606561890416
+              }
+            },
+            {
+              "years": [
+                2010,
+                2011
+              ],
+              "quartets": 82,
+              "means": {
+                "joint_same": 0.34553716770669857,
+                "joint_swapped": 0.35905854880446253,
+                "joint_gain": -0.013521381097763937,
+                "length_gain": -0.01672046524280358,
+                "aperture_gain": -0.016527087862693274,
+                "product_marginal_gain": -0.017810500892969303,
+                "joint_minus_product_gain": 0.0042891197952053635
+              }
+            }
+          ],
+          "year_deletion_ranges": {
+            "joint_same": [
+              0.31821278944952947,
+              0.35039447797588036
+            ],
+            "joint_swapped": [
+              0.3179351191040956,
+              0.34679712282997793
+            ],
+            "joint_gain": [
+              -0.002847467164181877,
+              0.004572059168780802
+            ],
+            "length_gain": [
+              -0.016494795878766122,
+              -0.0004492184633323737
+            ],
+            "aperture_gain": [
+              -0.0036290979533691054,
+              0.006473817833475509
+            ],
+            "product_marginal_gain": [
+              -0.006996503325971262,
+              0.00380843773395224
+            ],
+            "joint_minus_product_gain": [
+              -0.0014524781177964118,
+              0.008249468238894631
+            ]
+          }
+        }
+      },
+      "strict_2008_2011": {
+        "False": {
+          "support": {
+            "quartets": 380,
+            "years": 4,
+            "year_pairs": 6,
+            "visitor_codes": 37,
+            "visitor_pair_types": 267,
+            "plant_codes": 43
+          },
+          "status": "descriptive",
+          "means": {
+            "joint_same": 0.31123025268972054,
+            "joint_swapped": 0.3206612793119849,
+            "joint_gain": -0.009431026622264407,
+            "length_gain": -0.00893467606690883,
+            "aperture_gain": -0.004199222704618858,
+            "product_marginal_gain": -0.009460845225320506,
+            "joint_minus_product_gain": 0.000029818603056096266
+          },
+          "year_deletions": 4,
+          "required_year_deletions": 4,
+          "year_pair_means": [
+            {
+              "years": [
+                2008,
+                2009
+              ],
+              "quartets": 77,
+              "means": {
+                "joint_same": 0.3110070925069441,
+                "joint_swapped": 0.3244317610959474,
+                "joint_gain": -0.013424668589003388,
+                "length_gain": 0.014447342057649103,
+                "aperture_gain": -0.022542932399840485,
+                "product_marginal_gain": -0.007126769758802529,
+                "joint_minus_product_gain": -0.006297898830200857
+              }
+            },
+            {
+              "years": [
+                2008,
+                2010
+              ],
+              "quartets": 40,
+              "means": {
+                "joint_same": 0.31389176919342104,
+                "joint_swapped": 0.2897598825734639,
+                "joint_gain": 0.02413188661995719,
+                "length_gain": -0.010638353308032944,
+                "aperture_gain": 0.04191442723676213,
+                "product_marginal_gain": 0.010950988893748473,
+                "joint_minus_product_gain": 0.01318089772620871
+              }
+            },
+            {
+              "years": [
+                2008,
+                2011
+              ],
+              "quartets": 63,
+              "means": {
+                "joint_same": 0.2751313820828768,
+                "joint_swapped": 0.29667199483912055,
+                "joint_gain": -0.02154061275624377,
+                "length_gain": -0.015636764386626794,
+                "aperture_gain": -0.02454829259176277,
+                "product_marginal_gain": -0.027049575233504444,
+                "joint_minus_product_gain": 0.005508962477260672
+              }
+            },
+            {
+              "years": [
+                2009,
+                2010
+              ],
+              "quartets": 31,
+              "means": {
+                "joint_same": 0.32894839383085384,
+                "joint_swapped": 0.31634618355539784,
+                "joint_gain": 0.012602210275455886,
+                "length_gain": -0.0025847339710671786,
+                "aperture_gain": 0.03093779336040733,
+                "product_marginal_gain": 0.015173770931644927,
+                "joint_minus_product_gain": -0.0025715606561890416
+              }
+            },
+            {
+              "years": [
+                2009,
+                2011
+              ],
+              "quartets": 87,
+              "means": {
+                "joint_same": 0.2928657108175289,
+                "joint_swapped": 0.33769930500351736,
+                "joint_gain": -0.044833594185988423,
+                "length_gain": -0.02247508155057158,
+                "aperture_gain": -0.034429243970586075,
+                "product_marginal_gain": -0.030902985292040164,
+                "joint_minus_product_gain": -0.013930608893948268
+              }
+            },
+            {
+              "years": [
+                2010,
+                2011
+              ],
+              "quartets": 82,
+              "means": {
+                "joint_same": 0.34553716770669857,
+                "joint_swapped": 0.35905854880446253,
+                "joint_gain": -0.013521381097763937,
+                "length_gain": -0.01672046524280358,
+                "aperture_gain": -0.016527087862693274,
+                "product_marginal_gain": -0.017810500892969303,
+                "joint_minus_product_gain": 0.0042891197952053635
+              }
+            }
+          ],
+          "year_deletion_ranges": {
+            "joint_same": [
+              0.2930013951357832,
+              0.3224504241183604
+            ],
+            "joint_swapped": [
+              0.31017927574160303,
+              0.3377013457877926
+            ],
+            "joint_gain": [
+              -0.026599625177078524,
+              0.007769809435469896
+            ],
+            "length_gain": [
+              -0.01433186097915444,
+              0.0004080849261829933
+            ],
+            "aperture_gain": [
+              -0.027173489654063115,
+              0.016769762732442992
+            ],
+            "product_marginal_gain": [
+              -0.021693110094782378,
+              0.006332663355530291
+            ],
+            "joint_minus_product_gain": [
+              -0.004906515082296152,
+              0.007659659999558249
+            ]
+          }
+        },
+        "True": {
+          "support": {
+            "quartets": 380,
+            "years": 4,
+            "year_pairs": 6,
+            "visitor_codes": 37,
+            "visitor_pair_types": 267,
+            "plant_codes": 43
+          },
+          "status": "descriptive",
+          "means": {
+            "joint_same": 0.3087684948524049,
+            "joint_swapped": 0.31785290902994595,
+            "joint_gain": -0.00908441417754113,
+            "length_gain": -0.012679847879598102,
+            "aperture_gain": 0.0030628238466594315,
+            "product_marginal_gain": -0.0081699415275084,
+            "joint_minus_product_gain": -0.00091447265003273
+          },
+          "year_deletions": 4,
+          "required_year_deletions": 4,
+          "year_pair_means": [
+            {
+              "years": [
+                2008,
+                2009
+              ],
+              "quartets": 77,
+              "means": {
+                "joint_same": 0.3110070925069441,
+                "joint_swapped": 0.3244317610959474,
+                "joint_gain": -0.013424668589003388,
+                "length_gain": 0.014447342057649103,
+                "aperture_gain": -0.022542932399840485,
+                "product_marginal_gain": -0.007126769758802529,
+                "joint_minus_product_gain": -0.006297898830200857
+              }
+            },
+            {
+              "years": [
+                2008,
+                2010
+              ],
+              "quartets": 40,
+              "means": {
+                "joint_same": 0.31389176919342104,
+                "joint_swapped": 0.2897598825734639,
+                "joint_gain": 0.02413188661995719,
+                "length_gain": -0.010638353308032944,
+                "aperture_gain": 0.04191442723676213,
+                "product_marginal_gain": 0.010950988893748473,
+                "joint_minus_product_gain": 0.01318089772620871
+              }
+            },
+            {
+              "years": [
+                2008,
+                2011
+              ],
+              "quartets": 63,
+              "means": {
+                "joint_same": 0.2751313820828768,
+                "joint_swapped": 0.29667199483912055,
+                "joint_gain": -0.02154061275624377,
+                "length_gain": -0.015636764386626794,
+                "aperture_gain": -0.02454829259176277,
+                "product_marginal_gain": -0.027049575233504444,
+                "joint_minus_product_gain": 0.005508962477260672
+              }
+            },
+            {
+              "years": [
+                2009,
+                2010
+              ],
+              "quartets": 31,
+              "means": {
+                "joint_same": 0.32894839383085384,
+                "joint_swapped": 0.31634618355539784,
+                "joint_gain": 0.012602210275455886,
+                "length_gain": -0.0025847339710671786,
+                "aperture_gain": 0.03093779336040733,
+                "product_marginal_gain": 0.015173770931644927,
+                "joint_minus_product_gain": -0.0025715606561890416
+              }
+            },
+            {
+              "years": [
+                2009,
+                2011
+              ],
+              "quartets": 87,
+              "means": {
+                "joint_same": 0.2928657108175289,
+                "joint_swapped": 0.33769930500351736,
+                "joint_gain": -0.044833594185988423,
+                "length_gain": -0.02247508155057158,
+                "aperture_gain": -0.034429243970586075,
+                "product_marginal_gain": -0.030902985292040164,
+                "joint_minus_product_gain": -0.013930608893948268
+              }
+            },
+            {
+              "years": [
+                2010,
+                2011
+              ],
+              "quartets": 82,
+              "means": {
+                "joint_same": 0.34553716770669857,
+                "joint_swapped": 0.35905854880446253,
+                "joint_gain": -0.013521381097763937,
+                "length_gain": -0.01672046524280358,
+                "aperture_gain": -0.016527087862693274,
+                "product_marginal_gain": -0.017810500892969303,
+                "joint_minus_product_gain": 0.0042891197952053635
+              }
+            }
+          ],
+          "year_deletion_ranges": {
+            "joint_same": [
+              0.2950185824832227,
+              0.3224894910268038
+            ],
+            "joint_swapped": [
+              0.3058047572175931,
+              0.33484203646832983
+            ],
+            "joint_gain": [
+              -0.027619519786292467,
+              0.00904488901803324
+            ],
+            "length_gain": [
+              -0.020718467420844794,
+              0.0021666197922932608
+            ],
+            "aperture_gain": [
+              -0.028226739436605346,
+              0.020876101568489226
+            ],
+            "product_marginal_gain": [
+              -0.021946744997791607,
+              0.009163022639820634
+            ],
+            "joint_minus_product_gain": [
+              -0.005672774788500847,
+              0.007246944938468409
+            ]
+          }
+        }
+      }
+    },
+    "scope": "Single pooled region, static measured floral geometry and observed binary host turnover; not true preference, rewiring, function, or independent macro replication."
+  }
+}
