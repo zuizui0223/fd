@@ -1,0 +1,33 @@
+name: External hummingbird bird-genus-conditioned dispersion
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  external:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install numpy==2.3.5 pandas==2.2.3 openpyxl==3.1.5
+      - run: python scripts/check_external_source_boundary.py
+      - name: Verify the new conditional statistic on exact toy cases
+        run: python scripts/external_hummingbird_visitor_genus.py --self-test
+      - name: Verify fail-closed original-source recovery
+        run: python scripts/external_hummingbird_source_recovery.py --self-test
+      - name: Recover the four original pinned files once through official content API
+        run: python -u scripts/external_hummingbird_source_recovery.py --directory /tmp/fd_hummingbird_source --receipt /tmp/hummingbird_source_recovery.json
+      - name: Single original-source conditional analysis
+        run: python -u scripts/external_hummingbird_visitor_genus.py --source-dir /tmp/fd_hummingbird_source --out /tmp/hummingbird_visitor_genus.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: external-hummingbird-visitor-genus
+          path: |
+            /tmp/hummingbird_source_recovery.json
+            /tmp/hummingbird_visitor_genus.json
+          if-no-files-found: warn
+

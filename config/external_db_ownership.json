@@ -1,4 +1,67 @@
 {
+  "external_hummingbird_visitor_genus_20261206": {
+    "scope": "Single external Zenodo 16760450 original-source local bill-dispersion diagnostic, conditional on literal bird genus. Same network/frame/source pins as completed benchmark; no protected/project biological inputs, no new source, no direct cross-taxon effect or functional compensation claim.",
+    "base_commit": "9df4a26a475a5e4be833bc6633346dd6242a894c",
+    "source_doi": "10.5281/zenodo.16760450",
+    "paths": [
+      "scripts/external_hummingbird_visitor_genus.py",
+      ".github/workflows/external-hummingbird-visitor-genus.yml",
+      "docs/EXTERNAL_HUMMINGBIRD_VISITOR_GENUS_20261206.md",
+      "results/20261206_external_hummingbird_visitor_genus/source_failure_verified_job_log.json",
+      "scripts/external_hummingbird_source_recovery.py",
+      "results/20261206_external_hummingbird_visitor_genus/source_recovery_content_api_from_verified_job_log.json",
+      "docs/FD_LOCAL_BEE_HUMMINGBIRD_COMPARISON_20261206.md",
+      "results/20261206_external_hummingbird_visitor_genus/local_bee_hummingbird_saved_aggregate_comparison.csv"
+    ],
+    "execution": {
+      "run_id": 47648994488,
+      "job_id": 146080457341,
+      "head_sha": "c226ad62711bc4875aff628ff25d6ffce1f8f3c1",
+      "status": "same_record_content_api_all_four_read_timeouts_before_analysis",
+      "empirical_effect_estimated": false,
+      "analysis_step": "skipped",
+      "artifact_id": 15987368079,
+      "previous_run_ids_preserved": [
+        47644496802,
+        47644854119
+      ]
+    },
+    "source_recovery": {
+      "status": "completed_all_four_read_timeouts_zero_verified_files",
+      "source_doi": "10.5281/zenodo.16760450",
+      "integrity": "original byte count, MD5 and SHA256 all required",
+      "raw_sources_saved_to_repository": false,
+      "biological_estimate_before_recovery": false,
+      "endpoint_and_support_unchanged": true,
+      "one_retrieval_attempt_per_original_file": true,
+      "standard_https_redirects_allowed_and_recorded": true,
+      "run_id": 47648994488,
+      "job_id": 146080457341,
+      "attempted_files": 4,
+      "verified_files": 0,
+      "workflow_trigger": "workflow_dispatch_only",
+      "receipt_path": "results/20261206_external_hummingbird_visitor_genus/source_recovery_content_api_from_verified_job_log.json"
+    },
+    "saved_aggregate_comparison": {
+      "status": "integrated_into_manuscript_and_supporting_information",
+      "biological_source_commit": "9df4a26a475a5e4be833bc6633346dd6242a894c",
+      "biological_analyses_rerun": false,
+      "new_biological_estimate": false,
+      "panels": [
+        "bee_full_validation",
+        "bee_discovery_component_disjoint",
+        "hummingbird_original_local"
+      ],
+      "bird_genus_quantities": "unestimated",
+      "bee_residual_uncertainty": "archived study x plant-genus, descriptive; no coherent global genus-label permutation",
+      "integrated_manuscript_reference": "PR143 v0.18 at 823920a93854bc563d8090fadd96fbe2436ac9f1; Supporting Information S14 and Table S10A-C",
+      "paths": [
+        "docs/FD_LOCAL_BEE_HUMMINGBIRD_COMPARISON_20261206.md",
+        "results/20261206_external_hummingbird_visitor_genus/local_bee_hummingbird_saved_aggregate_comparison.csv"
+      ],
+      "manuscript_integration_commit": "823920a93854bc563d8090fadd96fbe2436ac9f1"
+    }
+  },
   "contract": "fd_source_first_20261128",
   "owner": "fd",
   "policy": "Source-first scientific ownership: verified external-only biological inputs, including cohort selection, training, labels and derived inputs, belong to FD. Any direct or transitive dependency on project GBIF flora or integrated trait data belongs to island regardless of estimand. Unknown ancestry is quarantined. Outcome-blind geography and unfitted generic methods are neutral. Frozen island GloPL H3 is an explicit supporting-evidence exception.",
@@ -74,6 +137,7 @@
     ".github/workflows/external-hummingbird-local-bill.yml",
     ".github/workflows/external-hummingbird-two-bird-orientation.yml",
     ".github/workflows/external-hummingbird-v2-intake.yml",
+    ".github/workflows/external-hummingbird-visitor-genus.yml",
     ".github/workflows/external-izu-figshare-intake.yml",
     ".github/workflows/external-joint-common-record-grid.yml",
     ".github/workflows/external-joint-common-tdwg-geography.yml",
@@ -202,6 +266,7 @@
     "docs/EXTERNAL_HUMMINGBIRD_LOCAL_BILL_DISPERSION_20261201.md",
     "docs/EXTERNAL_HUMMINGBIRD_TWO_BIRD_FLORAL_ORIENTATION_20261201.md",
     "docs/EXTERNAL_HUMMINGBIRD_V2_INTAKE_20261201.md",
+    "docs/EXTERNAL_HUMMINGBIRD_VISITOR_GENUS_20261206.md",
     "docs/EXTERNAL_IZU_MORPHOLOGY_BRIDGE_20261201.md",
     "docs/EXTERNAL_JOINT_LOCAL_PARTNER_OVERLAP_20261205.md",
     "docs/EXTERNAL_MACRO_CLIMATE_DISTRIBUTION_20261202.md",
@@ -242,6 +307,7 @@
     "docs/FD_FUNCTIONAL_ECOLOGY_AUTHOR_REVIEW_20261201.md",
     "docs/FD_FUNCTIONAL_ECOLOGY_EDITORIAL_POSITION_20261201.md",
     "docs/FD_ISLAND_COMPANION_PAPER_BOUNDARY_20261201.md",
+    "docs/FD_LOCAL_BEE_HUMMINGBIRD_COMPARISON_20261206.md",
     "docs/FD_MIGRATED_EMPIRICAL_ADMISSION_20261205.md",
     "docs/FD_PLAIN_LANGUAGE_SUMMARY_20261201.md",
     "docs/FD_REFERENCES_FULL_METADATA_20261201.bib",
@@ -1816,6 +1882,9 @@
     "results/20261205_ag_migration/oregon_transfer_from_verified_job_log.json",
     "results/20261205_ag_migration/stage163_cognition_from_verified_job_log.json",
     "results/20261205_ag_migration/stage164_joint_repertoire_from_verified_job_log.json",
+    "results/20261206_external_hummingbird_visitor_genus/local_bee_hummingbird_saved_aggregate_comparison.csv",
+    "results/20261206_external_hummingbird_visitor_genus/source_failure_verified_job_log.json",
+    "results/20261206_external_hummingbird_visitor_genus/source_recovery_content_api_from_verified_job_log.json",
     "scripts/audit_mdd_bat_diet_metadata.py",
     "scripts/backup_trait_specificity.py",
     "scripts/bat_mdd_synonym_audit.py",
@@ -1896,8 +1965,10 @@
     "scripts/external_hiraiwa_link_provenance.py",
     "scripts/external_hummingbird_finite_pool_capacity.py",
     "scripts/external_hummingbird_local_bill_dispersion.py",
+    "scripts/external_hummingbird_source_recovery.py",
     "scripts/external_hummingbird_two_bird_orientation.py",
     "scripts/external_hummingbird_v2_intake.py",
+    "scripts/external_hummingbird_visitor_genus.py",
     "scripts/external_izu_figshare_intake.py",
     "scripts/external_joint_common_record_grid.py",
     "scripts/external_joint_common_tdwg_geography.py",
