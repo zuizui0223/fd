@@ -62,3 +62,23 @@ Dalsgaard et al. (2021, Functional Ecology, https://doi.org/10.1111/1365-2435.13
 
 Commit only the new script, this protocol, workflow, ownership-manifest entries and the subsequent aggregate receipt/interpretation. Preserve the earlier biological results and manuscript. Source bytes and species-level rows are used transiently and are not added to the repository. Run the new endpoint once; technical repairs may not change its source, estimator, support or inference choices. If the original source is unavailable, preserve that fact without treating it as an ecological null.
 
+
+## Verified execution status — 6 December 2026
+
+[PR #142](https://github.com/zuizui0223/fd/pull/142) contains the reviewed implementation. The single [run 47644496802](https://github.com/zuizui0223/fd/actions/runs/47644496802), job 146066189817, passed source-ownership checks and the exact synthetic self-test, then failed with HTTP 504 in the original source `get(name)`. It failed before source preparation, the parent baseline replay, the genus-information census and any biological estimate. No result artifact was produced. The separate ownership run 47644496907 passed. The exact failing member was not logged, so it is not identified by inference. [Archived failure receipt](../results/20261206_external_hummingbird_visitor_genus/source_failure_verified_job_log.json).
+
+The source loader and all integrity pins remain unchanged. Both the original record landing page and its official metadata API were also unavailable to the retrieval tool during this check. No new outcome has been estimated; the question of a bird-genus residual remains open. Reopen only with the original pinned files, without immediate repeated requests or a different biological source. These failures neither support nor refute taxonomic structuring.
+
+## Corrected interpretation of the existing evidence
+
+The motivation for this follow-up should distinguish three previous statistics:
+
+| Previously verified statistic | Result | Interpretation |
+|---|---|---|
+| Bee cross-site reciprocal plant contrast | Raw gain 0.136224; visitor-genus expected 0.127285 (93.4% ratio); residual 0.008939, crossed interval -0.029378 to 0.044471, permutation P=.205 | Most of this signed contrast is reproduced by the visitor-genus reference; not variance explained, causal phylogenetic attribution or proof of zero residual. |
+| Fixed-network bee Bombus composition decomposition | Total gain 0.109119; binary Bombus component 0.066223 (60.69% arithmetic share) | Bombus is a substantial component, not nearly the whole network's size structure. |
+| Bee local partner-set dispersion | Raw gain 0.132339; genus expected 0.114098; residual 0.018241. Descriptive study × plant-genus interval 0.001270 to 0.035073, but -0.002681 to 0.035368 after discovery-linked component exclusion. | The local bee residual is not simply absent; its support is sensitive to the source exclusion. This is the appropriate endpoint comparison for the proposed bird check. |
+
+The original hummingbird local result remains gain 0.063076 (component × plant-genus interval 0.023624 to 0.106529), an 11.20% lower bill-distance dispersion than its degree reference. It does not condition on bird genus and is not direct bill–corolla matching. The unexecuted new reference must not be presented as having confirmed or eliminated that effect.
+
+Immutable existing sources: [bee reciprocal](https://github.com/zuizui0223/fd/blob/9df4a26a475a5e4be833bc6633346dd6242a894c/results/20261202_external_reciprocal_visitor_genus/reciprocal_visitor_genus_from_verified_job_log.json), [Bombus decomposition](https://github.com/zuizui0223/fd/blob/9df4a26a475a5e4be833bc6633346dd6242a894c/results/20261128_external_euppollnet/eupolltrait_bombus_composition_from_verified_job_log.json), [bee local](https://github.com/zuizui0223/fd/blob/9df4a26a475a5e4be833bc6633346dd6242a894c/results/20261128_external_euppollnet/eupolltrait_local_dispersion_verified.json), [bird local](https://github.com/zuizui0223/fd/blob/9df4a26a475a5e4be833bc6633346dd6242a894c/results/20261201_external_hummingbird/local_bill_from_verified_job_log.json).

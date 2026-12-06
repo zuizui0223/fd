@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-06",
+  "status": "source_unavailable_before_effect_estimation",
+  "run_id": 47644496802,
+  "job_id": 146066189817,
+  "run_url": "https://github.com/zuizui0223/fd/actions/runs/47644496802",
+  "head_sha": "2204d383d6f48733cb549b4937347a22469b321e",
+  "checkout_merge_sha": "9f89fe78872663355cdf2fa33821dba68ea66e93",
+  "base_code_sha": "9df4a26a475a5e4be833bc6633346dd6242a894c",
+  "script_blob_sha": "870826f17677bf0a0e5f1a43b99e1a890247e494",
+  "source_doi": "10.5281/zenodo.16760450",
+  "outcome": {
+    "empirical_effect_estimated": false,
+    "source_support_emitted": false,
+    "design_support_emitted": false,
+    "result_emitted": false,
+    "source_integrity_status": "Full four-file verification did not complete; no all-file receipts were emitted.",
+    "source_error": "urllib.error.HTTPError: HTTP Error 504: Gateway Time-out",
+    "failed_stage": "Original source get(name) before source_metadata/prepare/analyze",
+    "failed_file": "Not separately logged; do not infer which member failed",
+    "result_artifact_present": false
+  },
+  "checks": {
+    "synthetic_self_test": "passed",
+    "ownership_screen": "passed",
+    "ownership_paths": 2054,
+    "independent_boundary_run_id": 47644496907,
+    "independent_boundary_job_id": 146066190165,
+    "independent_boundary_conclusion": "success",
+    "local_reviewed_script_equal_to_committed": true
+  },
+  "selected_exact_log_lines": [
+    "2026-12-06T11:34:18.3705912Z External-only file allowlist and own-DB marker screen passed 2054",
+    "2026-12-06T11:34:18.8354612Z FD_HUMMINGBIRD_VISITOR_GENUS_SELF_TEST_PASS",
+    "2026-12-06T11:34:19.2917291Z FD_HUMMINGBIRD_VISITOR_GENUS_SELF_TEST_PASS",
+    "2026-12-06T11:35:19.7312390Z     contents, receipt = get(name)",
+    "2026-12-06T11:35:19.7315155Z     b=fetch(url,MAX)",
+    "2026-12-06T11:35:19.7676053Z urllib.error.HTTPError: HTTP Error 504: Gateway Time-out",
+    "2026-12-06T11:35:19.8270804Z ##[error]Process completed with exit code 1.",
+    "2026-12-06T11:35:20.0226064Z ##[warning]No files were found with the provided path: /tmp/hummingbird_visitor_genus.json. No artifacts will be uploaded."
+  ],
+  "inference": "A source-access failure, not a nonsignificant biological effect, a support failure or evidence for/against bird-genus residual organization.",
+  "continuation": "Use only the same original pinned bytes with unchanged MD5 and SHA256 checks. No outcome, estimator, support threshold or biological-source substitution was performed. No immediate repeat of this failed source request."
+}
