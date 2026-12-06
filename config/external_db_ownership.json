@@ -1,4 +1,14 @@
 {
+  "external_hummingbird_visitor_genus_20261206": {
+    "scope": "Single external Zenodo 16760450 original-source local bill-dispersion diagnostic, conditional on literal bird genus. Same network/frame/source pins as completed benchmark; no protected/project biological inputs, no new source, no direct cross-taxon effect or functional compensation claim.",
+    "base_commit": "9df4a26a475a5e4be833bc6633346dd6242a894c",
+    "source_doi": "10.5281/zenodo.16760450",
+    "paths": [
+      "scripts/external_hummingbird_visitor_genus.py",
+      ".github/workflows/external-hummingbird-visitor-genus.yml",
+      "docs/EXTERNAL_HUMMINGBIRD_VISITOR_GENUS_20261206.md"
+    ]
+  },
   "contract": "fd_source_first_20261128",
   "owner": "fd",
   "policy": "Source-first scientific ownership: verified external-only biological inputs, including cohort selection, training, labels and derived inputs, belong to FD. Any direct or transitive dependency on project GBIF flora or integrated trait data belongs to island regardless of estimand. Unknown ancestry is quarantined. Outcome-blind geography and unfitted generic methods are neutral. Frozen island GloPL H3 is an explicit supporting-evidence exception.",
@@ -6,6 +16,9 @@
   "source_migration": "https://github.com/zuizui0223/island/pull/347",
   "source_pins": "https://github.com/zuizui0223/island/blob/64a58cd4817ccf1c54c179aa7fd1c5585f57dd43/config/fd_data_ownership_20261125.json",
   "allowed_paths": [
+    "scripts/external_hummingbird_visitor_genus.py",
+    ".github/workflows/external-hummingbird-visitor-genus.yml",
+    "docs/EXTERNAL_HUMMINGBIRD_VISITOR_GENUS_20261206.md",
     ".github/workflows/ag-empirical-intake-20261205.yml",
     ".github/workflows/external-absolute-alignment-geometry.yml",
     ".github/workflows/external-bee-flora-opportunity.yml",
@@ -4637,3 +4650,4 @@
     ]
   }
 }
+
