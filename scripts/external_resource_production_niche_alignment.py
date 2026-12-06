@@ -56,7 +56,7 @@ def parse(d,role,cols,header):
     fam={s:next(iter(families[s])) for s in t}
     f.update(candidate_keys=len(keys),invalid_taxonomy_species=len(bad),within_source_family_conflicts=len(conflicts),
              conflicting_numeric_species=len(numeric_conflict),valid_species=len(t),zero_values=sum(v==0 for v in t.values()))
-    if t:f.update(value_range=[min(t.values()),max(t.values())])
+    if t:f["value_range"]=[min(t.values()),max(t.values())]
     return t,fam,keys,dict(f)
 
 def rank_traits(a,b,fa,fb):
