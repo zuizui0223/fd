@@ -1,0 +1,3027 @@
+{
+  "run": 47605578158,
+  "job": 145943290320,
+  "head": "fad350a6687507d2c008881196dd6bfa06dd9f4e",
+  "artifact_digest_reported": "a3acab458112947f7142c58ac345a44f3e2792cf3ef886cfbb08baa4e64e85ad",
+  "result": {
+    "geo_source_receipt": {
+      "version_id": "229629",
+      "archive_bytes": 101473920,
+      "verified_member_sha256": {
+        "Aggregated_Data.csv": "13db98622515f3db172cf429682f307ce6f7170916d2759f65131932feac8bb2",
+        "Diversity_Env_All.csv": "9c74b779bd11423494583417a17f86b2bb0d058bed41eb409d7dca8e4538d170",
+        "Grid.dbf": "780c3512665737a621720b7ac08c6b8d0b2d8b462fcc7c8f0f064ca8ebca8d6c",
+        "Grid.prj": "da5ba59a3aab0d7f6ee209750f35a3642f308afee1f6313cee3707ef7a62c18b",
+        "Grid.shp": "19a15db3c50fa41e86dd34d40bea8f27dd477595a912bfd1cd25fc8318028f83",
+        "Grid.shx": "63ac00af0d9e8b8bbf3f7c9a98813738ce969c06cf5009760ce4b2af2513e3de"
+      },
+      "extra_pin_source": "publisher file-list job 143391433125, run 46861425048"
+    },
+    "trait_pins": {
+      "archive_sha256": "b6e6b2c0b9f4c348e11185382d3f604610d1aad4181b0088b18a146f6180f782",
+      "dwc_taxon_core_bees_hoverflies.csv": {
+        "sha256": "17e487ecfe775858b786ca0e4e0e60529d5b7adfc670d18bde00d8f2ee193a2c",
+        "encoding": "utf-8-sig"
+      },
+      "dwc_mof_bees_hoverflies.csv": {
+        "sha256": "4c8f13913775483d458ed5e4f7946e6518873ed3b455a209b775bfa9c1cc310d",
+        "encoding": "cp1252"
+      },
+      "trait_metadata.csv": {
+        "sha256": "fae52c364472e36958e49864d509fb3e8c7828aee8b795ae6a4c7ce470292378",
+        "encoding": "utf-8-sig"
+      }
+    },
+    "network_pins": {
+      "Interaction_data.csv.gz": {
+        "sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+        "expected_sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+        "bytes": 2374060,
+        "git_blob": "6e639d4af81feee76eefa6804622f8b901c39feb"
+      },
+      "Metadata.csv": {
+        "sha256": "adb396f31e7e7e3257425872b92d56c1051ca05849c6228a39675a71364d4833",
+        "expected_sha256": null,
+        "bytes": 28483,
+        "git_blob": "f9708e2f2b142ab2437a8be9d16e33aaefdef0ed"
+      }
+    },
+    "parent_support": {
+      "webs": 598,
+      "groups": 15,
+      "studies": 33,
+      "species": 241,
+      "genera": 34,
+      "pairs": 11830,
+      "pair_rows": 63087
+    },
+    "bank": {
+      "links": 8735,
+      "species": 244,
+      "plants": 784,
+      "groups": 15
+    },
+    "geo_flow": {
+      "parent_webs": 598,
+      "roster_members": 7621,
+      "geo_matched_members": 7419,
+      "not_in_admitted_block": 1,
+      "geographic_webs": 597
+    },
+    "panels": {
+      "validation": {
+        "False": {
+          "flow": {
+            "candidate_webs": 597,
+            "host_geo_eligible_members": 7169,
+            "anchors_below_nonrecorded_donors": 3017
+          },
+          "equal_anchor": {
+            "status": "descriptive",
+            "support": {
+              "webs": 571,
+              "groups": 15,
+              "focal_blocks": 17,
+              "anchor_species": 121,
+              "anchor_genera": 29,
+              "web_anchor_units": 4132,
+              "matched_strata": 43718,
+              "candidate_portfolio_rows": 804577
+            },
+            "means": {
+              "uniform": {
+                "local_union": 0.42659707295165666,
+                "local_double": 0.09421401420288454,
+                "geo_masked_coverage": 0.30846143764982203,
+                "independent_geo_coverage": 0.3111828761837383,
+                "covariance_term": -0.002721438533915939,
+                "geo_any_candidate": 0.8343153906906136,
+                "geo_both_resource_coverage": 0.044074882922237234,
+                "training_union": 0.626400320396183,
+                "mean_trait_distance": 1.342066333405861
+              },
+              "morphology": {
+                "local_union": 0.4624467466412482,
+                "local_double": 0.11185839376487368,
+                "geo_masked_coverage": 0.3346189812950655,
+                "independent_geo_coverage": 0.33774757588936055,
+                "covariance_term": -0.0031285945942952044,
+                "geo_any_candidate": 0.8243711627273042,
+                "geo_both_resource_coverage": 0.052324109367936834,
+                "training_union": 0.6323768439173695,
+                "mean_trait_distance": 0.9757552592917731
+              },
+              "individual_niche": {
+                "local_union": 0.4586616824263728,
+                "local_double": 0.11251538873611257,
+                "geo_masked_coverage": 0.3192907785883991,
+                "independent_geo_coverage": 0.3229525877929074,
+                "covariance_term": -0.0036618092045078276,
+                "geo_any_candidate": 0.8088259894266024,
+                "geo_both_resource_coverage": 0.047802680267988513,
+                "training_union": 0.6840093714116908,
+                "mean_trait_distance": 1.217314013767081
+              },
+              "joint_niche": {
+                "local_union": 0.44348899901170974,
+                "local_double": 0.1015218538794732,
+                "geo_masked_coverage": 0.3299227960274373,
+                "independent_geo_coverage": 0.33336298757483446,
+                "covariance_term": -0.003440191547397,
+                "geo_any_candidate": 0.8789861870036285,
+                "geo_both_resource_coverage": 0.05278069342230158,
+                "training_union": 0.7654604434279032,
+                "mean_trait_distance": 1.317179256476304
+              }
+            },
+            "contrasts": {
+              "individual_minus_morphology": {
+                "local_union": -0.0037850642148754,
+                "local_double": 0.000656994971238889,
+                "geo_masked_coverage": -0.015328202706666405,
+                "independent_geo_coverage": -0.014794988096453132,
+                "covariance_term": -0.0005332146102126232,
+                "geo_any_candidate": -0.015545173300701709,
+                "geo_both_resource_coverage": -0.004521429099948321,
+                "training_union": 0.051632527494321345,
+                "mean_trait_distance": 0.24155875447530795
+              },
+              "joint_minus_morphology": {
+                "local_union": -0.018957747629538446,
+                "local_double": -0.01033653988540048,
+                "geo_masked_coverage": -0.004696185267628217,
+                "independent_geo_coverage": -0.004384588314526094,
+                "covariance_term": -0.00031159695310179576,
+                "geo_any_candidate": 0.054615024276324364,
+                "geo_both_resource_coverage": 0.0004565840543647448,
+                "training_union": 0.13308359951053372,
+                "mean_trait_distance": 0.341423997184531
+              },
+              "joint_minus_individual": {
+                "local_union": -0.015172683414663046,
+                "local_double": -0.01099353485663937,
+                "geo_masked_coverage": 0.010632017439038188,
+                "independent_geo_coverage": 0.010410399781927038,
+                "covariance_term": 0.00022161765711082746,
+                "geo_any_candidate": 0.07016019757702607,
+                "geo_both_resource_coverage": 0.004978013154313066,
+                "training_union": 0.08145107201621238,
+                "mean_trait_distance": 0.09986524270922303
+              }
+            },
+            "component_deletion_ranges": {
+              "individual_minus_morphology": {
+                "local_union": [
+                  -0.007952051070282629,
+                  0.004149765854433163
+                ],
+                "local_double": [
+                  -0.0008300388862060859,
+                  0.0029755008351322193
+                ],
+                "geo_masked_coverage": [
+                  -0.019605913726032875,
+                  -0.009123829399116712
+                ],
+                "independent_geo_coverage": [
+                  -0.01897242893843487,
+                  -0.008490524062778226
+                ],
+                "covariance_term": [
+                  -0.0006662488003854085,
+                  -0.00026945115957658717
+                ],
+                "geo_any_candidate": [
+                  -0.02106402496503812,
+                  -0.012177478448283097
+                ],
+                "geo_both_resource_coverage": [
+                  -0.005158746500233902,
+                  -0.003609120674915131
+                ],
+                "training_union": [
+                  0.04820191359759707,
+                  0.05661762844734386
+                ],
+                "mean_trait_distance": [
+                  0.2354548987393701,
+                  0.2477284769558441
+                ]
+              },
+              "joint_minus_morphology": {
+                "local_union": [
+                  -0.02262539475142017,
+                  -0.013142146931118648
+                ],
+                "local_double": [
+                  -0.012657818245883176,
+                  -0.007714886983197472
+                ],
+                "geo_masked_coverage": [
+                  -0.007037767281729723,
+                  0.0034129689372416894
+                ],
+                "independent_geo_coverage": [
+                  -0.006667990264175416,
+                  0.0033004493587749373
+                ],
+                "covariance_term": [
+                  -0.0004748095919709142,
+                  0.0001125195784667677
+                ],
+                "geo_any_candidate": [
+                  0.048553718155324166,
+                  0.06462205139457611
+                ],
+                "geo_both_resource_coverage": [
+                  -0.0003897916002286658,
+                  0.0015866674392002941
+                ],
+                "training_union": [
+                  0.12752067820771618,
+                  0.13752704854696418
+                ],
+                "mean_trait_distance": [
+                  0.3249232755143493,
+                  0.35541124380705225
+                ]
+              },
+              "joint_minus_individual": {
+                "local_union": [
+                  -0.020009477916415108,
+                  -0.011602169021203201
+                ],
+                "local_double": [
+                  -0.012716012530276322,
+                  -0.009496649141511077
+                ],
+                "geo_masked_coverage": [
+                  0.006655510615924176,
+                  0.013444486118483256
+                ],
+                "independent_geo_coverage": [
+                  0.0064100762873978145,
+                  0.013171695250737803
+                ],
+                "covariance_term": [
+                  -0.00015865620090925675,
+                  0.0007458249148056895
+                ],
+                "geo_any_candidate": [
+                  0.06434841780828249,
+                  0.0767995298428592
+                ],
+                "geo_both_resource_coverage": [
+                  0.0040856051350475,
+                  0.006431055760573484
+                ],
+                "training_union": [
+                  0.0769839407778341,
+                  0.0852758166290909
+                ],
+                "mean_trait_distance": [
+                  0.08251248175786952,
+                  0.10972910904420896
+                ]
+              }
+            },
+            "block_deletion_ranges": {
+              "individual_minus_morphology": {
+                "local_union": [
+                  -0.005850458466993391,
+                  0.003744894520094355
+                ],
+                "local_double": [
+                  -0.008634010319766378,
+                  0.003050415265067191
+                ],
+                "geo_masked_coverage": [
+                  -0.017227735449056536,
+                  -0.012057717981194704
+                ],
+                "independent_geo_coverage": [
+                  -0.01636615182506307,
+                  -0.011314899107887688
+                ],
+                "covariance_term": [
+                  -0.0012177670321258972,
+                  -0.00031516478656366635
+                ],
+                "geo_any_candidate": [
+                  -0.02894514066015985,
+                  -0.012998877004405385
+                ],
+                "geo_both_resource_coverage": [
+                  -0.008519690626781297,
+                  -0.00229778725825093
+                ],
+                "training_union": [
+                  0.04779978817577746,
+                  0.055750017879285574
+                ],
+                "mean_trait_distance": [
+                  0.23102333815477905,
+                  0.2458162540158767
+                ]
+              },
+              "joint_minus_morphology": {
+                "local_union": [
+                  -0.036333409005199824,
+                  -0.012013704744219533
+                ],
+                "local_double": [
+                  -0.019204264753125325,
+                  -0.006998094819756759
+                ],
+                "geo_masked_coverage": [
+                  -0.019347800054957398,
+                  0.0027019337942557065
+                ],
+                "independent_geo_coverage": [
+                  -0.01830924021162217,
+                  0.002414398741083179
+                ],
+                "covariance_term": [
+                  -0.001038559843334631,
+                  0.0002875350531726306
+                ],
+                "geo_any_candidate": [
+                  0.03615921876496375,
+                  0.06841510092286895
+                ],
+                "geo_both_resource_coverage": [
+                  -0.0033729425037332464,
+                  0.0029781729979091523
+                ],
+                "training_union": [
+                  0.1262692798259759,
+                  0.1387015900568549
+                ],
+                "mean_trait_distance": [
+                  0.3300817281070314,
+                  0.34954899092701097
+                ]
+              },
+              "joint_minus_individual": {
+                "local_union": [
+                  -0.03228379452577412,
+                  -0.012260887606290405
+                ],
+                "local_double": [
+                  -0.012916298801203013,
+                  -0.01004851008482395
+                ],
+                "geo_masked_coverage": [
+                  -0.002120064605900862,
+                  0.01666814827520241
+                ],
+                "independent_geo_coverage": [
+                  -0.00229927179469247,
+                  0.01577656366199326
+                ],
+                "covariance_term": [
+                  -0.00005263962710037179,
+                  0.0008915846132095248
+                ],
+                "geo_any_candidate": [
+                  0.0651043594251236,
+                  0.08478676824551068
+                ],
+                "geo_both_resource_coverage": [
+                  0.0037354917093825463,
+                  0.007159785333915376
+                ],
+                "training_union": [
+                  0.07632678987146069,
+                  0.08601832138965482
+                ],
+                "mean_trait_distance": [
+                  0.09761378012069377,
+                  0.10632721295077707
+                ]
+              }
+            },
+            "groups_positive": {
+              "individual_minus_morphology": {
+                "local_union": 10,
+                "local_double": 8,
+                "geo_masked_coverage": 6,
+                "independent_geo_coverage": 6,
+                "covariance_term": 7,
+                "geo_any_candidate": 3,
+                "geo_both_resource_coverage": 5,
+                "training_union": 13,
+                "mean_trait_distance": 15
+              },
+              "joint_minus_morphology": {
+                "local_union": 4,
+                "local_double": 4,
+                "geo_masked_coverage": 8,
+                "independent_geo_coverage": 8,
+                "covariance_term": 10,
+                "geo_any_candidate": 13,
+                "geo_both_resource_coverage": 10,
+                "training_union": 15,
+                "mean_trait_distance": 15
+              },
+              "joint_minus_individual": {
+                "local_union": 4,
+                "local_double": 4,
+                "geo_masked_coverage": 10,
+                "independent_geo_coverage": 10,
+                "covariance_term": 9,
+                "geo_any_candidate": 14,
+                "geo_both_resource_coverage": 11,
+                "training_union": 15,
+                "mean_trait_distance": 14
+              }
+            },
+            "donor_count_range": [
+              5,
+              24
+            ]
+          },
+          "inverse_anchor_recurrence": {
+            "status": "descriptive",
+            "support": {
+              "webs": 571,
+              "groups": 15,
+              "focal_blocks": 17,
+              "anchor_species": 121,
+              "anchor_genera": 29,
+              "web_anchor_units": 4132,
+              "matched_strata": 43718,
+              "candidate_portfolio_rows": 804577
+            },
+            "means": {
+              "uniform": {
+                "local_union": 0.4305264376435356,
+                "local_double": 0.095329068347929,
+                "geo_masked_coverage": 0.31484435462790467,
+                "independent_geo_coverage": 0.3178584775232757,
+                "covariance_term": -0.0030141228953709984,
+                "geo_any_candidate": 0.844039309005995,
+                "geo_both_resource_coverage": 0.04701684778761605,
+                "training_union": 0.6517108936948883,
+                "mean_trait_distance": 1.3329367354043777
+              },
+              "morphology": {
+                "local_union": 0.47392569525289585,
+                "local_double": 0.11651098781529909,
+                "geo_masked_coverage": 0.34780174053432006,
+                "independent_geo_coverage": 0.35092091416663884,
+                "covariance_term": -0.0031191736323187553,
+                "geo_any_candidate": 0.8375091962475205,
+                "geo_both_resource_coverage": 0.057005396569817415,
+                "training_union": 0.6579162532845657,
+                "mean_trait_distance": 0.9694091062275021
+              },
+              "individual_niche": {
+                "local_union": 0.46839227473464745,
+                "local_double": 0.11504437576269629,
+                "geo_masked_coverage": 0.3275498987459427,
+                "independent_geo_coverage": 0.33160731966864065,
+                "covariance_term": -0.004057420922697988,
+                "geo_any_candidate": 0.8108055501737162,
+                "geo_both_resource_coverage": 0.049630229248225556,
+                "training_union": 0.6970992041691558,
+                "mean_trait_distance": 1.2072271269077257
+              },
+              "joint_niche": {
+                "local_union": 0.4497426526901279,
+                "local_double": 0.10304281585555441,
+                "geo_masked_coverage": 0.3353284824715874,
+                "independent_geo_coverage": 0.33933625923849153,
+                "covariance_term": -0.0040077767669040336,
+                "geo_any_candidate": 0.8770595605664868,
+                "geo_both_resource_coverage": 0.05494094220785763,
+                "training_union": 0.790324758716527,
+                "mean_trait_distance": 1.3059359691204206
+              }
+            },
+            "contrasts": {
+              "individual_minus_morphology": {
+                "local_union": -0.0055334205182484,
+                "local_double": -0.0014666120526028031,
+                "geo_masked_coverage": -0.020251841788377356,
+                "independent_geo_coverage": -0.019313594497998188,
+                "covariance_term": -0.0009382472903792329,
+                "geo_any_candidate": -0.026703646073804266,
+                "geo_both_resource_coverage": -0.007375167321591859,
+                "training_union": 0.03918295088459012,
+                "mean_trait_distance": 0.23781802068022362
+              },
+              "joint_minus_morphology": {
+                "local_union": -0.02418304256276793,
+                "local_double": -0.013468171959744674,
+                "geo_masked_coverage": -0.01247325806273264,
+                "independent_geo_coverage": -0.011584654928147309,
+                "covariance_term": -0.0008886031345852782,
+                "geo_any_candidate": 0.0395503643189663,
+                "geo_both_resource_coverage": -0.002064454361959782,
+                "training_union": 0.13240850543196125,
+                "mean_trait_distance": 0.33652686289291855
+              },
+              "joint_minus_individual": {
+                "local_union": -0.01864962204451953,
+                "local_double": -0.01200155990714187,
+                "geo_masked_coverage": 0.0077785837256447166,
+                "independent_geo_coverage": 0.007728939569850879,
+                "covariance_term": 0.000049644155793954724,
+                "geo_any_candidate": 0.06625401039277057,
+                "geo_both_resource_coverage": 0.005310712959632077,
+                "training_union": 0.09322555454737114,
+                "mean_trait_distance": 0.09870884221269494
+              }
+            },
+            "component_deletion_ranges": {
+              "individual_minus_morphology": {
+                "local_union": [
+                  -0.009501910316298823,
+                  0.002922439116725961
+                ],
+                "local_double": [
+                  -0.004040880631471844,
+                  0.0011644568890827878
+                ],
+                "geo_masked_coverage": [
+                  -0.024765784540485836,
+                  -0.012097591917660966
+                ],
+                "independent_geo_coverage": [
+                  -0.023610705099560203,
+                  -0.01130394404353341
+                ],
+                "covariance_term": [
+                  -0.0011602286233443732,
+                  -0.0005404977382390728
+                ],
+                "geo_any_candidate": [
+                  -0.03299115904338468,
+                  -0.02198079709621048
+                ],
+                "geo_both_resource_coverage": [
+                  -0.008352715126689066,
+                  -0.006002988812873727
+                ],
+                "training_union": [
+                  0.03480652802701745,
+                  0.044311175937916
+                ],
+                "mean_trait_distance": [
+                  0.231529882341872,
+                  0.24494827380287187
+                ]
+              },
+              "joint_minus_morphology": {
+                "local_union": [
+                  -0.028886283257859635,
+                  -0.018008292797212833
+                ],
+                "local_double": [
+                  -0.015384109332597207,
+                  -0.011037883987081387
+                ],
+                "geo_masked_coverage": [
+                  -0.015322095320838724,
+                  -0.003816973716708305
+                ],
+                "independent_geo_coverage": [
+                  -0.014349711624843775,
+                  -0.0035511304423809786
+                ],
+                "covariance_term": [
+                  -0.0010931711865494486,
+                  -0.0002658432743269691
+                ],
+                "geo_any_candidate": [
+                  0.03534405882265146,
+                  0.048299813381062595
+                ],
+                "geo_both_resource_coverage": [
+                  -0.0028516753367867423,
+                  -0.001047052173245036
+                ],
+                "training_union": [
+                  0.12695838158524864,
+                  0.1370243648630528
+                ],
+                "mean_trait_distance": [
+                  0.32172816340001587,
+                  0.35095271059603994
+                ]
+              },
+              "joint_minus_individual": {
+                "local_union": [
+                  -0.02833755081929812,
+                  -0.013500438523024794
+                ],
+                "local_double": [
+                  -0.01536434105754711,
+                  -0.00890571796174422
+                ],
+                "geo_masked_coverage": [
+                  0.0006653060710086756,
+                  0.011715686365586231
+                ],
+                "independent_geo_coverage": [
+                  0.0006601139536150935,
+                  0.011465086407248859
+                ],
+                "covariance_term": [
+                  -0.0004712120674748438,
+                  0.0008943853490174041
+                ],
+                "geo_any_candidate": [
+                  0.05959398041467323,
+                  0.07372588195524388
+                ],
+                "geo_both_resource_coverage": [
+                  0.004043701738932391,
+                  0.006904516594717074
+                ],
+                "training_union": [
+                  0.08864650594620083,
+                  0.09697922416552762
+                ],
+                "mean_trait_distance": [
+                  0.08471633561898595,
+                  0.10843759806786357
+                ]
+              }
+            },
+            "block_deletion_ranges": {
+              "individual_minus_morphology": {
+                "local_union": [
+                  -0.007533553246903413,
+                  0.0030789777821753073
+                ],
+                "local_double": [
+                  -0.01497690326716443,
+                  0.0014892493592045253
+                ],
+                "geo_masked_coverage": [
+                  -0.022731058486889333,
+                  -0.013691874061896203
+                ],
+                "independent_geo_coverage": [
+                  -0.020898093560249575,
+                  -0.012734313590803903
+                ],
+                "covariance_term": [
+                  -0.001832964926639473,
+                  -0.0006101198704263019
+                ],
+                "geo_any_candidate": [
+                  -0.03963314344606261,
+                  -0.02378847314208976
+                ],
+                "geo_both_resource_coverage": [
+                  -0.013238708732686073,
+                  -0.005314439597535803
+                ],
+                "training_union": [
+                  0.036139194254798945,
+                  0.04427861860821691
+                ],
+                "mean_trait_distance": [
+                  0.22796027512924943,
+                  0.2429818247068246
+                ]
+              },
+              "joint_minus_morphology": {
+                "local_union": [
+                  -0.04630295004200463,
+                  -0.013621895066499912
+                ],
+                "local_double": [
+                  -0.026565057377472723,
+                  -0.010365494048915319
+                ],
+                "geo_masked_coverage": [
+                  -0.031487619943127265,
+                  -0.003030598677031149
+                ],
+                "independent_geo_coverage": [
+                  -0.029598919197181384,
+                  -0.002762535481677486
+                ],
+                "covariance_term": [
+                  -0.0018887007459457957,
+                  -0.00026806319535403267
+                ],
+                "geo_any_candidate": [
+                  0.021220511071010972,
+                  0.050076870579563004
+                ],
+                "geo_both_resource_coverage": [
+                  -0.007711579385911105,
+                  0.00037508219568826995
+                ],
+                "training_union": [
+                  0.12714065032692112,
+                  0.13870172033752204
+                ],
+                "mean_trait_distance": [
+                  0.32903420386614013,
+                  0.3470188968015919
+                ]
+              },
+              "joint_minus_individual": {
+                "local_union": [
+                  -0.041038777696815465,
+                  -0.01344906459516293
+                ],
+                "local_double": [
+                  -0.015091494223490098,
+                  -0.011515487292646398
+                ],
+                "geo_masked_coverage": [
+                  -0.008756561456237932,
+                  0.01816296624225955
+                ],
+                "independent_geo_coverage": [
+                  -0.008700825636931808,
+                  0.017025312005005122
+                ],
+                "covariance_term": [
+                  -0.00027865057108552487,
+                  0.001137654237254164
+                ],
+                "geo_any_candidate": [
+                  0.060853654517073585,
+                  0.08206145944267629
+                ],
+                "geo_both_resource_coverage": [
+                  0.003365305667167612,
+                  0.006904734394721196
+                ],
+                "training_union": [
+                  0.08847280950252456,
+                  0.09830805063051706
+                ],
+                "mean_trait_distance": [
+                  0.0973425324197954,
+                  0.10689943838732985
+                ]
+              }
+            },
+            "groups_positive": {
+              "individual_minus_morphology": {
+                "local_union": 9,
+                "local_double": 10,
+                "geo_masked_coverage": 4,
+                "independent_geo_coverage": 4,
+                "covariance_term": 5,
+                "geo_any_candidate": 3,
+                "geo_both_resource_coverage": 3,
+                "training_union": 14,
+                "mean_trait_distance": 15
+              },
+              "joint_minus_morphology": {
+                "local_union": 4,
+                "local_double": 5,
+                "geo_masked_coverage": 10,
+                "independent_geo_coverage": 9,
+                "covariance_term": 8,
+                "geo_any_candidate": 13,
+                "geo_both_resource_coverage": 12,
+                "training_union": 15,
+                "mean_trait_distance": 15
+              },
+              "joint_minus_individual": {
+                "local_union": 5,
+                "local_double": 4,
+                "geo_masked_coverage": 8,
+                "independent_geo_coverage": 8,
+                "covariance_term": 8,
+                "geo_any_candidate": 14,
+                "geo_both_resource_coverage": 11,
+                "training_union": 15,
+                "mean_trait_distance": 14
+              }
+            },
+            "donor_count_range": [
+              5,
+              24
+            ]
+          }
+        },
+        "True": {
+          "flow": {
+            "candidate_webs": 597,
+            "host_geo_eligible_members": 7169,
+            "anchors_below_nonrecorded_donors": 3017
+          },
+          "equal_anchor": {
+            "status": "descriptive",
+            "support": {
+              "webs": 519,
+              "groups": 15,
+              "focal_blocks": 16,
+              "anchor_species": 121,
+              "anchor_genera": 29,
+              "web_anchor_units": 3685,
+              "matched_strata": 175865,
+              "candidate_portfolio_rows": 618287
+            },
+            "means": {
+              "uniform": {
+                "local_union": 0.3756746099226119,
+                "local_double": 0.06143847060285608,
+                "geo_masked_coverage": 0.25932984939257986,
+                "independent_geo_coverage": 0.26135212717367534,
+                "covariance_term": -0.0020222777810955175,
+                "geo_any_candidate": 0.8372231114922104,
+                "geo_both_resource_coverage": 0.027848844001363775,
+                "training_union": 0.5741680401002396,
+                "mean_trait_distance": 1.3724676856225368
+              },
+              "morphology": {
+                "local_union": 0.3929078136794757,
+                "local_double": 0.06474439947262722,
+                "geo_masked_coverage": 0.27214385745454883,
+                "independent_geo_coverage": 0.27438930446359533,
+                "covariance_term": -0.0022454470090463134,
+                "geo_any_candidate": 0.8371409362406227,
+                "geo_both_resource_coverage": 0.028929514757548895,
+                "training_union": 0.5834599835063243,
+                "mean_trait_distance": 1.1711776812801562
+              },
+              "individual_niche": {
+                "local_union": 0.39512479280286167,
+                "local_double": 0.06344440307088063,
+                "geo_masked_coverage": 0.272340720754199,
+                "independent_geo_coverage": 0.27425957227335646,
+                "covariance_term": -0.0019188515191570891,
+                "geo_any_candidate": 0.8372957650274351,
+                "geo_both_resource_coverage": 0.028206819379842162,
+                "training_union": 0.616705892270874,
+                "mean_trait_distance": 1.312073113779771
+              },
+              "joint_niche": {
+                "local_union": 0.38715381612214356,
+                "local_double": 0.06356049545052571,
+                "geo_masked_coverage": 0.26567470668008897,
+                "independent_geo_coverage": 0.26776505282205587,
+                "covariance_term": -0.0020903461419668414,
+                "geo_any_candidate": 0.8373098318830543,
+                "geo_both_resource_coverage": 0.029017305280631244,
+                "training_union": 0.6547366814567527,
+                "mean_trait_distance": 1.3448197013720677
+              }
+            },
+            "contrasts": {
+              "individual_minus_morphology": {
+                "local_union": 0.002216979123385976,
+                "local_double": -0.001299996401746592,
+                "geo_masked_coverage": 0.00019686329965018512,
+                "independent_geo_coverage": -0.00012973219023887372,
+                "covariance_term": 0.0003265954898892243,
+                "geo_any_candidate": 0.00015482878681238876,
+                "geo_both_resource_coverage": -0.0007226953777067328,
+                "training_union": 0.03324590876454969,
+                "mean_trait_distance": 0.14089543249961478
+              },
+              "joint_minus_morphology": {
+                "local_union": -0.005753997557332136,
+                "local_double": -0.0011839040221015146,
+                "geo_masked_coverage": -0.006469150774459864,
+                "independent_geo_coverage": -0.006624251641539458,
+                "covariance_term": 0.00015510086707947205,
+                "geo_any_candidate": 0.00016889564243161015,
+                "geo_both_resource_coverage": 0.00008779052308234905,
+                "training_union": 0.07127669795042835,
+                "mean_trait_distance": 0.17364202009191154
+              },
+              "joint_minus_individual": {
+                "local_union": -0.007970976680718111,
+                "local_double": 0.00011609237964507746,
+                "geo_masked_coverage": -0.006666014074110049,
+                "independent_geo_coverage": -0.006494519451300584,
+                "covariance_term": -0.00017149462280975224,
+                "geo_any_candidate": 0.000014066855619221386,
+                "geo_both_resource_coverage": 0.0008104859007890819,
+                "training_union": 0.038030789185878655,
+                "mean_trait_distance": 0.03274658759229676
+              }
+            },
+            "component_deletion_ranges": {
+              "individual_minus_morphology": {
+                "local_union": [
+                  0.0010044992814755016,
+                  0.005826304144728456
+                ],
+                "local_double": [
+                  -0.002196824710059858,
+                  0.0019421223087725537
+                ],
+                "geo_masked_coverage": [
+                  -0.0011777686307343216,
+                  0.0016029505395781518
+                ],
+                "independent_geo_coverage": [
+                  -0.0015265254809808115,
+                  0.0013444050126451557
+                ],
+                "covariance_term": [
+                  0.00008412842683765934,
+                  0.000397144571475435
+                ],
+                "geo_any_candidate": [
+                  -0.0004498745584642361,
+                  0.0008698021272837142
+                ],
+                "geo_both_resource_coverage": [
+                  -0.001155268857066745,
+                  0.0000016377566310205038
+                ],
+                "training_union": [
+                  0.025967567969106264,
+                  0.03686315280153629
+                ],
+                "mean_trait_distance": [
+                  0.13240851812965393,
+                  0.1509593919638721
+                ]
+              },
+              "joint_minus_morphology": {
+                "local_union": [
+                  -0.008149124366983007,
+                  -0.0018991243669828628
+                ],
+                "local_double": [
+                  -0.005236722563362717,
+                  0.0029167347439601754
+                ],
+                "geo_masked_coverage": [
+                  -0.008474442849178976,
+                  -0.0025704375180904404
+                ],
+                "independent_geo_coverage": [
+                  -0.008861080903413143,
+                  -0.0027366170185327277
+                ],
+                "covariance_term": [
+                  -0.00012507361231776362,
+                  0.00038663805423417826
+                ],
+                "geo_any_candidate": [
+                  -0.00018978471813901887,
+                  0.000519103342818017
+                ],
+                "geo_both_resource_coverage": [
+                  -0.0023309828169797327,
+                  0.0011168205385033853
+                ],
+                "training_union": [
+                  0.06671484209683387,
+                  0.07479018490749978
+                ],
+                "mean_trait_distance": [
+                  0.1674547998733653,
+                  0.1795878816594365
+                ]
+              },
+              "joint_minus_individual": {
+                "local_union": [
+                  -0.010524459142038922,
+                  -0.003877633745213549
+                ],
+                "local_double": [
+                  -0.003843869275777026,
+                  0.0012067062948097756
+                ],
+                "geo_masked_coverage": [
+                  -0.008685367813089873,
+                  -0.0024903571909959954
+                ],
+                "independent_geo_coverage": [
+                  -0.00872208212815695,
+                  -0.0022973123570330656
+                ],
+                "covariance_term": [
+                  -0.00024919480014964955,
+                  0.00003671431506715138
+                ],
+                "geo_any_candidate": [
+                  -0.0005610583913248091,
+                  0.0002600898403252172
+                ],
+                "geo_both_resource_coverage": [
+                  -0.001556666340865362,
+                  0.0013176333700880317
+                ],
+                "training_union": [
+                  0.035487071184066576,
+                  0.040747274127727606
+                ],
+                "mean_trait_distance": [
+                  0.02675547795843114,
+                  0.03662642586400211
+                ]
+              }
+            },
+            "block_deletion_ranges": {
+              "individual_minus_morphology": {
+                "local_union": [
+                  0.0007025328938572994,
+                  0.007254016160423038
+                ],
+                "local_double": [
+                  -0.002195320255966096,
+                  0.00199238953558363
+                ],
+                "geo_masked_coverage": [
+                  -0.0015517864533564074,
+                  0.004522789225576029
+                ],
+                "independent_geo_coverage": [
+                  -0.0018746347469444369,
+                  0.004196193735686915
+                ],
+                "covariance_term": [
+                  0.00008898301526214132,
+                  0.00039989438033528543
+                ],
+                "geo_any_candidate": [
+                  -0.0006873368137195746,
+                  0.0011801170787673065
+                ],
+                "geo_both_resource_coverage": [
+                  -0.0011085059526577228,
+                  -0.000011584266595615622
+                ],
+                "training_union": [
+                  0.0258958525961257,
+                  0.03708448149098087
+                ],
+                "mean_trait_distance": [
+                  0.12960139510603041,
+                  0.15027109086025958
+                ]
+              },
+              "joint_minus_morphology": {
+                "local_union": [
+                  -0.007457989739609094,
+                  -0.0017725160758505498
+                ],
+                "local_double": [
+                  -0.004901243084949845,
+                  0.003120961063236019
+                ],
+                "geo_masked_coverage": [
+                  -0.008309607692307736,
+                  -0.0023990750168841335
+                ],
+                "independent_geo_coverage": [
+                  -0.00874783504290394,
+                  -0.002554175883963783
+                ],
+                "covariance_term": [
+                  -0.00013881488900244687,
+                  0.00043822735059600624
+                ],
+                "geo_any_candidate": [
+                  -0.0006400122119749607,
+                  0.0016487050379155876
+                ],
+                "geo_both_resource_coverage": [
+                  -0.002150090712106565,
+                  0.0011967467428882494
+                ],
+                "training_union": [
+                  0.06678447661585218,
+                  0.07265019237388692
+                ],
+                "mean_trait_distance": [
+                  0.16104476535900814,
+                  0.17836560944492907
+                ]
+              },
+              "joint_minus_individual": {
+                "local_union": [
+                  -0.011144765854507188,
+                  -0.0036191248288661715
+                ],
+                "local_double": [
+                  -0.0032462657890555205,
+                  0.0011285715276523889
+                ],
+                "geo_masked_coverage": [
+                  -0.009535529743625704,
+                  -0.002324333378262766
+                ],
+                "independent_geo_coverage": [
+                  -0.009364035120816183,
+                  -0.002144158199897772
+                ],
+                "covariance_term": [
+                  -0.0002277979042645882,
+                  0.00011537905700837229
+                ],
+                "geo_any_candidate": [
+                  -0.00029058281569704913,
+                  0.0008368897191166624
+                ],
+                "geo_both_resource_coverage": [
+                  -0.0011377152321505948,
+                  0.0012319474484537435
+                ],
+                "training_union": [
+                  0.035565710882906054,
+                  0.04250525407647565
+                ],
+                "mean_trait_distance": [
+                  0.028094518584669492,
+                  0.0343451191994828
+                ]
+              }
+            },
+            "groups_positive": {
+              "individual_minus_morphology": {
+                "local_union": 9,
+                "local_double": 9,
+                "geo_masked_coverage": 7,
+                "independent_geo_coverage": 7,
+                "covariance_term": 7,
+                "geo_any_candidate": 8,
+                "geo_both_resource_coverage": 5,
+                "training_union": 13,
+                "mean_trait_distance": 14
+              },
+              "joint_minus_morphology": {
+                "local_union": 7,
+                "local_double": 6,
+                "geo_masked_coverage": 5,
+                "independent_geo_coverage": 5,
+                "covariance_term": 8,
+                "geo_any_candidate": 7,
+                "geo_both_resource_coverage": 5,
+                "training_union": 15,
+                "mean_trait_distance": 15
+              },
+              "joint_minus_individual": {
+                "local_union": 4,
+                "local_double": 4,
+                "geo_masked_coverage": 4,
+                "independent_geo_coverage": 4,
+                "covariance_term": 5,
+                "geo_any_candidate": 4,
+                "geo_both_resource_coverage": 4,
+                "training_union": 14,
+                "mean_trait_distance": 12
+              }
+            },
+            "donor_count_range": [
+              5,
+              24
+            ]
+          },
+          "inverse_anchor_recurrence": {
+            "status": "descriptive",
+            "support": {
+              "webs": 519,
+              "groups": 15,
+              "focal_blocks": 16,
+              "anchor_species": 121,
+              "anchor_genera": 29,
+              "web_anchor_units": 3685,
+              "matched_strata": 175865,
+              "candidate_portfolio_rows": 618287
+            },
+            "means": {
+              "uniform": {
+                "local_union": 0.37683777032679905,
+                "local_double": 0.06272067643137473,
+                "geo_masked_coverage": 0.26333804153443,
+                "independent_geo_coverage": 0.26562089285173757,
+                "covariance_term": -0.0022828513173075277,
+                "geo_any_candidate": 0.8442331513518747,
+                "geo_both_resource_coverage": 0.029502393361724125,
+                "training_union": 0.5937783916839823,
+                "mean_trait_distance": 1.3826739522150029
+              },
+              "morphology": {
+                "local_union": 0.3960110863025386,
+                "local_double": 0.06628620614205605,
+                "geo_masked_coverage": 0.27757338505081525,
+                "independent_geo_coverage": 0.28005294394150265,
+                "covariance_term": -0.0024795588906875374,
+                "geo_any_candidate": 0.8442280522552839,
+                "geo_both_resource_coverage": 0.030635734818207905,
+                "training_union": 0.5986145048896598,
+                "mean_trait_distance": 1.185073865008218
+              },
+              "individual_niche": {
+                "local_union": 0.3988504330361938,
+                "local_double": 0.06531966541450579,
+                "geo_masked_coverage": 0.2787803331678149,
+                "independent_geo_coverage": 0.2810616145035125,
+                "covariance_term": -0.0022812813356973714,
+                "geo_any_candidate": 0.8440778189361394,
+                "geo_both_resource_coverage": 0.029943419896591425,
+                "training_union": 0.6303930669386082,
+                "mean_trait_distance": 1.3215690072654822
+              },
+              "joint_niche": {
+                "local_union": 0.3894917012605653,
+                "local_double": 0.06673327823522028,
+                "geo_masked_coverage": 0.27043410811450175,
+                "independent_geo_coverage": 0.27288436852895287,
+                "covariance_term": -0.0024502604144510443,
+                "geo_any_candidate": 0.8443378236872474,
+                "geo_both_resource_coverage": 0.03177484039811806,
+                "training_union": 0.673231750027625,
+                "mean_trait_distance": 1.3588012425554798
+              }
+            },
+            "contrasts": {
+              "individual_minus_morphology": {
+                "local_union": 0.002839346733655157,
+                "local_double": -0.000966540727550258,
+                "geo_masked_coverage": 0.0012069481169996732,
+                "independent_geo_coverage": 0.0010086705620098724,
+                "covariance_term": 0.00019827755499016598,
+                "geo_any_candidate": -0.00015023331914443272,
+                "geo_both_resource_coverage": -0.0006923149216164805,
+                "training_union": 0.031778562048948356,
+                "mean_trait_distance": 0.13649514225726422
+              },
+              "joint_minus_morphology": {
+                "local_union": -0.006519385041973302,
+                "local_double": 0.000447072093164233,
+                "geo_masked_coverage": -0.007139276936313499,
+                "independent_geo_coverage": -0.0071685754125497825,
+                "covariance_term": 0.000029298476236493034,
+                "geo_any_candidate": 0.00010977143196355676,
+                "geo_both_resource_coverage": 0.0011391055799101525,
+                "training_union": 0.0746172451379652,
+                "mean_trait_distance": 0.17372737754726186
+              },
+              "joint_minus_individual": {
+                "local_union": -0.00935873177562846,
+                "local_double": 0.001413612820714491,
+                "geo_masked_coverage": -0.008346225053313172,
+                "independent_geo_coverage": -0.008177245974559655,
+                "covariance_term": -0.00016897907875367294,
+                "geo_any_candidate": 0.0002600047511079895,
+                "geo_both_resource_coverage": 0.001831420501526633,
+                "training_union": 0.04283868308901684,
+                "mean_trait_distance": 0.03723223528999764
+              }
+            },
+            "component_deletion_ranges": {
+              "individual_minus_morphology": {
+                "local_union": [
+                  0.0016834424310659402,
+                  0.0052229649596688965
+                ],
+                "local_double": [
+                  -0.0018752865569929278,
+                  0.0014393494308315158
+                ],
+                "geo_masked_coverage": [
+                  -0.0002644725720623575,
+                  0.0026701115201789305
+                ],
+                "independent_geo_coverage": [
+                  -0.0005051866594036891,
+                  0.0025037641120954635
+                ],
+                "covariance_term": [
+                  0.000015632906334395354,
+                  0.0002790296344341535
+                ],
+                "geo_any_candidate": [
+                  -0.0007898110006263614,
+                  0.0005347294465207764
+                ],
+                "geo_both_resource_coverage": [
+                  -0.001135482061258769,
+                  -0.0001797591100106445
+                ],
+                "training_union": [
+                  0.022905377201887123,
+                  0.03510142572030983
+                ],
+                "mean_trait_distance": [
+                  0.13130702732733246,
+                  0.14627032228308434
+                ]
+              },
+              "joint_minus_morphology": {
+                "local_union": [
+                  -0.010313684895814634,
+                  -0.002741454577228186
+                ],
+                "local_double": [
+                  -0.00611186639727157,
+                  0.004808115844092159
+                ],
+                "geo_masked_coverage": [
+                  -0.010239650880602191,
+                  -0.0033690910527244267
+                ],
+                "independent_geo_coverage": [
+                  -0.010635933943612785,
+                  -0.003402047947900777
+                ],
+                "covariance_term": [
+                  -0.00023971408630748918,
+                  0.00039628306301090757
+                ],
+                "geo_any_candidate": [
+                  -0.0002924168382659742,
+                  0.0005410284372877605
+                ],
+                "geo_both_resource_coverage": [
+                  -0.002806961617070964,
+                  0.0023176939376861536
+                ],
+                "training_union": [
+                  0.06879742619398166,
+                  0.07817825550562818
+                ],
+                "mean_trait_distance": [
+                  0.16685050222529463,
+                  0.17897247821420526
+                ]
+              },
+              "joint_minus_individual": {
+                "local_union": [
+                  -0.01334215495186375,
+                  -0.005605538015195866
+                ],
+                "local_double": [
+                  -0.005069261748957346,
+                  0.0034315994240141784
+                ],
+                "geo_masked_coverage": [
+                  -0.011522368151580531,
+                  -0.004559361366880621
+                ],
+                "independent_geo_coverage": [
+                  -0.011706514189311679,
+                  -0.004372924108375031
+                ],
+                "covariance_term": [
+                  -0.0003225930691584033,
+                  0.00018414603773162343
+                ],
+                "geo_any_candidate": [
+                  -0.0003870690284819567,
+                  0.0005407626905368224
+                ],
+                "geo_both_resource_coverage": [
+                  -0.002059601401157584,
+                  0.00297719439611251
+                ],
+                "training_union": [
+                  0.04062401712335384,
+                  0.045892048992094536
+                ],
+                "mean_trait_distance": [
+                  0.03221472544213566,
+                  0.04121439648145775
+                ]
+              }
+            },
+            "block_deletion_ranges": {
+              "individual_minus_morphology": {
+                "local_union": [
+                  0.0017119173484250738,
+                  0.007283970533302764
+                ],
+                "local_double": [
+                  -0.001900050454172117,
+                  0.001629988018888931
+                ],
+                "geo_masked_coverage": [
+                  0.00038281412330765097,
+                  0.004935409759260545
+                ],
+                "independent_geo_coverage": [
+                  0.00011505982638798651,
+                  0.004736574320624964
+                ],
+                "covariance_term": [
+                  0.000007004468865644351,
+                  0.0002706535808736359
+                ],
+                "geo_any_candidate": [
+                  -0.0008651198656807191,
+                  0.000853698324339569
+                ],
+                "geo_both_resource_coverage": [
+                  -0.001250000473556983,
+                  0.000013455624729388771
+                ],
+                "training_union": [
+                  0.02402710024870347,
+                  0.03579700253916318
+                ],
+                "mean_trait_distance": [
+                  0.12937454386578162,
+                  0.14663272829858487
+                ]
+              },
+              "joint_minus_morphology": {
+                "local_union": [
+                  -0.008452541031499394,
+                  -0.0025546984117144067
+                ],
+                "local_double": [
+                  -0.004948751092754396,
+                  0.0053146548429212626
+                ],
+                "geo_masked_coverage": [
+                  -0.009486842849001198,
+                  -0.003143119711246367
+                ],
+                "independent_geo_coverage": [
+                  -0.009901477762135569,
+                  -0.003172654446906731
+                ],
+                "covariance_term": [
+                  -0.0002757071555523562,
+                  0.00041463491313435165
+                ],
+                "geo_any_candidate": [
+                  -0.0008030283225607393,
+                  0.0020260241136328405
+                ],
+                "geo_both_resource_coverage": [
+                  -0.0023542178026268873,
+                  0.0025617679224929704
+                ],
+                "training_union": [
+                  0.06905754451508506,
+                  0.07626834880384914
+                ],
+                "mean_trait_distance": [
+                  0.1661263181336674,
+                  0.1777542749458465
+                ]
+              },
+              "joint_minus_individual": {
+                "local_union": [
+                  -0.012943168758469847,
+                  -0.005230721874211475
+                ],
+                "local_double": [
+                  -0.0045130996707158436,
+                  0.0036846668240323316
+                ],
+                "geo_masked_coverage": [
+                  -0.010633608255970484,
+                  -0.004257459343906478
+                ],
+                "independent_geo_coverage": [
+                  -0.010466224001901114,
+                  -0.004083630034655894
+                ],
+                "covariance_term": [
+                  -0.00029316753405179974,
+                  0.0002720869012338249
+                ],
+                "geo_any_candidate": [
+                  -0.00006378616138580373,
+                  0.0015270624127152743
+                ],
+                "geo_both_resource_coverage": [
+                  -0.0016406759788373006,
+                  0.0027421568467010243
+                ],
+                "training_union": [
+                  0.040217268427462316,
+                  0.04640468250781704
+                ],
+                "mean_trait_distance": [
+                  0.031121546647261633,
+                  0.0388554421383529
+                ]
+              }
+            },
+            "groups_positive": {
+              "individual_minus_morphology": {
+                "local_union": 9,
+                "local_double": 9,
+                "geo_masked_coverage": 8,
+                "independent_geo_coverage": 8,
+                "covariance_term": 8,
+                "geo_any_candidate": 9,
+                "geo_both_resource_coverage": 8,
+                "training_union": 12,
+                "mean_trait_distance": 14
+              },
+              "joint_minus_morphology": {
+                "local_union": 5,
+                "local_double": 6,
+                "geo_masked_coverage": 6,
+                "independent_geo_coverage": 6,
+                "covariance_term": 6,
+                "geo_any_candidate": 6,
+                "geo_both_resource_coverage": 3,
+                "training_union": 15,
+                "mean_trait_distance": 15
+              },
+              "joint_minus_individual": {
+                "local_union": 3,
+                "local_double": 4,
+                "geo_masked_coverage": 4,
+                "independent_geo_coverage": 4,
+                "covariance_term": 6,
+                "geo_any_candidate": 4,
+                "geo_both_resource_coverage": 4,
+                "training_union": 14,
+                "mean_trait_distance": 12
+              }
+            },
+            "donor_count_range": [
+              5,
+              24
+            ]
+          }
+        }
+      },
+      "strict": {
+        "False": {
+          "flow": {
+            "candidate_webs": 433,
+            "host_geo_eligible_members": 5243,
+            "anchors_below_nonrecorded_donors": 2288
+          },
+          "equal_anchor": {
+            "status": "descriptive",
+            "support": {
+              "webs": 412,
+              "groups": 13,
+              "focal_blocks": 16,
+              "anchor_species": 111,
+              "anchor_genera": 28,
+              "web_anchor_units": 2945,
+              "matched_strata": 35255,
+              "candidate_portfolio_rows": 643273
+            },
+            "means": {
+              "uniform": {
+                "local_union": 0.42323930304349733,
+                "local_double": 0.09603989885346526,
+                "geo_masked_coverage": 0.3022174349658528,
+                "independent_geo_coverage": 0.3050512010403258,
+                "covariance_term": -0.002833766074472868,
+                "geo_any_candidate": 0.8324674636318913,
+                "geo_both_resource_coverage": 0.044487192706359396,
+                "training_union": 0.6136314689944075,
+                "mean_trait_distance": 1.3563003190560063
+              },
+              "morphology": {
+                "local_union": 0.45829988057497056,
+                "local_double": 0.11572959293388048,
+                "geo_masked_coverage": 0.3301890572186683,
+                "independent_geo_coverage": 0.3334337480335654,
+                "covariance_term": -0.003244690814897044,
+                "geo_any_candidate": 0.8245315236817535,
+                "geo_both_resource_coverage": 0.0545332393180328,
+                "training_union": 0.619296133851224,
+                "mean_trait_distance": 0.9841073704029432
+              },
+              "individual_niche": {
+                "local_union": 0.45468177713141905,
+                "local_double": 0.1085887758149586,
+                "geo_masked_coverage": 0.3146297096644657,
+                "independent_geo_coverage": 0.3177147025855547,
+                "covariance_term": -0.0030849929210891294,
+                "geo_any_candidate": 0.8084798402595728,
+                "geo_both_resource_coverage": 0.04734082606372568,
+                "training_union": 0.6704430975389251,
+                "mean_trait_distance": 1.2302701644697212
+              },
+              "joint_niche": {
+                "local_union": 0.44356893469954883,
+                "local_double": 0.10228991492815796,
+                "geo_masked_coverage": 0.32649139999601157,
+                "independent_geo_coverage": 0.32988456377269537,
+                "covariance_term": -0.0033931637766835957,
+                "geo_any_candidate": 0.8799305479439785,
+                "geo_both_resource_coverage": 0.052866008517006194,
+                "training_union": 0.7591921510704499,
+                "mean_trait_distance": 1.3374920084128301
+              }
+            },
+            "contrasts": {
+              "individual_minus_morphology": {
+                "local_union": -0.0036181034435515125,
+                "local_double": -0.00714081711892188,
+                "geo_masked_coverage": -0.01555934755420263,
+                "independent_geo_coverage": -0.015719045448010727,
+                "covariance_term": 0.0001596978938079147,
+                "geo_any_candidate": -0.016051683422180774,
+                "geo_both_resource_coverage": -0.007192413254307119,
+                "training_union": 0.05114696368770111,
+                "mean_trait_distance": 0.246162794066778
+              },
+              "joint_minus_morphology": {
+                "local_union": -0.01473094587542173,
+                "local_double": -0.013439678005722516,
+                "geo_masked_coverage": -0.0036976572226567472,
+                "independent_geo_coverage": -0.003549184260870031,
+                "covariance_term": -0.00014847296178655163,
+                "geo_any_candidate": 0.05539902426222498,
+                "geo_both_resource_coverage": -0.0016672308010266049,
+                "training_union": 0.13989601721922595,
+                "mean_trait_distance": 0.35338463800988695
+              },
+              "joint_minus_individual": {
+                "local_union": -0.011112842431870218,
+                "local_double": -0.006298860886800636,
+                "geo_masked_coverage": 0.011861690331545882,
+                "independent_geo_coverage": 0.012169861187140696,
+                "covariance_term": -0.00030817085559446634,
+                "geo_any_candidate": 0.07145070768440576,
+                "geo_both_resource_coverage": 0.005525182453280514,
+                "training_union": 0.08874905353152485,
+                "mean_trait_distance": 0.10722184394310896
+              }
+            },
+            "component_deletion_ranges": {
+              "individual_minus_morphology": {
+                "local_union": [
+                  -0.007632635151870515,
+                  0.005628999047263772
+                ],
+                "local_double": [
+                  -0.009188765816406375,
+                  -0.0036225756554240096
+                ],
+                "geo_masked_coverage": [
+                  -0.020258008416785322,
+                  -0.00817540429483099
+                ],
+                "independent_geo_coverage": [
+                  -0.020382358333977946,
+                  -0.008276072383493038
+                ],
+                "covariance_term": [
+                  -0.00023333049876994756,
+                  0.0004176202294490696
+                ],
+                "geo_any_candidate": [
+                  -0.023624856114770387,
+                  -0.012510228896403741
+                ],
+                "geo_both_resource_coverage": [
+                  -0.008553217477299604,
+                  -0.005591278971713173
+                ],
+                "training_union": [
+                  0.04707518144105238,
+                  0.055741339500328224
+                ],
+                "mean_trait_distance": [
+                  0.23651028589891143,
+                  0.25471780879981454
+                ]
+              },
+              "joint_minus_morphology": {
+                "local_union": [
+                  -0.018904177280744727,
+                  -0.006204956025533781
+                ],
+                "local_double": [
+                  -0.01619796044268569,
+                  -0.010294541309521218
+                ],
+                "geo_masked_coverage": [
+                  -0.006264572410165037,
+                  0.007042703260845717
+                ],
+                "independent_geo_coverage": [
+                  -0.00604167275523898,
+                  0.006682779936526717
+                ],
+                "covariance_term": [
+                  -0.00033563859181983237,
+                  0.000359923324319715
+                ],
+                "geo_any_candidate": [
+                  0.048274068651395385,
+                  0.06650891778172496
+                ],
+                "geo_both_resource_coverage": [
+                  -0.002695518566881862,
+                  -0.0003733722028414904
+                ],
+                "training_union": [
+                  0.13330947850559616,
+                  0.14517048576034108
+                ],
+                "mean_trait_distance": [
+                  0.33562011407008296,
+                  0.3710805431541886
+                ]
+              },
+              "joint_minus_individual": {
+                "local_union": [
+                  -0.017678384687964177,
+                  -0.006898776175505439
+                ],
+                "local_double": [
+                  -0.011028236258921034,
+                  -0.0035499766506446456
+                ],
+                "geo_masked_coverage": [
+                  0.00664859852926325,
+                  0.015766800023390593
+                ],
+                "independent_geo_coverage": [
+                  0.007079868399960443,
+                  0.01606710290345026
+                ],
+                "covariance_term": [
+                  -0.0005469382775709964,
+                  0.0002592552356574336
+                ],
+                "geo_any_candidate": [
+                  0.06367060194772844,
+                  0.07939893501495499
+                ],
+                "geo_both_resource_coverage": [
+                  0.0038244768668087292,
+                  0.007374503213276047
+                ],
+                "training_union": [
+                  0.08356410715904428,
+                  0.09537020339386837
+                ],
+                "mean_trait_distance": [
+                  0.08796979313782582,
+                  0.11888702352324776
+                ]
+              }
+            },
+            "block_deletion_ranges": {
+              "individual_minus_morphology": {
+                "local_union": [
+                  -0.006655257427896022,
+                  0.0056190194191136356
+                ],
+                "local_double": [
+                  -0.01786120783931261,
+                  -0.0014824939605986992
+                ],
+                "geo_masked_coverage": [
+                  -0.018732189752992734,
+                  -0.010925214403500028
+                ],
+                "independent_geo_coverage": [
+                  -0.018969298023759296,
+                  -0.01101023846332605
+                ],
+                "covariance_term": [
+                  -0.000661076878729381,
+                  0.0006444373952208195
+                ],
+                "geo_any_candidate": [
+                  -0.03370164035231937,
+                  -0.012401398521895923
+                ],
+                "geo_both_resource_coverage": [
+                  -0.012182823294327197,
+                  -0.0033603207069368007
+                ],
+                "training_union": [
+                  0.04629768189887906,
+                  0.056098852060126325
+                ],
+                "mean_trait_distance": [
+                  0.23654847909254695,
+                  0.2533014656409712
+                ]
+              },
+              "joint_minus_morphology": {
+                "local_union": [
+                  -0.025900926688259718,
+                  -0.0028688892362571106
+                ],
+                "local_double": [
+                  -0.02327280783885237,
+                  -0.009400007958825049
+                ],
+                "geo_masked_coverage": [
+                  -0.014573462822952077,
+                  0.007876949202855255
+                ],
+                "independent_geo_coverage": [
+                  -0.013586186526281296,
+                  0.007184904530376457
+                ],
+                "covariance_term": [
+                  -0.0009872762966705913,
+                  0.000692044672478776
+                ],
+                "geo_any_candidate": [
+                  0.034889035082364406,
+                  0.07104850749833624
+                ],
+                "geo_both_resource_coverage": [
+                  -0.00583915675866685,
+                  0.001181114473362714
+                ],
+                "training_union": [
+                  0.1353424997695497,
+                  0.14592708988915137
+                ],
+                "mean_trait_distance": [
+                  0.3371717395109709,
+                  0.36310345321070125
+                ]
+              },
+              "joint_minus_individual": {
+                "local_union": [
+                  -0.022856693818578855,
+                  -0.006405137387953785
+                ],
+                "local_double": [
+                  -0.011362755325695098,
+                  -0.0016400156130750576
+                ],
+                "geo_masked_coverage": [
+                  0.0025842466867553315,
+                  0.02181097739940796
+                ],
+                "independent_geo_coverage": [
+                  0.0029104461046969288,
+                  0.021763370122150516
+                ],
+                "covariance_term": [
+                  -0.00048386454090396623,
+                  0.00009528848941580499
+                ],
+                "geo_any_candidate": [
+                  0.06594816522747637,
+                  0.08860118128276251
+                ],
+                "geo_both_resource_coverage": [
+                  0.0029636654594718675,
+                  0.008226407182057742
+                ],
+                "training_union": [
+                  0.07946710124704204,
+                  0.09690603613346327
+                ],
+                "mean_trait_distance": [
+                  0.09898146668824692,
+                  0.11632286408747872
+                ]
+              }
+            },
+            "groups_positive": {
+              "individual_minus_morphology": {
+                "local_union": 7,
+                "local_double": 6,
+                "geo_masked_coverage": 5,
+                "independent_geo_coverage": 5,
+                "covariance_term": 6,
+                "geo_any_candidate": 3,
+                "geo_both_resource_coverage": 2,
+                "training_union": 11,
+                "mean_trait_distance": 13
+              },
+              "joint_minus_morphology": {
+                "local_union": 4,
+                "local_double": 2,
+                "geo_masked_coverage": 7,
+                "independent_geo_coverage": 7,
+                "covariance_term": 10,
+                "geo_any_candidate": 12,
+                "geo_both_resource_coverage": 8,
+                "training_union": 13,
+                "mean_trait_distance": 13
+              },
+              "joint_minus_individual": {
+                "local_union": 4,
+                "local_double": 4,
+                "geo_masked_coverage": 10,
+                "independent_geo_coverage": 10,
+                "covariance_term": 9,
+                "geo_any_candidate": 12,
+                "geo_both_resource_coverage": 9,
+                "training_union": 13,
+                "mean_trait_distance": 12
+              }
+            },
+            "donor_count_range": [
+              5,
+              24
+            ]
+          },
+          "inverse_anchor_recurrence": {
+            "status": "descriptive",
+            "support": {
+              "webs": 412,
+              "groups": 13,
+              "focal_blocks": 16,
+              "anchor_species": 111,
+              "anchor_genera": 28,
+              "web_anchor_units": 2945,
+              "matched_strata": 35255,
+              "candidate_portfolio_rows": 643273
+            },
+            "means": {
+              "uniform": {
+                "local_union": 0.42609036210681317,
+                "local_double": 0.09824412726009173,
+                "geo_masked_coverage": 0.3061890891249585,
+                "independent_geo_coverage": 0.3093143389571274,
+                "covariance_term": -0.0031252498321686167,
+                "geo_any_candidate": 0.8407163132906712,
+                "geo_both_resource_coverage": 0.04731028620572441,
+                "training_union": 0.6336795148775026,
+                "mean_trait_distance": 1.3605365539159897
+              },
+              "morphology": {
+                "local_union": 0.465305773145647,
+                "local_double": 0.11940318984477595,
+                "geo_masked_coverage": 0.3385102554239687,
+                "independent_geo_coverage": 0.34164720438496143,
+                "covariance_term": -0.003136948960992721,
+                "geo_any_candidate": 0.8378040773959294,
+                "geo_both_resource_coverage": 0.05766150858944595,
+                "training_union": 0.63766790009573,
+                "mean_trait_distance": 0.9883238440848734
+              },
+              "individual_niche": {
+                "local_union": 0.46157100362623527,
+                "local_double": 0.11107593485419584,
+                "geo_masked_coverage": 0.3173633425227793,
+                "independent_geo_coverage": 0.32083528518437454,
+                "covariance_term": -0.0034719426615951467,
+                "geo_any_candidate": 0.807984292758026,
+                "geo_both_resource_coverage": 0.04814469468135391,
+                "training_union": 0.6764871991250188,
+                "mean_trait_distance": 1.237458431481285
+              },
+              "joint_niche": {
+                "local_union": 0.45085653843632995,
+                "local_double": 0.10616546937346087,
+                "geo_masked_coverage": 0.33034759451767776,
+                "independent_geo_coverage": 0.33445701167508146,
+                "covariance_term": -0.0041094171574037955,
+                "geo_any_candidate": 0.8761329093620259,
+                "geo_both_resource_coverage": 0.05588920687393535,
+                "training_union": 0.7763741834749764,
+                "mean_trait_distance": 1.3440312845884559
+              }
+            },
+            "contrasts": {
+              "individual_minus_morphology": {
+                "local_union": -0.003734769519411707,
+                "local_double": -0.00832725499058011,
+                "geo_masked_coverage": -0.021146912901189363,
+                "independent_geo_coverage": -0.020811919200586892,
+                "covariance_term": -0.0003349937006024259,
+                "geo_any_candidate": -0.029819784637903468,
+                "geo_both_resource_coverage": -0.009516813908092038,
+                "training_union": 0.03881929902928871,
+                "mean_trait_distance": 0.2491345873964117
+              },
+              "joint_minus_morphology": {
+                "local_union": -0.014449234709317027,
+                "local_double": -0.013237720471315079,
+                "geo_masked_coverage": -0.00816266090629092,
+                "independent_geo_coverage": -0.007190192709879972,
+                "covariance_term": -0.0009724681964110747,
+                "geo_any_candidate": 0.03832883196609649,
+                "geo_both_resource_coverage": -0.0017723017155105991,
+                "training_union": 0.1387062833792464,
+                "mean_trait_distance": 0.3557074405035825
+              },
+              "joint_minus_individual": {
+                "local_union": -0.01071446518990532,
+                "local_double": -0.0049104654807349685,
+                "geo_masked_coverage": 0.012984251994898444,
+                "independent_geo_coverage": 0.01362172649070692,
+                "covariance_term": -0.0006374744958086488,
+                "geo_any_candidate": 0.06814861660399996,
+                "geo_both_resource_coverage": 0.007744512192581439,
+                "training_union": 0.09988698434995769,
+                "mean_trait_distance": 0.1065728531071708
+              }
+            },
+            "component_deletion_ranges": {
+              "individual_minus_morphology": {
+                "local_union": [
+                  -0.008578106921700246,
+                  0.006333221481910456
+                ],
+                "local_double": [
+                  -0.010891743722272293,
+                  -0.004958169904092993
+                ],
+                "geo_masked_coverage": [
+                  -0.026386492416014207,
+                  -0.01192340222878202
+                ],
+                "independent_geo_coverage": [
+                  -0.025902682657293785,
+                  -0.011835989191318452
+                ],
+                "covariance_term": [
+                  -0.0008040580714451509,
+                  0.00010440222335349235
+                ],
+                "geo_any_candidate": [
+                  -0.0396822672420839,
+                  -0.023576832518834467
+                ],
+                "geo_both_resource_coverage": [
+                  -0.01108573239186661,
+                  -0.00786509226624664
+                ],
+                "training_union": [
+                  0.03350295507203238,
+                  0.04407060982483668
+                ],
+                "mean_trait_distance": [
+                  0.23889857294818462,
+                  0.25775681799888395
+                ]
+              },
+              "joint_minus_morphology": {
+                "local_union": [
+                  -0.019271358640668645,
+                  -0.0058519217958143965
+                ],
+                "local_double": [
+                  -0.01608785577898278,
+                  -0.00955795209671248
+                ],
+                "geo_masked_coverage": [
+                  -0.012316815804039871,
+                  0.0029846092568109883
+                ],
+                "independent_geo_coverage": [
+                  -0.011230232229166193,
+                  0.003243522787457598
+                ],
+                "covariance_term": [
+                  -0.0012151410647222834,
+                  -0.00025891353064684585
+                ],
+                "geo_any_candidate": [
+                  0.033113914932615174,
+                  0.04827360024475125
+                ],
+                "geo_both_resource_coverage": [
+                  -0.0027489289467382966,
+                  0.00015831573158444495
+                ],
+                "training_union": [
+                  0.13073632782174383,
+                  0.14342528664361598
+                ],
+                "mean_trait_distance": [
+                  0.3401715794883986,
+                  0.3744434013694955
+                ]
+              },
+              "joint_minus_individual": {
+                "local_union": [
+                  -0.02146008768949287,
+                  -0.004935903957148713
+                ],
+                "local_double": [
+                  -0.009942862177586845,
+                  -0.00017707136091495157
+                ],
+                "geo_masked_coverage": [
+                  0.004735010790738625,
+                  0.017767971926827497
+                ],
+                "independent_geo_coverage": [
+                  0.00561817029749162,
+                  0.018347794046348676
+                ],
+                "covariance_term": [
+                  -0.0009325558239853199,
+                  0.0002805444599098899
+                ],
+                "geo_any_candidate": [
+                  0.059611012339945146,
+                  0.0764593855106579
+                ],
+                "geo_both_resource_coverage": [
+                  0.00589620108352492,
+                  0.009145383744007647
+                ],
+                "training_union": [
+                  0.09564845370251573,
+                  0.10742822897756621
+                ],
+                "mean_trait_distance": [
+                  0.09298860249871677,
+                  0.11869346739599429
+                ]
+              }
+            },
+            "block_deletion_ranges": {
+              "individual_minus_morphology": {
+                "local_union": [
+                  -0.008849943051339793,
+                  0.007503567196551986
+                ],
+                "local_double": [
+                  -0.02691199763517653,
+                  -0.0026535679746169105
+                ],
+                "geo_masked_coverage": [
+                  -0.024528535061884627,
+                  -0.013176184442785788
+                ],
+                "independent_geo_coverage": [
+                  -0.024356955771363764,
+                  -0.013027048741233394
+                ],
+                "covariance_term": [
+                  -0.00165727637097233,
+                  -0.00010332621256509047
+                ],
+                "geo_any_candidate": [
+                  -0.04707336873157164,
+                  -0.02239919981533689
+                ],
+                "geo_both_resource_coverage": [
+                  -0.01748717572210108,
+                  -0.005885966886661993
+                ],
+                "training_union": [
+                  0.035001971209866145,
+                  0.049026888094983345
+                ],
+                "mean_trait_distance": [
+                  0.24162784439692309,
+                  0.25330417953299444
+                ]
+              },
+              "joint_minus_morphology": {
+                "local_union": [
+                  -0.030445676408922984,
+                  0.00001948587115252476
+                ],
+                "local_double": [
+                  -0.03039370222532914,
+                  -0.010181688033550462
+                ],
+                "geo_masked_coverage": [
+                  -0.02419251377253373,
+                  0.00527615810719273
+                ],
+                "independent_geo_coverage": [
+                  -0.021807672686470048,
+                  0.005362242490223712
+                ],
+                "covariance_term": [
+                  -0.002384841086063765,
+                  -0.00008608438303131212
+                ],
+                "geo_any_candidate": [
+                  0.017819690400844967,
+                  0.050642917208211125
+                ],
+                "geo_both_resource_coverage": [
+                  -0.009042464905661872,
+                  0.0002465318065030253
+                ],
+                "training_union": [
+                  0.13460226496479222,
+                  0.14551640492889573
+                ],
+                "mean_trait_distance": [
+                  0.34406271656694143,
+                  0.3683511848165353
+                ]
+              },
+              "joint_minus_individual": {
+                "local_union": [
+                  -0.027690728172189483,
+                  -0.0034332484013583353
+                ],
+                "local_double": [
+                  -0.010254706994283838,
+                  -0.0008131095722010984
+                ],
+                "geo_masked_coverage": [
+                  -0.0003833875175283108,
+                  0.02661059327367088
+                ],
+                "independent_geo_coverage": [
+                  0.0003441771975628005,
+                  0.02648400266619183
+                ],
+                "covariance_term": [
+                  -0.0008559658554069607,
+                  0.00012659060747858848
+                ],
+                "geo_any_candidate": [
+                  0.06488739917611319,
+                  0.08518180648148788
+                ],
+                "geo_both_resource_coverage": [
+                  0.005055524302990985,
+                  0.010018644914064213
+                ],
+                "training_union": [
+                  0.09218969069491678,
+                  0.10776748973817207
+                ],
+                "mean_trait_distance": [
+                  0.10099788708325552,
+                  0.11840156076068387
+                ]
+              }
+            },
+            "groups_positive": {
+              "individual_minus_morphology": {
+                "local_union": 8,
+                "local_double": 6,
+                "geo_masked_coverage": 5,
+                "independent_geo_coverage": 5,
+                "covariance_term": 3,
+                "geo_any_candidate": 3,
+                "geo_both_resource_coverage": 3,
+                "training_union": 11,
+                "mean_trait_distance": 13
+              },
+              "joint_minus_morphology": {
+                "local_union": 5,
+                "local_double": 4,
+                "geo_masked_coverage": 7,
+                "independent_geo_coverage": 7,
+                "covariance_term": 7,
+                "geo_any_candidate": 12,
+                "geo_both_resource_coverage": 9,
+                "training_union": 13,
+                "mean_trait_distance": 13
+              },
+              "joint_minus_individual": {
+                "local_union": 5,
+                "local_double": 5,
+                "geo_masked_coverage": 9,
+                "independent_geo_coverage": 9,
+                "covariance_term": 9,
+                "geo_any_candidate": 12,
+                "geo_both_resource_coverage": 8,
+                "training_union": 13,
+                "mean_trait_distance": 12
+              }
+            },
+            "donor_count_range": [
+              5,
+              24
+            ]
+          }
+        },
+        "True": {
+          "flow": {
+            "candidate_webs": 433,
+            "host_geo_eligible_members": 5243,
+            "anchors_below_nonrecorded_donors": 2288
+          },
+          "equal_anchor": {
+            "status": "descriptive",
+            "support": {
+              "webs": 374,
+              "groups": 13,
+              "focal_blocks": 15,
+              "anchor_species": 111,
+              "anchor_genera": 28,
+              "web_anchor_units": 2649,
+              "matched_strata": 140788,
+              "candidate_portfolio_rows": 495587
+            },
+            "means": {
+              "uniform": {
+                "local_union": 0.38154750704760787,
+                "local_double": 0.06307313807048821,
+                "geo_masked_coverage": 0.26381586486355674,
+                "independent_geo_coverage": 0.26589438902084833,
+                "covariance_term": -0.002078524157291339,
+                "geo_any_candidate": 0.8402601699119283,
+                "geo_both_resource_coverage": 0.02912502966516244,
+                "training_union": 0.5623215199391132,
+                "mean_trait_distance": 1.3894797253126132
+              },
+              "morphology": {
+                "local_union": 0.39763076368863554,
+                "local_double": 0.06646071724746126,
+                "geo_masked_coverage": 0.27708230909771464,
+                "independent_geo_coverage": 0.27937810504750127,
+                "covariance_term": -0.0022957959497867018,
+                "geo_any_candidate": 0.8403344252161966,
+                "geo_both_resource_coverage": 0.030369237584193767,
+                "training_union": 0.5719190621850656,
+                "mean_trait_distance": 1.1844675426455762
+              },
+              "individual_niche": {
+                "local_union": 0.40045922052880517,
+                "local_double": 0.06483908543560744,
+                "geo_masked_coverage": 0.2791776298244744,
+                "independent_geo_coverage": 0.28110829799344894,
+                "covariance_term": -0.0019306681689744848,
+                "geo_any_candidate": 0.8404963434262045,
+                "geo_both_resource_coverage": 0.029539790306607604,
+                "training_union": 0.6156730342306177,
+                "mean_trait_distance": 1.3309569523661988
+              },
+              "joint_niche": {
+                "local_union": 0.39007503361281204,
+                "local_double": 0.06415156877344992,
+                "geo_masked_coverage": 0.2688856275828739,
+                "independent_geo_coverage": 0.2710652004402947,
+                "covariance_term": -0.002179572857420476,
+                "geo_any_candidate": 0.8403815892758104,
+                "geo_both_resource_coverage": 0.030189409801207344,
+                "training_union": 0.6468991873171026,
+                "mean_trait_distance": 1.3653958347683877
+              }
+            },
+            "contrasts": {
+              "individual_minus_morphology": {
+                "local_union": 0.0028284568401696353,
+                "local_double": -0.0016216318118538187,
+                "geo_masked_coverage": 0.002095320726759775,
+                "independent_geo_coverage": 0.0017301929459476728,
+                "covariance_term": 0.000365127780812217,
+                "geo_any_candidate": 0.0001619182100078831,
+                "geo_both_resource_coverage": -0.0008294472775861629,
+                "training_union": 0.04375397204555209,
+                "mean_trait_distance": 0.14648940972062263
+              },
+              "joint_minus_morphology": {
+                "local_union": -0.007555730075823497,
+                "local_double": -0.002309148474011341,
+                "geo_masked_coverage": -0.008196681514840765,
+                "independent_geo_coverage": -0.008312904607206573,
+                "covariance_term": 0.00011622309236622571,
+                "geo_any_candidate": 0.00004716405961380232,
+                "geo_both_resource_coverage": -0.00017982778298642269,
+                "training_union": 0.074980125132037,
+                "mean_trait_distance": 0.18092829212281147
+              },
+              "joint_minus_individual": {
+                "local_union": -0.010384186915993132,
+                "local_double": -0.0006875166621575224,
+                "geo_masked_coverage": -0.01029200224160054,
+                "independent_geo_coverage": -0.010043097553154245,
+                "covariance_term": -0.0002489046884459913,
+                "geo_any_candidate": -0.00011475415039408077,
+                "geo_both_resource_coverage": 0.0006496194945997402,
+                "training_union": 0.03122615308648491,
+                "mean_trait_distance": 0.03443888240218884
+              }
+            },
+            "component_deletion_ranges": {
+              "individual_minus_morphology": {
+                "local_union": [
+                  0.0008419393546284515,
+                  0.00704224849764612
+                ],
+                "local_double": [
+                  -0.002736773740108306,
+                  0.0019439358809236473
+                ],
+                "geo_masked_coverage": [
+                  0.0004921530095449711,
+                  0.004263079012126858
+                ],
+                "independent_geo_coverage": [
+                  0.00009659791366550818,
+                  0.003950029326283022
+                ],
+                "covariance_term": [
+                  0.00013788603367635537,
+                  0.00042489582816323656
+                ],
+                "geo_any_candidate": [
+                  -0.0005429782408812311,
+                  0.0009243065961951347
+                ],
+                "geo_both_resource_coverage": [
+                  -0.001343012328496148,
+                  -0.00009422267077836138
+                ],
+                "training_union": [
+                  0.0363597005780939,
+                  0.047854092081519806
+                ],
+                "mean_trait_distance": [
+                  0.1370541743907543,
+                  0.15680374160912347
+                ]
+              },
+              "joint_minus_morphology": {
+                "local_union": [
+                  -0.010500189063623877,
+                  -0.0018775038784385467
+                ],
+                "local_double": [
+                  -0.007131207143142013,
+                  0.002725600689664806
+                ],
+                "geo_masked_coverage": [
+                  -0.010680149830377739,
+                  -0.002950267508481652
+                ],
+                "independent_geo_coverage": [
+                  -0.01106325982653139,
+                  -0.003076175858544916
+                ],
+                "covariance_term": [
+                  -0.0002527994117314332,
+                  0.00038310999615394706
+                ],
+                "geo_any_candidate": [
+                  -0.00039546984031479937,
+                  0.0004440761251593983
+                ],
+                "geo_both_resource_coverage": [
+                  -0.0030240315385645367,
+                  0.0010913150079018968
+                ],
+                "training_union": [
+                  0.07018803308845234,
+                  0.07976219191141154
+                ],
+                "mean_trait_distance": [
+                  0.17281660239125252,
+                  0.18881934247220067
+                ]
+              },
+              "joint_minus_individual": {
+                "local_union": [
+                  -0.013564350640474565,
+                  -0.004478702492326347
+                ],
+                "local_double": [
+                  -0.005374439346967019,
+                  0.0007816648087411587
+                ],
+                "geo_masked_coverage": [
+                  -0.012950080617700477,
+                  -0.004880692122964714
+                ],
+                "independent_geo_coverage": [
+                  -0.012937635517974833,
+                  -0.004600194682704173
+                ],
+                "covariance_term": [
+                  -0.00039068544540778855,
+                  -0.000012445099725953875
+                ],
+                "geo_any_candidate": [
+                  -0.0006872740733530058,
+                  0.0001790509356308645
+                ],
+                "geo_both_resource_coverage": [
+                  -0.00212546365451282,
+                  0.0011855376786802582
+                ],
+                "training_union": [
+                  0.028467757514234582,
+                  0.03382833251035844
+                ],
+                "mean_trait_distance": [
+                  0.02479616902454862,
+                  0.03978288059229307
+                ]
+              }
+            },
+            "block_deletion_ranges": {
+              "individual_minus_morphology": {
+                "local_union": [
+                  0.00037722847670418336,
+                  0.0076748874903903586
+                ],
+                "local_double": [
+                  -0.002736773740108306,
+                  0.002044492542664228
+                ],
+                "geo_masked_coverage": [
+                  0.00043510048933914636,
+                  0.00537737200881111
+                ],
+                "independent_geo_coverage": [
+                  0.000058925253606734174,
+                  0.0050122442279986745
+                ],
+                "covariance_term": [
+                  0.0001650739387602739,
+                  0.0004033204584583342
+                ],
+                "geo_any_candidate": [
+                  -0.0009539789297187129,
+                  0.0013449431622638564
+                ],
+                "geo_both_resource_coverage": [
+                  -0.0013358182203965056,
+                  -0.000008934457073346558
+                ],
+                "training_union": [
+                  0.03705044847871819,
+                  0.04651628339542002
+                ],
+                "mean_trait_distance": [
+                  0.13559828331295987,
+                  0.1535221124110917
+                ]
+              },
+              "joint_minus_morphology": {
+                "local_union": [
+                  -0.01098745500308923,
+                  -0.0017330805031740004
+                ],
+                "local_double": [
+                  -0.007514321427498694,
+                  0.00291690403472096
+                ],
+                "geo_masked_coverage": [
+                  -0.010796985766517664,
+                  -0.002723323853982995
+                ],
+                "independent_geo_coverage": [
+                  -0.011303971210872787,
+                  -0.0028395469463488587
+                ],
+                "covariance_term": [
+                  -0.00028000591711295486,
+                  0.0005069854443547552
+                ],
+                "geo_any_candidate": [
+                  -0.0007794485934327078,
+                  0.0013961932863904014
+                ],
+                "geo_both_resource_coverage": [
+                  -0.003218163657248651,
+                  0.0011750574794985175
+                ],
+                "training_union": [
+                  0.07003320285040959,
+                  0.0776423396413014
+                ],
+                "mean_trait_distance": [
+                  0.16652527554556373,
+                  0.18719065721330486
+                ]
+              },
+              "joint_minus_individual": {
+                "local_union": [
+                  -0.014102385479632329,
+                  -0.00413418691599321
+                ],
+                "local_double": [
+                  -0.005309059794725152,
+                  0.0008724114920567322
+                ],
+                "geo_masked_coverage": [
+                  -0.012627268890798182,
+                  -0.004505254267352488
+                ],
+                "independent_geo_coverage": [
+                  -0.012182189034925572,
+                  -0.0042463335532652025
+                ],
+                "covariance_term": [
+                  -0.00044507985587322876,
+                  0.00010366498589642098
+                ],
+                "geo_any_candidate": [
+                  -0.0004792230148630283,
+                  0.0005429871975947131
+                ],
+                "geo_both_resource_coverage": [
+                  -0.0019298001239738925,
+                  0.0012919298603786128
+                ],
+                "training_union": [
+                  0.02945363061220796,
+                  0.03338798326723358
+                ],
+                "mean_trait_distance": [
+                  0.02989342813131679,
+                  0.03770517846805754
+                ]
+              }
+            },
+            "groups_positive": {
+              "individual_minus_morphology": {
+                "local_union": 7,
+                "local_double": 7,
+                "geo_masked_coverage": 6,
+                "independent_geo_coverage": 7,
+                "covariance_term": 6,
+                "geo_any_candidate": 6,
+                "geo_both_resource_coverage": 4,
+                "training_union": 12,
+                "mean_trait_distance": 13
+              },
+              "joint_minus_morphology": {
+                "local_union": 6,
+                "local_double": 5,
+                "geo_masked_coverage": 4,
+                "independent_geo_coverage": 4,
+                "covariance_term": 5,
+                "geo_any_candidate": 6,
+                "geo_both_resource_coverage": 3,
+                "training_union": 13,
+                "mean_trait_distance": 13
+              },
+              "joint_minus_individual": {
+                "local_union": 3,
+                "local_double": 4,
+                "geo_masked_coverage": 3,
+                "independent_geo_coverage": 3,
+                "covariance_term": 6,
+                "geo_any_candidate": 4,
+                "geo_both_resource_coverage": 4,
+                "training_union": 12,
+                "mean_trait_distance": 11
+              }
+            },
+            "donor_count_range": [
+              5,
+              24
+            ]
+          },
+          "inverse_anchor_recurrence": {
+            "status": "descriptive",
+            "support": {
+              "webs": 374,
+              "groups": 13,
+              "focal_blocks": 15,
+              "anchor_species": 111,
+              "anchor_genera": 28,
+              "web_anchor_units": 2649,
+              "matched_strata": 140788,
+              "candidate_portfolio_rows": 495587
+            },
+            "means": {
+              "uniform": {
+                "local_union": 0.3912906001214289,
+                "local_double": 0.06718371699883988,
+                "geo_masked_coverage": 0.2718558533663261,
+                "independent_geo_coverage": 0.27419057905751565,
+                "covariance_term": -0.002334725691189507,
+                "geo_any_candidate": 0.846853095330478,
+                "geo_both_resource_coverage": 0.031748420515817624,
+                "training_union": 0.5778522207224064,
+                "mean_trait_distance": 1.4152754985068992
+              },
+              "morphology": {
+                "local_union": 0.4085745350560331,
+                "local_double": 0.06977431677394742,
+                "geo_masked_coverage": 0.28565694345905257,
+                "independent_geo_coverage": 0.2881150663244518,
+                "covariance_term": -0.002458122865399053,
+                "geo_any_candidate": 0.8468731518043655,
+                "geo_both_resource_coverage": 0.03251379251293356,
+                "training_union": 0.584089723325577,
+                "mean_trait_distance": 1.2120438505724824
+              },
+              "individual_niche": {
+                "local_union": 0.4122310429027287,
+                "local_double": 0.06966817294876673,
+                "geo_masked_coverage": 0.28791046151741745,
+                "independent_geo_coverage": 0.2901537063087784,
+                "covariance_term": -0.0022432447913610784,
+                "geo_any_candidate": 0.846906959316008,
+                "geo_both_resource_coverage": 0.03197240639838278,
+                "training_union": 0.6254265983139463,
+                "mean_trait_distance": 1.3529911769816318
+              },
+              "joint_niche": {
+                "local_union": 0.40381655782472115,
+                "local_double": 0.0706797647901601,
+                "geo_masked_coverage": 0.2795130887010533,
+                "independent_geo_coverage": 0.28202721008234927,
+                "covariance_term": -0.0025141213812960497,
+                "geo_any_candidate": 0.8469584443797014,
+                "geo_both_resource_coverage": 0.03409473658849439,
+                "training_union": 0.6618278433713833,
+                "mean_trait_distance": 1.3923828796118074
+              }
+            },
+            "contrasts": {
+              "individual_minus_morphology": {
+                "local_union": 0.0036565078466956336,
+                "local_double": -0.00010614382518069065,
+                "geo_masked_coverage": 0.0022535180583648784,
+                "independent_geo_coverage": 0.002038639984326629,
+                "covariance_term": 0.00021487807403797448,
+                "geo_any_candidate": 0.00003380751164250295,
+                "geo_both_resource_coverage": -0.0005413861145507834,
+                "training_union": 0.041336874988369354,
+                "mean_trait_distance": 0.14094732640914942
+              },
+              "joint_minus_morphology": {
+                "local_union": -0.004757977231311938,
+                "local_double": 0.0009054480162126732,
+                "geo_masked_coverage": -0.006143854757999279,
+                "independent_geo_coverage": -0.006087856242102507,
+                "covariance_term": -0.00005599851589699681,
+                "geo_any_candidate": 0.00008529257533584911,
+                "geo_both_resource_coverage": 0.0015809440755608292,
+                "training_union": 0.07773812004580638,
+                "mean_trait_distance": 0.18033902903932497
+              },
+              "joint_minus_individual": {
+                "local_union": -0.008414485078007572,
+                "local_double": 0.0010115918413933639,
+                "geo_masked_coverage": -0.008397372816364157,
+                "independent_geo_coverage": -0.008126496226429136,
+                "covariance_term": -0.0002708765899349713,
+                "geo_any_candidate": 0.000051485063693346156,
+                "geo_both_resource_coverage": 0.0021223301901116126,
+                "training_union": 0.036401245057437026,
+                "mean_trait_distance": 0.03939170263017555
+              }
+            },
+            "component_deletion_ranges": {
+              "individual_minus_morphology": {
+                "local_union": [
+                  0.0017880175554590427,
+                  0.006679629909464191
+                ],
+                "local_double": [
+                  -0.0008596698948252629,
+                  0.002360065405698608
+                ],
+                "geo_masked_coverage": [
+                  0.0006976169415437994,
+                  0.004363438256438756
+                ],
+                "independent_geo_coverage": [
+                  0.00046540844189546515,
+                  0.004206004557129939
+                ],
+                "covariance_term": [
+                  0.000058650745886269784,
+                  0.0002838772394438442
+                ],
+                "geo_any_candidate": [
+                  -0.0006909692697717462,
+                  0.0008315232737454714
+                ],
+                "geo_both_resource_coverage": [
+                  -0.001016287916254785,
+                  0.0001345918565429649
+                ],
+                "training_union": [
+                  0.033552702923685396,
+                  0.04514266226610453
+                ],
+                "mean_trait_distance": [
+                  0.13325391633610884,
+                  0.150809051354031
+                ]
+              },
+              "joint_minus_morphology": {
+                "local_union": [
+                  -0.009434144638115982,
+                  -0.0004966543109845567
+                ],
+                "local_double": [
+                  -0.0075102186911520374,
+                  0.006618194374968425
+                ],
+                "geo_masked_coverage": [
+                  -0.009987595864229482,
+                  -0.0025708160076508557
+                ],
+                "independent_geo_coverage": [
+                  -0.010397093866221174,
+                  -0.002512988031992569
+                ],
+                "covariance_term": [
+                  -0.0004584529459129387,
+                  0.0004094980019920076
+                ],
+                "geo_any_candidate": [
+                  -0.0003851679941040409,
+                  0.0005345107942650307
+                ],
+                "geo_both_resource_coverage": [
+                  -0.0034759741116881238,
+                  0.003207914677002585
+                ],
+                "training_union": [
+                  0.07299042988687299,
+                  0.08292769944967882
+                ],
+                "mean_trait_distance": [
+                  0.17061877201279452,
+                  0.18755787897822684
+                ]
+              },
+              "joint_minus_individual": {
+                "local_union": [
+                  -0.013408810823206385,
+                  -0.004214546203728187
+                ],
+                "local_double": [
+                  -0.007396663738046497,
+                  0.004258128969269817
+                ],
+                "geo_masked_coverage": [
+                  -0.01244260077541215,
+                  -0.004843353827765073
+                ],
+                "independent_geo_coverage": [
+                  -0.012619381685299635,
+                  -0.004543542069698592
+                ],
+                "covariance_term": [
+                  -0.0005171036917992085,
+                  0.0001767809098878045
+                ],
+                "geo_any_candidate": [
+                  -0.0006834314548110898,
+                  0.00042819799723170515
+                ],
+                "geo_both_resource_coverage": [
+                  -0.0028884946836623404,
+                  0.00327988094491366
+                ],
+                "training_union": [
+                  0.033595029089351636,
+                  0.03943772696318759
+                ],
+                "mean_trait_distance": [
+                  0.02981790700842124,
+                  0.04335276101843655
+                ]
+              }
+            },
+            "block_deletion_ranges": {
+              "individual_minus_morphology": {
+                "local_union": [
+                  0.000122119658430897,
+                  0.007759422348772693
+                ],
+                "local_double": [
+                  -0.0010243453728217417,
+                  0.0027339515292893884
+                ],
+                "geo_masked_coverage": [
+                  -0.00002549059919082497,
+                  0.00555414476286803
+                ],
+                "independent_geo_coverage": [
+                  -0.0001978956788398767,
+                  0.005339576216196795
+                ],
+                "covariance_term": [
+                  0.00007571420321964136,
+                  0.0002428860280852289
+                ],
+                "geo_any_candidate": [
+                  -0.001015256170734724,
+                  0.0012038605691244708
+                ],
+                "geo_both_resource_coverage": [
+                  -0.0012075212075556702,
+                  0.00029530184800481696
+                ],
+                "training_union": [
+                  0.03478240941822086,
+                  0.04419439881092524
+                ],
+                "mean_trait_distance": [
+                  0.13053288633421345,
+                  0.14763880462059076
+                ]
+              },
+              "joint_minus_morphology": {
+                "local_union": [
+                  -0.00923826387209331,
+                  -0.0004517183823058435
+                ],
+                "local_double": [
+                  -0.006914119033770136,
+                  0.007452823588838656
+                ],
+                "geo_masked_coverage": [
+                  -0.008963911801907865,
+                  -0.0023679154483124965
+                ],
+                "independent_geo_coverage": [
+                  -0.009019806129962171,
+                  -0.002313264405701454
+                ],
+                "covariance_term": [
+                  -0.0005132475218349872,
+                  0.000511911527818562
+                ],
+                "geo_any_candidate": [
+                  -0.0008600580849384976,
+                  0.002123142554781521
+                ],
+                "geo_both_resource_coverage": [
+                  -0.003263948638455326,
+                  0.0035671294021890204
+                ],
+                "training_union": [
+                  0.07235359449268541,
+                  0.08041472093170454
+                ],
+                "mean_trait_distance": [
+                  0.17144285436810214,
+                  0.18532005806666185
+                ]
+              },
+              "joint_minus_individual": {
+                "local_union": [
+                  -0.013663770684591292,
+                  -0.003848440673009268
+                ],
+                "local_double": [
+                  -0.007096498507592808,
+                  0.004718872059549267
+                ],
+                "geo_masked_coverage": [
+                  -0.010995383011928483,
+                  -0.004455243211895499
+                ],
+                "independent_geo_coverage": [
+                  -0.010406421286874024,
+                  -0.004179241845886639
+                ],
+                "covariance_term": [
+                  -0.0005889617250546286,
+                  0.000305205377048821
+                ],
+                "geo_any_candidate": [
+                  -0.00033048612049191295,
+                  0.0013575181912641732
+                ],
+                "geo_both_resource_coverage": [
+                  -0.0025351832264177906,
+                  0.0036095100276800976
+                ],
+                "training_union": [
+                  0.03488525690992761,
+                  0.03850611373006363
+                ],
+                "mean_trait_distance": [
+                  0.034265534591254365,
+                  0.041076148251572464
+                ]
+              }
+            },
+            "groups_positive": {
+              "individual_minus_morphology": {
+                "local_union": 7,
+                "local_double": 8,
+                "geo_masked_coverage": 7,
+                "independent_geo_coverage": 7,
+                "covariance_term": 6,
+                "geo_any_candidate": 6,
+                "geo_both_resource_coverage": 5,
+                "training_union": 12,
+                "mean_trait_distance": 13
+              },
+              "joint_minus_morphology": {
+                "local_union": 6,
+                "local_double": 4,
+                "geo_masked_coverage": 5,
+                "independent_geo_coverage": 5,
+                "covariance_term": 5,
+                "geo_any_candidate": 7,
+                "geo_both_resource_coverage": 3,
+                "training_union": 13,
+                "mean_trait_distance": 13
+              },
+              "joint_minus_individual": {
+                "local_union": 2,
+                "local_double": 3,
+                "geo_masked_coverage": 3,
+                "independent_geo_coverage": 3,
+                "covariance_term": 7,
+                "geo_any_candidate": 4,
+                "geo_both_resource_coverage": 4,
+                "training_union": 12,
+                "mean_trait_distance": 10
+              }
+            },
+            "donor_count_range": [
+              5,
+              24
+            ]
+          }
+        }
+      }
+    },
+    "scope": "Conditional overlap of locally observed host identities masked by other-region bee records. Not observed remote link, host availability, actual loss, climate response or pollination."
+  }
+}
