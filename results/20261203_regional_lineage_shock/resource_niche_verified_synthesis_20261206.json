@@ -1,0 +1,537 @@
+{
+  "status": "verified_receipt_arithmetic_only",
+  "source_refs": [
+    {
+      "path": "results/20261203_regional_lineage_shock/bee_multitrait_resource_niche_verified_job_log.json",
+      "blob": "e970b7f10937c836698609dfda4f3dd5eee76be3",
+      "run": 47604711060,
+      "head": "54f4507f2eb6ead829a2002a5e803b81c20a06a0"
+    },
+    {
+      "path": "results/20261203_regional_lineage_shock/resource_niche_portfolio_transfer_verified_job_log.json",
+      "blob": "9998c7447f8cc1adcc8b01b3247811a6d9394416",
+      "run": 47605178035,
+      "head": "6e4ab31e1987de4d5bec25a0ed2105229e4b2143"
+    },
+    {
+      "path": "results/20261203_regional_lineage_shock/resource_niche_geographic_coverage_verified_job_log.json",
+      "blob": "f5cdf8b1431a7a038224488e18a402a177269f70",
+      "run": 47605578158,
+      "head": "fad350a6687507d2c008881196dd6bfa06dd9f4e"
+    },
+    {
+      "path": "results/20261203_regional_lineage_shock/resource_niche_remote_link_transfer_verified_job_log.json",
+      "blob": "0ccec16a089bfa781f9a0ecef722a9a47239cf17",
+      "run": 47606118016,
+      "head": "e49dc3e08e869610ac06189e291c75bb7930a5c1"
+    }
+  ],
+  "rows": [
+    {
+      "scope": "validation",
+      "family_matched": false,
+      "weight": "equal_anchor",
+      "support": {
+        "focal_webs": 464,
+        "focal_groups": 14,
+        "focal_blocks": 16,
+        "donor_webs": 448,
+        "donor_groups": 14,
+        "donor_blocks": 16,
+        "anchor_species": 93,
+        "anchor_genera": 23,
+        "web_anchor_units": 1473,
+        "anchor_donor_group_units": 2811,
+        "matched_strata": 31210,
+        "candidate_portfolio_rows": 513927
+      },
+      "contrasts": {
+        "joint_minus_individual": {
+          "focal_coverage": -0.01570959480620937,
+          "remote_coverage": 0.02257464758549349,
+          "any_candidate": 0.05135844754816943,
+          "conditional_coverage_difference": 0.008497269486071546,
+          "pooled_availability_term": 0.016549578686913254,
+          "pooled_conditional_term": 0.00602506889858021,
+          "local_link_mask_difference": 0.004120086405034112,
+          "new_link_difference": 0.018064875070136294,
+          "mask_only_difference": -0.00038968611032305644,
+          "remote_focal_component_deletion": [
+            0.01889888927829339,
+            0.02591372304078804
+          ],
+          "remote_focal_block_deletion": [
+            0.012827623775969715,
+            0.024760338935036208
+          ]
+        },
+        "joint_minus_morphology": {
+          "focal_coverage": -0.019530535098503832,
+          "remote_coverage": 0.060363957785215167,
+          "any_candidate": 0.1547502148538923,
+          "conditional_coverage_difference": 0.016966331780874477,
+          "pooled_availability_term": 0.04921091007624712,
+          "pooled_conditional_term": 0.011153047708968028,
+          "local_link_mask_difference": 0.03484033715409904,
+          "new_link_difference": 0.04355841337101987,
+          "mask_only_difference": 0.018034792739903632,
+          "remote_focal_component_deletion": [
+            0.0544675977905838,
+            0.06642867372912309
+          ],
+          "remote_focal_block_deletion": [
+            0.04503657683283421,
+            0.06561707157059016
+          ]
+        }
+      }
+    },
+    {
+      "scope": "validation",
+      "family_matched": false,
+      "weight": "inverse_anchor_recurrence",
+      "support": {
+        "focal_webs": 464,
+        "focal_groups": 14,
+        "focal_blocks": 16,
+        "donor_webs": 448,
+        "donor_groups": 14,
+        "donor_blocks": 16,
+        "anchor_species": 93,
+        "anchor_genera": 23,
+        "web_anchor_units": 1473,
+        "anchor_donor_group_units": 2811,
+        "matched_strata": 31210,
+        "candidate_portfolio_rows": 513927
+      },
+      "contrasts": {
+        "joint_minus_individual": {
+          "focal_coverage": -0.0192378070567486,
+          "remote_coverage": 0.035275172746615346,
+          "any_candidate": 0.07190261545324295,
+          "conditional_coverage_difference": 0.017209733922858572,
+          "pooled_availability_term": 0.022984546235427256,
+          "pooled_conditional_term": 0.012290626511188093,
+          "local_link_mask_difference": 0.009265877238884002,
+          "new_link_difference": 0.026510485686428997,
+          "mask_only_difference": 0.0005011901786977357,
+          "remote_focal_component_deletion": [
+            0.029500810139450495,
+            0.03946206916079456
+          ],
+          "remote_focal_block_deletion": [
+            0.023559493785035635,
+            0.038273014362681296
+          ]
+        },
+        "joint_minus_morphology": {
+          "focal_coverage": -0.015875935265185825,
+          "remote_coverage": 0.06357248705657279,
+          "any_candidate": 0.15586539863953952,
+          "conditional_coverage_difference": 0.02087833475154327,
+          "pooled_availability_term": 0.049538367918982015,
+          "pooled_conditional_term": 0.014034119137590763,
+          "local_link_mask_difference": 0.038997242054386067,
+          "new_link_difference": 0.04436933140961431,
+          "mask_only_difference": 0.019794086407427608,
+          "remote_focal_component_deletion": [
+            0.05768445664651922,
+            0.06868607667377666
+          ],
+          "remote_focal_block_deletion": [
+            0.045048379289193474,
+            0.06930748621180252
+          ]
+        }
+      }
+    },
+    {
+      "scope": "validation",
+      "family_matched": true,
+      "weight": "equal_anchor",
+      "support": {
+        "focal_webs": 457,
+        "focal_groups": 14,
+        "focal_blocks": 16,
+        "donor_webs": 447,
+        "donor_groups": 14,
+        "donor_blocks": 16,
+        "anchor_species": 93,
+        "anchor_genera": 23,
+        "web_anchor_units": 1452,
+        "anchor_donor_group_units": 2768,
+        "matched_strata": 48942,
+        "candidate_portfolio_rows": 501863
+      },
+      "contrasts": {
+        "joint_minus_individual": {
+          "focal_coverage": -0.005229006469132325,
+          "remote_coverage": 0.018281378147890492,
+          "any_candidate": 0.044157712075264643,
+          "conditional_coverage_difference": 0.0077090515832069495,
+          "pooled_availability_term": 0.013339740348677083,
+          "pooled_conditional_term": 0.00494163779921338,
+          "local_link_mask_difference": 0.0038449322636098515,
+          "new_link_difference": 0.016729628561168636,
+          "mask_only_difference": 0.002293182676888106,
+          "remote_focal_component_deletion": [
+            0.014023614977818621,
+            0.023533791851574226
+          ],
+          "remote_focal_block_deletion": [
+            0.012409798126624988,
+            0.02383789177581902
+          ]
+        },
+        "joint_minus_morphology": {
+          "focal_coverage": -0.010374360318853804,
+          "remote_coverage": 0.05163846747720863,
+          "any_candidate": 0.14954809224936594,
+          "conditional_coverage_difference": 0.01145867323004135,
+          "pooled_availability_term": 0.04489707314625028,
+          "pooled_conditional_term": 0.0067413943309583306,
+          "local_link_mask_difference": 0.02856657750390315,
+          "new_link_difference": 0.042282570621726426,
+          "mask_only_difference": 0.019210680648421186,
+          "remote_focal_component_deletion": [
+            0.04464901034365057,
+            0.057587153009643455
+          ],
+          "remote_focal_block_deletion": [
+            0.04259828890578013,
+            0.0622087380782885
+          ]
+        }
+      }
+    },
+    {
+      "scope": "validation",
+      "family_matched": true,
+      "weight": "inverse_anchor_recurrence",
+      "support": {
+        "focal_webs": 457,
+        "focal_groups": 14,
+        "focal_blocks": 16,
+        "donor_webs": 447,
+        "donor_groups": 14,
+        "donor_blocks": 16,
+        "anchor_species": 93,
+        "anchor_genera": 23,
+        "web_anchor_units": 1452,
+        "anchor_donor_group_units": 2768,
+        "matched_strata": 48942,
+        "candidate_portfolio_rows": 501863
+      },
+      "contrasts": {
+        "joint_minus_individual": {
+          "focal_coverage": -0.007671876084748563,
+          "remote_coverage": 0.028555514955322242,
+          "any_candidate": 0.06282503085341606,
+          "conditional_coverage_difference": 0.014591070873723355,
+          "pooled_availability_term": 0.019115156111343307,
+          "pooled_conditional_term": 0.009440358843978933,
+          "local_link_mask_difference": 0.00857952245957777,
+          "new_link_difference": 0.024146602528454006,
+          "mask_only_difference": 0.004170610032709354,
+          "remote_focal_component_deletion": [
+            0.02309541552159336,
+            0.035314598490927884
+          ],
+          "remote_focal_block_deletion": [
+            0.021063777499360475,
+            0.033572133179489205
+          ]
+        },
+        "joint_minus_morphology": {
+          "focal_coverage": -0.007574077598735907,
+          "remote_coverage": 0.05429729569437,
+          "any_candidate": 0.14758086890046662,
+          "conditional_coverage_difference": 0.015669184654789836,
+          "pooled_availability_term": 0.04482342940221314,
+          "pooled_conditional_term": 0.009473866292156855,
+          "local_link_mask_difference": 0.029551915783578186,
+          "new_link_difference": 0.04367965782867393,
+          "mask_only_difference": 0.018934277917882297,
+          "remote_focal_component_deletion": [
+            0.04710451964203616,
+            0.06002751413988003
+          ],
+          "remote_focal_block_deletion": [
+            0.04252528464430924,
+            0.06596920622379143
+          ]
+        }
+      }
+    },
+    {
+      "scope": "strict",
+      "family_matched": false,
+      "weight": "equal_anchor",
+      "support": {
+        "focal_webs": 343,
+        "focal_groups": 13,
+        "focal_blocks": 16,
+        "donor_webs": 347,
+        "donor_groups": 13,
+        "donor_blocks": 16,
+        "anchor_species": 80,
+        "anchor_genera": 21,
+        "web_anchor_units": 1087,
+        "anchor_donor_group_units": 1979,
+        "matched_strata": 23324,
+        "candidate_portfolio_rows": 361311
+      },
+      "contrasts": {
+        "joint_minus_individual": {
+          "focal_coverage": -0.01140277573764259,
+          "remote_coverage": 0.014712008041083663,
+          "any_candidate": 0.037533625009751215,
+          "conditional_coverage_difference": 0.0022252225913318435,
+          "pooled_availability_term": 0.013170095071350372,
+          "pooled_conditional_term": 0.0015419129697333213,
+          "local_link_mask_difference": 0.002663280633359355,
+          "new_link_difference": 0.015292511073623727,
+          "mask_only_difference": 0.003243783665898947,
+          "remote_focal_component_deletion": [
+            0.010708430322741741,
+            0.019410230933396583
+          ],
+          "remote_focal_block_deletion": [
+            0.003467349921425472,
+            0.019583656215184875
+          ]
+        },
+        "joint_minus_morphology": {
+          "focal_coverage": -0.018191231708158007,
+          "remote_coverage": 0.05895708730717594,
+          "any_candidate": 0.1348579369818974,
+          "conditional_coverage_difference": 0.019913910819058966,
+          "pooled_availability_term": 0.04612728906751715,
+          "pooled_conditional_term": 0.012829798239658794,
+          "local_link_mask_difference": 0.037055720700898714,
+          "new_link_difference": 0.04744731903086771,
+          "mask_only_difference": 0.025545952424590374,
+          "remote_focal_component_deletion": [
+            0.0499840490576115,
+            0.06473202683589391
+          ],
+          "remote_focal_block_deletion": [
+            0.04290473687982546,
+            0.06904117296574616
+          ]
+        }
+      }
+    },
+    {
+      "scope": "strict",
+      "family_matched": false,
+      "weight": "inverse_anchor_recurrence",
+      "support": {
+        "focal_webs": 343,
+        "focal_groups": 13,
+        "focal_blocks": 16,
+        "donor_webs": 347,
+        "donor_groups": 13,
+        "donor_blocks": 16,
+        "anchor_species": 80,
+        "anchor_genera": 21,
+        "web_anchor_units": 1087,
+        "anchor_donor_group_units": 1979,
+        "matched_strata": 23324,
+        "candidate_portfolio_rows": 361311
+      },
+      "contrasts": {
+        "joint_minus_individual": {
+          "focal_coverage": -0.013620663403024758,
+          "remote_coverage": 0.023840130082283334,
+          "any_candidate": 0.05342044798415835,
+          "conditional_coverage_difference": 0.007730423245287332,
+          "pooled_availability_term": 0.018401347299618124,
+          "pooled_conditional_term": 0.005438782782665244,
+          "local_link_mask_difference": 0.005149208539066974,
+          "new_link_difference": 0.02225823577961275,
+          "mask_only_difference": 0.003567314236396224,
+          "remote_focal_component_deletion": [
+            0.018708679343008155,
+            0.02906177881490793
+          ],
+          "remote_focal_block_deletion": [
+            0.011420337158661004,
+            0.028827131952889717
+          ]
+        },
+        "joint_minus_morphology": {
+          "focal_coverage": -0.014881659161792848,
+          "remote_coverage": 0.059311841102392404,
+          "any_candidate": 0.1345130807888676,
+          "conditional_coverage_difference": 0.02091000224198819,
+          "pooled_availability_term": 0.04544831490604111,
+          "pooled_conditional_term": 0.01386352619635131,
+          "local_link_mask_difference": 0.03708444319467438,
+          "new_link_difference": 0.04772288128374587,
+          "mask_only_difference": 0.025495483376027736,
+          "remote_focal_component_deletion": [
+            0.04959685712331069,
+            0.06501749919285851
+          ],
+          "remote_focal_block_deletion": [
+            0.04082801273572326,
+            0.06933028291802626
+          ]
+        }
+      }
+    },
+    {
+      "scope": "strict",
+      "family_matched": true,
+      "weight": "equal_anchor",
+      "support": {
+        "focal_webs": 336,
+        "focal_groups": 13,
+        "focal_blocks": 16,
+        "donor_webs": 346,
+        "donor_groups": 13,
+        "donor_blocks": 16,
+        "anchor_species": 80,
+        "anchor_genera": 21,
+        "web_anchor_units": 1070,
+        "anchor_donor_group_units": 1948,
+        "matched_strata": 36297,
+        "candidate_portfolio_rows": 352197
+      },
+      "contrasts": {
+        "joint_minus_individual": {
+          "focal_coverage": -0.005100301142886954,
+          "remote_coverage": 0.01779108438845875,
+          "any_candidate": 0.03907981826790763,
+          "conditional_coverage_difference": 0.007371394810095411,
+          "pooled_availability_term": 0.013100575334222174,
+          "pooled_conditional_term": 0.004690509054236578,
+          "local_link_mask_difference": 0.00453072071601307,
+          "new_link_difference": 0.015251130658143291,
+          "mask_only_difference": 0.001990766985697931,
+          "remote_focal_component_deletion": [
+            0.013880909404800884,
+            0.02057575808749676
+          ],
+          "remote_focal_block_deletion": [
+            0.012577663550037865,
+            0.019645654214318242
+          ]
+        },
+        "joint_minus_morphology": {
+          "focal_coverage": -0.0112994023014934,
+          "remote_coverage": 0.06187277951479295,
+          "any_candidate": 0.13967480881890526,
+          "conditional_coverage_difference": 0.028159579522988865,
+          "pooled_availability_term": 0.045370849522167946,
+          "pooled_conditional_term": 0.01650192999262499,
+          "local_link_mask_difference": 0.03150471208516675,
+          "new_link_difference": 0.051842925899884915,
+          "mask_only_difference": 0.021474858470259026,
+          "remote_focal_component_deletion": [
+            0.05149908945892662,
+            0.06808801978654758
+          ],
+          "remote_focal_block_deletion": [
+            0.053122343024562146,
+            0.07429544469356172
+          ]
+        }
+      }
+    },
+    {
+      "scope": "strict",
+      "family_matched": true,
+      "weight": "inverse_anchor_recurrence",
+      "support": {
+        "focal_webs": 336,
+        "focal_groups": 13,
+        "focal_blocks": 16,
+        "donor_webs": 346,
+        "donor_groups": 13,
+        "donor_blocks": 16,
+        "anchor_species": 80,
+        "anchor_genera": 21,
+        "web_anchor_units": 1070,
+        "anchor_donor_group_units": 1948,
+        "matched_strata": 36297,
+        "candidate_portfolio_rows": 352197
+      },
+      "contrasts": {
+        "joint_minus_individual": {
+          "focal_coverage": -0.006219611865916963,
+          "remote_coverage": 0.025249819463935508,
+          "any_candidate": 0.05344771814479532,
+          "conditional_coverage_difference": 0.011570216745812711,
+          "pooled_availability_term": 0.01775629200005744,
+          "pooled_conditional_term": 0.007493527463878068,
+          "local_link_mask_difference": 0.007582672514935995,
+          "new_link_difference": 0.02097118362536604,
+          "mask_only_difference": 0.0033040366763665563,
+          "remote_focal_component_deletion": [
+            0.02085565826119873,
+            0.028763507364015173
+          ],
+          "remote_focal_block_deletion": [
+            0.01863804513678277,
+            0.027468248542800222
+          ]
+        },
+        "joint_minus_morphology": {
+          "focal_coverage": -0.007480590137601439,
+          "remote_coverage": 0.062272613021979256,
+          "any_candidate": 0.13956678194608296,
+          "conditional_coverage_difference": 0.028231536116664124,
+          "pooled_availability_term": 0.04520390850884545,
+          "pooled_conditional_term": 0.017068704513133783,
+          "local_link_mask_difference": 0.0314818978189258,
+          "new_link_difference": 0.05226277957017096,
+          "mask_only_difference": 0.02147206436711753,
+          "remote_focal_component_deletion": [
+            0.05172177273025569,
+            0.06747843237951581
+          ],
+          "remote_focal_block_deletion": [
+            0.05203457587314725,
+            0.07521546466799975
+          ]
+        }
+      }
+    }
+  ],
+  "summary": {
+    "joint_vs_individual_remote_range": [
+      0.014712008041083663,
+      0.035275172746615346
+    ],
+    "joint_vs_individual_focal_range": [
+      -0.0192378070567486,
+      -0.005100301142886954
+    ],
+    "joint_vs_individual_conditional_range": [
+      0.0022252225913318435,
+      0.017209733922858572
+    ],
+    "joint_vs_individual_availability_term_range": [
+      0.013100575334222174,
+      0.022984546235427256
+    ],
+    "joint_vs_individual_conditional_term_range": [
+      0.0015419129697333213,
+      0.012290626511188093
+    ],
+    "joint_vs_morphology_remote_range": [
+      0.05163846747720863,
+      0.06357248705657279
+    ],
+    "same_resource_and_roster_diagnostics": "blocked_before_effect_calculation_HTTP_504",
+    "independent_replication": false
+  },
+  "limitations": [
+    "All derived rows come from PR127 and are not additional independent experiments.",
+    "Focal and remote denominators differ; no matched scale interaction.",
+    "Pooled availability decomposition is algebraic, not causal.",
+    "Candidate roster and focal degrees are conditioned on; no prospective prediction or functional pollination claim."
+  ]
+}
