@@ -1,0 +1,459 @@
+{
+  "run": 47635602945,
+  "job": 146037916948,
+  "head": "2edbd9af7abb92bd20fe5757f6f959685529b9ca",
+  "artifact_digest_reported": "d9ff6100dc2ab201b3d1eba121340f415793c1a5f68269b3383f3889bcc4f436",
+  "result": {
+    "network_pins": {
+      "Interaction_data.csv.gz": {
+        "sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+        "expected_sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+        "bytes": 2374060,
+        "git_blob": "6e639d4af81feee76eefa6804622f8b901c39feb"
+      },
+      "Metadata.csv": {
+        "sha256": "adb396f31e7e7e3257425872b92d56c1051ca05849c6228a39675a71364d4833",
+        "expected_sha256": null,
+        "bytes": 28483,
+        "git_blob": "f9708e2f2b142ab2437a8be9d16e33aaefdef0ed"
+      }
+    },
+    "parent_flow": {
+      "linked_rows": 439009,
+      "bee_species": 512,
+      "plants": 821,
+      "groups": 15,
+      "ambiguous_plant_labels": 0,
+      "eligible_webs": 634,
+      "eligible_blocks": 17
+    },
+    "source_pins": {
+      "archive_sha256": "df548b3f8e39a1d2eecd08574f3cb055d262c28c43a93e20dce81c74f1b84395",
+      "bytes": 323749,
+      "members": {
+        "AJB2-112-e70125-s001.csv": {
+          "sha256": "e42b1d0a8a0b6f332e6843c4a16bd5af9c3afa6f0270cd9b9a867df7ad7c3bd3",
+          "bytes": 384391
+        },
+        "AJB2-112-e70125-s003.xlsx": {
+          "sha256": "6f25de3ca8057581b823d15ad31acf23291071c9be95c17bd65bced2b0245441",
+          "bytes": 78194
+        },
+        "AJB2-112-e70125-s002.xlsx": {
+          "sha256": "bce3e448e44c175ad95409ac01a6bff955f331a2e0cd895157b32256bb2f0556",
+          "bytes": 87940
+        }
+      }
+    },
+    "trait_audit": {
+      "tube": {
+        "valid_numeric_rows": 3051,
+        "invalid_or_missing_numeric_rows": 2223,
+        "invalid_genus_or_family_rows": 23,
+        "unresolved_species_label": 35,
+        "candidate_keys": 4643,
+        "invalid_taxonomy_species": 21,
+        "within_source_family_conflicts": 1,
+        "conflicting_numeric_species": 283,
+        "valid_species": 2129,
+        "zero_values": 495,
+        "value_range": [
+          0,
+          190.4
+        ],
+        "original_broad_candidate_keys": 4646,
+        "original_broad_network_overlap": 407,
+        "broad_only_keys_excluded": 3,
+        "broad_only_network_keys_excluded": 0,
+        "candidate_network_overlap": 407,
+        "valid_network_overlap": 174
+      },
+      "nectar": {
+        "unresolved_species_label": 33,
+        "valid_numeric_rows": 1257,
+        "candidate_keys": 940,
+        "invalid_taxonomy_species": 0,
+        "within_source_family_conflicts": 0,
+        "conflicting_numeric_species": 209,
+        "valid_species": 731,
+        "zero_values": 84,
+        "value_range": [
+          0,
+          186700
+        ],
+        "original_broad_candidate_keys": 942,
+        "original_broad_network_overlap": 285,
+        "broad_only_keys_excluded": 2,
+        "broad_only_network_keys_excluded": 0,
+        "candidate_network_overlap": 285,
+        "valid_network_overlap": 141
+      },
+      "pollen": {
+        "valid_numeric_rows": 1490,
+        "unresolved_species_label": 5,
+        "candidate_keys": 1490,
+        "invalid_taxonomy_species": 0,
+        "within_source_family_conflicts": 0,
+        "conflicting_numeric_species": 0,
+        "valid_species": 1490,
+        "zero_values": 0,
+        "value_range": [
+          1.301029996,
+          6.712000215
+        ],
+        "original_broad_candidate_keys": 1490,
+        "original_broad_network_overlap": 133,
+        "broad_only_keys_excluded": 0,
+        "broad_only_network_keys_excluded": 0,
+        "candidate_network_overlap": 133,
+        "valid_network_overlap": 133
+      }
+    },
+    "complete_three_axis_support_only": {
+      "source_species": 19,
+      "network_overlap": 9
+    },
+    "endpoints": {
+      "tube_nectar": {
+        "joint_audit": {
+          "numeric_intersection": 290,
+          "cross_source_family_conflicts": 3,
+          "joint_species": 287,
+          "status": "valid",
+          "rank_axis_correlation": 0.7933234879816882,
+          "joint_network_overlap": 45
+        },
+        "carrier_flow": {
+          "parent_webs": 634,
+          "original_links": 20352,
+          "complete_plant_trait_links": 1593,
+          "below_five_carriers_each_role": 631,
+          "admitted_webs": 3,
+          "admitted_groups": 3,
+          "admitted_blocks": 3,
+          "admitted_bees": 10,
+          "admitted_plants": 15
+        },
+        "quartet_selection": {
+          "candidate_species_pairs": 23,
+          "cross_group_nonadjacent_candidate_quartets": 1,
+          "below_exclusive_host_support": 1,
+          "retained_quartets": 0
+        },
+        "panels": {
+          "species_disjoint": {
+            "flow": {
+              "selected_quartets": 0,
+              "scored_quartets": 0
+            },
+            "validation": {
+              "False": {
+                "status": "insufficient_support",
+                "support": {
+                  "quartets": 0,
+                  "webs": 0,
+                  "distinct_web_pairs": 0,
+                  "groups": 0,
+                  "group_pairs": 0,
+                  "blocks": 0,
+                  "bee_species": 0,
+                  "bee_genera": 0,
+                  "unique_bee_pairs": 0,
+                  "minimum_distinct_plants_per_quartet": 0
+                }
+              },
+              "True": {
+                "status": "insufficient_support",
+                "support": {
+                  "quartets": 0,
+                  "webs": 0,
+                  "distinct_web_pairs": 0,
+                  "groups": 0,
+                  "group_pairs": 0,
+                  "blocks": 0,
+                  "bee_species": 0,
+                  "bee_genera": 0,
+                  "unique_bee_pairs": 0,
+                  "minimum_distinct_plants_per_quartet": 0
+                }
+              }
+            },
+            "strict": {
+              "False": {
+                "status": "insufficient_support",
+                "support": {
+                  "quartets": 0,
+                  "webs": 0,
+                  "distinct_web_pairs": 0,
+                  "groups": 0,
+                  "group_pairs": 0,
+                  "blocks": 0,
+                  "bee_species": 0,
+                  "bee_genera": 0,
+                  "unique_bee_pairs": 0,
+                  "minimum_distinct_plants_per_quartet": 0
+                }
+              },
+              "True": {
+                "status": "insufficient_support",
+                "support": {
+                  "quartets": 0,
+                  "webs": 0,
+                  "distinct_web_pairs": 0,
+                  "groups": 0,
+                  "group_pairs": 0,
+                  "blocks": 0,
+                  "bee_species": 0,
+                  "bee_genera": 0,
+                  "unique_bee_pairs": 0,
+                  "minimum_distinct_plants_per_quartet": 0
+                }
+              }
+            }
+          },
+          "genus_disjoint": {
+            "flow": {
+              "selected_quartets": 0,
+              "scored_quartets": 0
+            },
+            "validation": {
+              "False": {
+                "status": "insufficient_support",
+                "support": {
+                  "quartets": 0,
+                  "webs": 0,
+                  "distinct_web_pairs": 0,
+                  "groups": 0,
+                  "group_pairs": 0,
+                  "blocks": 0,
+                  "bee_species": 0,
+                  "bee_genera": 0,
+                  "unique_bee_pairs": 0,
+                  "minimum_distinct_plants_per_quartet": 0
+                }
+              },
+              "True": {
+                "status": "insufficient_support",
+                "support": {
+                  "quartets": 0,
+                  "webs": 0,
+                  "distinct_web_pairs": 0,
+                  "groups": 0,
+                  "group_pairs": 0,
+                  "blocks": 0,
+                  "bee_species": 0,
+                  "bee_genera": 0,
+                  "unique_bee_pairs": 0,
+                  "minimum_distinct_plants_per_quartet": 0
+                }
+              }
+            },
+            "strict": {
+              "False": {
+                "status": "insufficient_support",
+                "support": {
+                  "quartets": 0,
+                  "webs": 0,
+                  "distinct_web_pairs": 0,
+                  "groups": 0,
+                  "group_pairs": 0,
+                  "blocks": 0,
+                  "bee_species": 0,
+                  "bee_genera": 0,
+                  "unique_bee_pairs": 0,
+                  "minimum_distinct_plants_per_quartet": 0
+                }
+              },
+              "True": {
+                "status": "insufficient_support",
+                "support": {
+                  "quartets": 0,
+                  "webs": 0,
+                  "distinct_web_pairs": 0,
+                  "groups": 0,
+                  "group_pairs": 0,
+                  "blocks": 0,
+                  "bee_species": 0,
+                  "bee_genera": 0,
+                  "unique_bee_pairs": 0,
+                  "minimum_distinct_plants_per_quartet": 0
+                }
+              }
+            }
+          }
+        }
+      },
+      "tube_pollen": {
+        "joint_audit": {
+          "numeric_intersection": 134,
+          "cross_source_family_conflicts": 0,
+          "joint_species": 134,
+          "status": "valid",
+          "rank_axis_correlation": 0.05643626512979307,
+          "joint_network_overlap": 47
+        },
+        "carrier_flow": {
+          "parent_webs": 634,
+          "original_links": 20352,
+          "complete_plant_trait_links": 1965,
+          "below_five_carriers_each_role": 618,
+          "below_two_bees_with_two_hosts": 3,
+          "admitted_webs": 13,
+          "admitted_groups": 3,
+          "admitted_blocks": 3,
+          "admitted_bees": 21,
+          "admitted_plants": 28
+        },
+        "quartet_selection": {
+          "candidate_species_pairs": 75,
+          "cross_group_nonadjacent_candidate_quartets": 8,
+          "eligible_before_fixed_cap": 8,
+          "retained_quartets": 8
+        },
+        "panels": {
+          "species_disjoint": {
+            "flow": {
+              "selected_quartets": 8,
+              "scored_quartets": 8
+            },
+            "validation": {
+              "False": {
+                "status": "insufficient_support",
+                "support": {
+                  "quartets": 8,
+                  "webs": 7,
+                  "distinct_web_pairs": 8,
+                  "groups": 3,
+                  "group_pairs": 2,
+                  "blocks": 3,
+                  "bee_species": 3,
+                  "bee_genera": 2,
+                  "unique_bee_pairs": 2,
+                  "minimum_distinct_plants_per_quartet": 6
+                }
+              },
+              "True": {
+                "status": "insufficient_support",
+                "support": {
+                  "quartets": 8,
+                  "webs": 7,
+                  "distinct_web_pairs": 8,
+                  "groups": 3,
+                  "group_pairs": 2,
+                  "blocks": 3,
+                  "bee_species": 3,
+                  "bee_genera": 2,
+                  "unique_bee_pairs": 2,
+                  "minimum_distinct_plants_per_quartet": 6
+                }
+              }
+            },
+            "strict": {
+              "False": {
+                "status": "insufficient_support",
+                "support": {
+                  "quartets": 8,
+                  "webs": 7,
+                  "distinct_web_pairs": 8,
+                  "groups": 3,
+                  "group_pairs": 2,
+                  "blocks": 3,
+                  "bee_species": 3,
+                  "bee_genera": 2,
+                  "unique_bee_pairs": 2,
+                  "minimum_distinct_plants_per_quartet": 6
+                }
+              },
+              "True": {
+                "status": "insufficient_support",
+                "support": {
+                  "quartets": 8,
+                  "webs": 7,
+                  "distinct_web_pairs": 8,
+                  "groups": 3,
+                  "group_pairs": 2,
+                  "blocks": 3,
+                  "bee_species": 3,
+                  "bee_genera": 2,
+                  "unique_bee_pairs": 2,
+                  "minimum_distinct_plants_per_quartet": 6
+                }
+              }
+            }
+          },
+          "genus_disjoint": {
+            "flow": {
+              "selected_quartets": 8,
+              "scored_quartets": 8
+            },
+            "validation": {
+              "False": {
+                "status": "insufficient_support",
+                "support": {
+                  "quartets": 8,
+                  "webs": 7,
+                  "distinct_web_pairs": 8,
+                  "groups": 3,
+                  "group_pairs": 2,
+                  "blocks": 3,
+                  "bee_species": 3,
+                  "bee_genera": 2,
+                  "unique_bee_pairs": 2,
+                  "minimum_distinct_plants_per_quartet": 6
+                }
+              },
+              "True": {
+                "status": "insufficient_support",
+                "support": {
+                  "quartets": 8,
+                  "webs": 7,
+                  "distinct_web_pairs": 8,
+                  "groups": 3,
+                  "group_pairs": 2,
+                  "blocks": 3,
+                  "bee_species": 3,
+                  "bee_genera": 2,
+                  "unique_bee_pairs": 2,
+                  "minimum_distinct_plants_per_quartet": 6
+                }
+              }
+            },
+            "strict": {
+              "False": {
+                "status": "insufficient_support",
+                "support": {
+                  "quartets": 8,
+                  "webs": 7,
+                  "distinct_web_pairs": 8,
+                  "groups": 3,
+                  "group_pairs": 2,
+                  "blocks": 3,
+                  "bee_species": 3,
+                  "bee_genera": 2,
+                  "unique_bee_pairs": 2,
+                  "minimum_distinct_plants_per_quartet": 6
+                }
+              },
+              "True": {
+                "status": "insufficient_support",
+                "support": {
+                  "quartets": 8,
+                  "webs": 7,
+                  "distinct_web_pairs": 8,
+                  "groups": 3,
+                  "group_pairs": 2,
+                  "blocks": 3,
+                  "bee_species": 3,
+                  "bee_genera": 2,
+                  "unique_bee_pairs": 2,
+                  "minimum_distinct_plants_per_quartet": 6
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "scope": "Source-ranked floral tube and reward production, recorded host traits. Not actual ingested reward, intrinsic preference, function or independent replication."
+  }
+}
