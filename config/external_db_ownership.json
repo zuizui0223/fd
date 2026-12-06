@@ -74,6 +74,7 @@
     ".github/workflows/external-grass-dopi-readiness.yml",
     ".github/workflows/external-grass-measured-case.yml",
     ".github/workflows/external-hiraiwa-link-provenance.yml",
+    ".github/workflows/external-host-portfolio-fixed-marginals.yml",
     ".github/workflows/external-hummingbird-finite-pool-capacity.yml",
     ".github/workflows/external-hummingbird-local-bill.yml",
     ".github/workflows/external-hummingbird-two-bird-orientation.yml",
@@ -209,6 +210,7 @@
     "docs/EXTERNAL_GLOBAL_BEE_REPLICATION_INTAKE_20261129.md",
     "docs/EXTERNAL_GRASS_DOPI_READINESS_20261202.md",
     "docs/EXTERNAL_GRASS_MEASURED_CASE_20261202.md",
+    "docs/EXTERNAL_HOST_PORTFOLIO_FIXED_MARGINALS_20261206.md",
     "docs/EXTERNAL_HUMMINGBIRD_FINITE_POOL_CAPACITY_20261201.md",
     "docs/EXTERNAL_HUMMINGBIRD_LOCAL_BILL_DISPERSION_20261201.md",
     "docs/EXTERNAL_HUMMINGBIRD_TWO_BIRD_FLORAL_ORIENTATION_20261201.md",
@@ -1808,6 +1810,7 @@
     "results/20261203_regional_lineage_shock/hiraiwa_link_provenance_verified_job_log.json",
     "results/20261203_regional_lineage_shock/host_conditional_covariance_verified_job_log.json",
     "results/20261203_regional_lineage_shock/host_covariance_transfer_verified_job_log.json",
+    "results/20261203_regional_lineage_shock/host_portfolio_fixed_marginals_verified_job_log.json",
     "results/20261203_regional_lineage_shock/host_rowmargin_reference_verified_job_log.json",
     "results/20261203_regional_lineage_shock/integrated_figures/README.md",
     "results/20261203_regional_lineage_shock/integrated_figures/fig1_design.svg",
@@ -1920,6 +1923,7 @@
     "scripts/external_grass_dopi_readiness.py",
     "scripts/external_grass_measured_case.py",
     "scripts/external_hiraiwa_link_provenance.py",
+    "scripts/external_host_portfolio_fixed_marginals.py",
     "scripts/external_hummingbird_finite_pool_capacity.py",
     "scripts/external_hummingbird_local_bill_dispersion.py",
     "scripts/external_hummingbird_two_bird_orientation.py",
@@ -4732,6 +4736,15 @@
     "paths": [
       "docs/FD_RESOURCE_NICHE_VERIFIED_SYNTHESIS_20261206.md",
       "results/20261203_regional_lineage_shock/resource_niche_verified_synthesis_20261206.json"
+    ]
+  },
+  "external_host_portfolio_fixed_marginals_20261206": {
+    "scope": "Verified distinct network-only external EuPPollNet fixed candidate record vectors and training hits, same shared plant identities. Very small positive remote contrast in fixed-hit panel, absent under remote-degree match; strict support fails for both. Preserve all negative/small/failure results; no morphology replacement or causal/function claim.",
+    "paths": [
+      "scripts/external_host_portfolio_fixed_marginals.py",
+      "docs/EXTERNAL_HOST_PORTFOLIO_FIXED_MARGINALS_20261206.md",
+      ".github/workflows/external-host-portfolio-fixed-marginals.yml",
+      "results/20261203_regional_lineage_shock/host_portfolio_fixed_marginals_verified_job_log.json"
     ]
   }
 }
