@@ -1,0 +1,2848 @@
+{
+  "run": 47606118016,
+  "job": 145944962304,
+  "head": "e49dc3e08e869610ac06189e291c75bb7930a5c1",
+  "artifact_digest_reported": "a4f53f500d34af85f30f2cb71e259e453461f1c1cdfc636f869af07334a5815b",
+  "result": {
+    "parent_geo_flow": {
+      "parent_webs": 598,
+      "roster_members": 7621,
+      "geo_matched_members": 7419,
+      "not_in_admitted_block": 1,
+      "geographic_webs": 597
+    },
+    "trait_pins": {
+      "archive_sha256": "b6e6b2c0b9f4c348e11185382d3f604610d1aad4181b0088b18a146f6180f782",
+      "dwc_taxon_core_bees_hoverflies.csv": {
+        "sha256": "17e487ecfe775858b786ca0e4e0e60529d5b7adfc670d18bde00d8f2ee193a2c",
+        "encoding": "utf-8-sig"
+      },
+      "dwc_mof_bees_hoverflies.csv": {
+        "sha256": "4c8f13913775483d458ed5e4f7946e6518873ed3b455a209b775bfa9c1cc310d",
+        "encoding": "cp1252"
+      },
+      "trait_metadata.csv": {
+        "sha256": "fae52c364472e36958e49864d509fb3e8c7828aee8b795ae6a4c7ce470292378",
+        "encoding": "utf-8-sig"
+      }
+    },
+    "network_pins": {
+      "Interaction_data.csv.gz": {
+        "sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+        "expected_sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+        "bytes": 2374060,
+        "git_blob": "6e639d4af81feee76eefa6804622f8b901c39feb"
+      },
+      "Metadata.csv": {
+        "sha256": "adb396f31e7e7e3257425872b92d56c1051ca05849c6228a39675a71364d4833",
+        "expected_sha256": null,
+        "bytes": 28483,
+        "git_blob": "f9708e2f2b142ab2437a8be9d16e33aaefdef0ed"
+      }
+    },
+    "geo_source_receipt": {
+      "version_id": "229629",
+      "archive_bytes": 101473665,
+      "verified_member_sha256": {
+        "Aggregated_Data.csv": "13db98622515f3db172cf429682f307ce6f7170916d2759f65131932feac8bb2",
+        "Diversity_Env_All.csv": "9c74b779bd11423494583417a17f86b2bb0d058bed41eb409d7dca8e4538d170",
+        "Grid.dbf": "780c3512665737a621720b7ac08c6b8d0b2d8b462fcc7c8f0f064ca8ebca8d6c",
+        "Grid.prj": "da5ba59a3aab0d7f6ee209750f35a3642f308afee1f6313cee3707ef7a62c18b",
+        "Grid.shp": "19a15db3c50fa41e86dd34d40bea8f27dd477595a912bfd1cd25fc8318028f83",
+        "Grid.shx": "63ac00af0d9e8b8bbf3f7c9a98813738ce969c06cf5009760ce4b2af2513e3de"
+      },
+      "extra_pin_source": "publisher file-list job 143391433125, run 46861425048"
+    },
+    "bank": {
+      "links": 8735,
+      "species": 244,
+      "plants": 784,
+      "groups": 15
+    },
+    "panels": {
+      "validation": {
+        "False": {
+          "flow": {
+            "candidate_anchors": 7169,
+            "no_remote_opportunity": 5681,
+            "anchor_no_two_group_bank": 1,
+            "no_matched_portfolio": 35
+          },
+          "equal_anchor": {
+            "status": "descriptive",
+            "support": {
+              "focal_webs": 464,
+              "focal_groups": 14,
+              "focal_blocks": 16,
+              "donor_webs": 448,
+              "donor_groups": 14,
+              "donor_blocks": 16,
+              "anchor_species": 93,
+              "anchor_genera": 23,
+              "web_anchor_units": 1473,
+              "anchor_donor_group_units": 2811,
+              "matched_strata": 31210,
+              "candidate_portfolio_rows": 513927
+            },
+            "means": {
+              "uniform": {
+                "focal_union": 0.37970770671192694,
+                "remote_candidate_any": 0.5574728933752204,
+                "remote_mask": 0.19893447793798738,
+                "remote_links": 0.16584029397023173,
+                "mask_only": 0.12773734635805561,
+                "new_links": 0.09464316239030007,
+                "remote_double": 0.009759184696318344,
+                "training_union": 0.5155902264203146,
+                "trait_distance": 1.1474460912713491
+              },
+              "morphology": {
+                "focal_union": 0.4122789617868031,
+                "remote_candidate_any": 0.5799884201176732,
+                "remote_mask": 0.20071666457597168,
+                "remote_links": 0.17951746047020717,
+                "mask_only": 0.12475972250142628,
+                "new_links": 0.103560518395662,
+                "remote_double": 0.012989041667739355,
+                "training_union": 0.5583010659527382,
+                "trait_distance": 0.6778167588198668
+              },
+              "individual_niche": {
+                "focal_union": 0.40845802149450866,
+                "remote_candidate_any": 0.683380187423396,
+                "remote_mask": 0.2314369153250366,
+                "remote_links": 0.21730677066992884,
+                "mask_only": 0.14318420135165297,
+                "new_links": 0.12905405669654557,
+                "remote_double": 0.020521728861315258,
+                "training_union": 0.6398359490237862,
+                "trait_distance": 0.911964902646248
+              },
+              "joint_niche": {
+                "focal_union": 0.3927484266882993,
+                "remote_candidate_any": 0.7347386349715654,
+                "remote_mask": 0.23555700173007071,
+                "remote_links": 0.23988141825542234,
+                "mask_only": 0.1427945152413299,
+                "new_links": 0.14711893176668187,
+                "remote_double": 0.023604966407104046,
+                "training_union": 0.6819463944652663,
+                "trait_distance": 1.0170757982755438
+              }
+            },
+            "contrasts": {
+              "individual_minus_morphology": {
+                "focal_union": -0.0038209402922944613,
+                "remote_candidate_any": 0.10339176730572286,
+                "remote_mask": 0.030720250749064926,
+                "remote_links": 0.037789310199721676,
+                "mask_only": 0.01842447885022669,
+                "new_links": 0.025493538300883578,
+                "remote_double": 0.007532687193575903,
+                "training_union": 0.08153488307104795,
+                "trait_distance": 0.23414814382638116
+              },
+              "joint_minus_morphology": {
+                "focal_union": -0.019530535098503832,
+                "remote_candidate_any": 0.1547502148538923,
+                "remote_mask": 0.03484033715409904,
+                "remote_links": 0.060363957785215167,
+                "mask_only": 0.018034792739903632,
+                "new_links": 0.04355841337101987,
+                "remote_double": 0.010615924739364692,
+                "training_union": 0.12364532851252807,
+                "trait_distance": 0.33925903945567704
+              },
+              "joint_minus_individual": {
+                "focal_union": -0.01570959480620937,
+                "remote_candidate_any": 0.05135844754816943,
+                "remote_mask": 0.004120086405034112,
+                "remote_links": 0.02257464758549349,
+                "mask_only": -0.00038968611032305644,
+                "new_links": 0.018064875070136294,
+                "remote_double": 0.0030832375457887883,
+                "training_union": 0.04211044544148013,
+                "trait_distance": 0.10511089562929588
+              }
+            },
+            "focal_component_deletion_ranges": {
+              "individual_minus_morphology": {
+                "focal_union": [
+                  -0.006037935699393704,
+                  -0.0011105976350364033
+                ],
+                "remote_candidate_any": [
+                  0.09310040423850952,
+                  0.11728891782011663
+                ],
+                "remote_mask": [
+                  0.023119026944128346,
+                  0.03345727858446329
+                ],
+                "remote_links": [
+                  0.03329973051094273,
+                  0.04267888912387527
+                ],
+                "mask_only": [
+                  0.014841583355970453,
+                  0.01984174645409048
+                ],
+                "new_links": [
+                  0.020058130004501656,
+                  0.02902087259785327
+                ],
+                "remote_double": [
+                  0.005307637490517611,
+                  0.008771361138269027
+                ],
+                "training_union": [
+                  0.0735207786123161,
+                  0.08622129025243219
+                ],
+                "trait_distance": [
+                  0.22059477009870532,
+                  0.24870504125778248
+                ]
+              },
+              "joint_minus_morphology": {
+                "focal_union": [
+                  -0.0233120862314376,
+                  -0.014622627541978905
+                ],
+                "remote_candidate_any": [
+                  0.1418594742473025,
+                  0.16793612881701192
+                ],
+                "remote_mask": [
+                  0.02817488458990569,
+                  0.03912292719159402
+                ],
+                "remote_links": [
+                  0.0544675977905838,
+                  0.06642867372912309
+                ],
+                "mask_only": [
+                  0.013554999573063789,
+                  0.021558836625879235
+                ],
+                "new_links": [
+                  0.04099190079009235,
+                  0.04612463583283641
+                ],
+                "remote_double": [
+                  0.00808050442017049,
+                  0.011488177717166707
+                ],
+                "training_union": [
+                  0.11841515699472394,
+                  0.12855306368719732
+                ],
+                "trait_distance": [
+                  0.3230742430785061,
+                  0.35677344406348366
+                ]
+              },
+              "joint_minus_individual": {
+                "focal_union": [
+                  -0.01863487566280103,
+                  -0.008584691842585201
+                ],
+                "remote_candidate_any": [
+                  0.04253751662452521,
+                  0.05862106317153326
+                ],
+                "remote_mask": [
+                  0.0017527191369097195,
+                  0.009244708436190657
+                ],
+                "remote_links": [
+                  0.01889888927829339,
+                  0.02591372304078804
+                ],
+                "mask_only": [
+                  -0.0020044272189994328,
+                  0.0027854662401649855
+                ],
+                "new_links": [
+                  0.014330206550482588,
+                  0.020933770785590694
+                ],
+                "remote_double": [
+                  0.0018708865281375324,
+                  0.003966298379494592
+                ],
+                "training_union": [
+                  0.037943374033840294,
+                  0.04522321345980296
+                ],
+                "trait_distance": [
+                  0.08935154249996302,
+                  0.11715571637747035
+                ]
+              }
+            },
+            "focal_block_deletion_ranges": {
+              "individual_minus_morphology": {
+                "focal_union": [
+                  -0.00633317220658175,
+                  0.000627299923314173
+                ],
+                "remote_candidate_any": [
+                  0.09391706017032975,
+                  0.11575894505563422
+                ],
+                "remote_mask": [
+                  0.024562218237568656,
+                  0.03777260536094332
+                ],
+                "remote_links": [
+                  0.0322089530568645,
+                  0.04085673263555395
+                ],
+                "mask_only": [
+                  0.014528127847912256,
+                  0.022665550278798158
+                ],
+                "new_links": [
+                  0.0182617286367822,
+                  0.028156080392812352
+                ],
+                "remote_double": [
+                  0.005683982022875261,
+                  0.01561942069449591
+                ],
+                "training_union": [
+                  0.07182456415943439,
+                  0.08569550100491574
+                ],
+                "trait_distance": [
+                  0.22242769097109016,
+                  0.25222681973531014
+                ]
+              },
+              "joint_minus_morphology": {
+                "focal_union": [
+                  -0.023064761288980162,
+                  -0.014271334170911698
+                ],
+                "remote_candidate_any": [
+                  0.1410597386634158,
+                  0.1612060579314477
+                ],
+                "remote_mask": [
+                  0.028887956201717996,
+                  0.04078378971399507
+                ],
+                "remote_links": [
+                  0.04503657683283421,
+                  0.06561707157059016
+                ],
+                "mask_only": [
+                  0.015732564972841034,
+                  0.022201459406570312
+                ],
+                "new_links": [
+                  0.03544064445104357,
+                  0.04688267262546629
+                ],
+                "remote_double": [
+                  0.00998796985133412,
+                  0.011967611247301195
+                ],
+                "training_union": [
+                  0.11284766755318776,
+                  0.1278328032458631
+                ],
+                "trait_distance": [
+                  0.32587702080942293,
+                  0.3484349892288965
+                ]
+              },
+              "joint_minus_individual": {
+                "focal_union": [
+                  -0.020858057149102216,
+                  -0.010497789300884963
+                ],
+                "remote_candidate_any": [
+                  0.03955289199261369,
+                  0.058390852763373524
+                ],
+                "remote_mask": [
+                  -0.0021795167695690953,
+                  0.008153304363633262
+                ],
+                "remote_links": [
+                  0.012827623775969715,
+                  0.024760338935036208
+                ],
+                "mask_only": [
+                  -0.0022304367361683786,
+                  0.0021880323376147898
+                ],
+                "new_links": [
+                  0.014543049673310882,
+                  0.020015012673343727
+                ],
+                "remote_double": [
+                  -0.005142683014581168,
+                  0.005051867878710165
+                ],
+                "training_union": [
+                  0.04041921829967232,
+                  0.045844020868233804
+                ],
+                "trait_distance": [
+                  0.09129079830504294,
+                  0.11460931652749484
+                ]
+              }
+            },
+            "shared_resource_count_range": [
+              2,
+              8
+            ]
+          },
+          "inverse_anchor_recurrence": {
+            "status": "descriptive",
+            "support": {
+              "focal_webs": 464,
+              "focal_groups": 14,
+              "focal_blocks": 16,
+              "donor_webs": 448,
+              "donor_groups": 14,
+              "donor_blocks": 16,
+              "anchor_species": 93,
+              "anchor_genera": 23,
+              "web_anchor_units": 1473,
+              "anchor_donor_group_units": 2811,
+              "matched_strata": 31210,
+              "candidate_portfolio_rows": 513927
+            },
+            "means": {
+              "uniform": {
+                "focal_union": 0.3824050714506591,
+                "remote_candidate_any": 0.5785236122238857,
+                "remote_mask": 0.20930153721329336,
+                "remote_links": 0.1718718963564774,
+                "mask_only": 0.13402782131347318,
+                "new_links": 0.09659818045665702,
+                "remote_double": 0.010073184957879327,
+                "training_union": 0.5500815342060181,
+                "trait_distance": 1.1605638133818534
+              },
+              "morphology": {
+                "focal_union": 0.41206879788196554,
+                "remote_candidate_any": 0.5942530523026578,
+                "remote_mask": 0.20632571615563922,
+                "remote_links": 0.18266667577928233,
+                "mask_only": 0.12881859844382387,
+                "new_links": 0.10515955806746723,
+                "remote_double": 0.013148776737439853,
+                "training_union": 0.5902374747077518,
+                "trait_distance": 0.7072667045210493
+              },
+              "individual_niche": {
+                "focal_union": 0.4154306696735283,
+                "remote_candidate_any": 0.6782158354889544,
+                "remote_mask": 0.23605708097114128,
+                "remote_links": 0.21096399008923977,
+                "mask_only": 0.14811149467255375,
+                "new_links": 0.12301840379065254,
+                "remote_double": 0.020113233012812023,
+                "training_union": 0.6547360173262793,
+                "trait_distance": 0.9308590669173853
+              },
+              "joint_niche": {
+                "focal_union": 0.3961928626167797,
+                "remote_candidate_any": 0.7501184509421973,
+                "remote_mask": 0.24532295821002528,
+                "remote_links": 0.24623916283585512,
+                "mask_only": 0.14861268485125148,
+                "new_links": 0.14952888947708154,
+                "remote_double": 0.025253576899116496,
+                "training_union": 0.7124280598024137,
+                "trait_distance": 1.0423578021200157
+              }
+            },
+            "contrasts": {
+              "individual_minus_morphology": {
+                "focal_union": 0.003361871791562776,
+                "remote_candidate_any": 0.08396278318629657,
+                "remote_mask": 0.029731364815502065,
+                "remote_links": 0.02829731430995744,
+                "mask_only": 0.019292896228729872,
+                "new_links": 0.017858845723185315,
+                "remote_double": 0.00696445627537217,
+                "training_union": 0.0644985426185275,
+                "trait_distance": 0.22359236239633595
+              },
+              "joint_minus_morphology": {
+                "focal_union": -0.015875935265185825,
+                "remote_candidate_any": 0.15586539863953952,
+                "remote_mask": 0.038997242054386067,
+                "remote_links": 0.06357248705657279,
+                "mask_only": 0.019794086407427608,
+                "new_links": 0.04436933140961431,
+                "remote_double": 0.012104800161676643,
+                "training_union": 0.12219058509466196,
+                "trait_distance": 0.3350910975989664
+              },
+              "joint_minus_individual": {
+                "focal_union": -0.0192378070567486,
+                "remote_candidate_any": 0.07190261545324295,
+                "remote_mask": 0.009265877238884002,
+                "remote_links": 0.035275172746615346,
+                "mask_only": 0.0005011901786977357,
+                "new_links": 0.026510485686428997,
+                "remote_double": 0.005140343886304473,
+                "training_union": 0.057692042476134464,
+                "trait_distance": 0.11149873520263043
+              }
+            },
+            "focal_component_deletion_ranges": {
+              "individual_minus_morphology": {
+                "focal_union": [
+                  0.0006541322399818417,
+                  0.005960142361953857
+                ],
+                "remote_candidate_any": [
+                  0.07213062709093221,
+                  0.09967718187342489
+                ],
+                "remote_mask": [
+                  0.02225564396696081,
+                  0.03502519407906518
+                ],
+                "remote_links": [
+                  0.020783717870442336,
+                  0.03810298583343752
+                ],
+                "mask_only": [
+                  0.015973559222293793,
+                  0.021523600439013857
+                ],
+                "new_links": [
+                  0.011827468882524603,
+                  0.02389713427735668
+                ],
+                "remote_double": [
+                  0.004444343386171324,
+                  0.008380594590600575
+                ],
+                "training_union": [
+                  0.054908128407097134,
+                  0.07306219459049512
+                ],
+                "trait_distance": [
+                  0.20921762157466384,
+                  0.2366969287120173
+                ]
+              },
+              "joint_minus_morphology": {
+                "focal_union": [
+                  -0.019093440531530004,
+                  -0.011927868665560115
+                ],
+                "remote_candidate_any": [
+                  0.14403487603085807,
+                  0.16587990398924424
+                ],
+                "remote_mask": [
+                  0.03337860117490721,
+                  0.04443642355993621
+                ],
+                "remote_links": [
+                  0.05768445664651922,
+                  0.06868607667377666
+                ],
+                "mask_only": [
+                  0.015932034159988173,
+                  0.02248994890335096
+                ],
+                "new_links": [
+                  0.041853896536356225,
+                  0.047588934830983115
+                ],
+                "remote_double": [
+                  0.009141246632421787,
+                  0.013130233996042526
+                ],
+                "training_union": [
+                  0.11650309944716897,
+                  0.12697853010010351
+                ],
+                "trait_distance": [
+                  0.31944212453870535,
+                  0.35199855790069323
+                ]
+              },
+              "joint_minus_individual": {
+                "focal_union": [
+                  -0.022229113344632123,
+                  -0.013256723595886977
+                ],
+                "remote_candidate_any": [
+                  0.06125814584290468,
+                  0.08038390608989732
+                ],
+                "remote_mask": [
+                  0.006384002117646559,
+                  0.013850890167182217
+                ],
+                "remote_links": [
+                  0.029500810139450495,
+                  0.03946206916079456
+                ],
+                "mask_only": [
+                  -0.0015604779089174459,
+                  0.0031218880482241362
+                ],
+                "new_links": [
+                  0.021685078554370227,
+                  0.030026427653831622
+                ],
+                "remote_double": [
+                  0.0032847519471880526,
+                  0.006023237247373074
+                ],
+                "training_union": [
+                  0.05161463023396695,
+                  0.061999034643757334
+                ],
+                "trait_distance": [
+                  0.09661335006841476,
+                  0.12403148730669533
+                ]
+              }
+            },
+            "focal_block_deletion_ranges": {
+              "individual_minus_morphology": {
+                "focal_union": [
+                  -0.00018080151111837806,
+                  0.007822206412651245
+                ],
+                "remote_candidate_any": [
+                  0.0720845750059308,
+                  0.1026564084323679
+                ],
+                "remote_mask": [
+                  0.022270163068921378,
+                  0.03796719448332053
+                ],
+                "remote_links": [
+                  0.02148888550415784,
+                  0.037212559701375714
+                ],
+                "mask_only": [
+                  0.014762702454689997,
+                  0.02334470012131626
+                ],
+                "new_links": [
+                  0.011376077287593947,
+                  0.022309116875668417
+                ],
+                "remote_double": [
+                  0.005042928501709978,
+                  0.015725770537096045
+                ],
+                "training_union": [
+                  0.05908179609440534,
+                  0.06784034659591853
+                ],
+                "trait_distance": [
+                  0.21332417520190805,
+                  0.2372766248104754
+                ]
+              },
+              "joint_minus_morphology": {
+                "focal_union": [
+                  -0.020793041228078735,
+                  -0.012162425391282872
+                ],
+                "remote_candidate_any": [
+                  0.13854524781185384,
+                  0.1652902940511337
+                ],
+                "remote_mask": [
+                  0.03146190817142788,
+                  0.0458166322004393
+                ],
+                "remote_links": [
+                  0.045048379289193474,
+                  0.06930748621180252
+                ],
+                "mask_only": [
+                  0.015789140882944724,
+                  0.024291124979786666
+                ],
+                "new_links": [
+                  0.03569977725646835,
+                  0.048439658345126535
+                ],
+                "remote_double": [
+                  0.011265280266962097,
+                  0.013808742821094634
+                ],
+                "training_union": [
+                  0.11741770841413468,
+                  0.1267184451206267
+                ],
+                "trait_distance": [
+                  0.3241572883435324,
+                  0.34398909483680284
+                ]
+              },
+              "joint_minus_individual": {
+                "focal_union": [
+                  -0.025600138914764592,
+                  -0.015323548366794781
+                ],
+                "remote_candidate_any": [
+                  0.05765817123830197,
+                  0.07753187400382289
+                ],
+                "remote_mask": [
+                  0.003129957305274489,
+                  0.011887214054589118
+                ],
+                "remote_links": [
+                  0.023559493785035635,
+                  0.038273014362681296
+                ],
+                "mask_only": [
+                  -0.002061959125877172,
+                  0.0028806284187491427
+                ],
+                "new_links": [
+                  0.021375961338231497,
+                  0.029178254594500325
+                ],
+                "remote_double": [
+                  -0.003192203149571561,
+                  0.007115733766852327
+                ],
+                "training_union": [
+                  0.05565568878697602,
+                  0.06364546380237301
+                ],
+                "trait_distance": [
+                  0.10352062479762125,
+                  0.12078217430534277
+                ]
+              }
+            },
+            "shared_resource_count_range": [
+              2,
+              8
+            ]
+          }
+        },
+        "True": {
+          "flow": {
+            "candidate_anchors": 7169,
+            "no_remote_opportunity": 5681,
+            "anchor_no_two_group_bank": 1,
+            "no_matched_portfolio": 78
+          },
+          "equal_anchor": {
+            "status": "descriptive",
+            "support": {
+              "focal_webs": 457,
+              "focal_groups": 14,
+              "focal_blocks": 16,
+              "donor_webs": 447,
+              "donor_groups": 14,
+              "donor_blocks": 16,
+              "anchor_species": 93,
+              "anchor_genera": 23,
+              "web_anchor_units": 1452,
+              "anchor_donor_group_units": 2768,
+              "matched_strata": 48942,
+              "candidate_portfolio_rows": 501863
+            },
+            "means": {
+              "uniform": {
+                "focal_union": 0.35971897792372265,
+                "remote_candidate_any": 0.5375379502865326,
+                "remote_mask": 0.18034162275103482,
+                "remote_links": 0.15570200337112308,
+                "mask_only": 0.1159620393167703,
+                "new_links": 0.09132241993685879,
+                "remote_double": 0.008244329946443005,
+                "training_union": 0.5012882150038303,
+                "trait_distance": 1.1319740319001108
+              },
+              "morphology": {
+                "focal_union": 0.37391620882185156,
+                "remote_candidate_any": 0.5135483709317988,
+                "remote_mask": 0.17594659296478743,
+                "remote_links": 0.15123432439179602,
+                "mask_only": 0.11095750244570854,
+                "new_links": 0.08624523387271725,
+                "remote_double": 0.008005674591573581,
+                "training_union": 0.49032316182215635,
+                "trait_distance": 0.8453822242146021
+              },
+              "individual_niche": {
+                "focal_union": 0.3687708549721301,
+                "remote_candidate_any": 0.6189387511059001,
+                "remote_mask": 0.20066823820508073,
+                "remote_links": 0.18459141372111415,
+                "mask_only": 0.12787500041724162,
+                "new_links": 0.11179817593327504,
+                "remote_double": 0.013736147027073275,
+                "training_union": 0.5904072951957379,
+                "trait_distance": 1.09933963924461
+              },
+              "joint_niche": {
+                "focal_union": 0.36354184850299776,
+                "remote_candidate_any": 0.6630964631811648,
+                "remote_mask": 0.20451317046869058,
+                "remote_links": 0.20287279186900464,
+                "mask_only": 0.13016818309412972,
+                "new_links": 0.12852780449444368,
+                "remote_double": 0.016216551047469517,
+                "training_union": 0.6224999352601271,
+                "trait_distance": 1.137783992906818
+              }
+            },
+            "contrasts": {
+              "individual_minus_morphology": {
+                "focal_union": -0.005145353849721479,
+                "remote_candidate_any": 0.1053903801741013,
+                "remote_mask": 0.0247216452402933,
+                "remote_links": 0.033357089329318135,
+                "mask_only": 0.01691749797153308,
+                "new_links": 0.02555294206055779,
+                "remote_double": 0.005730472435499694,
+                "training_union": 0.10008413337358152,
+                "trait_distance": 0.2539574150300079
+              },
+              "joint_minus_morphology": {
+                "focal_union": -0.010374360318853804,
+                "remote_candidate_any": 0.14954809224936594,
+                "remote_mask": 0.02856657750390315,
+                "remote_links": 0.05163846747720863,
+                "mask_only": 0.019210680648421186,
+                "new_links": 0.042282570621726426,
+                "remote_double": 0.008210876455895936,
+                "training_union": 0.1321767734379708,
+                "trait_distance": 0.292401768692216
+              },
+              "joint_minus_individual": {
+                "focal_union": -0.005229006469132325,
+                "remote_candidate_any": 0.044157712075264643,
+                "remote_mask": 0.0038449322636098515,
+                "remote_links": 0.018281378147890492,
+                "mask_only": 0.002293182676888106,
+                "new_links": 0.016729628561168636,
+                "remote_double": 0.0024804040203962423,
+                "training_union": 0.03209264006438928,
+                "trait_distance": 0.03844435366220811
+              }
+            },
+            "focal_component_deletion_ranges": {
+              "individual_minus_morphology": {
+                "focal_union": [
+                  -0.0076779024364522774,
+                  -0.0028445157050083214
+                ],
+                "remote_candidate_any": [
+                  0.09146207608492984,
+                  0.12940468902754287
+                ],
+                "remote_mask": [
+                  0.016432518012553743,
+                  0.027559068237154954
+                ],
+                "remote_links": [
+                  0.028711480816188933,
+                  0.037945890048841996
+                ],
+                "mask_only": [
+                  0.012506529663279045,
+                  0.019554314054813435
+                ],
+                "new_links": [
+                  0.02030701452675461,
+                  0.029152671878450165
+                ],
+                "remote_double": [
+                  0.0039013119726142246,
+                  0.006548323339118028
+                ],
+                "training_union": [
+                  0.09494008051947667,
+                  0.10345775732087137
+                ],
+                "trait_distance": [
+                  0.2372658621685455,
+                  0.266554070694037
+                ]
+              },
+              "joint_minus_morphology": {
+                "focal_union": [
+                  -0.013369236326286504,
+                  -0.0068290274404757545
+                ],
+                "remote_candidate_any": [
+                  0.13525050960188179,
+                  0.17739794549931787
+                ],
+                "remote_mask": [
+                  0.02098002898059964,
+                  0.034930673209331686
+                ],
+                "remote_links": [
+                  0.04464901034365057,
+                  0.057587153009643455
+                ],
+                "mask_only": [
+                  0.0138257230612156,
+                  0.022558083433342438
+                ],
+                "new_links": [
+                  0.03804642754989364,
+                  0.04521456323365425
+                ],
+                "remote_double": [
+                  0.007169329101465475,
+                  0.00884704047612052
+                ],
+                "training_union": [
+                  0.12944113821995806,
+                  0.13792597188493327
+                ],
+                "trait_distance": [
+                  0.2756998302645375,
+                  0.30656672230800064
+                ]
+              },
+              "joint_minus_individual": {
+                "focal_union": [
+                  -0.006274867225840586,
+                  -0.0038942154505842153
+                ],
+                "remote_candidate_any": [
+                  0.03924676359990742,
+                  0.05108010018361897
+                ],
+                "remote_mask": [
+                  0.002201145579215885,
+                  0.007773174916366199
+                ],
+                "remote_links": [
+                  0.014023614977818621,
+                  0.023533791851574226
+                ],
+                "mask_only": [
+                  0.0008411984821008189,
+                  0.003219001978361752
+                ],
+                "new_links": [
+                  0.012995022332090864,
+                  0.019218446142797094
+                ],
+                "remote_double": [
+                  0.0013564620900471287,
+                  0.003318405876584319
+                ],
+                "training_union": [
+                  0.029409993568447423,
+                  0.0345010577004814
+                ],
+                "trait_distance": [
+                  0.0321193937985369,
+                  0.04370814957294922
+                ]
+              }
+            },
+            "focal_block_deletion_ranges": {
+              "individual_minus_morphology": {
+                "focal_union": [
+                  -0.00899314296536774,
+                  -0.001149815792594433
+                ],
+                "remote_candidate_any": [
+                  0.08947036300305111,
+                  0.12492340171605121
+                ],
+                "remote_mask": [
+                  0.02248022007059572,
+                  0.03170355760525734
+                ],
+                "remote_links": [
+                  0.028356477552066134,
+                  0.03837084630246948
+                ],
+                "mask_only": [
+                  0.015045213266950547,
+                  0.019018546724367508
+                ],
+                "new_links": [
+                  0.018374665459316666,
+                  0.029153367052131354
+                ],
+                "remote_double": [
+                  0.0038765072790260327,
+                  0.013816394469657274
+                ],
+                "training_union": [
+                  0.09528691532522593,
+                  0.10373281773708176
+                ],
+                "trait_distance": [
+                  0.24422837722438862,
+                  0.27252141369351124
+                ]
+              },
+              "joint_minus_morphology": {
+                "focal_union": [
+                  -0.014179632427697375,
+                  -0.007422470940115444
+                ],
+                "remote_candidate_any": [
+                  0.12955538188081472,
+                  0.16353618748746102
+                ],
+                "remote_mask": [
+                  0.024490259476692228,
+                  0.034330692341080854
+                ],
+                "remote_links": [
+                  0.04259828890578013,
+                  0.0622087380782885
+                ],
+                "mask_only": [
+                  0.017482290524788335,
+                  0.02150625866546399
+                ],
+                "new_links": [
+                  0.03300717843399782,
+                  0.04832848523058379
+                ],
+                "remote_double": [
+                  0.0076264091931456494,
+                  0.009412512562518687
+                ],
+                "training_union": [
+                  0.12672918224900626,
+                  0.13801705341023585
+                ],
+                "trait_distance": [
+                  0.2819792193169238,
+                  0.3133872507106241
+                ]
+              },
+              "joint_minus_individual": {
+                "focal_union": [
+                  -0.007945917784975332,
+                  -0.004354781613113423
+                ],
+                "remote_candidate_any": [
+                  0.038069363311580506,
+                  0.05191386461596237
+                ],
+                "remote_mask": [
+                  0.0008864572069204602,
+                  0.006912715580592976
+                ],
+                "remote_links": [
+                  0.012409798126624988,
+                  0.02383789177581902
+                ],
+                "mask_only": [
+                  0.0018627969849964038,
+                  0.0030047797900649986
+                ],
+                "new_links": [
+                  0.011978157779202317,
+                  0.01917511817845244
+                ],
+                "remote_double": [
+                  -0.005744858469853488,
+                  0.004451686803529014
+                ],
+                "training_union": [
+                  0.03043513044525814,
+                  0.034284235673154084
+                ],
+                "trait_distance": [
+                  0.03131029513322714,
+                  0.04270174778925373
+                ]
+              }
+            },
+            "shared_resource_count_range": [
+              2,
+              8
+            ]
+          },
+          "inverse_anchor_recurrence": {
+            "status": "descriptive",
+            "support": {
+              "focal_webs": 457,
+              "focal_groups": 14,
+              "focal_blocks": 16,
+              "donor_webs": 447,
+              "donor_groups": 14,
+              "donor_blocks": 16,
+              "anchor_species": 93,
+              "anchor_genera": 23,
+              "web_anchor_units": 1452,
+              "anchor_donor_group_units": 2768,
+              "matched_strata": 48942,
+              "candidate_portfolio_rows": 501863
+            },
+            "means": {
+              "uniform": {
+                "focal_union": 0.36328599925552685,
+                "remote_candidate_any": 0.5545235285704059,
+                "remote_mask": 0.1898230038791581,
+                "remote_links": 0.16223207312493448,
+                "mask_only": 0.12091836648239619,
+                "new_links": 0.09332743572817302,
+                "remote_double": 0.008502380590941872,
+                "training_union": 0.5342897505024415,
+                "trait_distance": 1.1453913385275647
+              },
+              "morphology": {
+                "focal_union": 0.37666094044323895,
+                "remote_candidate_any": 0.5308272595062187,
+                "remote_mask": 0.18576256727530063,
+                "remote_links": 0.15706464399414374,
+                "mask_only": 0.11706393920067634,
+                "new_links": 0.08836601591951952,
+                "remote_double": 0.007960596906848355,
+                "training_union": 0.5283764667512806,
+                "trait_distance": 0.858791572703623
+              },
+              "individual_niche": {
+                "focal_union": 0.3767587389292516,
+                "remote_candidate_any": 0.6155830975532692,
+                "remote_mask": 0.20673496059930105,
+                "remote_links": 0.1828064247331915,
+                "mask_only": 0.13182760708584929,
+                "new_links": 0.10789907121973945,
+                "remote_double": 0.013450343792501627,
+                "training_union": 0.6120284512911366,
+                "trait_distance": 1.0991628467373564
+              },
+              "joint_niche": {
+                "focal_union": 0.36908686284450304,
+                "remote_candidate_any": 0.6784081284066853,
+                "remote_mask": 0.21531448305887882,
+                "remote_links": 0.21136193968851374,
+                "mask_only": 0.13599821711855864,
+                "new_links": 0.13204567374819345,
+                "remote_double": 0.017505285104625835,
+                "training_union": 0.6580884858890478,
+                "trait_distance": 1.1411200068332785
+              }
+            },
+            "contrasts": {
+              "individual_minus_morphology": {
+                "focal_union": 0.00009779848601265684,
+                "remote_candidate_any": 0.08475583804705056,
+                "remote_mask": 0.020972393324000416,
+                "remote_links": 0.02574178073904776,
+                "mask_only": 0.014763667885172943,
+                "new_links": 0.019533055300219926,
+                "remote_double": 0.005489746885653271,
+                "training_union": 0.083651984539856,
+                "trait_distance": 0.24037127403373337
+              },
+              "joint_minus_morphology": {
+                "focal_union": -0.007574077598735907,
+                "remote_candidate_any": 0.14758086890046662,
+                "remote_mask": 0.029551915783578186,
+                "remote_links": 0.05429729569437,
+                "mask_only": 0.018934277917882297,
+                "new_links": 0.04367965782867393,
+                "remote_double": 0.00954468819777748,
+                "training_union": 0.1297120191377672,
+                "trait_distance": 0.28232843412965547
+              },
+              "joint_minus_individual": {
+                "focal_union": -0.007671876084748563,
+                "remote_candidate_any": 0.06282503085341606,
+                "remote_mask": 0.00857952245957777,
+                "remote_links": 0.028555514955322242,
+                "mask_only": 0.004170610032709354,
+                "new_links": 0.024146602528454006,
+                "remote_double": 0.004054941312124208,
+                "training_union": 0.04606003459791119,
+                "trait_distance": 0.0419571600959221
+              }
+            },
+            "focal_component_deletion_ranges": {
+              "individual_minus_morphology": {
+                "focal_union": [
+                  -0.0030605689062629393,
+                  0.0019848794949720583
+                ],
+                "remote_candidate_any": [
+                  0.07140943323558935,
+                  0.10492179741848329
+                ],
+                "remote_mask": [
+                  0.013060312505823818,
+                  0.02326397739905403
+                ],
+                "remote_links": [
+                  0.02048861272053165,
+                  0.03286000643382142
+                ],
+                "mask_only": [
+                  0.011227570261874084,
+                  0.01658721088554023
+                ],
+                "new_links": [
+                  0.013816037018520813,
+                  0.024087032983842294
+                ],
+                "remote_double": [
+                  0.003931973658745715,
+                  0.006511233348377886
+                ],
+                "training_union": [
+                  0.07725424434204142,
+                  0.09226845270776707
+                ],
+                "trait_distance": [
+                  0.22471824525315365,
+                  0.2521794848422515
+                ]
+              },
+              "joint_minus_morphology": {
+                "focal_union": [
+                  -0.010392840319560115,
+                  -0.005116238607577206
+                ],
+                "remote_candidate_any": [
+                  0.13346522381961268,
+                  0.17148733889778733
+                ],
+                "remote_mask": [
+                  0.02327111068484755,
+                  0.03497414243355498
+                ],
+                "remote_links": [
+                  0.04710451964203616,
+                  0.06002751413988003
+                ],
+                "mask_only": [
+                  0.013732819576503047,
+                  0.02171204494612887
+                ],
+                "new_links": [
+                  0.03752417289946014,
+                  0.04676538760567957
+                ],
+                "remote_double": [
+                  0.008300367811396696,
+                  0.010315361769777287
+                ],
+                "training_union": [
+                  0.12549098001444559,
+                  0.1352696745530746
+                ],
+                "trait_distance": [
+                  0.26540833119837137,
+                  0.2951567815359658
+                ]
+              },
+              "joint_minus_individual": {
+                "focal_union": [
+                  -0.008957879043946682,
+                  -0.0062346781276691465
+                ],
+                "remote_candidate_any": [
+                  0.05557385617195276,
+                  0.07183582040281344
+                ],
+                "remote_mask": [
+                  0.0050245495663080175,
+                  0.013550273185446715
+                ],
+                "remote_links": [
+                  0.02309541552159336,
+                  0.035314598490927884
+                ],
+                "mask_only": [
+                  0.0022268831512328724,
+                  0.005334367150565594
+                ],
+                "new_links": [
+                  0.019509211444069682,
+                  0.02720623167695406
+                ],
+                "remote_double": [
+                  0.00238405422608632,
+                  0.0049224420730983355
+                ],
+                "training_union": [
+                  0.0410182828263943,
+                  0.04952729739290607
+                ],
+                "trait_distance": [
+                  0.03626708017150748,
+                  0.04748490442721631
+                ]
+              }
+            },
+            "focal_block_deletion_ranges": {
+              "individual_minus_morphology": {
+                "focal_union": [
+                  -0.005674489721314735,
+                  0.0042614886536976315
+                ],
+                "remote_candidate_any": [
+                  0.06742188884537881,
+                  0.10260227572150737
+                ],
+                "remote_mask": [
+                  0.017956457024169176,
+                  0.02930570502006663
+                ],
+                "remote_links": [
+                  0.021461507144948766,
+                  0.03239707304430223
+                ],
+                "mask_only": [
+                  0.012796837929153745,
+                  0.016778961401416617
+                ],
+                "new_links": [
+                  0.012963069884620718,
+                  0.02427575435412964
+                ],
+                "remote_double": [
+                  0.003560147474232188,
+                  0.014232690672235265
+                ],
+                "training_union": [
+                  0.07871741116713116,
+                  0.08663217716684335
+                ],
+                "trait_distance": [
+                  0.23274714477106484,
+                  0.2554265955612379
+                ]
+              },
+              "joint_minus_morphology": {
+                "focal_union": [
+                  -0.012730185603778699,
+                  -0.004798674037078177
+                ],
+                "remote_candidate_any": [
+                  0.12736657048586963,
+                  0.15923304972278918
+                ],
+                "remote_mask": [
+                  0.024094135985842147,
+                  0.03634291061495662
+                ],
+                "remote_links": [
+                  0.04252528464430924,
+                  0.06596920622379143
+                ],
+                "mask_only": [
+                  0.01648857517764586,
+                  0.021052008491061647
+                ],
+                "new_links": [
+                  0.03300080576545383,
+                  0.05075144901086
+                ],
+                "remote_double": [
+                  0.008628193017230442,
+                  0.011024697352524699
+                ],
+                "training_union": [
+                  0.12439260026666277,
+                  0.13534047538958283
+                ],
+                "trait_distance": [
+                  0.27278730596193745,
+                  0.30490846889479994
+                ]
+              },
+              "joint_minus_individual": {
+                "focal_union": [
+                  -0.011186819262488157,
+                  -0.006773662268176162
+                ],
+                "remote_candidate_any": [
+                  0.05564850485115025,
+                  0.06931929572265227
+                ],
+                "remote_mask": [
+                  0.005976525674773275,
+                  0.01093009882942056
+                ],
+                "remote_links": [
+                  0.021063777499360475,
+                  0.033572133179489205
+                ],
+                "mask_only": [
+                  0.003473638944163221,
+                  0.004525908914162102
+                ],
+                "new_links": [
+                  0.019407320420029073,
+                  0.026986324551715915
+                ],
+                "remote_double": [
+                  -0.004277469087702154,
+                  0.006042340955013527
+                ],
+                "training_union": [
+                  0.04407043460978488,
+                  0.04940194677360399
+                ],
+                "trait_distance": [
+                  0.03691932508182205,
+                  0.04948187333356202
+                ]
+              }
+            },
+            "shared_resource_count_range": [
+              2,
+              8
+            ]
+          }
+        }
+      },
+      "strict": {
+        "False": {
+          "flow": {
+            "candidate_anchors": 5243,
+            "no_remote_opportunity": 4139,
+            "anchor_no_two_group_bank": 4,
+            "no_matched_portfolio": 33
+          },
+          "equal_anchor": {
+            "status": "descriptive",
+            "support": {
+              "focal_webs": 343,
+              "focal_groups": 13,
+              "focal_blocks": 16,
+              "donor_webs": 347,
+              "donor_groups": 13,
+              "donor_blocks": 16,
+              "anchor_species": 80,
+              "anchor_genera": 21,
+              "web_anchor_units": 1087,
+              "anchor_donor_group_units": 1979,
+              "matched_strata": 23324,
+              "candidate_portfolio_rows": 361311
+            },
+            "means": {
+              "uniform": {
+                "focal_union": 0.3805149957201023,
+                "remote_candidate_any": 0.5532633541330363,
+                "remote_mask": 0.19429920609544662,
+                "remote_links": 0.1752336939601551,
+                "mask_only": 0.11888026553522663,
+                "new_links": 0.09981475339993488,
+                "remote_double": 0.01152182227853143,
+                "training_union": 0.4988136738250296,
+                "trait_distance": 1.1450342804230076
+              },
+              "morphology": {
+                "focal_union": 0.41197319640914803,
+                "remote_candidate_any": 0.5768341476911226,
+                "remote_mask": 0.19250850205934425,
+                "remote_links": 0.19155889440815685,
+                "mask_only": 0.10895063004321182,
+                "new_links": 0.10800102239202444,
+                "remote_double": 0.013378409685342757,
+                "training_union": 0.5400843350209845,
+                "trait_distance": 0.6796326228338747
+              },
+              "individual_niche": {
+                "focal_union": 0.4051847404386326,
+                "remote_candidate_any": 0.6741584596632688,
+                "remote_mask": 0.2269009421268836,
+                "remote_links": 0.23580397367424913,
+                "mask_only": 0.13125279880190324,
+                "new_links": 0.14015583034926843,
+                "remote_double": 0.02324412642162715,
+                "training_union": 0.629721059046781,
+                "trait_distance": 0.907019048022556
+              },
+              "joint_niche": {
+                "focal_union": 0.39378196470099003,
+                "remote_candidate_any": 0.71169208467302,
+                "remote_mask": 0.22956422276024296,
+                "remote_links": 0.2505159817153328,
+                "mask_only": 0.1344965824678022,
+                "new_links": 0.15544834142289216,
+                "remote_double": 0.0263174438658029,
+                "training_union": 0.6678875751666301,
+                "trait_distance": 1.0120517661074104
+              }
+            },
+            "contrasts": {
+              "individual_minus_morphology": {
+                "focal_union": -0.006788455970515417,
+                "remote_candidate_any": 0.0973243119721462,
+                "remote_mask": 0.03439244006753936,
+                "remote_links": 0.04424507926609228,
+                "mask_only": 0.022302168758691426,
+                "new_links": 0.032154807957243986,
+                "remote_double": 0.009865716736284393,
+                "training_union": 0.08963672402579648,
+                "trait_distance": 0.22738642518868124
+              },
+              "joint_minus_morphology": {
+                "focal_union": -0.018191231708158007,
+                "remote_candidate_any": 0.1348579369818974,
+                "remote_mask": 0.037055720700898714,
+                "remote_links": 0.05895708730717594,
+                "mask_only": 0.025545952424590374,
+                "new_links": 0.04744731903086771,
+                "remote_double": 0.012939034180460144,
+                "training_union": 0.1278032401456456,
+                "trait_distance": 0.3324191432735357
+              },
+              "joint_minus_individual": {
+                "focal_union": -0.01140277573764259,
+                "remote_candidate_any": 0.037533625009751215,
+                "remote_mask": 0.002663280633359355,
+                "remote_links": 0.014712008041083663,
+                "mask_only": 0.003243783665898947,
+                "new_links": 0.015292511073623727,
+                "remote_double": 0.0030733174441757508,
+                "training_union": 0.038166516119849114,
+                "trait_distance": 0.10503271808485448
+              }
+            },
+            "focal_component_deletion_ranges": {
+              "individual_minus_morphology": {
+                "focal_union": [
+                  -0.009437493968058097,
+                  -0.003916817210402157
+                ],
+                "remote_candidate_any": [
+                  0.08429283378111352,
+                  0.11123821704866632
+                ],
+                "remote_mask": [
+                  0.02678028021606499,
+                  0.03779860019662454
+                ],
+                "remote_links": [
+                  0.03927561873486976,
+                  0.04919394604450919
+                ],
+                "mask_only": [
+                  0.017794942081174867,
+                  0.024578635496812717
+                ],
+                "new_links": [
+                  0.02682155477419386,
+                  0.03553736876344549
+                ],
+                "remote_double": [
+                  0.006781609797641405,
+                  0.010881500852285071
+                ],
+                "training_union": [
+                  0.08057055953063452,
+                  0.09452600025506208
+                ],
+                "trait_distance": [
+                  0.21373888491334125,
+                  0.24221561122961766
+                ]
+              },
+              "joint_minus_morphology": {
+                "focal_union": [
+                  -0.022465655338158752,
+                  -0.01276272323939348
+                ],
+                "remote_candidate_any": [
+                  0.12265300426125414,
+                  0.1476585983970562
+                ],
+                "remote_mask": [
+                  0.030195373245010537,
+                  0.04141684557412184
+                ],
+                "remote_links": [
+                  0.0499840490576115,
+                  0.06473202683589391
+                ],
+                "mask_only": [
+                  0.0213090410525653,
+                  0.027674781793306055
+                ],
+                "new_links": [
+                  0.04499100587318365,
+                  0.05094008651431928
+                ],
+                "remote_double": [
+                  0.009455172831300943,
+                  0.014089460587333479
+                ],
+                "training_union": [
+                  0.12098028464071597,
+                  0.13311501228562195
+                ],
+                "trait_distance": [
+                  0.312999145983721,
+                  0.35124101526646423
+                ]
+              },
+              "joint_minus_individual": {
+                "focal_union": [
+                  -0.014523252409462784,
+                  -0.0033252292713353837
+                ],
+                "remote_candidate_any": [
+                  0.026874303304665004,
+                  0.047605871538341726
+                ],
+                "remote_mask": [
+                  0.0008763159831542411,
+                  0.006357442908361599
+                ],
+                "remote_links": [
+                  0.010708430322741741,
+                  0.019410230933396583
+                ],
+                "mask_only": [
+                  0.0023714605647546794,
+                  0.004325120436301955
+                ],
+                "new_links": [
+                  0.011384095299311031,
+                  0.01816945109898979
+                ],
+                "remote_double": [
+                  0.002165205152471785,
+                  0.0035521827175499267
+                ],
+                "training_union": [
+                  0.033541986613184416,
+                  0.04128133911553422
+                ],
+                "trait_distance": [
+                  0.08630134651192845,
+                  0.11200712545643476
+                ]
+              }
+            },
+            "focal_block_deletion_ranges": {
+              "individual_minus_morphology": {
+                "focal_union": [
+                  -0.010009467649166659,
+                  -0.002321465323016636
+                ],
+                "remote_candidate_any": [
+                  0.0873972719883116,
+                  0.1101763699535574
+                ],
+                "remote_mask": [
+                  0.026537903312810335,
+                  0.04251551413853011
+                ],
+                "remote_links": [
+                  0.03943738695839999,
+                  0.04945751675056129
+                ],
+                "mask_only": [
+                  0.012939451443295849,
+                  0.0263887072202299
+                ],
+                "new_links": [
+                  0.023684355051294348,
+                  0.03585906488104661
+                ],
+                "remote_double": [
+                  0.009149991522226515,
+                  0.011245107622885771
+                ],
+                "training_union": [
+                  0.07493100205769143,
+                  0.09408730044091962
+                ],
+                "trait_distance": [
+                  0.21402429734410977,
+                  0.24352826067964017
+                ]
+              },
+              "joint_minus_morphology": {
+                "focal_union": [
+                  -0.02161970055447049,
+                  -0.011427026266627283
+                ],
+                "remote_candidate_any": [
+                  0.1202746036485639,
+                  0.15203615779797253
+                ],
+                "remote_mask": [
+                  0.0302181138632919,
+                  0.04372355864998667
+                ],
+                "remote_links": [
+                  0.04290473687982546,
+                  0.06904117296574616
+                ],
+                "mask_only": [
+                  0.015336386920958262,
+                  0.029205140458778367
+                ],
+                "new_links": [
+                  0.037066618742314816,
+                  0.05195869487431988
+                ],
+                "remote_double": [
+                  0.011806586894655392,
+                  0.014899544590660948
+                ],
+                "training_union": [
+                  0.11382297153249488,
+                  0.13260179505291225
+                ],
+                "trait_distance": [
+                  0.32152412661850793,
+                  0.3417882400837253
+                ]
+              },
+              "joint_minus_individual": {
+                "focal_union": [
+                  -0.015910844240262234,
+                  -0.0043466202516705965
+                ],
+                "remote_candidate_any": [
+                  0.021383340109466187,
+                  0.05029947107210697
+                ],
+                "remote_mask": [
+                  -0.004672901702822974,
+                  0.005880961699574194
+                ],
+                "remote_links": [
+                  0.003467349921425472,
+                  0.019583656215184875
+                ],
+                "mask_only": [
+                  0.0016758490722045272,
+                  0.003663857196023551
+                ],
+                "new_links": [
+                  0.010956684862797494,
+                  0.016884174401835164
+                ],
+                "remote_double": [
+                  0.002159543258366304,
+                  0.0036544369677751765
+                ],
+                "training_union": [
+                  0.03634874005105482,
+                  0.04237170380479405
+                ],
+                "trait_distance": [
+                  0.09127814752758034,
+                  0.11445906366728142
+                ]
+              }
+            },
+            "shared_resource_count_range": [
+              2,
+              7
+            ]
+          },
+          "inverse_anchor_recurrence": {
+            "status": "descriptive",
+            "support": {
+              "focal_webs": 343,
+              "focal_groups": 13,
+              "focal_blocks": 16,
+              "donor_webs": 347,
+              "donor_groups": 13,
+              "donor_blocks": 16,
+              "anchor_species": 80,
+              "anchor_genera": 21,
+              "web_anchor_units": 1087,
+              "anchor_donor_group_units": 1979,
+              "matched_strata": 23324,
+              "candidate_portfolio_rows": 361311
+            },
+            "means": {
+              "uniform": {
+                "focal_union": 0.3834831469076073,
+                "remote_candidate_any": 0.5764994275208037,
+                "remote_mask": 0.20656993184655636,
+                "remote_links": 0.18110765555200187,
+                "mask_only": 0.12590121575995442,
+                "new_links": 0.10043893946539979,
+                "remote_double": 0.011954726964397531,
+                "training_union": 0.5325881176018195,
+                "trait_distance": 1.1655712488184176
+              },
+              "morphology": {
+                "focal_union": 0.4119711485393168,
+                "remote_candidate_any": 0.5957527714129436,
+                "remote_mask": 0.20273949715063613,
+                "remote_links": 0.1950600773166073,
+                "mask_only": 0.11568379907157696,
+                "new_links": 0.10800437923754778,
+                "remote_double": 0.013445220017253037,
+                "training_union": 0.5729633085382504,
+                "trait_distance": 0.7129953473324648
+              },
+              "individual_niche": {
+                "focal_union": 0.41071015278054873,
+                "remote_candidate_any": 0.6768454042176528,
+                "remote_mask": 0.23467473180624354,
+                "remote_links": 0.23053178833671636,
+                "mask_only": 0.13761196821120847,
+                "new_links": 0.1334690247416809,
+                "remote_double": 0.02261594500935914,
+                "training_union": 0.6451295155025925,
+                "trait_distance": 0.9294473736901192
+              },
+              "joint_niche": {
+                "focal_union": 0.397089489377524,
+                "remote_candidate_any": 0.7302658522018112,
+                "remote_mask": 0.23982394034531052,
+                "remote_links": 0.2543719184189997,
+                "mask_only": 0.1411792824476047,
+                "new_links": 0.15572726052129365,
+                "remote_double": 0.027639240259075118,
+                "training_union": 0.6991506747181802,
+                "trait_distance": 1.0413869322247975
+              }
+            },
+            "contrasts": {
+              "individual_minus_morphology": {
+                "focal_union": -0.0012609957587680909,
+                "remote_candidate_any": 0.08109263280470924,
+                "remote_mask": 0.03193523465560741,
+                "remote_links": 0.03547171102010907,
+                "mask_only": 0.021928169139631512,
+                "new_links": 0.025464645504133118,
+                "remote_double": 0.009170724992106104,
+                "training_union": 0.07216620696434206,
+                "trait_distance": 0.21645202635765437
+              },
+              "joint_minus_morphology": {
+                "focal_union": -0.014881659161792848,
+                "remote_candidate_any": 0.1345130807888676,
+                "remote_mask": 0.03708444319467438,
+                "remote_links": 0.059311841102392404,
+                "mask_only": 0.025495483376027736,
+                "new_links": 0.04772288128374587,
+                "remote_double": 0.014194020241822081,
+                "training_union": 0.12618736617992976,
+                "trait_distance": 0.32839158489233267
+              },
+              "joint_minus_individual": {
+                "focal_union": -0.013620663403024758,
+                "remote_candidate_any": 0.05342044798415835,
+                "remote_mask": 0.005149208539066974,
+                "remote_links": 0.023840130082283334,
+                "mask_only": 0.003567314236396224,
+                "new_links": 0.02225823577961275,
+                "remote_double": 0.005023295249715978,
+                "training_union": 0.0540211592155877,
+                "trait_distance": 0.1119395585346783
+              }
+            },
+            "focal_component_deletion_ranges": {
+              "individual_minus_morphology": {
+                "focal_union": [
+                  -0.0037569413488221515,
+                  0.002187423096433827
+                ],
+                "remote_candidate_any": [
+                  0.06799413546021704,
+                  0.09767824348378495
+                ],
+                "remote_mask": [
+                  0.024395112151928106,
+                  0.03749925523682915
+                ],
+                "remote_links": [
+                  0.030351774842437423,
+                  0.04365945594573398
+                ],
+                "mask_only": [
+                  0.017428131983905457,
+                  0.023874155633614405
+                ],
+                "new_links": [
+                  0.019563483158769088,
+                  0.030986905142741356
+                ],
+                "remote_double": [
+                  0.0059258668200887574,
+                  0.010656905519571158
+                ],
+                "training_union": [
+                  0.06150494932972406,
+                  0.07831030256650373
+                ],
+                "trait_distance": [
+                  0.2032897054260091,
+                  0.2301758115657775
+                ]
+              },
+              "joint_minus_morphology": {
+                "focal_union": [
+                  -0.018645120951796046,
+                  -0.009646639511918076
+                ],
+                "remote_candidate_any": [
+                  0.12392774635240544,
+                  0.14588747897264032
+                ],
+                "remote_mask": [
+                  0.030343279762085895,
+                  0.04214644470257625
+                ],
+                "remote_links": [
+                  0.04959685712331069,
+                  0.06501749919285851
+                ],
+                "mask_only": [
+                  0.021291041323247814,
+                  0.027616950839688972
+                ],
+                "new_links": [
+                  0.04527739448038545,
+                  0.05139618724465278
+                ],
+                "remote_double": [
+                  0.010581346885320078,
+                  0.015775896467773165
+                ],
+                "training_union": [
+                  0.11906282928772938,
+                  0.13134823098702664
+                ],
+                "trait_distance": [
+                  0.3095051957244275,
+                  0.3474707731084945
+                ]
+              },
+              "joint_minus_individual": {
+                "focal_union": [
+                  -0.017061411274527483,
+                  -0.006060275683257954
+                ],
+                "remote_candidate_any": [
+                  0.040676891308689345,
+                  0.06433347364702435
+                ],
+                "remote_mask": [
+                  0.003013932314228418,
+                  0.008811402217779929
+                ],
+                "remote_links": [
+                  0.018708679343008155,
+                  0.02906177881490793
+                ],
+                "mask_only": [
+                  0.002551705800418358,
+                  0.004995781923396558
+                ],
+                "new_links": [
+                  0.017374305085570474,
+                  0.025713911321616365
+                ],
+                "remote_double": [
+                  0.0041764115491270334,
+                  0.005915518314300136
+                ],
+                "training_union": [
+                  0.0474957599451028,
+                  0.05844995782800311
+                ],
+                "trait_distance": [
+                  0.09524633326725762,
+                  0.12041056846966725
+                ]
+              }
+            },
+            "focal_block_deletion_ranges": {
+              "individual_minus_morphology": {
+                "focal_union": [
+                  -0.0059572366752328465,
+                  0.004137517897567722
+                ],
+                "remote_candidate_any": [
+                  0.06180220596996755,
+                  0.09610637779050735
+                ],
+                "remote_mask": [
+                  0.023871175453357985,
+                  0.04098573744997991
+                ],
+                "remote_links": [
+                  0.027690134187736498,
+                  0.04190116727502974
+                ],
+                "mask_only": [
+                  0.01238959852276536,
+                  0.0261025949584464
+                ],
+                "new_links": [
+                  0.01737314788166701,
+                  0.030419590344437128
+                ],
+                "remote_double": [
+                  0.008690589229188092,
+                  0.011018533253773213
+                ],
+                "training_union": [
+                  0.0651075274321673,
+                  0.07593923623646714
+                ],
+                "trait_distance": [
+                  0.207053752987867,
+                  0.23121357912646812
+                ]
+              },
+              "joint_minus_morphology": {
+                "focal_union": [
+                  -0.018759175896766733,
+                  -0.009476080264903264
+                ],
+                "remote_candidate_any": [
+                  0.11841108931933142,
+                  0.14928064406293362
+                ],
+                "remote_mask": [
+                  0.029610309445420924,
+                  0.0441657891966343
+                ],
+                "remote_links": [
+                  0.04082801273572326,
+                  0.06933028291802626
+                ],
+                "mask_only": [
+                  0.015339286251561224,
+                  0.029392240922171964
+                ],
+                "new_links": [
+                  0.0364012620533095,
+                  0.05335953215750032
+                ],
+                "remote_double": [
+                  0.012969483201094601,
+                  0.01659121718703016
+                ],
+                "training_union": [
+                  0.1181092512200993,
+                  0.13112843056297863
+                ],
+                "trait_distance": [
+                  0.3173747276330281,
+                  0.3348435812475634
+                ]
+              },
+              "joint_minus_individual": {
+                "focal_union": [
+                  -0.02045457743080009,
+                  -0.006761172198171517
+                ],
+                "remote_candidate_any": [
+                  0.03799048431302576,
+                  0.0646924428822111
+                ],
+                "remote_mask": [
+                  -0.00008825154214728292,
+                  0.007438861558729498
+                ],
+                "remote_links": [
+                  0.011420337158661004,
+                  0.028827131952889717
+                ],
+                "mask_only": [
+                  0.002145545710163621,
+                  0.003978946754927631
+                ],
+                "new_links": [
+                  0.015461526162022926,
+                  0.028503722243240076
+                ],
+                "remote_double": [
+                  0.004011157466955108,
+                  0.005638614799017384
+                ],
+                "training_union": [
+                  0.0516445748961637,
+                  0.060830987508985856
+                ],
+                "trait_distance": [
+                  0.10218847804854592,
+                  0.12264248383955101
+                ]
+              }
+            },
+            "shared_resource_count_range": [
+              2,
+              7
+            ]
+          }
+        },
+        "True": {
+          "flow": {
+            "candidate_anchors": 5243,
+            "no_remote_opportunity": 4139,
+            "anchor_no_two_group_bank": 4,
+            "no_matched_portfolio": 64
+          },
+          "equal_anchor": {
+            "status": "descriptive",
+            "support": {
+              "focal_webs": 336,
+              "focal_groups": 13,
+              "focal_blocks": 16,
+              "donor_webs": 346,
+              "donor_groups": 13,
+              "donor_blocks": 16,
+              "anchor_species": 80,
+              "anchor_genera": 21,
+              "web_anchor_units": 1070,
+              "anchor_donor_group_units": 1948,
+              "matched_strata": 36297,
+              "candidate_portfolio_rows": 352197
+            },
+            "means": {
+              "uniform": {
+                "focal_union": 0.3594032732562774,
+                "remote_candidate_any": 0.5327008223908937,
+                "remote_mask": 0.17458490348696054,
+                "remote_links": 0.16477402873260305,
+                "mask_only": 0.10664427914056383,
+                "new_links": 0.09683340438620622,
+                "remote_double": 0.009864580824575291,
+                "training_union": 0.48542718577272287,
+                "trait_distance": 1.1286472082148415
+              },
+              "morphology": {
+                "focal_union": 0.373551167202093,
+                "remote_candidate_any": 0.5161773824645196,
+                "remote_mask": 0.1699163933597228,
+                "remote_links": 0.16040326995545023,
+                "mask_only": 0.09905648949358704,
+                "new_links": 0.08954336608931455,
+                "remote_double": 0.008357629931106345,
+                "training_union": 0.4703618903637956,
+                "trait_distance": 0.8446760724842396
+              },
+              "individual_niche": {
+                "focal_union": 0.3673520660434866,
+                "remote_candidate_any": 0.6167723730155172,
+                "remote_mask": 0.1968903847288765,
+                "remote_links": 0.20448496508178443,
+                "mask_only": 0.11854058097814814,
+                "new_links": 0.12613516133105618,
+                "remote_double": 0.015106553690916565,
+                "training_union": 0.5818797995079495,
+                "trait_distance": 1.0948184344977365
+              },
+              "joint_niche": {
+                "focal_union": 0.3622517649005996,
+                "remote_candidate_any": 0.6558521912834249,
+                "remote_mask": 0.20142110544488956,
+                "remote_links": 0.22227604947024318,
+                "mask_only": 0.12053134796384607,
+                "new_links": 0.14138629198919947,
+                "remote_double": 0.017991521892336694,
+                "training_union": 0.609335560702661,
+                "trait_distance": 1.1388183572520778
+              }
+            },
+            "contrasts": {
+              "individual_minus_morphology": {
+                "focal_union": -0.006199101158606446,
+                "remote_candidate_any": 0.10059499055099763,
+                "remote_mask": 0.026973991369153683,
+                "remote_links": 0.0440816951263342,
+                "mask_only": 0.019484091484561095,
+                "new_links": 0.03659179524174162,
+                "remote_double": 0.00674892375981022,
+                "training_union": 0.11151790914415394,
+                "trait_distance": 0.25014236201349693
+              },
+              "joint_minus_morphology": {
+                "focal_union": -0.0112994023014934,
+                "remote_candidate_any": 0.13967480881890526,
+                "remote_mask": 0.03150471208516675,
+                "remote_links": 0.06187277951479295,
+                "mask_only": 0.021474858470259026,
+                "new_links": 0.051842925899884915,
+                "remote_double": 0.009633891961230349,
+                "training_union": 0.13897367033886543,
+                "trait_distance": 0.2941422847678382
+              },
+              "joint_minus_individual": {
+                "focal_union": -0.005100301142886954,
+                "remote_candidate_any": 0.03907981826790763,
+                "remote_mask": 0.00453072071601307,
+                "remote_links": 0.01779108438845875,
+                "mask_only": 0.001990766985697931,
+                "new_links": 0.015251130658143291,
+                "remote_double": 0.0028849682014201287,
+                "training_union": 0.027455761194711492,
+                "trait_distance": 0.04399992275434128
+              }
+            },
+            "focal_component_deletion_ranges": {
+              "individual_minus_morphology": {
+                "focal_union": [
+                  -0.009247521625528499,
+                  -0.003610008431680134
+                ],
+                "remote_candidate_any": [
+                  0.08762373976358029,
+                  0.12921462380238108
+                ],
+                "remote_mask": [
+                  0.018507310935992616,
+                  0.030087123806883165
+                ],
+                "remote_links": [
+                  0.036475270028837214,
+                  0.04850648004181787
+                ],
+                "mask_only": [
+                  0.015295587501825372,
+                  0.02127586542220755
+                ],
+                "new_links": [
+                  0.029283520848306446,
+                  0.03953165066023831
+                ],
+                "remote_double": [
+                  0.005488417406461063,
+                  0.007358949941056106
+                ],
+                "training_union": [
+                  0.10609247089954482,
+                  0.11526214523077644
+                ],
+                "trait_distance": [
+                  0.23231034985824384,
+                  0.2613209937461375
+                ]
+              },
+              "joint_minus_morphology": {
+                "focal_union": [
+                  -0.015488993696988973,
+                  -0.007451150730207801
+                ],
+                "remote_candidate_any": [
+                  0.12912627531400145,
+                  0.16793557331042747
+                ],
+                "remote_mask": [
+                  0.023665894558857564,
+                  0.03502709549967167
+                ],
+                "remote_links": [
+                  0.05149908945892662,
+                  0.06808801978654758
+                ],
+                "mask_only": [
+                  0.016335226400556208,
+                  0.023280964400981763
+                ],
+                "new_links": [
+                  0.04226101887610989,
+                  0.055426096910134365
+                ],
+                "remote_double": [
+                  0.00799772130676498,
+                  0.010442717957490804
+                ],
+                "training_union": [
+                  0.1357716679208945,
+                  0.14495768512062562
+                ],
+                "trait_distance": [
+                  0.2772069259945361,
+                  0.3076483202292176
+                ]
+              },
+              "joint_minus_individual": {
+                "focal_union": [
+                  -0.006241472071460474,
+                  -0.0035741167317364098
+                ],
+                "remote_candidate_any": [
+                  0.031092252285125577,
+                  0.04494063645690016
+                ],
+                "remote_mask": [
+                  0.0034017592300968347,
+                  0.005486997387173953
+                ],
+                "remote_links": [
+                  0.013880909404800884,
+                  0.02057575808749676
+                ],
+                "mask_only": [
+                  0.0010396388987308353,
+                  0.002675851062751783
+                ],
+                "new_links": [
+                  0.011398176844687608,
+                  0.017824141546322003
+                ],
+                "remote_double": [
+                  0.0019690969995749506,
+                  0.0032565399433448564
+                ],
+                "training_union": [
+                  0.024515338362321226,
+                  0.029695539889849187
+                ],
+                "trait_distance": [
+                  0.039284779131895986,
+                  0.04632732648308013
+                ]
+              }
+            },
+            "focal_block_deletion_ranges": {
+              "individual_minus_morphology": {
+                "focal_union": [
+                  -0.010457342916848134,
+                  -0.0029250164574797233
+                ],
+                "remote_candidate_any": [
+                  0.0819058589705901,
+                  0.12440324248424978
+                ],
+                "remote_mask": [
+                  0.02532697584207297,
+                  0.03504384706735769
+                ],
+                "remote_links": [
+                  0.03678771407280676,
+                  0.05474176150709373
+                ],
+                "mask_only": [
+                  0.013135899597213452,
+                  0.022581395964065304
+                ],
+                "new_links": [
+                  0.026708422494854653,
+                  0.042246847056596606
+                ],
+                "remote_double": [
+                  0.005943566615774511,
+                  0.0077613507567092874
+                ],
+                "training_union": [
+                  0.10428653037049357,
+                  0.11545284897871849
+                ],
+                "trait_distance": [
+                  0.23764135747980608,
+                  0.2687673386829391
+                ]
+              },
+              "joint_minus_morphology": {
+                "focal_union": [
+                  -0.014565580567671488,
+                  -0.007875904959685043
+                ],
+                "remote_candidate_any": [
+                  0.12065756708259467,
+                  0.15629950356860017
+                ],
+                "remote_mask": [
+                  0.028486549692004537,
+                  0.03795554534031559
+                ],
+                "remote_links": [
+                  0.053122343024562146,
+                  0.07429544469356172
+                ],
+                "mask_only": [
+                  0.014165130731509906,
+                  0.025283425348132132
+                ],
+                "new_links": [
+                  0.04090064374788345,
+                  0.05910914233342569
+                ],
+                "remote_double": [
+                  0.008894049282138178,
+                  0.01124220107939918
+                ],
+                "training_union": [
+                  0.13221570876288424,
+                  0.14504797932420016
+                ],
+                "trait_distance": [
+                  0.28363459076089736,
+                  0.3141417562105634
+                ]
+              },
+              "joint_minus_individual": {
+                "focal_union": [
+                  -0.006250924628463106,
+                  -0.004108237650823354
+                ],
+                "remote_candidate_any": [
+                  0.03113153329042495,
+                  0.04354866441931604
+                ],
+                "remote_mask": [
+                  0.002128143138020039,
+                  0.005607236582211461
+                ],
+                "remote_links": [
+                  0.012577663550037865,
+                  0.019645654214318242
+                ],
+                "mask_only": [
+                  0.00046036046163845656,
+                  0.0027020293840668286
+                ],
+                "new_links": [
+                  0.011791627198639812,
+                  0.01746748730793489
+                ],
+                "remote_double": [
+                  0.0019813502727049227,
+                  0.0034808503226898928
+                ],
+                "training_union": [
+                  0.025670824052857588,
+                  0.02959513034548167
+                ],
+                "trait_distance": [
+                  0.03862600166021357,
+                  0.048096244067647786
+                ]
+              }
+            },
+            "shared_resource_count_range": [
+              2,
+              7
+            ]
+          },
+          "inverse_anchor_recurrence": {
+            "status": "descriptive",
+            "support": {
+              "focal_webs": 336,
+              "focal_groups": 13,
+              "focal_blocks": 16,
+              "donor_webs": 346,
+              "donor_groups": 13,
+              "donor_blocks": 16,
+              "anchor_species": 80,
+              "anchor_genera": 21,
+              "web_anchor_units": 1070,
+              "anchor_donor_group_units": 1948,
+              "matched_strata": 36297,
+              "candidate_portfolio_rows": 352197
+            },
+            "means": {
+              "uniform": {
+                "focal_union": 0.36225368288745297,
+                "remote_candidate_any": 0.5527559151458437,
+                "remote_mask": 0.1863979572888286,
+                "remote_links": 0.17097072643972233,
+                "mask_only": 0.11268998191438465,
+                "new_links": 0.09726275106527865,
+                "remote_double": 0.0101682978482941,
+                "training_union": 0.5178461373519053,
+                "trait_distance": 1.1505516953773358
+              },
+              "morphology": {
+                "focal_union": 0.3747075413689833,
+                "remote_candidate_any": 0.5348136965746921,
+                "remote_mask": 0.18298506120098743,
+                "remote_links": 0.16567005937365395,
+                "mask_only": 0.10698114447192521,
+                "new_links": 0.08966614264459179,
+                "remote_double": 0.008155770804941745,
+                "training_union": 0.5080948774682653,
+                "trait_distance": 0.8659826805880481
+              },
+              "individual_niche": {
+                "focal_union": 0.37344656309729884,
+                "remote_candidate_any": 0.6209327603759798,
+                "remote_mask": 0.20688428650497723,
+                "remote_links": 0.2026928529316977,
+                "mask_only": 0.12514917216267618,
+                "new_links": 0.12095773858939671,
+                "remote_double": 0.014600847555730788,
+                "training_union": 0.6034984220462952,
+                "trait_distance": 1.1024188339664744
+              },
+              "joint_niche": {
+                "focal_union": 0.3672269512313819,
+                "remote_candidate_any": 0.6743804785207751,
+                "remote_mask": 0.21446695901991322,
+                "remote_links": 0.2279426723956332,
+                "mask_only": 0.12845320883904274,
+                "new_links": 0.14192892221476275,
+                "remote_double": 0.018858842415148472,
+                "training_union": 0.6455449819075842,
+                "trait_distance": 1.1500292143697879
+              }
+            },
+            "contrasts": {
+              "individual_minus_morphology": {
+                "focal_union": -0.0012609782716844764,
+                "remote_candidate_any": 0.08611906380128764,
+                "remote_mask": 0.0238992253039898,
+                "remote_links": 0.03702279355804375,
+                "mask_only": 0.018168027690750974,
+                "new_links": 0.03129159594480492,
+                "remote_double": 0.006445076750789043,
+                "training_union": 0.09540354457802991,
+                "trait_distance": 0.23643615337842638
+              },
+              "joint_minus_morphology": {
+                "focal_union": -0.007480590137601439,
+                "remote_candidate_any": 0.13956678194608296,
+                "remote_mask": 0.0314818978189258,
+                "remote_links": 0.062272613021979256,
+                "mask_only": 0.02147206436711753,
+                "new_links": 0.05226277957017096,
+                "remote_double": 0.010703071610206727,
+                "training_union": 0.13745010443931893,
+                "trait_distance": 0.28404653378173983
+              },
+              "joint_minus_individual": {
+                "focal_union": -0.006219611865916963,
+                "remote_candidate_any": 0.05344771814479532,
+                "remote_mask": 0.007582672514935995,
+                "remote_links": 0.025249819463935508,
+                "mask_only": 0.0033040366763665563,
+                "new_links": 0.02097118362536604,
+                "remote_double": 0.004257994859417684,
+                "training_union": 0.04204655986128902,
+                "trait_distance": 0.047610380403313446
+              }
+            },
+            "focal_component_deletion_ranges": {
+              "individual_minus_morphology": {
+                "focal_union": [
+                  -0.00412561309416587,
+                  0.0010430337068461637
+                ],
+                "remote_candidate_any": [
+                  0.07187660285464315,
+                  0.10982560051636969
+                ],
+                "remote_mask": [
+                  0.016109350892754032,
+                  0.026722433453980537
+                ],
+                "remote_links": [
+                  0.02820719237362393,
+                  0.044391142451435994
+                ],
+                "mask_only": [
+                  0.014645005129891961,
+                  0.019957805458071742
+                ],
+                "new_links": [
+                  0.023072183724682074,
+                  0.03609555435711026
+                ],
+                "remote_double": [
+                  0.005113293077136925,
+                  0.007286887889006593
+                ],
+                "training_union": [
+                  0.08862170787373524,
+                  0.10275424736176703
+                ],
+                "trait_distance": [
+                  0.21979001050093105,
+                  0.24639303016987457
+                ]
+              },
+              "joint_minus_morphology": {
+                "focal_union": [
+                  -0.01139552296576185,
+                  -0.0043153764799125915
+                ],
+                "remote_candidate_any": [
+                  0.12907298087625785,
+                  0.1651297739269335
+                ],
+                "remote_mask": [
+                  0.024501054081064344,
+                  0.03424831825389174
+                ],
+                "remote_links": [
+                  0.05172177273025569,
+                  0.06747843237951581
+                ],
+                "mask_only": [
+                  0.016070334929153024,
+                  0.02341650967426792
+                ],
+                "new_links": [
+                  0.04266769264939568,
+                  0.05620700163138323
+                ],
+                "remote_double": [
+                  0.008580348148078608,
+                  0.011819890776663558
+                ],
+                "training_union": [
+                  0.13369104473134452,
+                  0.14330131749057684
+                ],
+                "trait_distance": [
+                  0.26595453295446114,
+                  0.29640261009073166
+                ]
+              },
+              "joint_minus_individual": {
+                "focal_union": [
+                  -0.007954202855838977,
+                  -0.004893473838878892
+                ],
+                "remote_candidate_any": [
+                  0.04351466627025302,
+                  0.06050478317935826
+                ],
+                "remote_mask": [
+                  0.004169459497851552,
+                  0.009805949241838252
+                ],
+                "remote_links": [
+                  0.02085565826119873,
+                  0.028763507364015173
+                ],
+                "mask_only": [
+                  0.001425329799261063,
+                  0.004218645226836626
+                ],
+                "new_links": [
+                  0.016574079918965146,
+                  0.024020798677934704
+                ],
+                "remote_double": [
+                  0.0033751777313559463,
+                  0.004824782229485316
+                ],
+                "training_union": [
+                  0.03619436886962479,
+                  0.04549720228361054
+                ],
+                "trait_distance": [
+                  0.04340756777629795,
+                  0.05234730690216116
+                ]
+              }
+            },
+            "focal_block_deletion_ranges": {
+              "individual_minus_morphology": {
+                "focal_union": [
+                  -0.006512212008705498,
+                  0.0023763468428561474
+                ],
+                "remote_candidate_any": [
+                  0.061792358991513585,
+                  0.10662684926941879
+                ],
+                "remote_mask": [
+                  0.020527199486141956,
+                  0.03326035417509049
+                ],
+                "remote_links": [
+                  0.02579326683428579,
+                  0.049666113172456866
+                ],
+                "mask_only": [
+                  0.01256111128401348,
+                  0.020740930995872264
+                ],
+                "new_links": [
+                  0.01953577287242035,
+                  0.0382932289398
+                ],
+                "remote_double": [
+                  0.005783314668010579,
+                  0.007744315790539746
+                ],
+                "training_union": [
+                  0.08963417507796712,
+                  0.09902299504461287
+                ],
+                "trait_distance": [
+                  0.22606099780164846,
+                  0.25290719396222716
+                ]
+              },
+              "joint_minus_morphology": {
+                "focal_union": [
+                  -0.011495178363254532,
+                  -0.004428855266913667
+                ],
+                "remote_candidate_any": [
+                  0.1191654075384363,
+                  0.15362790835201667
+                ],
+                "remote_mask": [
+                  0.027551963774638172,
+                  0.03874983669436613
+                ],
+                "remote_links": [
+                  0.05203457587314725,
+                  0.07521546466799975
+                ],
+                "mask_only": [
+                  0.013992938517755682,
+                  0.025654687781006852
+                ],
+                "new_links": [
+                  0.04130157416692111,
+                  0.06070464353417729
+                ],
+                "remote_double": [
+                  0.009656752085944369,
+                  0.012643002651747764
+                ],
+                "training_union": [
+                  0.1306875566134612,
+                  0.14333515205136083
+                ],
+                "trait_distance": [
+                  0.2746934635775705,
+                  0.3055130543341098
+                ]
+              },
+              "joint_minus_individual": {
+                "focal_union": [
+                  -0.0075911182960095025,
+                  -0.004982966354549034
+                ],
+                "remote_candidate_any": [
+                  0.045285637987329874,
+                  0.058677338883684205
+                ],
+                "remote_mask": [
+                  0.004569764134907339,
+                  0.008685140039869949
+                ],
+                "remote_links": [
+                  0.01863804513678277,
+                  0.027468248542800222
+                ],
+                "mask_only": [
+                  0.0014318272337422028,
+                  0.004913756785134588
+                ],
+                "new_links": [
+                  0.015299568366921285,
+                  0.023669717569534177
+                ],
+                "remote_double": [
+                  0.0032837308579852093,
+                  0.004898686861208017
+                ],
+                "training_union": [
+                  0.03964295512287419,
+                  0.0458200189909147
+                ],
+                "trait_distance": [
+                  0.04277885754497612,
+                  0.05260586037188264
+                ]
+              }
+            },
+            "shared_resource_count_range": [
+              2,
+              7
+            ]
+          }
+        }
+      }
+    },
+    "scope": "Actual recorded remote links conditional on recorded target resource opportunities and target nonrecording, not true absences, flowering, or pollen function."
+  },
+  "derived_availability_accounting": [
+    {
+      "label": "validation",
+      "mt": "False",
+      "w": "equal_anchor",
+      "conditional_morph": 0.3095190425246509,
+      "conditional_joint": 0.3264853743055254,
+      "availability_term": 0.04921091007624712,
+      "conditional_term": 0.011153047708968028
+    },
+    {
+      "label": "validation",
+      "mt": "False",
+      "w": "inverse_anchor_recurrence",
+      "conditional_morph": 0.30738870430950477,
+      "conditional_joint": 0.32826703906104804,
+      "availability_term": 0.049538367918982015,
+      "conditional_term": 0.014034119137590763
+    },
+    {
+      "label": "validation",
+      "mt": "True",
+      "w": "equal_anchor",
+      "conditional_morph": 0.2944889575199928,
+      "conditional_joint": 0.30594763075003417,
+      "availability_term": 0.04489707314625028,
+      "conditional_term": 0.0067413943309583306
+    },
+    {
+      "label": "validation",
+      "mt": "True",
+      "w": "inverse_anchor_recurrence",
+      "conditional_morph": 0.2958865453523374,
+      "conditional_joint": 0.3115557300071272,
+      "availability_term": 0.04482342940221314,
+      "conditional_term": 0.009473866292156855
+    },
+    {
+      "label": "strict",
+      "mt": "False",
+      "w": "equal_anchor",
+      "conditional_morph": 0.3320866061326364,
+      "conditional_joint": 0.3520005169516954,
+      "availability_term": 0.04612728906751715,
+      "conditional_term": 0.012829798239658794
+    },
+    {
+      "label": "strict",
+      "mt": "False",
+      "w": "inverse_anchor_recurrence",
+      "conditional_morph": 0.3274178261126413,
+      "conditional_joint": 0.3483278283546295,
+      "availability_term": 0.04544831490604111,
+      "conditional_term": 0.01386352619635131
+    },
+    {
+      "label": "strict",
+      "mt": "True",
+      "w": "equal_anchor",
+      "conditional_morph": 0.3107522247286297,
+      "conditional_joint": 0.33891180425161854,
+      "availability_term": 0.045370849522167946,
+      "conditional_term": 0.01650192999262499
+    },
+    {
+      "label": "strict",
+      "mt": "True",
+      "w": "inverse_anchor_recurrence",
+      "conditional_morph": 0.30977153433937243,
+      "conditional_joint": 0.33800307045603656,
+      "availability_term": 0.04520390850884545,
+      "conditional_term": 0.017068704513133783
+    }
+  ]
+}

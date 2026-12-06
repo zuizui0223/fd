@@ -1,0 +1,112 @@
+{
+  "run": 47201351703,
+  "job": 144593554259,
+  "head": "8a4664efc67b3ea74c5b66b8dbe710e7e88b0f16",
+  "artifact_digest_reported": "b6809a0c8ead9f1f1cd7175b5a2ea9d857a00c74bffe3bb098a2a7be59402ba9",
+  "result": {
+    "source_audit": {
+      "original_all_WCVP_name_rows": 1448984,
+      "strict_NHM_names_exact_WCVP_accepted": 23057,
+      "NHM_names_WCVP_accepted_ambiguous": 1,
+      "original_all_WCVP_distribution_rows": 1995338,
+      "matched_extinct_doubtful_unknown_or_missing_excluded": 582,
+      "regional_native_taxon_incidence": 200563,
+      "source_non_native_explicitly_introduced": 65831,
+      "global_TDWG3_regions_with_source_native_trait_taxa": 366,
+      "globally_unique_accepted_NHM_source_native_species": 23021
+    },
+    "original_state_replay": 10685,
+    "parent_pairs": 3747,
+    "primary_native": {
+      "parent_focals": 316,
+      "sampled_targets": 9766,
+      "matched_targets": 443,
+      "rate_matched_targets": 390,
+      "exact_decomposition": {
+        "focal_units": 31,
+        "retained_targets": 324,
+        "status": "descriptive",
+        "means": {
+          "same_genus_pair_coverage": 0.2772974106477856,
+          "mixed_genus_pair_coverage": 0.3182009310731113,
+          "mixed_minus_same": 0.04090352042532567,
+          "same_candidate_presence": 0.18057342941212187,
+          "other_candidate_presence": 0.21573035207643834,
+          "marginal_component": 0.0403534947531378,
+          "joint_nonrecording_component": 0.0005500256721878589,
+          "same_joint_excess": 0.02240926497758979,
+          "mixed_joint_excess": 0.02185923930540192,
+          "matched_outside_count": 1.3333871061520832,
+          "same_gap": 0.042708447455800116,
+          "other_gap": 0.042967048072172734,
+          "matched_strata": 2.0543009040203994,
+          "target_nonrecorded_donors": 8.661311000827132,
+          "pair_marginal_component": 0.02891635966549243,
+          "pair_covariance_component": 0.011987160759833242,
+          "finite_roster_correction": 0.01143713508764539,
+          "same_pair_covariance": 0.03384640006523516,
+          "mixed_pair_covariance": 0.021859239305401918
+        },
+        "mixed_minus_same_positive_focals": 27,
+        "mixed_minus_same_leave_focal_range": [
+          0.03615433782895325,
+          0.043673496679362094
+        ],
+        "pair_marginal_component_positive_focals": 25,
+        "pair_marginal_component_leave_focal_range": [
+          0.023623540875169987,
+          0.031879963405750764
+        ],
+        "pair_covariance_component_positive_focals": 25,
+        "pair_covariance_component_leave_focal_range": [
+          0.008526738340149737,
+          0.013110250201386765
+        ],
+        "finite_roster_correction_positive_focals": 30,
+        "finite_roster_correction_leave_focal_range": [
+          0.010341065035271723,
+          0.011818372923900236
+        ]
+      },
+      "equal_realized_rate": {
+        "focal_units": 28,
+        "retained_targets": 296,
+        "status": "insufficient_support"
+      }
+    },
+    "candidate_fixed_external_filter": {
+      "parent_focals": 218,
+      "sampled_targets": 5574,
+      "matched_targets": 18,
+      "rate_matched_targets": 10,
+      "exact_decomposition": {
+        "focal_units": 0,
+        "retained_targets": 0,
+        "status": "insufficient_support"
+      },
+      "equal_realized_rate": {
+        "focal_units": 0,
+        "retained_targets": 0,
+        "status": "insufficient_support"
+      }
+    },
+    "native_on_candidate_supported_focals": {
+      "parent_focals": 0,
+      "sampled_targets": 0,
+      "matched_targets": 0,
+      "rate_matched_targets": 0,
+      "exact_decomposition": {
+        "focal_units": 0,
+        "retained_targets": 0,
+        "status": "insufficient_support"
+      },
+      "equal_realized_rate": {
+        "focal_units": 0,
+        "retained_targets": 0,
+        "status": "insufficient_support"
+      }
+    },
+    "candidate_and_native_target_support_not_identical": true,
+    "no_actual_loss_absence_or_function_claim": true
+  }
+}

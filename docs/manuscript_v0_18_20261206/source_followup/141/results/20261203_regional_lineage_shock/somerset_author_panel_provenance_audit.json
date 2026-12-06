@@ -1,0 +1,78 @@
+{
+  "repository": "tom-timberlake/bumblebee_foraging",
+  "official_reference": "https://zenodo.org/records/11639291",
+  "tag": "v1.0",
+  "commit_sha": "8dffeb36e6ec3e5ae3e674bba959bff5d79d5748",
+  "repository_source": "https://github.com/tom-timberlake/bumblebee_foraging/tree/v1.0",
+  "files": [
+    {
+      "local_name": "Resource_data.xlsx",
+      "repository_path": "Input data/Resource_data.xlsx",
+      "bytes": 22283,
+      "git_blob_sha": "c973ec618258911aff8f6f58ff99276bc448e297",
+      "sha256": "c72aea5c1e9d0da61f5ab1ca0d9c0ec1e5d4f6ac9d19d256168fa4ce32a6b19e",
+      "git_blob_verified": true
+    },
+    {
+      "local_name": "Consumer_Data.xlsx",
+      "repository_path": "Input data/Consumer_Data.xlsx",
+      "bytes": 35558,
+      "git_blob_sha": "08b5a59b0aad09e95f9aab90e4d1186631f02762",
+      "sha256": "aa4bbeba75e68a85712fce9e24066d17fe55444f7aa33510cae53b3ffb074132",
+      "git_blob_verified": true
+    },
+    {
+      "local_name": "All_farms_all_seasons_relative_read_abun.csv",
+      "repository_path": "Input data/All farms_all seasons_relative read abun.csv",
+      "bytes": 95136,
+      "git_blob_sha": "4b05f1efb3dee322ca2905c56b349f4a4af6e14d",
+      "sha256": "aaf97b4138c54f608f9cc1b6fb7346900c5006f0d92f92e5948566c111edc08a",
+      "git_blob_verified": true
+    },
+    {
+      "local_name": "R_script_for_all_analyses.R",
+      "repository_path": "R script for all analyses.R",
+      "bytes": 43545,
+      "git_blob_sha": "2da24629121e9b61754fac8cd0dd58995ed13bc1",
+      "sha256": "770af7d568a7848091237f801d017a49e18b77e682f225b43f52541a0699ade7",
+      "git_blob_verified": true
+    }
+  ],
+  "acquisition": "GitHub connector fetch_file at pinned commit, workbook base64 decoded without executing author code",
+  "scope": "Pinned source member and exact specimen/positivity comparison only. Author code not executed; period aggregation and complete taxonomic transformation not reconstructed.",
+  "deposited_consumer_audit": {
+    "early": {
+      "deposited_rows": 44,
+      "matched_original_RRA_ids": 43,
+      "unmatched_rows": 1,
+      "categories": 17,
+      "positive_to_zero_cells": 15,
+      "zero_to_positive_cells": 0,
+      "changed_positivity_columns": [
+        "Hyacinthoides.non.scripta"
+      ],
+      "maximum_original_RRA_changed_to_zero": 0.84940678
+    },
+    "mid": {
+      "deposited_rows": 93,
+      "matched_original_RRA_ids": 93,
+      "unmatched_rows": 0,
+      "categories": 25,
+      "positive_to_zero_cells": 0,
+      "zero_to_positive_cells": 0,
+      "changed_positivity_columns": [],
+      "maximum_original_RRA_changed_to_zero": null
+    },
+    "late": {
+      "deposited_rows": 51,
+      "matched_original_RRA_ids": 51,
+      "unmatched_rows": 0,
+      "categories": 20,
+      "positive_to_zero_cells": 0,
+      "zero_to_positive_cells": 0,
+      "changed_positivity_columns": [],
+      "maximum_original_RRA_changed_to_zero": null
+    }
+  },
+  "status": "read_only_provenance_audit_not_an_input_to_PR141"
+}
