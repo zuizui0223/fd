@@ -1,0 +1,28 @@
+name: FD floral reward production niche alignment
+on:
+  push:
+    branches: [analysis/external-resource-production-niche-20261206]
+    paths: ['scripts/external_resource_production_niche_alignment.py', '.github/workflows/external-resource-production-niche-alignment.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  macro:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy pandas scipy pyproj pyshp "shapely>=2,<3" biopython openpyxl
+      - run: python scripts/check_external_source_boundary.py
+      - run: python scripts/external_resource_production_niche_alignment.py --self-test
+      - run: python -u scripts/external_resource_production_niche_alignment.py --out /tmp/resource_production_niche_alignment.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: resource-production-niche-alignment
+          path: /tmp/resource_production_niche_alignment.json
+          if-no-files-found: error
