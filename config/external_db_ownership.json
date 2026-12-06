@@ -14,6 +14,7 @@
     ".github/workflows/external-bee-host-opportunity.yml",
     ".github/workflows/external-bee-host-phylogeny.yml",
     ".github/workflows/external-bee-manuscript-bundle.yml",
+    ".github/workflows/external-bee-multitrait-resource-niche.yml",
     ".github/workflows/external-bee-partner-climate.yml",
     ".github/workflows/external-bee-reciprocal-identity.yml",
     ".github/workflows/external-cantwell-temporal-backup.yml",
@@ -153,6 +154,7 @@
     "docs/EXTERNAL_BEE_HOST_PHYLOGENY_20261206.md",
     "docs/EXTERNAL_BEE_INTEGRATED_MANUSCRIPT_20261201.md",
     "docs/EXTERNAL_BEE_LITERATURE_POSITIONING_20261201.md",
+    "docs/EXTERNAL_BEE_MULTITRAIT_RESOURCE_NICHE_20261206.md",
     "docs/EXTERNAL_BEE_PARTNER_CLIMATE_20261206.md",
     "docs/EXTERNAL_BEE_RECIPROCAL_ALIGNMENT_IDENTITY_20261201.md",
     "docs/EXTERNAL_BEE_SIZE_MANUSCRIPT_EVIDENCE_20261128.md",
@@ -1785,6 +1787,7 @@
     "results/20261203_regional_lineage_shock/bee_flora_phylogeny_verified_job_log.json",
     "results/20261203_regional_lineage_shock/bee_host_opportunity_verified_job_log.json",
     "results/20261203_regional_lineage_shock/bee_host_phylogeny_verified_job_log.json",
+    "results/20261203_regional_lineage_shock/bee_multitrait_resource_niche_verified_job_log.json",
     "results/20261203_regional_lineage_shock/bee_partner_climate_verified_job_log.json",
     "results/20261203_regional_lineage_shock/cantwell_four_trait_source_gate_verified_job_log.json",
     "results/20261203_regional_lineage_shock/cantwell_temporal_backup_source_gate_verified_job_log.json",
@@ -1850,6 +1853,7 @@
     "scripts/external_bee_flora_phylogeny.py",
     "scripts/external_bee_host_opportunity.py",
     "scripts/external_bee_host_phylogeny.py",
+    "scripts/external_bee_multitrait_resource_niche.py",
     "scripts/external_bee_partner_climate.py",
     "scripts/external_cantwell_temporal_backup.py",
     "scripts/external_dopi_registry_repair.py",
@@ -4673,6 +4677,15 @@
       ".github/workflows/external-bee-flora-host-bridge.yml",
       "docs/EXTERNAL_BEE_FLORA_HOST_BRIDGE_20261206.md",
       "results/20261203_regional_lineage_shock/bee_flora_host_bridge_verified_job_log.json"
+    ]
+  },
+  "external_bee_multitrait_resource_niche_20261206": {
+    "scope": "Verified original pinned external EuPollTrait three measured morphology axes and EuPPollNet recorded host-identity overlap; exact tree sensitivity and all negative predictive increments preserved. No project data or functional replacement claim.",
+    "paths": [
+      "scripts/external_bee_multitrait_resource_niche.py",
+      "docs/EXTERNAL_BEE_MULTITRAIT_RESOURCE_NICHE_20261206.md",
+      ".github/workflows/external-bee-multitrait-resource-niche.yml",
+      "results/20261203_regional_lineage_shock/bee_multitrait_resource_niche_verified_job_log.json"
     ]
   }
 }
