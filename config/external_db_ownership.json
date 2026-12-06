@@ -7,6 +7,7 @@
   "source_pins": "https://github.com/zuizui0223/island/blob/64a58cd4817ccf1c54c179aa7fd1c5585f57dd43/config/fd_data_ownership_20261125.json",
   "allowed_paths": [
     ".github/workflows/ag-empirical-intake-20261205.yml",
+    ".github/workflows/audit-bee-bridge-reference-receipt.yml",
     ".github/workflows/external-absolute-alignment-geometry.yml",
     ".github/workflows/external-bee-bridge-reference-precision.yml",
     ".github/workflows/external-bee-flora-host-bridge.yml",
@@ -1782,6 +1783,7 @@
     "results/20261202_external_reciprocal_visitor_genus/reciprocal_visitor_genus_from_verified_job_log.json",
     "results/20261203_regional_lineage_shock/ag_american_direct_link_support_verified_job_log.json",
     "results/20261203_regional_lineage_shock/backup_trait_specificity_verified_job_log.json",
+    "results/20261203_regional_lineage_shock/bee_bridge_reference_precision_audited_job_log.json",
     "results/20261203_regional_lineage_shock/bee_flora_host_bridge_verified_job_log.json",
     "results/20261203_regional_lineage_shock/bee_flora_opportunity_verified_job_log.json",
     "results/20261203_regional_lineage_shock/bee_flora_phylogeny_verified_job_log.json",
@@ -1827,6 +1829,7 @@
     "results/20261205_ag_migration/oregon_transfer_from_verified_job_log.json",
     "results/20261205_ag_migration/stage163_cognition_from_verified_job_log.json",
     "results/20261205_ag_migration/stage164_joint_repertoire_from_verified_job_log.json",
+    "scripts/audit_bee_bridge_reference_receipt.py",
     "scripts/audit_mdd_bat_diet_metadata.py",
     "scripts/backup_trait_specificity.py",
     "scripts/bat_mdd_synonym_audit.py",
@@ -4679,11 +4682,14 @@
     ]
   },
   "external_bee_bridge_reference_precision_20261206": {
-    "scope": "One fixed longer-reference sensitivity to original finite-reference gate failure. External-only pinned inputs; original result and all gates preserved; no biological promotion.",
+    "scope": "Completed 512-draw calculation from failed wrapper stdout; posthoc audit preserves original finite-reference and workflow failures, exact source member pins/support, all model gates. Offline verifier only; descriptive associations, no biological promotion.",
     "paths": [
       "scripts/external_bee_bridge_reference_precision.py",
       ".github/workflows/external-bee-bridge-reference-precision.yml",
-      "docs/EXTERNAL_BEE_BRIDGE_REFERENCE_PRECISION_20261206.md"
+      "docs/EXTERNAL_BEE_BRIDGE_REFERENCE_PRECISION_20261206.md",
+      "results/20261203_regional_lineage_shock/bee_bridge_reference_precision_audited_job_log.json",
+      "scripts/audit_bee_bridge_reference_receipt.py",
+      ".github/workflows/audit-bee-bridge-reference-receipt.yml"
     ]
   }
 }
