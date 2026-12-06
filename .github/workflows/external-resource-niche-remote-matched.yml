@@ -2,7 +2,7 @@ name: FD matched remote resource identity
 on:
   push:
     branches: [analysis/external-resource-niche-remote-matched-20261206]
-    paths: ['scripts/external_resource_niche_remote_matched.py', '.github/workflows/external-resource-niche-remote-matched.yml']
+    paths: ['scripts/external_eupolltrait_intake.py', 'scripts/external_resource_niche_remote_matched.py', '.github/workflows/external-resource-niche-remote-matched.yml']
   workflow_dispatch:
 permissions:
   contents: read
