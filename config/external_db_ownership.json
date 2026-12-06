@@ -234,6 +234,7 @@
     "docs/FD_ADAPTIVE_GAIN_EDITORIAL_OVERLAP_AUDIT_20261204.md",
     "docs/FD_ADAPTIVE_GAIN_GEOGRAPHIC_COMPLEMENTARITY_DRAFT_20261204.md",
     "docs/FD_ADAPTIVE_GAIN_SOURCE_AUDIT_20261204.md",
+    "docs/FD_AG_JOINT_REPERTOIRE_GAP_20261206.md",
     "docs/FD_ANONYMOUS_REVIEW_PACKAGE_20261201.md",
     "docs/FD_ANONYMOUS_SUPPORTING_INFORMATION_20261201.md",
     "docs/FD_AUTHOR_DISCLOSURE_AND_DATA_CREDIT_20261201.md",
@@ -1816,6 +1817,8 @@
     "results/20261205_ag_migration/oregon_transfer_from_verified_job_log.json",
     "results/20261205_ag_migration/stage163_cognition_from_verified_job_log.json",
     "results/20261205_ag_migration/stage164_joint_repertoire_from_verified_job_log.json",
+    "results/20261206_fd_ag_joint_gap/aggregate_audit.json",
+    "scripts/audit_fd_ag_joint_repertoire_gap.mjs",
     "scripts/audit_mdd_bat_diet_metadata.py",
     "scripts/backup_trait_specificity.py",
     "scripts/bat_mdd_synonym_audit.py",
@@ -4634,6 +4637,14 @@
       ".github/workflows/external-bee-flora-opportunity.yml",
       "docs/EXTERNAL_BEE_FLORA_OPPORTUNITY_20261206.md",
       "results/20261203_regional_lineage_shock/bee_flora_opportunity_verified_job_log.json"
+    ]
+  },
+  "fd_ag_joint_gap_20261206": {
+    "scope": "Aggregate-only audit on two previously verified external-source receipts and prospective joint-host repertoire registration; no raw replay, no new active source admission.",
+    "paths": [
+      "results/20261206_fd_ag_joint_gap/aggregate_audit.json",
+      "scripts/audit_fd_ag_joint_repertoire_gap.mjs",
+      "docs/FD_AG_JOINT_REPERTOIRE_GAP_20261206.md"
     ]
   }
 }
