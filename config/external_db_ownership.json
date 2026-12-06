@@ -119,6 +119,7 @@
     ".github/workflows/external-nz-zenodo-seed.yml",
     ".github/workflows/external-olympus-original-overlap.yml",
     ".github/workflows/external-reciprocal-visitor-genus.yml",
+    ".github/workflows/external-resource-niche-exact-source-recovery.yml",
     ".github/workflows/external-resource-niche-geographic-coverage.yml",
     ".github/workflows/external-resource-niche-portfolio-transfer.yml",
     ".github/workflows/external-resource-niche-remote-link-transfer.yml",
@@ -236,6 +237,7 @@
     "docs/EXTERNAL_NZ_SEED_CASE_20261130.md",
     "docs/EXTERNAL_OLYMPUS_ORIGINAL_OVERLAP_20261202.md",
     "docs/EXTERNAL_RECIPROCAL_VISITOR_GENUS_20261202.md",
+    "docs/EXTERNAL_RESOURCE_NICHE_EXACT_SOURCE_RECOVERY_20261206.md",
     "docs/EXTERNAL_RESOURCE_NICHE_GEOGRAPHIC_COVERAGE_20261206.md",
     "docs/EXTERNAL_RESOURCE_NICHE_PORTFOLIO_TRANSFER_20261206.md",
     "docs/EXTERNAL_RESOURCE_NICHE_REMOTE_LINK_TRANSFER_20261206.md",
@@ -1800,6 +1802,7 @@
     "results/20261203_regional_lineage_shock/cantwell_temporal_backup_source_gate_verified_job_log.json",
     "results/20261203_regional_lineage_shock/cantwell_temporal_backup_verified_job_log.json",
     "results/20261203_regional_lineage_shock/continuous_exclusive_distance_verified_job_log.json",
+    "results/20261203_regional_lineage_shock/eupolltrait_exact_source_recovery_verified_job_log.json",
     "results/20261203_regional_lineage_shock/exact_state_retention_verified_job_log.json",
     "results/20261203_regional_lineage_shock/fixed_geographic_portfolio_verified_job_log.json",
     "results/20261203_regional_lineage_shock/functional_backup_source_intake_attempt1_verified_job_log.json",
@@ -1880,6 +1883,7 @@
     "scripts/external_eupolltrait_bombus_symmetry.py",
     "scripts/external_eupolltrait_disjoint_validation.py",
     "scripts/external_eupolltrait_energy.py",
+    "scripts/external_eupolltrait_exact_source_recovery.py",
     "scripts/external_eupolltrait_floral_symmetry.py",
     "scripts/external_eupolltrait_intake.py",
     "scripts/external_eupolltrait_local_dispersion.py",
@@ -1968,6 +1972,7 @@
     "scripts/external_resource_niche_geographic_coverage.py",
     "scripts/external_resource_niche_portfolio_transfer.py",
     "scripts/external_resource_niche_remote_link_transfer.py",
+    "scripts/external_resource_niche_remote_matched.py",
     "scripts/external_resource_niche_shared_identity.py",
     "scripts/external_wang_nhm_trait_bridge.py",
     "scripts/external_zurich_envidat_intake.py",
@@ -4734,6 +4739,17 @@
       "scripts/external_resource_niche_shared_identity.py",
       "docs/EXTERNAL_RESOURCE_NICHE_SHARED_IDENTITY_20261206.md",
       ".github/workflows/external-resource-niche-shared-identity.yml"
+    ]
+  },
+  "external_resource_niche_exact_source_recovery_20261206": {
+    "scope": "Completed bounded direct-content source attempt; TimeoutError before source integrity check, frozen models skipped. Archive source failure; no further immediate retries.",
+    "paths": [
+      "scripts/external_eupolltrait_exact_source_recovery.py",
+      "scripts/external_eupolltrait_intake.py",
+      "scripts/external_resource_niche_remote_matched.py",
+      ".github/workflows/external-resource-niche-exact-source-recovery.yml",
+      "docs/EXTERNAL_RESOURCE_NICHE_EXACT_SOURCE_RECOVERY_20261206.md",
+      "results/20261203_regional_lineage_shock/eupolltrait_exact_source_recovery_verified_job_log.json"
     ]
   }
 }

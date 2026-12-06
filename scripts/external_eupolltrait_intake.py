@@ -24,6 +24,15 @@ def binomial(s):
     return name(x[0].upper()+x[1:]) if x else None
 
 def get():
+    # Exact byte-verified local publisher archive is allowed only by explicit runner opt-in.
+    import os
+    cached=os.environ.get("FD_VERIFIED_EUPOLLTRAIT_ZIP")
+    if cached:
+        from external_eupolltrait_exact_source_recovery import verify
+        with open(cached,"rb") as f:
+            raw=f.read(3863919)
+        verify(raw)
+        return raw
     # Same public record/version and file. The human download route returned
     # HTTP 504 on two full workflow attempts; use the publisher's official
     # record API file link, not a different dataset, mirror or version.
