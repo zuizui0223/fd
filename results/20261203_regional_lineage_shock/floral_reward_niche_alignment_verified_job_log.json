@@ -1,0 +1,349 @@
+{
+  "run": 47634768010,
+  "job": 146035243323,
+  "head": "9431b8f3dae3cba8b1902462eabbe1d41855212a",
+  "artifact_digest_reported": "1b2b0a720c3c19625312599811a74f578411eb75906af5ce3721c48020b8359c",
+  "result": {
+    "network_pins": {
+      "Interaction_data.csv.gz": {
+        "sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+        "expected_sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+        "bytes": 2374060,
+        "git_blob": "6e639d4af81feee76eefa6804622f8b901c39feb"
+      },
+      "Metadata.csv": {
+        "sha256": "adb396f31e7e7e3257425872b92d56c1051ca05849c6228a39675a71364d4833",
+        "expected_sha256": null,
+        "bytes": 28483,
+        "git_blob": "f9708e2f2b142ab2437a8be9d16e33aaefdef0ed"
+      }
+    },
+    "parent_flow": {
+      "linked_rows": 439009,
+      "bee_species": 512,
+      "plants": 821,
+      "groups": 15,
+      "ambiguous_plant_labels": 0,
+      "eligible_webs": 634,
+      "eligible_blocks": 17
+    },
+    "liu_source_pins": {
+      "archive_sha256": "fc1ee55b30ace53b7c0507162e3e85197b3b81de043cc15245d6e919bdf6325b",
+      "bytes": 744647,
+      "members": {
+        "41598_2024_64755_MOESM2_ESM.xlsx": {
+          "sha256": "815e128a35a0dd3540f23c342e2759da5863fecc62ed8b3ca000512f913b0f64",
+          "bytes": 45799
+        }
+      }
+    },
+    "trait_audit": {
+      "valid_sugar_species": 91,
+      "valid_tube_species": 388,
+      "joint_species": 83,
+      "published_own_nectar_species": 89,
+      "published_measured_tube_species": 388,
+      "status": "valid",
+      "tube_log1p_mean": 1.9765533674203104,
+      "tube_log1p_sd": 0.8516255062765665,
+      "sugar_composition_rms_distance": 0.5705431204173134,
+      "tube_sucrose_correlation": 0.29510159622740867,
+      "valid_sugar_overlap": 80,
+      "valid_tube_overlap": 211,
+      "valid_joint_overlap": 74,
+      "value_audit": {
+        "sugar_sum_outside_rounding_tolerance": 1,
+        "sugar_unresolved_name": 1,
+        "tube_zero": 0
+      }
+    },
+    "carrier_flow": {
+      "parent_webs": 634,
+      "original_links": 20352,
+      "complete_plant_trait_links": 5442,
+      "below_five_carriers_each_role": 498,
+      "below_two_bees_with_two_hosts": 22,
+      "admitted_webs": 114,
+      "admitted_groups": 9,
+      "admitted_blocks": 10,
+      "admitted_bees": 57,
+      "admitted_plants": 61
+    },
+    "quartet_selection": {
+      "candidate_species_pairs": 278,
+      "cross_group_nonadjacent_candidate_quartets": 1193,
+      "below_exclusive_host_support": 701,
+      "eligible_before_fixed_cap": 492,
+      "retained_quartets": 446
+    },
+    "panels": {
+      "species_disjoint": {
+        "flow": {
+          "selected_quartets": 446,
+          "scored_quartets": 446
+        },
+        "validation": {
+          "False": {
+            "status": "insufficient_support",
+            "support": {
+              "quartets": 446,
+              "webs": 95,
+              "distinct_web_pairs": 302,
+              "groups": 8,
+              "group_pairs": 21,
+              "blocks": 9,
+              "bee_species": 13,
+              "bee_genera": 5,
+              "unique_bee_pairs": 27,
+              "minimum_distinct_plants_per_quartet": 4
+            }
+          },
+          "True": {
+            "status": "insufficient_support",
+            "support": {
+              "quartets": 446,
+              "webs": 95,
+              "distinct_web_pairs": 302,
+              "groups": 8,
+              "group_pairs": 21,
+              "blocks": 9,
+              "bee_species": 13,
+              "bee_genera": 5,
+              "unique_bee_pairs": 27,
+              "minimum_distinct_plants_per_quartet": 4
+            }
+          }
+        },
+        "strict": {
+          "False": {
+            "status": "insufficient_support",
+            "support": {
+              "quartets": 329,
+              "webs": 73,
+              "distinct_web_pairs": 219,
+              "groups": 7,
+              "group_pairs": 14,
+              "blocks": 8,
+              "bee_species": 13,
+              "bee_genera": 5,
+              "unique_bee_pairs": 26,
+              "minimum_distinct_plants_per_quartet": 4
+            }
+          },
+          "True": {
+            "status": "insufficient_support",
+            "support": {
+              "quartets": 329,
+              "webs": 73,
+              "distinct_web_pairs": 219,
+              "groups": 7,
+              "group_pairs": 14,
+              "blocks": 8,
+              "bee_species": 13,
+              "bee_genera": 5,
+              "unique_bee_pairs": 26,
+              "minimum_distinct_plants_per_quartet": 4
+            }
+          }
+        }
+      },
+      "genus_disjoint": {
+        "flow": {
+          "selected_quartets": 446,
+          "below_exclusive_host_support": 111,
+          "scored_quartets": 335
+        },
+        "validation": {
+          "False": {
+            "status": "insufficient_support",
+            "support": {
+              "quartets": 335,
+              "webs": 91,
+              "distinct_web_pairs": 237,
+              "groups": 8,
+              "group_pairs": 21,
+              "blocks": 9,
+              "bee_species": 13,
+              "bee_genera": 5,
+              "unique_bee_pairs": 27,
+              "minimum_distinct_plants_per_quartet": 4
+            }
+          },
+          "True": {
+            "status": "insufficient_support",
+            "support": {
+              "quartets": 335,
+              "webs": 91,
+              "distinct_web_pairs": 237,
+              "groups": 8,
+              "group_pairs": 21,
+              "blocks": 9,
+              "bee_species": 13,
+              "bee_genera": 5,
+              "unique_bee_pairs": 27,
+              "minimum_distinct_plants_per_quartet": 4
+            }
+          }
+        },
+        "strict": {
+          "False": {
+            "status": "insufficient_support",
+            "support": {
+              "quartets": 247,
+              "webs": 69,
+              "distinct_web_pairs": 173,
+              "groups": 7,
+              "group_pairs": 14,
+              "blocks": 8,
+              "bee_species": 13,
+              "bee_genera": 5,
+              "unique_bee_pairs": 26,
+              "minimum_distinct_plants_per_quartet": 5
+            }
+          },
+          "True": {
+            "status": "insufficient_support",
+            "support": {
+              "quartets": 247,
+              "webs": 69,
+              "distinct_web_pairs": 173,
+              "groups": 7,
+              "group_pairs": 14,
+              "blocks": 8,
+              "bee_species": 13,
+              "bee_genera": 5,
+              "unique_bee_pairs": 26,
+              "minimum_distinct_plants_per_quartet": 5
+            }
+          }
+        }
+      }
+    },
+    "scope": "Same-bee vs exchanged-bee alignment of recorded plant sugar-composition and tube proxies, not nectar quantity, consumed reward, intrinsic preference or pollination.",
+    "KB_schema_audit": {
+      "status": "candidate_headers_only",
+      "pins": {
+        "archive_sha256": "33f6a3e05e77c235bc1955a5bf3848f527fb4cf3954104bb9a78ff7906a3916f",
+        "bytes": 323749,
+        "members": {
+          "AJB2-112-e70125-s001.csv": {
+            "sha256": "e42b1d0a8a0b6f332e6843c4a16bd5af9c3afa6f0270cd9b9a867df7ad7c3bd3",
+            "bytes": 384391
+          },
+          "AJB2-112-e70125-s003.xlsx": {
+            "sha256": "6f25de3ca8057581b823d15ad31acf23291071c9be95c17bd65bced2b0245441",
+            "bytes": 78194
+          },
+          "AJB2-112-e70125-s002.xlsx": {
+            "sha256": "bce3e448e44c175ad95409ac01a6bff955f331a2e0cd895157b32256bb2f0556",
+            "bytes": 87940
+          }
+        }
+      },
+      "tables": {
+        "AJB2-112-e70125-s001.csv": {
+          "csv": {
+            "rows": 5336,
+            "columns": 8,
+            "early_header_labels": [
+              {
+                "row": 2,
+                "labels": {
+                  "0": "Appendix S1: Flower traits"
+                }
+              },
+              {
+                "row": 3,
+                "labels": {
+                  "0": "Species",
+                  "1": "Genus",
+                  "2": "Family",
+                  "3": "Tube_length",
+                  "5": "Symmetry",
+                  "7": "Source"
+                }
+              }
+            ],
+            "candidate_keys": [
+              {
+                "columns": [
+                  0
+                ],
+                "form": "underscore",
+                "unique_names": 4646,
+                "network_overlap": 407
+              }
+            ]
+          }
+        },
+        "AJB2-112-e70125-s003.xlsx": {
+          "Appendix S1": {
+            "rows": 1294,
+            "columns": 7,
+            "early_header_labels": [
+              {
+                "row": 2,
+                "labels": {
+                  "0": "Appendix S2: Nectar production"
+                }
+              },
+              {
+                "row": 3,
+                "labels": {
+                  "1": "Species",
+                  "2": "Genus",
+                  "3": "Family",
+                  "4": "Nectar (µg/day)",
+                  "6": "Source"
+                }
+              }
+            ],
+            "candidate_keys": [
+              {
+                "columns": [
+                  1
+                ],
+                "form": "underscore",
+                "unique_names": 942,
+                "network_overlap": 285
+              }
+            ]
+          }
+        },
+        "AJB2-112-e70125-s002.xlsx": {
+          "Sheet 1 - AJB-Keasar-D-24-00386": {
+            "rows": 1499,
+            "columns": 5,
+            "early_header_labels": [
+              {
+                "row": 2,
+                "labels": {
+                  "0": "Appendix S3: Pollen production"
+                }
+              },
+              {
+                "row": 3,
+                "labels": {
+                  "1": "Species",
+                  "2": "Genus",
+                  "3": "Family",
+                  "4": "log No. pollen grains"
+                }
+              }
+            ],
+            "candidate_keys": [
+              {
+                "columns": [
+                  1
+                ],
+                "form": "underscore",
+                "unique_names": 1490,
+                "network_overlap": 133
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}
