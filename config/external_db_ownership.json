@@ -1806,6 +1806,8 @@
     "results/20261202_external_olympus_overlap/attempt2_from_verified_job_log.json",
     "results/20261202_external_reciprocal_visitor_genus/reciprocal_visitor_genus_from_verified_job_log.json",
     "results/20261203_regional_lineage_shock/ag_american_direct_link_support_verified_job_log.json",
+    "results/20261203_regional_lineage_shock/available_resource_pollen_loads_intake_verified_job_log.json",
+    "results/20261203_regional_lineage_shock/available_resource_woodland_intake_verified_job_log.json",
     "results/20261203_regional_lineage_shock/backup_trait_specificity_verified_job_log.json",
     "results/20261203_regional_lineage_shock/bee_flora_opportunity_verified_job_log.json",
     "results/20261203_regional_lineage_shock/bee_flora_phylogeny_verified_job_log.json",
@@ -4854,9 +4856,18 @@
   "external_available_resource_use_intake_20261206": {
     "scope": "New dated public Western Australian woodland and Somerset pollen-load supply/use source-only audit. Separate direct measurements, imputed/derived estimates and independent opportunity. No empirical effect, prior gate rescue, own inputs or consumption claim.",
     "paths": [
-      "scripts/external_available_resource_use_intake.py",
+      ".github/workflows/external-available-resource-use-intake.yml",
       "docs/EXTERNAL_AVAILABLE_RESOURCE_USE_INTAKE_20261206.md",
-      ".github/workflows/external-available-resource-use-intake.yml"
-    ]
+      "results/20261203_regional_lineage_shock/available_resource_pollen_loads_intake_verified_job_log.json",
+      "results/20261203_regional_lineage_shock/available_resource_woodland_intake_verified_job_log.json",
+      "scripts/external_available_resource_use_intake.py"
+    ],
+    "verified_source_run": {
+      "run_id": 47641687320,
+      "head_sha": "6677289546b90a28dcaf370b9436f1c968391d63",
+      "woodland_job": 146057279473,
+      "pollen_loads_job": 146057279172,
+      "status": "both_source_integrity_and_schema_audits_passed_no_effect"
+    }
   }
 }
