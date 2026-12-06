@@ -13,3 +13,18 @@ Original run 47635232506 / job 146036720215 failed before source retrieval in th
 ## Source audit comparator repair — 6 December 2026
 
 Corrected run 47635381920 / job 146037200223 passed the ownership and synthetic tests, exact source member verification and parent network flow assertions, then stopped before effects because the tube table strict key count was 4,643 rather than the prior broader discovery audit's 4,646 (both overlap 407). The prior audit replaced every underscore with whitespace and collapsed whitespace; the frozen empirical parser requires exactly one underscore. The comparison erroneously required identical counts from different name predicates. Replay the original broad audit on the original full column separately, assert its exact previous counts, then retain only the original strict predicate on data rows. Require strict keys to be a subset, log both counts and losses. No extra species admitted, no threshold or value rule change, no biological effect calculated on either failed run. New per-table aggregate value QC printed before further processing. Retain original failure receipts and synthetic check of multi-underscore exclusion.
+
+## Verified execution — 6 December 2026
+
+[Run 47635602945](https://github.com/zuizui0223/fd/actions/runs/47635602945), job 146037916948, head 2edbd9af7abb92bd20fe5757f6f959685529b9ca, succeeded. Original source and parent replay, broad/strict audit, ownership and synthetic checks passed. Prior two technical failures retained. Original broad key counts recovered; stricter rule excludes three tube and two nectar keys, none in eligible network plants. Identical selected member hashes despite ZIP packaging variation. The audit quarantines 283 tube and 209 nectar species with conflicting valid numeric values; no outcome-based averaging or relaxed admission.
+
+| Trait | Valid source names | Network overlap |
+|---|---:|---:|
+| Tube | 2129 | 174 |
+| Nectar | 731 | 141 |
+| Logged pollen | 1490 | 133 |
+| Tube × nectar | 287 | 45 |
+| Tube × pollen | 134 | 47 |
+| All three | 19 | 9 |
+
+Complete source carrier Spearman/midrank correlations: tube–nectar +.7933235 (287 names), tube–pollen +.0564363 (134 names). This is a descriptive recomputation on the original published trait source, NOT an independent discovery or a between-endpoint contrast on common support. Nectar: 1593/20352 links, 3 admitted webs/3 groups/3 blocks, one candidate cross-group quartet fails exclusive-host requirement; zero retained. Pollen: 1965/20352 links, 13 admitted webs/3 groups/3 blocks, eight retained quartets on seven webs, three bees/two genera/two unique pairs. All sixteen final panels fail unchanged support. No effect estimated, no biological null. The original three resource-trait directions NHM geometry, Liu composition, KB production are now frozen, including their coverage failures. No further trait-combination search or gate rescue using these data. A genuinely different independent source with linked measured resource traits and network observations is needed for a general biological claim. Do not treat plant traits as actual ingested rewards. Full stdout aggregate archived; ZIP digest reported, bytes not independently downloaded. Main and manuscript unchanged.
