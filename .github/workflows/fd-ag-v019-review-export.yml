@@ -1,0 +1,44 @@
+name: FD AG v0.19 review source export (no analyses)
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/fd-ag-v019-review-export.yml'
+permissions:
+  contents: read
+jobs:
+  source:
+    if: github.event.pull_request.head.ref == 'docs/fd-ag-v019-export-20261207' && github.event.pull_request.base.ref == 'docs/fd-ag-manuscript-v018-20261206'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 'fea90bdff360002f913d0fd9a69611e55b79131c'
+          persist-credentials: false
+      - name: Export only frozen manuscript files
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = 'fea90bdff360002f913d0fd9a69611e55b79131c'
+          old=docs/manuscript_v0_18_20261206
+          new=docs/manuscript_v0_19_context_20261207
+          test "$(git hash-object "$new/FD_AG_manuscript_v0_19.md")" = 7fa77ecf508c7c8b2ff22edf04b73a7eb32d1b53
+          test "$(git hash-object "$new/FD_AG_supporting_information_v0_19.md")" = fca2af36e2c8330cd66d34e4ee994a5e3c2b473c
+          mkdir -p review/v019/figures review/v018/tools review/v018/figures
+          cp "$new"/FD_AG_manuscript_v0_19.md "$new"/FD_AG_supporting_information_v0_19.md "$new"/README.md "$new"/S15_contextual_evidence.md "$new"/S16_recorded_resource_partition.md review/v019/
+          cp "$new"/figures/figS5_remote_single_double.svg review/v019/figures/
+          cp -r "$new"/data review/v019/data
+          cp "$new"/source_manifest.json "$new"/main_edit_recipe.json review/v019/
+          cp "$old"/FD_AG_main_figures_v0_18.pdf "$old"/FD_AG_supplementary_figures_v0_18.pdf "$old"/FD_AG_figure_captions.md review/v018/
+          cp "$old"/tools/build_docx.py review/v018/tools/
+          cp "$old"/figures/all_24_configurations_long.csv "$old"/figures/eight_panel_audit.csv review/v018/figures/
+          printf '%s\n' 'fea90bdff360002f913d0fd9a69611e55b79131c' > review/SOURCE_COMMIT.txt
+          (cd review; find . -type f -print0 | sort -z | xargs -0 sha256sum) > SOURCE_SHA256.txt
+          mv SOURCE_SHA256.txt review/
+          echo "Frozen text/figure export only; no empirical computation, source intake or previous workflow replay."
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fd-ag-v019-exact-review-source
+          path: review/
+          retention-days: 14
+          if-no-files-found: error
