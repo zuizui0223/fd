@@ -1,0 +1,999 @@
+{
+  "status": "verified_successful_job_stdout_aggregate_partial_gate_failure",
+  "run_id": 47597738240,
+  "job_id": 145918582471,
+  "head_sha": "65928006aeb3d389a3ef8d1bb6558c048c212f22",
+  "run_url": "https://github.com/zuizui0223/fd/actions/runs/47597738240",
+  "artifact": {
+    "id": 15966156087,
+    "name": "bee-flora-host-bridge",
+    "digest_reported_by_github": "sha256:841edf81a30a1766d5ad2dde9bbfb5eb1650411654cd9e71668e8395fa4a8d80",
+    "size_in_bytes": 8940,
+    "zip_bytes_independently_downloaded": false
+  },
+  "result": {
+    "panels": {
+      "validation": {
+        "status": "eligible_matched_panel",
+        "host_tree_support": {
+          "sites": 135,
+          "groups": 10,
+          "studies": 15,
+          "carriers": 117,
+          "genera": 25,
+          "unique_pairs": 676,
+          "pair_rows": 2227
+        },
+        "flora_tree_support": {
+          "sites": 141,
+          "groups": 10,
+          "studies": 15,
+          "carriers": 197,
+          "genera": 31,
+          "unique_pairs": 1049,
+          "pair_rows": 2849
+        },
+        "bridge_support": {
+          "sites": 134,
+          "groups": 10,
+          "studies": 15,
+          "carriers": 113,
+          "genera": 25,
+          "unique_pairs": 639,
+          "pair_rows": 2151
+        },
+        "species_fraction_of_original_host_panel": 0.9338842975206612,
+        "pair_fraction_of_original_host_panel": 0.8682065217391305,
+        "delete_support_by_group_sorted": [
+          [
+            76,
+            461
+          ],
+          [
+            109,
+            555
+          ],
+          [
+            118,
+            526
+          ],
+          [
+            118,
+            591
+          ],
+          [
+            128,
+            474
+          ],
+          [
+            128,
+            607
+          ],
+          [
+            128,
+            628
+          ],
+          [
+            130,
+            545
+          ],
+          [
+            132,
+            613
+          ],
+          [
+            132,
+            626
+          ]
+        ],
+        "equal_pair": {
+          "status": "descriptive",
+          "valid_deletions": 10,
+          "candidate_deletions": 10,
+          "models": {
+            "core": {
+              "raw": {
+                "gap": -0.08859100892903977,
+                "mid": 0.02035321239217672,
+                "same_genus": 0.022284975853926543,
+                "same_family": 0.10928320815369659,
+                "qlo": -0.32367116498060067,
+                "qhi": -0.41337959488126075,
+                "qproduct": 0.5447668234944937,
+                "degree_lo": 0.8803167117876521,
+                "degree_hi": 0.010123433068667552,
+                "degree_product": -1.3875526440180952,
+                "geo_complementarity": -0.04464370672512299,
+                "thermal_w1_c": 0.000014777086947495547,
+                "precip_w1_1000mm": -0.42345674639526576,
+                "log_donor_hosts_min": -0.008291492920413562,
+                "log_donor_hosts_max": 0.038123036135065555,
+                "native_host_fraction_min": 0.2696567088944666,
+                "native_host_fraction_max": -0.3690243919127042,
+                "region_qlo": -0.7968355627978333,
+                "region_qhi": 0.05791071857114996,
+                "region_qproduct": 1.5766325228781848,
+                "region_complementarity": 0.07352179164636788,
+                "patristic_distance": 0.00013275199821678713
+              },
+              "standardized": {
+                "gap": -0.0020764176467160684,
+                "mid": 0.004087044547228941,
+                "same_genus": 0.007980134828533415,
+                "same_family": 0.03967212048311729,
+                "qlo": -0.026993613398769798,
+                "qhi": -0.04410697235444035,
+                "qproduct": 0.02550001858858473,
+                "degree_lo": 0.0640033797275659,
+                "degree_hi": 0.0015814046886375168,
+                "degree_product": -0.07709947473984648,
+                "geo_complementarity": -0.009441673045323071,
+                "thermal_w1_c": 0.000017953301263043536,
+                "precip_w1_1000mm": -0.02080399205868408,
+                "log_donor_hosts_min": -0.0060846977784111324,
+                "log_donor_hosts_max": 0.027129702174813388,
+                "native_host_fraction_min": 0.018772285498587647,
+                "native_host_fraction_max": -0.023356675780998964,
+                "region_qlo": -0.07768589739390663,
+                "region_qhi": 0.0068014995436805545,
+                "region_qproduct": 0.09373297497765326,
+                "region_complementarity": 0.015450086057702012,
+                "patristic_distance": 0.00861304760603951
+              },
+              "chain_disagreement": 0.014338398866786293,
+              "delete_ranges": {
+                "gap": [
+                  -0.5799520264139292,
+                  0.2274280315032638
+                ],
+                "mid": [
+                  -0.12297972722401342,
+                  0.1618549251475812
+                ],
+                "same_genus": [
+                  -0.002556726023348914,
+                  0.10886024092396797
+                ],
+                "same_family": [
+                  0.031148931000335868,
+                  0.15062597809757225
+                ],
+                "qlo": [
+                  -0.9648533590891829,
+                  0.5745897379000775
+                ],
+                "qhi": [
+                  -0.6842906829916355,
+                  -0.07316854235579177
+                ],
+                "qproduct": [
+                  -1.784275050074568,
+                  2.124923030145428
+                ],
+                "degree_lo": [
+                  0.3051354744047379,
+                  1.1397292745448615
+                ],
+                "degree_hi": [
+                  -0.255080974524967,
+                  0.08335177111618516
+                ],
+                "degree_product": [
+                  -1.7482008467267323,
+                  -0.12056585913620307
+                ],
+                "geo_complementarity": [
+                  -0.08115602039321103,
+                  0.02409360096080096
+                ],
+                "thermal_w1_c": [
+                  -0.006468918823916249,
+                  0.01244457739757079
+                ],
+                "precip_w1_1000mm": [
+                  -0.6198091288687674,
+                  -0.10801157997485811
+                ],
+                "log_donor_hosts_min": [
+                  -0.028765408151097224,
+                  0.02112741497965904
+                ],
+                "log_donor_hosts_max": [
+                  0.0180991107814,
+                  0.07593906855896508
+                ],
+                "native_host_fraction_min": [
+                  0.05888888211356571,
+                  0.43965191245457846
+                ],
+                "native_host_fraction_max": [
+                  -0.5046763866141886,
+                  0.18791821047828483
+                ],
+                "region_qlo": [
+                  -1.1059979294600821,
+                  -0.33350915868160874
+                ],
+                "region_qhi": [
+                  -0.20904997866723612,
+                  0.3847675335518479
+                ],
+                "region_qproduct": [
+                  0.7753678190435095,
+                  3.6499385685953145
+                ],
+                "region_complementarity": [
+                  -0.03911807497182249,
+                  0.1319398013671458
+                ],
+                "patristic_distance": [
+                  -0.00008041831862219997,
+                  0.0004056312644005738
+                ]
+              }
+            },
+            "host": {
+              "raw": {
+                "gap": -0.15007205663506587,
+                "mid": 0.02021629667993,
+                "same_genus": 0.03308052303622205,
+                "same_family": 0.11085434200167449,
+                "qlo": -0.3452139338441745,
+                "qhi": -0.39469232879445126,
+                "qproduct": 0.4528912443068085,
+                "degree_lo": 0.8875438607528006,
+                "degree_hi": 0.01553148279548988,
+                "degree_product": -1.43810255107419,
+                "geo_complementarity": -0.04665870555498511,
+                "thermal_w1_c": 0.0012071129859415005,
+                "precip_w1_1000mm": -0.4187623077829543,
+                "log_donor_hosts_min": -0.041058168481995096,
+                "log_donor_hosts_max": 0.04376271768091622,
+                "native_host_fraction_min": 0.2520133401217325,
+                "native_host_fraction_max": -0.4015467695204941,
+                "donor_host_overlap": 0.15427137282677714,
+                "native_opportunity_overlap_delta": 0.18728371121035867,
+                "region_qlo": -0.7796326126216958,
+                "region_qhi": 0.021238646384017693,
+                "region_qproduct": 1.6769619214704803,
+                "region_complementarity": 0.08386892239518384,
+                "patristic_distance": 0.00023265500418271357
+              },
+              "standardized": {
+                "gap": -0.003517425418708362,
+                "mid": 0.0040595510683428745,
+                "same_genus": 0.011845964552882558,
+                "same_family": 0.04024247536530945,
+                "qlo": -0.02879024293256599,
+                "qhi": -0.042113069561759614,
+                "qproduct": 0.021199409821526356,
+                "degree_lo": 0.06452882920883811,
+                "degree_hi": 0.002426208534958331,
+                "degree_product": -0.07990828440842013,
+                "geo_complementarity": -0.009867824042492859,
+                "thermal_w1_c": 0.0014665720769013108,
+                "precip_w1_1000mm": -0.020573359144125797,
+                "log_donor_hosts_min": -0.030130466123049492,
+                "log_donor_hosts_max": 0.031143099223192434,
+                "native_host_fraction_min": 0.017544033633034202,
+                "native_host_fraction_max": -0.025415115943924732,
+                "donor_host_overlap": 0.024917506992255728,
+                "native_opportunity_overlap_delta": 0.005533216070995463,
+                "region_qlo": -0.07600873000247713,
+                "region_qhi": 0.0024944370792396556,
+                "region_qproduct": 0.09969769590742773,
+                "region_complementarity": 0.017624462619258492,
+                "patristic_distance": 0.015094828354573384
+              },
+              "chain_disagreement": 0.012939301698976346,
+              "delete_ranges": {
+                "gap": [
+                  -0.6080533359405511,
+                  0.1361945591935029
+                ],
+                "mid": [
+                  -0.12719642405920573,
+                  0.16115394290152746
+                ],
+                "same_genus": [
+                  0.0020867337571711508,
+                  0.12429465027685065
+                ],
+                "same_family": [
+                  0.03013536560453194,
+                  0.15360619615097396
+                ],
+                "qlo": [
+                  -0.9410560600241201,
+                  0.5781927525966256
+                ],
+                "qhi": [
+                  -0.6873821163431045,
+                  0.0012992123752567763
+                ],
+                "qproduct": [
+                  -2.0044520837282955,
+                  2.0913586129168493
+                ],
+                "degree_lo": [
+                  0.26369913486240204,
+                  1.1548372633745283
+                ],
+                "degree_hi": [
+                  -0.24680974146376566,
+                  0.0875180095862355
+                ],
+                "degree_product": [
+                  -1.7862803155029603,
+                  -0.18623378769716234
+                ],
+                "geo_complementarity": [
+                  -0.0823178864534232,
+                  0.02631565202963331
+                ],
+                "thermal_w1_c": [
+                  -0.005279207185041603,
+                  0.01371598514911485
+                ],
+                "precip_w1_1000mm": [
+                  -0.5991056894968787,
+                  -0.12499275615934066
+                ],
+                "log_donor_hosts_min": [
+                  -0.08729510503765012,
+                  -0.019462974030367338
+                ],
+                "log_donor_hosts_max": [
+                  0.02083488836346222,
+                  0.0767130376477669
+                ],
+                "native_host_fraction_min": [
+                  0.018793792354161263,
+                  0.44162385768917584
+                ],
+                "native_host_fraction_max": [
+                  -0.5381108425805434,
+                  0.19514714300946517
+                ],
+                "donor_host_overlap": [
+                  0.07023301167631171,
+                  0.411021123858756
+                ],
+                "native_opportunity_overlap_delta": [
+                  -0.31679424878641455,
+                  0.6690340302647882
+                ],
+                "region_qlo": [
+                  -1.0891533964504143,
+                  -0.19227415415620752
+                ],
+                "region_qhi": [
+                  -0.2481664772138282,
+                  0.3327324870751791
+                ],
+                "region_qproduct": [
+                  0.6952038443415468,
+                  3.716519929095859
+                ],
+                "region_complementarity": [
+                  -0.027761818513004632,
+                  0.1562567438427617
+                ],
+                "patristic_distance": [
+                  0.000037741503053350905,
+                  0.0005800636364006919
+                ]
+              }
+            },
+            "flora": {
+              "raw": {
+                "gap": -0.256898081147389,
+                "mid": 0.030347237131172978,
+                "same_genus": 0.019755177839544915,
+                "same_family": 0.089676474258885,
+                "qlo": -0.31475611010714455,
+                "qhi": -0.36861757637889025,
+                "qproduct": 0.40911732073974916,
+                "degree_lo": 0.8306842723447045,
+                "degree_hi": 0.003541283304278011,
+                "degree_product": -1.3087154498539681,
+                "geo_complementarity": -0.05046389886868397,
+                "thermal_w1_c": 0.00600641655227291,
+                "precip_w1_1000mm": -0.46833054516073164,
+                "log_donor_hosts_min": 0.004062253981974267,
+                "log_donor_hosts_max": 0.040165369024811236,
+                "native_host_fraction_min": 0.26034253866814094,
+                "native_host_fraction_max": -0.32060920781736485,
+                "region_qlo": -0.6130706546433791,
+                "region_qhi": 0.04634254014321965,
+                "region_qproduct": 1.476491614128619,
+                "region_complementarity": 0.16168482481760899,
+                "flora_excess_distance": -3.634943354931374,
+                "patristic_distance": 0.00001690681789993127
+              },
+              "standardized": {
+                "gap": -0.0060212398024409395,
+                "mid": 0.006093903392277205,
+                "same_genus": 0.007074227217232844,
+                "same_family": 0.032554460574548125,
+                "qlo": -0.026250113295208467,
+                "qhi": -0.039330933243994885,
+                "qproduct": 0.019150393955444375,
+                "degree_lo": 0.06039485585662675,
+                "degree_hi": 0.0005531919837067787,
+                "degree_product": -0.07271887967830283,
+                "geo_complementarity": -0.010672582289011315,
+                "thermal_w1_c": 0.0072974468010803,
+                "precip_w1_1000mm": -0.023008595388556017,
+                "log_donor_hosts_min": 0.0029810780780631404,
+                "log_donor_hosts_max": 0.028583098563399086,
+                "native_host_fraction_min": 0.018123874919863798,
+                "native_host_fraction_max": -0.020292331573476433,
+                "region_qlo": -0.05977010338822471,
+                "region_qhi": 0.005442839830244006,
+                "region_qproduct": 0.08777946002863572,
+                "region_complementarity": 0.03397692577558318,
+                "flora_excess_distance": -0.029001776067188532,
+                "patristic_distance": 0.0010969268214023368
+              },
+              "chain_disagreement": 0.014317515477564767,
+              "delete_ranges": {
+                "gap": [
+                  -0.7381786131937376,
+                  0.16900802506958562
+                ],
+                "mid": [
+                  -0.11758846214667773,
+                  0.16591529390219203
+                ],
+                "same_genus": [
+                  -0.003000613626008492,
+                  0.11332842681172463
+                ],
+                "same_family": [
+                  0.01802442727428406,
+                  0.1359215351602426
+                ],
+                "qlo": [
+                  -0.9230370189039107,
+                  0.5252996363758101
+                ],
+                "qhi": [
+                  -0.6583700316275004,
+                  -0.048858570155023685
+                ],
+                "qproduct": [
+                  -1.6989739768768366,
+                  1.937706189297804
+                ],
+                "degree_lo": [
+                  0.23226838998365698,
+                  1.0991690558430356
+                ],
+                "degree_hi": [
+                  -0.26026962927424174,
+                  0.07220790317094265
+                ],
+                "degree_product": [
+                  -1.6552551497121268,
+                  -0.023106189686953337
+                ],
+                "geo_complementarity": [
+                  -0.08629694877425878,
+                  0.014880294176025237
+                ],
+                "thermal_w1_c": [
+                  -0.002362239131883233,
+                  0.01571588864090324
+                ],
+                "precip_w1_1000mm": [
+                  -0.673029801868189,
+                  -0.1427574697659529
+                ],
+                "log_donor_hosts_min": [
+                  -0.01570849276977769,
+                  0.03237590473258875
+                ],
+                "log_donor_hosts_max": [
+                  0.019334900275407175,
+                  0.07578294997732823
+                ],
+                "native_host_fraction_min": [
+                  0.06158849956730744,
+                  0.4590148443037843
+                ],
+                "native_host_fraction_max": [
+                  -0.4586564178613284,
+                  0.21938086918115957
+                ],
+                "region_qlo": [
+                  -0.8751809336698321,
+                  -0.16599294653834387
+                ],
+                "region_qhi": [
+                  -0.23058350501158723,
+                  0.3466635861494952
+                ],
+                "region_qproduct": [
+                  0.7362239981454518,
+                  3.4163922148609878
+                ],
+                "region_complementarity": [
+                  -0.005491920499934032,
+                  0.2281714794688817
+                ],
+                "flora_excess_distance": [
+                  -4.402794980172149,
+                  -1.5332621968511913
+                ],
+                "patristic_distance": [
+                  -0.00022412082756874833,
+                  0.00030584228056211967
+                ]
+              }
+            },
+            "both": {
+              "raw": {
+                "gap": -0.33710458235279084,
+                "mid": 0.02955425113854286,
+                "same_genus": 0.031426776424737485,
+                "same_family": 0.09146356373247072,
+                "qlo": -0.34204900409685574,
+                "qhi": -0.34224453642478403,
+                "qproduct": 0.30693929640476647,
+                "degree_lo": 0.843174524875189,
+                "degree_hi": 0.010089614668875112,
+                "degree_product": -1.3691659668597882,
+                "geo_complementarity": -0.05201048698020119,
+                "thermal_w1_c": 0.007613929436670572,
+                "precip_w1_1000mm": -0.4666861751655598,
+                "log_donor_hosts_min": -0.031111736496637545,
+                "log_donor_hosts_max": 0.04566075754599631,
+                "native_host_fraction_min": 0.24512329055818607,
+                "native_host_fraction_max": -0.36736756063336695,
+                "donor_host_overlap": 0.16274374959273794,
+                "native_opportunity_overlap_delta": 0.27374281891881685,
+                "region_qlo": -0.5770797320648153,
+                "region_qhi": 0.0061131645862723205,
+                "region_qproduct": 1.5642395069587087,
+                "region_complementarity": 0.17639378520032986,
+                "flora_excess_distance": -3.803606487751735,
+                "patristic_distance": 0.00012435626407706938
+              },
+              "standardized": {
+                "gap": -0.007901139314790416,
+                "mid": 0.00593466714913489,
+                "same_genus": 0.011253766427186507,
+                "same_family": 0.03320321192535485,
+                "qlo": -0.02852629328466174,
+                "qhi": -0.03651697010076707,
+                "qproduct": 0.014367537497385383,
+                "degree_lo": 0.061302959002798335,
+                "degree_hi": 0.001576121838873882,
+                "degree_product": -0.07607781753842204,
+                "geo_complementarity": -0.010999669360312046,
+                "thermal_w1_c": 0.009250481468898005,
+                "precip_w1_1000mm": -0.022927809191117185,
+                "log_donor_hosts_min": -0.02283129416628156,
+                "log_donor_hosts_max": 0.03249381158705325,
+                "native_host_fraction_min": 0.017064379416246545,
+                "native_host_fraction_max": -0.023251809891742373,
+                "donor_host_overlap": 0.026285943037379262,
+                "native_opportunity_overlap_delta": 0.008087612933192564,
+                "region_qlo": -0.05626124001780343,
+                "region_qhi": 0.000717979109392178,
+                "region_qproduct": 0.09299619311236654,
+                "region_complementarity": 0.03706791007620303,
+                "flora_excess_distance": -0.030347472528238044,
+                "patristic_distance": 0.00806832617958722
+              },
+              "chain_disagreement": 0.01274997399917556,
+              "delete_ranges": {
+                "gap": [
+                  -0.779436106039854,
+                  0.06630585223064119
+                ],
+                "mid": [
+                  -0.1217832219536552,
+                  0.16606219121260435
+                ],
+                "same_genus": [
+                  0.0021835253657788135,
+                  0.12090573913296616
+                ],
+                "same_family": [
+                  0.016368039426668358,
+                  0.1392641180666571
+                ],
+                "qlo": [
+                  -0.906479203410694,
+                  0.5209222768769093
+                ],
+                "qhi": [
+                  -0.6559218124494733,
+                  0.03189545107982851
+                ],
+                "qproduct": [
+                  -1.9124250842040404,
+                  1.8952543753069635
+                ],
+                "degree_lo": [
+                  0.2045506142267592,
+                  1.1133845304913794
+                ],
+                "degree_hi": [
+                  -0.2504545117226242,
+                  0.07717491591698954
+                ],
+                "degree_product": [
+                  -1.722902487340091,
+                  -0.10991451406457238
+                ],
+                "geo_complementarity": [
+                  -0.08712997995117462,
+                  0.017670230967759364
+                ],
+                "thermal_w1_c": [
+                  -0.000799942109156238,
+                  0.01738288232943573
+                ],
+                "precip_w1_1000mm": [
+                  -0.6537598431488968,
+                  -0.16890169331258015
+                ],
+                "log_donor_hosts_min": [
+                  -0.07587048927439521,
+                  -0.009724495867062113
+                ],
+                "log_donor_hosts_max": [
+                  0.021950556063805964,
+                  0.07646911679902718
+                ],
+                "native_host_fraction_min": [
+                  0.023845267713658514,
+                  0.46303521120908436
+                ],
+                "native_host_fraction_max": [
+                  -0.5112498550252345,
+                  0.21028805701746728
+                ],
+                "donor_host_overlap": [
+                  0.07475681596527414,
+                  0.4091334778848155
+                ],
+                "native_opportunity_overlap_delta": [
+                  -0.21897973706129986,
+                  0.7076184869845229
+                ],
+                "region_qlo": [
+                  -0.8414759776016097,
+                  -0.11017974656767895
+                ],
+                "region_qhi": [
+                  -0.27437729031970287,
+                  0.2911406826530873
+                ],
+                "region_qproduct": [
+                  0.7686503325599994,
+                  3.4687435212245927
+                ],
+                "region_complementarity": [
+                  0.009481942280957046,
+                  0.25000686182774995
+                ],
+                "flora_excess_distance": [
+                  -4.672477286563624,
+                  -1.7080341438669338
+                ],
+                "patristic_distance": [
+                  -0.00009419462153907058,
+                  0.0004383885766506727
+                ]
+              }
+            },
+            "both_tree_replaces_taxonomy": {
+              "raw": {
+                "gap": -0.2788563624860112,
+                "mid": 0.0476904283970952,
+                "qlo": -0.37217938228041103,
+                "qhi": -0.3675709263828383,
+                "qproduct": 0.37558794755456243,
+                "degree_lo": 0.8090666762041235,
+                "degree_hi": 0.00021154949160889793,
+                "degree_product": -1.3276977681133275,
+                "geo_complementarity": -0.04803490448702714,
+                "thermal_w1_c": 0.008428490846403732,
+                "precip_w1_1000mm": -0.4712590283761799,
+                "log_donor_hosts_min": -0.029701074502199692,
+                "log_donor_hosts_max": 0.04448090268329208,
+                "native_host_fraction_min": 0.2109979005822502,
+                "native_host_fraction_max": -0.3796487261650604,
+                "donor_host_overlap": 0.16388465565168978,
+                "native_opportunity_overlap_delta": 0.24148434043143316,
+                "region_qlo": -0.5310389233339439,
+                "region_qhi": 0.04412264641021296,
+                "region_qproduct": 1.4748775139669748,
+                "region_complementarity": 0.17627445945048661,
+                "flora_excess_distance": -4.0401939026384674,
+                "patristic_distance": -0.0005001908414345725
+              },
+              "standardized": {
+                "gap": -0.0065359033491626155,
+                "mid": 0.009576518024755638,
+                "qlo": -0.031039114531170885,
+                "qhi": -0.03921925728559665,
+                "qproduct": 0.01758091578127561,
+                "degree_lo": 0.05882314967854784,
+                "degree_hi": 0.000033046631082555,
+                "degree_product": -0.07377363372561818,
+                "geo_complementarity": -0.010158875599695916,
+                "thermal_w1_c": 0.010240126209985989,
+                "precip_w1_1000mm": -0.023152468740620425,
+                "log_donor_hosts_min": -0.02179608229478461,
+                "log_donor_hosts_max": 0.03165418509662194,
+                "native_host_fraction_min": 0.01468872347204521,
+                "native_host_fraction_max": -0.024029122199066492,
+                "donor_host_overlap": 0.026470219187779247,
+                "native_opportunity_overlap_delta": 0.007134550168477443,
+                "region_qlo": -0.05177258299747611,
+                "region_qhi": 0.005182117694781052,
+                "region_qproduct": 0.08768349955092933,
+                "region_complementarity": 0.037042834611328,
+                "flora_excess_distance": -0.03223510998414266,
+                "patristic_distance": -0.03245275089829981
+              },
+              "chain_disagreement": 0.01368867146387605,
+              "delete_ranges": {
+                "gap": [
+                  -0.7578116129888517,
+                  0.10266266011288457
+                ],
+                "mid": [
+                  -0.11082326999674565,
+                  0.16339391100985912
+                ],
+                "qlo": [
+                  -0.949689724488574,
+                  0.48466778729714854
+                ],
+                "qhi": [
+                  -0.7596697002725101,
+                  -0.025060518626300116
+                ],
+                "qproduct": [
+                  -1.7765229948595298,
+                  1.6881472462270555
+                ],
+                "degree_lo": [
+                  0.14011634732671308,
+                  1.1052863303974358
+                ],
+                "degree_hi": [
+                  -0.26368744772129327,
+                  0.0663840685359929
+                ],
+                "degree_product": [
+                  -1.7148898066570084,
+                  -0.024521581499294617
+                ],
+                "geo_complementarity": [
+                  -0.08591050564372638,
+                  0.029034815360961353
+                ],
+                "thermal_w1_c": [
+                  0.00044375768371140295,
+                  0.018850637026296902
+                ],
+                "precip_w1_1000mm": [
+                  -0.6520436964558083,
+                  -0.18051591048833626
+                ],
+                "log_donor_hosts_min": [
+                  -0.06789856327884208,
+                  -0.01074403304259315
+                ],
+                "log_donor_hosts_max": [
+                  0.02020026275744285,
+                  0.0749154495144351
+                ],
+                "native_host_fraction_min": [
+                  -0.0006628455916910396,
+                  0.40489517352447724
+                ],
+                "native_host_fraction_max": [
+                  -0.5181607416557763,
+                  0.18709682251006815
+                ],
+                "donor_host_overlap": [
+                  0.07448393160937962,
+                  0.3801914272836367
+                ],
+                "native_opportunity_overlap_delta": [
+                  -0.23788985364271142,
+                  0.6543173178630421
+                ],
+                "region_qlo": [
+                  -0.7429754047105149,
+                  -0.00009220028695922695
+                ],
+                "region_qhi": [
+                  -0.23069665592347682,
+                  0.3454220249841296
+                ],
+                "region_qproduct": [
+                  0.6661003143293343,
+                  2.910209430040387
+                ],
+                "region_complementarity": [
+                  0.008349230020278412,
+                  0.24790003077853318
+                ],
+                "flora_excess_distance": [
+                  -4.826975667236281,
+                  -1.9113384462249186
+                ],
+                "patristic_distance": [
+                  -0.0006578024127161479,
+                  -0.0003108462978222827
+                ]
+              }
+            }
+          }
+        },
+        "inverse_recurrence": {
+          "status": "chain_agreement_failure",
+          "chain": {
+            "core": 0.024230461721699913,
+            "host": 0.022857946343323634,
+            "flora": 0.026009165455932664,
+            "both": 0.024763165031150777,
+            "both_tree_replaces_taxonomy": 0.025331464982494892
+          }
+        }
+      },
+      "validation_excluding_discovery_linked": {
+        "status": "support_failed",
+        "host_tree_support": {
+          "sites": 131,
+          "groups": 9,
+          "studies": 13,
+          "carriers": 105,
+          "genera": 24,
+          "unique_pairs": 572,
+          "pair_rows": 2048
+        },
+        "flora_tree_support": {
+          "sites": 137,
+          "groups": 9,
+          "studies": 13,
+          "carriers": 197,
+          "genera": 31,
+          "unique_pairs": 1044,
+          "pair_rows": 2814
+        },
+        "bridge_support": {
+          "sites": 130,
+          "groups": 9,
+          "studies": 13,
+          "carriers": 102,
+          "genera": 24,
+          "unique_pairs": 545,
+          "pair_rows": 1986
+        },
+        "species_fraction_of_original_host_panel": 0.9444444444444444,
+        "pair_fraction_of_original_host_panel": 0.8804523424878837
+      }
+    },
+    "tree_source": {
+      "tip_count": 4586,
+      "unique_binomials": 4586,
+      "duplicate_binomials": 0,
+      "zero_nonroot_edges": 0,
+      "nonroot_edges": 9170,
+      "branch_length_range": [
+        0.161252,
+        96.089284
+      ],
+      "root_to_tip_range": [
+        119.999992,
+        120.00000200000001
+      ],
+      "tips_with_recognized_family_suffix": 4586,
+      "record_id": 20525240,
+      "metadata_sha256": "102f5171dd0b42c3a44eb6577ee42df9660561cc5a65fc23c253229c8687c1e0",
+      "member": "data/BEE_mat7_fulltree_tplo35_sf20lp.nwk",
+      "member_sha256": "7bd21fe796209e9108baf989ff3bc9f05d127aa64e67bbf8255ade93b0c74525",
+      "member_bytes": 262511,
+      "member_crc32": 249145012,
+      "archive_declared_md5": "md5:4bfd250a66d21c791d0a55db08b5ada6",
+      "source_tree_doi": "10.5061/dryad.80gb5mkw1",
+      "source_copy_doi": "10.5281/zenodo.20525239"
+    },
+    "geographic_support": {
+      "unique_region_centres": 3839,
+      "multiple_region_codes": 6,
+      "no_region_match": 1223,
+      "source_grid_crs": "EPSG:3035",
+      "admitted_bee_cells": 5068,
+      "regions_with_assigned_bee_cells": 26,
+      "regions_with_minimum_bee_cells": 24,
+      "common_regions": 24,
+      "common_region_cell_counts_sorted": [
+        10,
+        12,
+        14,
+        40,
+        43,
+        51,
+        52,
+        54,
+        67,
+        74,
+        78,
+        100,
+        138,
+        139,
+        143,
+        144,
+        195,
+        229,
+        244,
+        289,
+        315,
+        366,
+        381,
+        652
+      ],
+      "cells_in_common_regions": 3830
+    },
+    "geometry": {
+      "source": {
+        "sha256": "c172bcf6aba20e19477adc60aebf0023068f0175dca8480f0760b090dcf64840",
+        "expected_sha256": null,
+        "bytes": 1846370,
+        "git_blob": "91104e5159e31f88154833a51d3b0d1c9271083f"
+      },
+      "valid_features": 350,
+      "invalid_features_excluded": 19
+    },
+    "climate_source": {
+      "version_id": "229629",
+      "archive_bytes": 101473780,
+      "verified_member_sha256": {
+        "Aggregated_Data.csv": "13db98622515f3db172cf429682f307ce6f7170916d2759f65131932feac8bb2",
+        "Diversity_Env_All.csv": "9c74b779bd11423494583417a17f86b2bb0d058bed41eb409d7dca8e4538d170",
+        "Grid.dbf": "780c3512665737a621720b7ac08c6b8d0b2d8b462fcc7c8f0f064ca8ebca8d6c",
+        "Grid.prj": "da5ba59a3aab0d7f6ee209750f35a3642f308afee1f6313cee3707ef7a62c18b",
+        "Grid.shp": "19a15db3c50fa41e86dd34d40bea8f27dd477595a912bfd1cd25fc8318028f83",
+        "Grid.shx": "63ac00af0d9e8b8bbf3f7c9a98813738ce969c06cf5009760ce4b2af2513e3de"
+      },
+      "extra_pin_source": "publisher file-list job 143391433125, run 46861425048"
+    },
+    "source_pins_replayed": true,
+    "donor_support": {
+      "validation": {
+        "source_link_rows": 391967,
+        "distinct_component_bee_plant_links": 4438,
+        "bee_species": 331,
+        "plant_species": 221,
+        "donor_groups": 15
+      },
+      "strict": {
+        "source_link_rows": 388436,
+        "distinct_component_bee_plant_links": 3798,
+        "bee_species": 313,
+        "plant_species": 211,
+        "donor_groups": 13
+      }
+    },
+    "flora_source": "NHM tube-documented WCVP native pools, equal region weights; not entire flora or actual available hosts",
+    "common_regions": 24,
+    "minimum_recorded_and_unrecorded_other_regions": 2,
+    "heldout_focal_region_from_flora": true,
+    "flora_excess": "squared distance of mean square-root regional relative species lists minus exact expectation of random regional flora-label assignment",
+    "same_pair_rows_across_models": true,
+    "patristic_covariate_not_phylogenetic_residual_covariance": true,
+    "no_causal_mediation_or_prospective_prediction_claim": true,
+    "raw_rows_exported": false
+  }
+}
