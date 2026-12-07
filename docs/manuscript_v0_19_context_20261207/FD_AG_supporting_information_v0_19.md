@@ -1,6 +1,6 @@
-# Supporting information for FD × Adaptive-gain v0.18
+# Supporting information for FD × Adaptive-gain v0.19 (source-only author review)
 
-6 December 2026. Complete saved aggregate results and inherited evidence boundaries. Values are extracted from the successful receipts; no model, resampling procedure, network reconstruction or workflow is executed by this document builder.
+7 December 2026. Complete saved aggregate results and inherited evidence boundaries. Sections S1–S14 preserve the inherited evidence; S15–S16 are subsequent saved-aggregate-only contextual and record-partition extensions. The reviewed v0.18 Word/PDF do not include these extensions. Values are extracted from the successful receipts; no model, resampling procedure, network reconstruction or workflow is executed by this document builder.
 
 ## S1. Reading the sensitivity tables
 
@@ -646,5 +646,7 @@ Both exactly-one and both-candidate joint-minus-morphology contrasts had positiv
 The primary original-cohort **joint-minus-individual** remote difference, a comparator from the same source, partitions +2.2575 points into +1.9491 points (exactly one) and +0.3083 points (both); its validation spatial-block deletion ranges for D cross zero. PR131's fixed-hit/donor-record-vector comparisons use a separate all-bee population and changed individual training score; their small and nonrobust conditioned increments remain limiting results, not biological validation of dual-link coverage or evidence of causal attenuation.
 
 **Optional structural identity, not compensation.** If one of two *frozen recorded* candidate link rosters is removed with probability 1/2 without any ecological adjustment, expected remaining coverage of U is D + S/2 = (R+D)/2: 9.6253% for morphology and 13.1743% for joint selection, a descriptive +3.5490-point difference. This is a re-expression of saved links, not observed removal, induced rewiring, ecological rescue, temporal insurance, species extinction or measured maintenance of function.
+
+**Figure S5. Exactly-one and dual-candidate recorded coverage in eight PR127 specifications.** Joint-minus-morphology differences for the same donor-resource plant identities U are partitioned into links recorded for exactly one selected candidate (blue) or both candidates (orange). Bars sum to the recorded donor-link union contrast. Validation/strict scope, anchor-family-count matching and equal-anchor/inverse-recurrence weighting define the eight overlapping sensitivity specifications, not independent replications. Whiskers display provenance-component deletion extrema (dual-candidate) or conservative envelopes from separately stored extrema (exactly-one); see Table S12 for the original block ranges. These records do not demonstrate functional compensation or effective pollination.
 
 The [full 32 archived rule means](data/s16_remote_single_double_means_32.csv) and [24 pairwise contrasts including conservative bounds](data/s16_remote_single_double_contrasts_24.csv) permit all calculations to be audited. [Figure S5](figures/figS5_remote_single_double.svg) shows the eight joint-minus-morphology components. The original PR127 +4.3558-point links-absent-from-projection term remains a *different partition* of the same remote outcome and must not be added to this +6.0364-point union total.

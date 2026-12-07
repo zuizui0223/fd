@@ -10,7 +10,7 @@
 
 The main biological result remains local −1.95 pp, remote +6.04 pp under different F/U denominators, not a causal scale effect. The new diagnostic results add evidence that trait morphology does not exhaust recorded resource overlap, and that recorded donor repertoires and regional plant composition are associated with local overlap after conditioning. Primary combination-specific improvement in PR123 is unsupported; PR124 is a numerical sensitivity from a workflow that failed after the calculation. Do not reclassify that run as success. Source and cohort overlap preclude independent replication or functional-compensation claims.
 
-Whitespace source counts 7554 → 7537; rendered visible-word count and all-page proof remain unverified. No claim of the 7,500-word final limit being satisfied until rendered. The frozen primary 24 configurations, 2,080 rows, eight vector figures and original v0.18 document files are unchanged. The separate adaptive-gain mathematical paper and island A/B remain untouched. Author-led approval, exact source references and release conditions remain required.
+Whitespace source counts 7554 → 7537 for the initial v0.19 contextual update and **7574** after the additional saved-aggregate S16 partition; rendered visible-word count and all-page proof remain unverified. No claim of the 7,500-word final limit being satisfied until rendered. The frozen primary 24 configurations, 2,080 rows, eight vector figures and original v0.18 document files are unchanged. The separate adaptive-gain mathematical paper and island A/B remain untouched. Author-led approval, exact source references and release conditions remain required.
 
 ## 7 December 2026: S16 partition, source-only v0.19 update
 
