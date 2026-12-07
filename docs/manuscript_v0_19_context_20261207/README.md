@@ -45,3 +45,7 @@ This ledger is navigation and author discussion only, not a new manuscript versi
 - Next: synchronize a separate v0.19 main/SI Word/PDF render and Fig S5 with exact source, verify source and numerical identity (24 configurations, 2,080 original rows; S15/S16 and adverse outcomes retained), inspect all pages and verify actual journal-count convention. Keep v0.18 immutable. Author decision on length, rights, references, companion disclosure and reviewer-access package remains open. No empirical rerun requested.
 
 No new empirical inputs, data transfer, source permission, workflow changes, merge, or submission were made for this ledger.
+
+## 7 December — v0.20 full author revision (text only)
+
+[Complete v0.20 manuscript candidate](FD_AG_manuscript_v0_20_AUTHOR_REVISED_20261207.md) retains v0.19 Methods/Results and the existing reference and figure-legend text exactly. Its revised abstract foregrounds the S16 exactly-one versus both-candidate partition; the Discussion distinguishes collective coverage, duplicate coverage, candidate recording and functional compensation. The existing [v0.19 SI](FD_AG_supporting_information_v0_19.md) remains the companion source. Original v0.19 and the rendered v0.18 package are unchanged. This candidate needs a separate synchronized author-review rendering and proof, not an empirical rerun. No word-limit, rights or submission approval is asserted.
