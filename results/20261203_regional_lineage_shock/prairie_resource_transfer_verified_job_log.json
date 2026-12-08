@@ -1,0 +1,191 @@
+{
+  "run": 47982385463,
+  "job": 147194540480,
+  "head": "60c80520db95dbb09194ff2f3a23ebcf1170b505",
+  "artifact_id": 16133536546,
+  "artifact_digest_reported": "sha256:a64706426641a8250172d92e17d9e4abaeeb56068a542c53e89882b6468a3fe6",
+  "receipt_source": "structured successful job log; archive bytes not independently checked",
+  "result": {
+    "scope": "New independently surveyed prairie case, same-round held-site conditional resource use. Not causal treatment effect or pollination function.",
+    "pins": {
+      "doi": "10.5061/dryad.zpc866tg0",
+      "version_id": "276684",
+      "version_number": 4,
+      "published_date": "2024-02-01",
+      "metadata_sha256": "a07c8b9307eb6cb96288df527ba890bbf96ab64a64ce79f054b96c0e7b3a7fe6",
+      "version_metadata_sha256": "3416582961138f5da5484e663be6c460b44ed64c904b74693c5c67d972907265",
+      "files_metadata_sha256": "6e9fbfb8c61c0609909d06bd09ff941ee96f2c5771b741839040da132885f5f8",
+      "license": "https://spdx.org/licenses/CC0-1.0.html",
+      "archive_sha256": "25507be6f9455e80cca9ec7919e8b32772d5f7faf9ccf49b38d0fadbd8f01c58",
+      "archive_bytes": 456617,
+      "selected_members": {
+        "CLE_floral.csv": {
+          "bytes": 117986,
+          "sha256": "0f6ac75f0311a49eec28ab62430a6a1e32f6dae6f051af3a5286ab380fc04320",
+          "publisher_digest": "0f6ac75f0311a49eec28ab62430a6a1e32f6dae6f051af3a5286ab380fc04320",
+          "publisher_digest_type": "sha-256"
+        },
+        "CLE_pollinator.csv": {
+          "bytes": 285919,
+          "sha256": "38b76aca0372ece4bc84d3c3ac5a6eef58bf9bd6f67053447462490b8c2dd3b6",
+          "publisher_digest": "38b76aca0372ece4bc84d3c3ac5a6eef58bf9bd6f67053447462490b8c2dd3b6",
+          "publisher_digest_type": "sha-256"
+        },
+        "CLE_summarized.csv": {
+          "bytes": 4827,
+          "sha256": "780f0a12755bf56d10d1b193a25b891298df1f588bbe01f3be97fa9abb0e762e",
+          "publisher_digest": "780f0a12755bf56d10d1b193a25b891298df1f588bbe01f3be97fa9abb0e762e",
+          "publisher_digest_type": "sha-256"
+        },
+        "README.md": {
+          "bytes": 11422,
+          "sha256": "7fc1e13acaec878a93c1eb2a7a4da2c9035e5f4d645b1101e7b18532f314e109",
+          "publisher_digest": "7fc1e13acaec878a93c1eb2a7a4da2c9035e5f4d645b1101e7b18532f314e109",
+          "publisher_digest_type": "sha-256"
+        }
+      }
+    },
+    "schemas": {
+      "CLE_floral.csv": {
+        "rows": 1528,
+        "headers": [
+          "sampling_round",
+          "collector",
+          "time",
+          "date",
+          "site",
+          "transect",
+          "flower_sp",
+          "number_plants",
+          "avg_1",
+          "avg_2",
+          "avg_3",
+          "avg_4",
+          "avg_5",
+          "avg_6",
+          "avg_7",
+          "avg_8",
+          "avg_9",
+          "avg_10",
+          "avg_flowers",
+          "floral_abundance"
+        ],
+        "nonempty": {
+          "sampling_round": 1528,
+          "collector": 1528,
+          "time": 1485,
+          "date": 1528,
+          "site": 1528,
+          "transect": 1528,
+          "flower_sp": 1528,
+          "number_plants": 1528,
+          "avg_1": 1528,
+          "avg_2": 1181,
+          "avg_3": 1041,
+          "avg_4": 947,
+          "avg_5": 861,
+          "avg_6": 804,
+          "avg_7": 756,
+          "avg_8": 702,
+          "avg_9": 653,
+          "avg_10": 606,
+          "avg_flowers": 1528,
+          "floral_abundance": 1528
+        }
+      },
+      "CLE_pollinator.csv": {
+        "rows": 2678,
+        "headers": [
+          "sampling_round",
+          "researcher",
+          "date",
+          "start_time",
+          "temperature",
+          "wind_max",
+          "wind_avg",
+          "cloud_cover",
+          "site",
+          "transect",
+          "am_pm",
+          "flower_sp",
+          "unique_ID",
+          "pollinator",
+          "pollinator_order"
+        ],
+        "nonempty": {
+          "sampling_round": 2678,
+          "researcher": 2678,
+          "date": 2678,
+          "start_time": 507,
+          "temperature": 498,
+          "wind_max": 505,
+          "wind_avg": 505,
+          "cloud_cover": 450,
+          "site": 2678,
+          "transect": 2678,
+          "am_pm": 2669,
+          "flower_sp": 2678,
+          "unique_ID": 2678,
+          "pollinator": 2678,
+          "pollinator_order": 2678
+        }
+      },
+      "CLE_summarized.csv": {
+        "rows": 48,
+        "headers": [
+          "site",
+          "transect",
+          "prey_capture",
+          "spider_abundance",
+          "floral_abundance",
+          "floral_richness",
+          "prey_capture_rate",
+          "number_interactions",
+          "connectance",
+          "nestedness",
+          "H2",
+          "niche_overlap",
+          "diversity",
+          "source",
+          "source_diversity"
+        ],
+        "nonempty": {
+          "site": 48,
+          "transect": 48,
+          "prey_capture": 48,
+          "spider_abundance": 48,
+          "floral_abundance": 48,
+          "floral_richness": 48,
+          "prey_capture_rate": 43,
+          "number_interactions": 48,
+          "connectance": 48,
+          "nestedness": 48,
+          "H2": 48,
+          "niche_overlap": 48,
+          "diversity": 48,
+          "source": 48,
+          "source_diversity": 48
+        }
+      }
+    },
+    "audit": {
+      "status": "context_or_summary_key_unresolved",
+      "flower_rows": 1528,
+      "visit_rows": 2678,
+      "summary_rows": 48,
+      "invalid_flower_context_rows": 31,
+      "invalid_visit_context_rows": 1,
+      "flower_contexts": 143,
+      "visit_contexts": 164,
+      "shared_exact_date_contexts": 85,
+      "shared_site_round_transect_ignoring_date_census_only": 140,
+      "summary_site_transect_keys": 48,
+      "summary_sites": 12,
+      "summary_ambiguous_rows": 0,
+      "order_counts": {
+        "Hymenoptera": 1895,
+        "Diptera": 783
+      }
+    }
+  }
+}
