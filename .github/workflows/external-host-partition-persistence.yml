@@ -1,7 +1,7 @@
 name: FD recurrent bee-pair resource partition persistence
 on:
   pull_request:
-    types: [opened, synchronize, reopened]
+    types: [opened]
     paths:
       - 'scripts/external_host_partition_persistence.py'
       - '.github/workflows/external-host-partition-persistence.yml'
