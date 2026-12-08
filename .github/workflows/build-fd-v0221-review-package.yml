@@ -1,0 +1,52 @@
+name: FD v0.22.1 editorial review package
+on:
+  pull_request:
+    types: [opened]
+    paths:
+      - 'docs/manuscript_v0_22_submission_20261208/tools/build_v0221_review.py'
+      - '.github/workflows/build-fd-v0221-review-package.yml'
+permissions:
+  contents: read
+jobs:
+  render:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.head.ref == 'docs/fd-v0221-review-package-20261208'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install editorial tools
+        run: |
+          sudo apt-get update -qq
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends libreoffice-writer pandoc inkscape fonts-liberation
+          python -m pip install python-docx pymupdf
+      - name: Render pinned editorial candidate without any fitting
+        run: |
+          python docs/manuscript_v0_22_submission_20261208/tools/build_v0221_review.py --out "$RUNNER_TEMP/fd-review" --qa "$RUNNER_TEMP/fd-qa"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fd-v0221-page-qa
+          path: ${{ runner.temp }}/fd-qa
+          if-no-files-found: warn
+          retention-days: 14
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fd-v0221-review-candidate
+          path: ${{ runner.temp }}/fd-review/FD_V0221_REVIEW_CANDIDATE.zip
+          if-no-files-found: warn
+          retention-days: 30
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fd-v0221-author-only
+          path: ${{ runner.temp }}/fd-review/FD_V0221_AUTHOR_ONLY.zip
+          if-no-files-found: warn
+          retention-days: 30
