@@ -197,7 +197,14 @@ def self_test():
     # Distinct realized target margins do not pool, even at equal total degree.
     d={"local":{"b":frozenset([1,2]),"c":frozenset([1,2]),"d":frozenset([1,9])}}
     z=evaluate("a",["b","c","d"],t,f,[(d,t["a"])])
-    assert all(not z[m] for m in MODES)
+    for mode in MODES:
+        # The mixed-margin pairs (b,d) and (c,d) still share a stratum;
+        # (b,c) is a singleton in a different stratum and is excluded.
+        assert len(z[mode])==1
+        v,n,info=z[mode][0]
+        assert n==2 and np.allclose(v[0],v[1])
+        assert np.allclose(v[:,3],.75) and np.allclose(v[:,4],.5)
+        assert np.allclose(v[:,5],.25) and np.allclose(info,np.zeros(5))
     print("FD_TARGET_HIT_CONDITIONAL_SELF_TEST_PASS",flush=True)
 
 def main():
