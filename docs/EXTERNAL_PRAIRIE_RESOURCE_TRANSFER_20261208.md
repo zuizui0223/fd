@@ -15,3 +15,21 @@ Supply has two fixed proxies: published estimated open flowers (number_plants ×
 ## Frozen prediction and support
 
 Reuse existing PR149 target constructor and regularized multinomial fitting functions, not its main or empirical runs. Each target is a recurring species in a transect-date, trained on other entire sites in the same source sampling round. Exclude all transects of held site. At least five recorded survey-matched visits in each candidate taxon-context; target U from positive survey labels intersect training survey label union, retain at least two distinct other sites with two common positive survey labels and >=5 matching visits, final U >=3 labels and >=5 test visits on U. Fit only after each panel meets the unchanged species-level case-study support gates: >=30 targets, >=10 sites, >=10 taxa, >=3 genera, >=3 periods. Compare uniform, survey supply-only, species-specific conditional identity-only, identity plus log supply offset, fixed ridge .01, same optimizer/weights and leave-site prediction scoring as PR149. No tuning, no treatment-specific post hoc result. Weights site-balanced and taxon-balanced, deletion ranges of frozen predictions (not confidence intervals). Primary directional case support requires positive identity-minus-identity+supply log loss in both weights and positive leave-site ranges; flowering-individual sensitivity and all-visitor results retained regardless. All four panels released only when their own prespecified gates pass; failed panels unestimated, no threshold rescue. No prior successful empirical rerun, no independent-population inference, causal preference, species-loss compensation or effective pollination. Opening-only workflow prevents receipt commit replay. If unsupported, report source census, freeze the existing manuscript and do not substitute another dataset in this pass.
+
+## Verified outcome — 8 December 2026
+
+[Run 47982385463](https://github.com/zuizui0223/fd/actions/runs/47982385463), job 147194540480, at `60c80520db95dbb09194ff2f3a23ebcf1170b505`, completed successfully at the workflow level. All four selected publisher SHA256 checks passed for exact dated Dryad version 276684; ownership and synthetic tests passed. The frozen context gate withheld biological estimation before the transect-count reconciliation, name admission, target construction or any model fit.
+
+| Census | Value |
+|---|---:|
+| Deposited flower rows | 1,528 |
+| Deposited interaction rows | 2,678 |
+| Hymenoptera / Diptera order-labelled rows | 1,895 / 783 |
+| Published summary rows, site-transect keys / sites | 48 / 12 |
+| Invalid flower context rows | 31 |
+| Invalid visit context rows | 1 |
+| Flower / visit contexts among valid keys | 143 / 164 |
+| Exact shared round-date-site-transect contexts | 85 |
+| Shared round-site-transect keys ignoring date (census only) | 140 |
+
+No ambiguous summary rows. The released audit does not distinguish invalid date syntax/range from round or transect validity and does not verify why 164 visit contexts exceed the nominal 144 transect-round combinations. The 140 coarse keys and 85 exact keys are different grains, not a denominator for calculating a failed-join rate. No forced matching by round alone, calendar adjustment or biological reinterpretation. Neither contemporaneous availability nor the author's interaction-total reconciliation has yet been certified. All four planned prediction panels remain **unestimated**, not zero or nonsignificant effects. This is a source/context validation failure rather than biological evidence against supply dependence. Per the registered stopping rule, retain the exact gate and do not substitute another source in this pass. [Structured receipt](../results/20261203_regional_lineage_shock/prairie_resource_transfer_verified_job_log.json); GitHub artifact digest is reported, archive bytes not independently checked. No prior successful empirical run replayed. No manuscript or main modification.
