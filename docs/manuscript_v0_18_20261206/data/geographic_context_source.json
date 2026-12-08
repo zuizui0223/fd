@@ -1,0 +1,514 @@
+{
+  "schema": "integrated geographic complementarity figure data v1",
+  "single": [
+    {
+      "name": "Bees",
+      "focals": 35,
+      "targets": 10054,
+      "same": 0.4157130194644671,
+      "mixed": 0.46712189249190084,
+      "gain": 0.0514088730274338,
+      "positive": 32,
+      "range": [
+        0.048754987576282396,
+        0.053313518561671436
+      ],
+      "source": {
+        "run": 47025419567,
+        "job": 143976999278,
+        "blob": "c2c93d31566968bf802ff589c1b8a5ed506f17d6",
+        "url": "https://github.com/zuizui0223/fd/blob/b2cb6536d1b9c57c9d7cfc8b0cbad944b1ff7fca/results/20261203_regional_lineage_shock/matched_geographic_backup_verified_job_log.json"
+      }
+    },
+    {
+      "name": "Native plants",
+      "focals": 173,
+      "targets": 22437,
+      "same": 0.3339165156217732,
+      "mixed": 0.35093870003690797,
+      "gain": 0.017022184415134704,
+      "positive": 101,
+      "range": [
+        0.015610533436831438,
+        0.018447026157304643
+      ],
+      "source": {
+        "run": 47025414087,
+        "job": 143976981848,
+        "blob": "ce234bc234d0b8dc2371237ffb3f114be0711b1f",
+        "url": "https://github.com/zuizui0223/adaptive-gain/blob/9ee393aea85e6f1112d50fd9d7c12f6608929bb0/results/20261203_regional_lineage_shock/matched_geographic_backup_verified_job_log.json"
+      }
+    },
+    {
+      "name": "Host candidates",
+      "focals": 55,
+      "targets": 4091,
+      "same": 0.38000393424716666,
+      "mixed": 0.4316845116342911,
+      "gain": 0.05168057738712439,
+      "positive": 42,
+      "range": [
+        0.04577034116589829,
+        0.05646478561034273
+      ],
+      "source": {
+        "run": 47025414087,
+        "job": 143976981848,
+        "blob": "ce234bc234d0b8dc2371237ffb3f114be0711b1f",
+        "url": "https://github.com/zuizui0223/adaptive-gain/blob/9ee393aea85e6f1112d50fd9d7c12f6608929bb0/results/20261203_regional_lineage_shock/matched_geographic_backup_verified_job_log.json"
+      }
+    }
+  ],
+  "portfolios": [
+    {
+      "name": "Bees",
+      "focals": 34,
+      "targets": 447,
+      "same": 0.561440494483205,
+      "mixed": 0.6469325904220034,
+      "gain": 0.0854920959387983,
+      "marginal": 0.05389538252565689,
+      "covariance": 0.03159671341314141,
+      "positive": 33,
+      "covpositive": 31,
+      "range": [
+        0.08144418453699909,
+        0.08876530944650783
+      ],
+      "covrange": [
+        0.028966231583226264,
+        0.03303336403783194
+      ],
+      "source": {
+        "run": 47201361275,
+        "job": 144593590464,
+        "blob": "017308030135adede381cf161ba6ac689ba4cdc1",
+        "url": "https://github.com/zuizui0223/fd/blob/b2cb6536d1b9c57c9d7cfc8b0cbad944b1ff7fca/results/20261203_regional_lineage_shock/pair_covariance_verified_job_log.json"
+      }
+    },
+    {
+      "name": "Native plants",
+      "focals": 31,
+      "targets": 324,
+      "same": 0.2772974106477856,
+      "mixed": 0.3182009310731113,
+      "gain": 0.04090352042532567,
+      "marginal": 0.02891635966549243,
+      "covariance": 0.011987160759833242,
+      "positive": 27,
+      "covpositive": 25,
+      "range": [
+        0.03615433782895325,
+        0.043673496679362094
+      ],
+      "covrange": [
+        0.008526738340149737,
+        0.013110250201386765
+      ],
+      "source": {
+        "run": 47201351703,
+        "job": 144593554259,
+        "blob": "fd8e1f9f449ea8fc965087adfb3f162802dc56c0",
+        "url": "https://github.com/zuizui0223/adaptive-gain/blob/9ee393aea85e6f1112d50fd9d7c12f6608929bb0/results/20261203_regional_lineage_shock/pair_covariance_verified_job_log.json"
+      }
+    }
+  ],
+  "equalRate": {
+    "bee": {
+      "focal_units": 22,
+      "retained_targets": 214,
+      "status": "descriptive",
+      "means": {
+        "same_coverage": 0.5320385089606373,
+        "mixed_coverage": 0.5466864949281734,
+        "mixed_minus_same": 0.014647985967536139,
+        "anchor_absence": 0.6224521543210472,
+        "second_absence": 0.6337237466445204,
+        "matched_anchors": 1.4527384630255444
+      },
+      "mixed_minus_same_positive_focals": 18,
+      "mixed_minus_same_leave_focal_range": [
+        0.012468524981863257,
+        0.018784662548000822
+      ],
+      "source": {
+        "run": 47201361275,
+        "job": 144593590464,
+        "blob": "017308030135adede381cf161ba6ac689ba4cdc1",
+        "url": "https://github.com/zuizui0223/fd/blob/b2cb6536d1b9c57c9d7cfc8b0cbad944b1ff7fca/results/20261203_regional_lineage_shock/pair_covariance_verified_job_log.json"
+      }
+    },
+    "plant": {
+      "focal_units": 28,
+      "retained_targets": 296,
+      "status": "insufficient_support",
+      "source": {
+        "run": 47201351703,
+        "job": 144593554259,
+        "blob": "fd8e1f9f449ea8fc965087adfb3f162802dc56c0",
+        "url": "https://github.com/zuizui0223/adaptive-gain/blob/9ee393aea85e6f1112d50fd9d7c12f6608929bb0/results/20261203_regional_lineage_shock/pair_covariance_verified_job_log.json"
+      }
+    },
+    "candidate": {
+      "focal_units": 0,
+      "retained_targets": 0,
+      "status": "insufficient_support",
+      "source": {
+        "run": 47201351703,
+        "job": 144593554259,
+        "blob": "fd8e1f9f449ea8fc965087adfb3f162802dc56c0",
+        "url": "https://github.com/zuizui0223/adaptive-gain/blob/9ee393aea85e6f1112d50fd9d7c12f6608929bb0/results/20261203_regional_lineage_shock/pair_covariance_verified_job_log.json"
+      }
+    }
+  },
+  "specificity": {
+    "bee": {
+      "focals": 17,
+      "targets": 1509,
+      "near": 0.0025663250519767874,
+      "far": 0.05885353609488512,
+      "difference": -0.05628721104290831,
+      "nearRange": [
+        -0.009376454235449267,
+        0.013396363224868193
+      ],
+      "farRange": [
+        0.05067503235334069,
+        0.06950236821192654
+      ],
+      "differenceRange": [
+        -0.06334051526844363,
+        -0.04100555855848692
+      ],
+      "source": {
+        "run": 47198270150,
+        "job": 144582402756,
+        "blob": "be38aaa79df0eff5a2815a8cb17d476922ad3465",
+        "url": "https://github.com/zuizui0223/fd/blob/b2cb6536d1b9c57c9d7cfc8b0cbad944b1ff7fca/results/20261203_regional_lineage_shock/backup_trait_specificity_verified_job_log.json"
+      }
+    },
+    "plant": {
+      "parent_pairs": 3747,
+      "sampled_targets": 113424,
+      "matched_targets": 2215,
+      "pairs_with_min_targets": 173,
+      "focal_units": 19,
+      "retained_pairs": 147,
+      "retained_matched_targets": 1289,
+      "status": "insufficient_support",
+      "source": {
+        "run": 47198277992,
+        "job": 144582428667,
+        "blob": "9606a509b7bf3a55c748eff6c7477b08f7899a07",
+        "url": "https://github.com/zuizui0223/adaptive-gain/blob/9ee393aea85e6f1112d50fd9d7c12f6608929bb0/results/20261203_regional_lineage_shock/backup_trait_specificity_verified_job_log.json"
+      }
+    },
+    "candidate": {
+      "parent_pairs": 1826,
+      "sampled_targets": 49308,
+      "matched_targets": 11,
+      "pairs_with_min_targets": 0,
+      "focal_units": 0,
+      "retained_pairs": 0,
+      "retained_matched_targets": 0,
+      "status": "insufficient_support",
+      "source": {
+        "run": 47198277992,
+        "job": 144582428667,
+        "blob": "9606a509b7bf3a55c748eff6c7477b08f7899a07",
+        "url": "https://github.com/zuizui0223/adaptive-gain/blob/9ee393aea85e6f1112d50fd9d7c12f6608929bb0/results/20261203_regional_lineage_shock/backup_trait_specificity_verified_job_log.json"
+      }
+    }
+  },
+  "maskedRegion": {
+    "bee": {
+      "regions": 35,
+      "focals": 4,
+      "min_focals": 12,
+      "focal_fold_units": 5,
+      "qualifying_folds": 0,
+      "min_qualifying_folds": 3,
+      "retained_targets": 26,
+      "status": "insufficient_support",
+      "source": {
+        "run": 47242875348,
+        "job": 144737723091,
+        "url": "https://github.com/zuizui0223/fd/actions/runs/47242875348",
+        "head": "afb7fe337708bfed0b03920403face2a9e55cba4"
+      }
+    },
+    "plant": {
+      "regions": 318,
+      "focals": 17,
+      "min_focals": 30,
+      "focal_fold_units": 59,
+      "qualifying_folds": 5,
+      "min_qualifying_folds": 3,
+      "retained_targets": 564,
+      "status": "insufficient_support",
+      "source": {
+        "run": 47243220190,
+        "job": 144738967132,
+        "url": "https://github.com/zuizui0223/adaptive-gain/blob/ec9638b45d3ad159e624d0c098ea1e511e1c3a06/results/20261203_regional_lineage_shock/masked_region_portfolio_verified_job_log.json",
+        "blob": "db25d58a137ef14c63cfa04bb9850aef06b21d2a",
+        "head": "ec9638b45d3ad159e624d0c098ea1e511e1c3a06"
+      }
+    }
+  },
+  "host": {
+    "source": {
+      "conditional": {
+        "run": 47302382955,
+        "job": 144936889180,
+        "head": "3f06bbc4144e4b902a503c449980625fcb7da72d",
+        "receipt": "results/20261203_regional_lineage_shock/host_conditional_covariance_verified_job_log.json"
+      },
+      "local": {
+        "run": 47290156958,
+        "job": 144896346395,
+        "head": "9134fdeed9c1e75880c65bb09353c03523723333",
+        "receipt": "results/20261203_regional_lineage_shock/local_host_covariance_verified_job_log.json"
+      }
+    },
+    "support": {
+      "cells": 218,
+      "studies": 24,
+      "groups": 13,
+      "plants": 109,
+      "plant_genera": 78,
+      "visitor_species": 176,
+      "visitor_genera": 29,
+      "unique_pairs": 2023,
+      "pair_rows": 4634,
+      "same_genus_pair_rows": 1228,
+      "same_family_pair_rows": 2248,
+      "site_year_windows": 591
+    },
+    "coefficients": [
+      {
+        "label": "Original weights",
+        "geo": 0.014916601470524777,
+        "local": 0.2546708157406816,
+        "geoRange": [
+          -0.12862864320203912,
+          0.13873317519588635
+        ],
+        "localRange": [
+          0.16029541463749558,
+          0.32037230010655043
+        ]
+      },
+      {
+        "label": "Recurrence downweight",
+        "geo": 0.08888819987554542,
+        "local": 0.29910942052239103,
+        "geoRange": [
+          -0.07163051040644854,
+          0.1946475007597749
+        ],
+        "localRange": [
+          0.2118409306196361,
+          0.3461072757525388
+        ]
+      },
+      {
+        "label": "Discovery-linked excluded",
+        "geo": -0.011806688206195046,
+        "local": 0.2536456603405216,
+        "geoRange": [
+          -0.1864752365085173,
+          0.13248662137074885
+        ],
+        "localRange": [
+          0.1526127490695233,
+          0.31654287234728234
+        ]
+      },
+      {
+        "label": "Both sensitivities",
+        "geo": 0.05560073509152263,
+        "local": 0.30790852512364886,
+        "geoRange": [
+          -0.13995681286483053,
+          0.17925753205399905
+        ],
+        "localRange": [
+          0.20161886129341167,
+          0.35145582461777886
+        ]
+      }
+    ],
+    "decompositions": [
+      {
+        "label": "Original weights",
+        "mode": "background_only",
+        "observed": 0.2546708157406816,
+        "expected": 0.17187083208117743,
+        "residual": 0.08279998365950426,
+        "residualRange": [
+          0.015216626940861833,
+          0.16354138886588757
+        ],
+        "observedCoverage": 0.5772890650794538,
+        "referenceCoverage": 0.5974565091045984,
+        "coverageResidual": -0.02016744402514393
+      },
+      {
+        "label": "Original weights",
+        "mode": "background_and_other_bee_richness",
+        "observed": 0.2546708157406816,
+        "expected": 0.20057253588480944,
+        "residual": 0.05409827985587221,
+        "residualRange": [
+          -0.01831505507870464,
+          0.12488556228116118
+        ],
+        "observedCoverage": 0.5772890650794538,
+        "referenceCoverage": 0.5942149191121827,
+        "coverageResidual": -0.016925854032728654
+      },
+      {
+        "label": "Recurrence downweight",
+        "mode": "background_only",
+        "observed": 0.29910942052239103,
+        "expected": 0.16778894616384296,
+        "residual": 0.13132047435854782,
+        "residualRange": [
+          0.046737356634441556,
+          0.19060330985169324
+        ],
+        "observedCoverage": 0.5613217069612786,
+        "referenceCoverage": 0.5809884885108241,
+        "coverageResidual": -0.019666781549545716
+      },
+      {
+        "label": "Recurrence downweight",
+        "mode": "background_and_other_bee_richness",
+        "observed": 0.29910942052239103,
+        "expected": 0.1840134695610111,
+        "residual": 0.11509595096138014,
+        "residualRange": [
+          0.025710182148289795,
+          0.16454221509401623
+        ],
+        "observedCoverage": 0.5613217069612786,
+        "referenceCoverage": 0.5785256429593769,
+        "coverageResidual": -0.017203935998098194
+      },
+      {
+        "label": "Discovery-linked excluded",
+        "mode": "background_only",
+        "observed": 0.2536456603405216,
+        "expected": 0.1767643112855764,
+        "residual": 0.07688134905494552,
+        "residualRange": [
+          0.00517894954379512,
+          0.1692028528536273
+        ],
+        "observedCoverage": 0.5994035790478769,
+        "referenceCoverage": 0.6215251937295573,
+        "coverageResidual": -0.022121614681679756
+      },
+      {
+        "label": "Discovery-linked excluded",
+        "mode": "background_and_other_bee_richness",
+        "observed": 0.2536456603405216,
+        "expected": 0.2027073179670852,
+        "residual": 0.05093834237343672,
+        "residualRange": [
+          -0.027121077771819088,
+          0.13114288833492077
+        ],
+        "observedCoverage": 0.5994035790478769,
+        "referenceCoverage": 0.6178842224708652,
+        "coverageResidual": -0.018480643422987362
+      },
+      {
+        "label": "Both sensitivities",
+        "mode": "background_only",
+        "observed": 0.30790852512364886,
+        "expected": 0.17899354345697505,
+        "residual": 0.12891498166667412,
+        "residualRange": [
+          0.03948586229993712,
+          0.19823421947764852
+        ],
+        "observedCoverage": 0.5840836036513679,
+        "referenceCoverage": 0.605460643996819,
+        "coverageResidual": -0.021377040345450633
+      },
+      {
+        "label": "Both sensitivities",
+        "mode": "background_and_other_bee_richness",
+        "observed": 0.30790852512364886,
+        "expected": 0.1964582273781482,
+        "residual": 0.11145029774550086,
+        "residualRange": [
+          0.016166817181068088,
+          0.16805474956480262
+        ],
+        "observedCoverage": 0.5840836036513679,
+        "referenceCoverage": 0.6025082277662065,
+        "coverageResidual": -0.018424624114838195
+      }
+    ]
+  },
+  "hostRowMargin": {
+    "source": {
+      "run": 47307555530,
+      "job": 144954320576,
+      "head": "825da39aed24ded43ab07a45418b58e37d9f7aaf",
+      "receipt": "results/20261203_regional_lineage_shock/host_rowmargin_reference_verified_job_log.json"
+    },
+    "rows": [
+      {
+        "label": "Original weights",
+        "observed": 0.2546708157406816,
+        "expected": 0.28228129145362313,
+        "residual": -0.02761047571294151,
+        "range": [
+          -0.04954934326279796,
+          0.04743385036255326
+        ],
+        "cells": 218,
+        "pairs": 4634
+      },
+      {
+        "label": "Recurrence downweight",
+        "observed": 0.29910942052239103,
+        "expected": 0.28690582318074587,
+        "residual": 0.01220359734164486,
+        "range": [
+          -0.004255341771546283,
+          0.0595121428282918
+        ],
+        "cells": 218,
+        "pairs": 4634
+      },
+      {
+        "label": "Discovery-linked excluded",
+        "observed": 0.2536456603405216,
+        "expected": 0.2880864464990054,
+        "residual": -0.03444078615848404,
+        "range": [
+          -0.05640088513224404,
+          0.04663125200595557
+        ],
+        "cells": 166,
+        "pairs": 3947
+      },
+      {
+        "label": "Both sensitivities",
+        "observed": 0.30790852512364886,
+        "expected": 0.30149887679700244,
+        "residual": 0.006409648326646632,
+        "range": [
+          -0.011116808526023212,
+          0.05676471388100078
+        ],
+        "cells": 166,
+        "pairs": 3947
+      }
+    ]
+  }
+}

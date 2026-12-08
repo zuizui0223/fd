@@ -1,0 +1,623 @@
+{
+  "run": 47605178035,
+  "job": 145942045453,
+  "head": "6e4ab31e1987de4d5bec25a0ed2105229e4b2143",
+  "artifact_digest_reported": "adaae9623eca69e73088eeee2d476d8c5c15fb159dd7cfa89b4b12a7995d02e5",
+  "result": {
+    "parent_support": {
+      "webs": 598,
+      "groups": 15,
+      "studies": 33,
+      "species": 241,
+      "genera": 34,
+      "pairs": 11830,
+      "pair_rows": 63087
+    },
+    "source_pins": {
+      "archive_sha256": "b6e6b2c0b9f4c348e11185382d3f604610d1aad4181b0088b18a146f6180f782",
+      "dwc_taxon_core_bees_hoverflies.csv": {
+        "sha256": "17e487ecfe775858b786ca0e4e0e60529d5b7adfc670d18bde00d8f2ee193a2c",
+        "encoding": "utf-8-sig"
+      },
+      "dwc_mof_bees_hoverflies.csv": {
+        "sha256": "4c8f13913775483d458ed5e4f7946e6518873ed3b455a209b775bfa9c1cc310d",
+        "encoding": "cp1252"
+      },
+      "trait_metadata.csv": {
+        "sha256": "fae52c364472e36958e49864d509fb3e8c7828aee8b795ae6a4c7ce470292378",
+        "encoding": "utf-8-sig"
+      }
+    },
+    "network_pins": {
+      "Interaction_data.csv.gz": {
+        "sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+        "expected_sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+        "bytes": 2374060,
+        "git_blob": "6e639d4af81feee76eefa6804622f8b901c39feb"
+      },
+      "Metadata.csv": {
+        "sha256": "adb396f31e7e7e3257425872b92d56c1051ca05849c6228a39675a71364d4833",
+        "expected_sha256": null,
+        "bytes": 28483,
+        "git_blob": "f9708e2f2b142ab2437a8be9d16e33aaefdef0ed"
+      }
+    },
+    "bank": {
+      "links": 8735,
+      "species": 244,
+      "plants": 784,
+      "groups": 15
+    },
+    "panels": {
+      "validation": {
+        "False": {
+          "flow": {
+            "candidate_webs": 598,
+            "roster_members": 7626,
+            "donor_eligible_roster_members": 7267
+          },
+          "equal_anchor": {
+            "status": "descriptive",
+            "support": {
+              "webs": 595,
+              "groups": 15,
+              "anchor_species": 142,
+              "anchor_genera": 30,
+              "web_anchor_units": 7221,
+              "matched_strata": 70023,
+              "candidate_portfolio_rows": 1224621
+            },
+            "means": {
+              "uniform": {
+                "coverage": 0.42354318725234746,
+                "double_coverage": 0.09282089503031284,
+                "candidate_overlap": 0.2025607883299487,
+                "training_joint_coverage": 0.5643865393594972,
+                "training_mean_distance": 1.2334855032240226
+              },
+              "morphology": {
+                "coverage": 0.4620662224645586,
+                "double_coverage": 0.11687918090716175,
+                "candidate_overlap": 0.23436800555598397,
+                "training_joint_coverage": 0.584420107629028,
+                "training_mean_distance": 0.8338073200881361
+              },
+              "individual_niche": {
+                "coverage": 0.4561455082761454,
+                "double_coverage": 0.11328314600167293,
+                "candidate_overlap": 0.21166145284164797,
+                "training_joint_coverage": 0.6500482821846415,
+                "training_mean_distance": 1.0810366411333865
+              },
+              "joint_niche": {
+                "coverage": 0.4391622280263562,
+                "double_coverage": 0.10054812907060344,
+                "candidate_overlap": 0.20070365878274318,
+                "training_joint_coverage": 0.7082031098150442,
+                "training_mean_distance": 1.1749906397409047
+              }
+            },
+            "contrasts": {
+              "individual_minus_morphology": -0.0059207141884131675,
+              "joint_minus_morphology": -0.022903994438202402,
+              "joint_minus_individual": -0.016983280249789234
+            },
+            "deletion_ranges": {
+              "individual_minus_morphology": [
+                -0.009315825651768195,
+                0.00013727322636214456
+              ],
+              "joint_minus_morphology": [
+                -0.02511523686144701,
+                -0.01931012611973648
+              ],
+              "joint_minus_individual": [
+                -0.020542794183649737,
+                -0.01409955439785443
+              ]
+            },
+            "groups_positive": {
+              "individual_minus_morphology": 7,
+              "joint_minus_morphology": 2,
+              "joint_minus_individual": 3
+            },
+            "different_joint_morphology_selection_weight": 0.7739807678046781
+          },
+          "inverse_anchor_recurrence": {
+            "status": "descriptive",
+            "support": {
+              "webs": 595,
+              "groups": 15,
+              "anchor_species": 142,
+              "anchor_genera": 30,
+              "web_anchor_units": 7221,
+              "matched_strata": 70023,
+              "candidate_portfolio_rows": 1224621
+            },
+            "means": {
+              "uniform": {
+                "coverage": 0.4360458083265223,
+                "double_coverage": 0.09874577877813735,
+                "candidate_overlap": 0.20484844404714034,
+                "training_joint_coverage": 0.6310905477102643,
+                "training_mean_distance": 1.2742659337914866
+              },
+              "morphology": {
+                "coverage": 0.47529961927084624,
+                "double_coverage": 0.12441152863363031,
+                "candidate_overlap": 0.2270386246254027,
+                "training_joint_coverage": 0.6422406750962759,
+                "training_mean_distance": 0.9028765122782082
+              },
+              "individual_niche": {
+                "coverage": 0.47651991591622694,
+                "double_coverage": 0.12438522708536735,
+                "candidate_overlap": 0.20956906422907437,
+                "training_joint_coverage": 0.6837968838632904,
+                "training_mean_distance": 1.136661850375494
+              },
+              "joint_niche": {
+                "coverage": 0.4539973471906853,
+                "double_coverage": 0.10803860846123384,
+                "candidate_overlap": 0.2047611168915816,
+                "training_joint_coverage": 0.7709798519951013,
+                "training_mean_distance": 1.2384124733802422
+              }
+            },
+            "contrasts": {
+              "individual_minus_morphology": 0.001220296645380703,
+              "joint_minus_morphology": -0.021302272080160944,
+              "joint_minus_individual": -0.022522568725541647
+            },
+            "deletion_ranges": {
+              "individual_minus_morphology": [
+                -0.001874145505801894,
+                0.009798658460951848
+              ],
+              "joint_minus_morphology": [
+                -0.02400249261728221,
+                -0.017163308420824863
+              ],
+              "joint_minus_individual": [
+                -0.03171269994143788,
+                -0.018745562804273308
+              ]
+            },
+            "groups_positive": {
+              "individual_minus_morphology": 9,
+              "joint_minus_morphology": 4,
+              "joint_minus_individual": 4
+            },
+            "different_joint_morphology_selection_weight": 0.8195365024852311
+          }
+        },
+        "True": {
+          "flow": {
+            "candidate_webs": 598,
+            "roster_members": 7626,
+            "donor_eligible_roster_members": 7267
+          },
+          "equal_anchor": {
+            "status": "descriptive",
+            "support": {
+              "webs": 592,
+              "groups": 15,
+              "anchor_species": 142,
+              "anchor_genera": 30,
+              "web_anchor_units": 7165,
+              "matched_strata": 108717,
+              "candidate_portfolio_rows": 1200920
+            },
+            "means": {
+              "uniform": {
+                "coverage": 0.41008269822064075,
+                "double_coverage": 0.08565331974418533,
+                "candidate_overlap": 0.19083557670758966,
+                "training_joint_coverage": 0.5489910784590528,
+                "training_mean_distance": 1.2328162545283603
+              },
+              "morphology": {
+                "coverage": 0.4287329145669698,
+                "double_coverage": 0.09668820872134615,
+                "candidate_overlap": 0.20585755081890159,
+                "training_joint_coverage": 0.5456895851965259,
+                "training_mean_distance": 0.9642342647765954
+              },
+              "individual_niche": {
+                "coverage": 0.42081163166483637,
+                "double_coverage": 0.09333185563362664,
+                "candidate_overlap": 0.18800549394823377,
+                "training_joint_coverage": 0.6156934889184091,
+                "training_mean_distance": 1.204123903027864
+              },
+              "joint_niche": {
+                "coverage": 0.41444446200385904,
+                "double_coverage": 0.08881783735002835,
+                "candidate_overlap": 0.18297215343650594,
+                "training_joint_coverage": 0.6625891300579637,
+                "training_mean_distance": 1.248138744158849
+              }
+            },
+            "contrasts": {
+              "individual_minus_morphology": -0.007921282902133453,
+              "joint_minus_morphology": -0.014288452563110787,
+              "joint_minus_individual": -0.006367169660977334
+            },
+            "deletion_ranges": {
+              "individual_minus_morphology": [
+                -0.010728186811233942,
+                -0.002690755227978514
+              ],
+              "joint_minus_morphology": [
+                -0.01592509278973564,
+                -0.010939028347753232
+              ],
+              "joint_minus_individual": [
+                -0.011151166012882185,
+                -0.004693586379554304
+              ]
+            },
+            "groups_positive": {
+              "individual_minus_morphology": 7,
+              "joint_minus_morphology": 4,
+              "joint_minus_individual": 3
+            },
+            "different_joint_morphology_selection_weight": 0.7682826751653826
+          },
+          "inverse_anchor_recurrence": {
+            "status": "descriptive",
+            "support": {
+              "webs": 592,
+              "groups": 15,
+              "anchor_species": 142,
+              "anchor_genera": 30,
+              "web_anchor_units": 7165,
+              "matched_strata": 108717,
+              "candidate_portfolio_rows": 1200920
+            },
+            "means": {
+              "uniform": {
+                "coverage": 0.422733943009918,
+                "double_coverage": 0.09114557961379435,
+                "candidate_overlap": 0.19412862722917032,
+                "training_joint_coverage": 0.6135299926460424,
+                "training_mean_distance": 1.2766706896784197
+              },
+              "morphology": {
+                "coverage": 0.4467652542548652,
+                "double_coverage": 0.10089605113713732,
+                "candidate_overlap": 0.20301520723230582,
+                "training_joint_coverage": 0.6120420986483632,
+                "training_mean_distance": 1.0137267257561378
+              },
+              "individual_niche": {
+                "coverage": 0.4441633387162542,
+                "double_coverage": 0.103719738857638,
+                "candidate_overlap": 0.19208462137430038,
+                "training_joint_coverage": 0.6588849021556722,
+                "training_mean_distance": 1.2229636262726653
+              },
+              "joint_niche": {
+                "coverage": 0.4370734236686531,
+                "double_coverage": 0.09666519022641062,
+                "candidate_overlap": 0.18856252283466646,
+                "training_joint_coverage": 0.7293016340111546,
+                "training_mean_distance": 1.276878325580671
+              }
+            },
+            "contrasts": {
+              "individual_minus_morphology": -0.0026019155386109993,
+              "joint_minus_morphology": -0.009691830586212091,
+              "joint_minus_individual": -0.007089915047601092
+            },
+            "deletion_ranges": {
+              "individual_minus_morphology": [
+                -0.005509462390270448,
+                0.007378071422716015
+              ],
+              "joint_minus_morphology": [
+                -0.012568379003903285,
+                -0.005008424709945891
+              ],
+              "joint_minus_individual": [
+                -0.017808378865178442,
+                -0.0030640972694814805
+              ]
+            },
+            "groups_positive": {
+              "individual_minus_morphology": 10,
+              "joint_minus_morphology": 6,
+              "joint_minus_individual": 3
+            },
+            "different_joint_morphology_selection_weight": 0.7981619934094786
+          }
+        }
+      },
+      "strict": {
+        "False": {
+          "flow": {
+            "candidate_webs": 434,
+            "roster_members": 5633,
+            "donor_eligible_roster_members": 5323
+          },
+          "equal_anchor": {
+            "status": "descriptive",
+            "support": {
+              "webs": 432,
+              "groups": 13,
+              "anchor_species": 132,
+              "anchor_genera": 29,
+              "web_anchor_units": 5285,
+              "matched_strata": 57315,
+              "candidate_portfolio_rows": 991686
+            },
+            "means": {
+              "uniform": {
+                "coverage": 0.42184149142515714,
+                "double_coverage": 0.09353375135652883,
+                "candidate_overlap": 0.20256006597614098,
+                "training_joint_coverage": 0.5549903157548328,
+                "training_mean_distance": 1.2299214638484737
+              },
+              "morphology": {
+                "coverage": 0.4615377935395588,
+                "double_coverage": 0.12025382283527786,
+                "candidate_overlap": 0.23701258977761092,
+                "training_joint_coverage": 0.576162793668789,
+                "training_mean_distance": 0.8251104212896514
+              },
+              "individual_niche": {
+                "coverage": 0.4539621543199339,
+                "double_coverage": 0.11322383927557521,
+                "candidate_overlap": 0.20818631518541378,
+                "training_joint_coverage": 0.6413929660339734,
+                "training_mean_distance": 1.070928402458486
+              },
+              "joint_niche": {
+                "coverage": 0.43801812473010704,
+                "double_coverage": 0.09875495841481176,
+                "candidate_overlap": 0.19879224299399859,
+                "training_joint_coverage": 0.7031296313095864,
+                "training_mean_distance": 1.1698657934353283
+              }
+            },
+            "contrasts": {
+              "individual_minus_morphology": -0.007575639219624897,
+              "joint_minus_morphology": -0.023519668809451777,
+              "joint_minus_individual": -0.01594402958982688
+            },
+            "deletion_ranges": {
+              "individual_minus_morphology": [
+                -0.010981543401283156,
+                -0.0008286204177642142
+              ],
+              "joint_minus_morphology": [
+                -0.026219791214329435,
+                -0.018648790182959896
+              ],
+              "joint_minus_individual": [
+                -0.02038596698708922,
+                -0.012358978183592384
+              ]
+            },
+            "groups_positive": {
+              "individual_minus_morphology": 6,
+              "joint_minus_morphology": 2,
+              "joint_minus_individual": 2
+            },
+            "different_joint_morphology_selection_weight": 0.7699890879554839
+          },
+          "inverse_anchor_recurrence": {
+            "status": "descriptive",
+            "support": {
+              "webs": 432,
+              "groups": 13,
+              "anchor_species": 132,
+              "anchor_genera": 29,
+              "web_anchor_units": 5285,
+              "matched_strata": 57315,
+              "candidate_portfolio_rows": 991686
+            },
+            "means": {
+              "uniform": {
+                "coverage": 0.43026220195333337,
+                "double_coverage": 0.09975225458120943,
+                "candidate_overlap": 0.20413296912234644,
+                "training_joint_coverage": 0.6150861266066799,
+                "training_mean_distance": 1.2918235367573006
+              },
+              "morphology": {
+                "coverage": 0.4670489739438839,
+                "double_coverage": 0.12722179189401364,
+                "candidate_overlap": 0.22627451857946318,
+                "training_joint_coverage": 0.6253827423129156,
+                "training_mean_distance": 0.9143663377144583
+              },
+              "individual_niche": {
+                "coverage": 0.4689122151794221,
+                "double_coverage": 0.12228048184828431,
+                "candidate_overlap": 0.2037802961890898,
+                "training_joint_coverage": 0.6655685419809255,
+                "training_mean_distance": 1.1566875190408754
+              },
+              "joint_niche": {
+                "coverage": 0.45319123757261165,
+                "double_coverage": 0.10795177764189104,
+                "candidate_overlap": 0.2015729923056274,
+                "training_joint_coverage": 0.7571561105124003,
+                "training_mean_distance": 1.2618625172555054
+              }
+            },
+            "contrasts": {
+              "individual_minus_morphology": 0.0018632412355382155,
+              "joint_minus_morphology": -0.013857736371272245,
+              "joint_minus_individual": -0.01572097760681046
+            },
+            "deletion_ranges": {
+              "individual_minus_morphology": [
+                -0.002216555023186406,
+                0.010936203124033539
+              ],
+              "joint_minus_morphology": [
+                -0.017706666796128534,
+                -0.008595595617977625
+              ],
+              "joint_minus_individual": [
+                -0.025471553831790505,
+                -0.010774959031023379
+              ]
+            },
+            "groups_positive": {
+              "individual_minus_morphology": 7,
+              "joint_minus_morphology": 5,
+              "joint_minus_individual": 4
+            },
+            "different_joint_morphology_selection_weight": 0.8237434816110125
+          }
+        },
+        "True": {
+          "flow": {
+            "candidate_webs": 434,
+            "roster_members": 5633,
+            "donor_eligible_roster_members": 5323
+          },
+          "equal_anchor": {
+            "status": "descriptive",
+            "support": {
+              "webs": 430,
+              "groups": 13,
+              "anchor_species": 132,
+              "anchor_genera": 29,
+              "web_anchor_units": 5252,
+              "matched_strata": 88513,
+              "candidate_portfolio_rows": 972017
+            },
+            "means": {
+              "uniform": {
+                "coverage": 0.4090784600917473,
+                "double_coverage": 0.08680348021252914,
+                "candidate_overlap": 0.19051042152274522,
+                "training_joint_coverage": 0.5408560571165261,
+                "training_mean_distance": 1.229138707588098
+              },
+              "morphology": {
+                "coverage": 0.42850114394599076,
+                "double_coverage": 0.09912879382985212,
+                "candidate_overlap": 0.20666524141341652,
+                "training_joint_coverage": 0.5359723059382234,
+                "training_mean_distance": 0.9597643277341246
+              },
+              "individual_niche": {
+                "coverage": 0.4169656782249455,
+                "double_coverage": 0.09426529465207291,
+                "candidate_overlap": 0.1860052381019119,
+                "training_joint_coverage": 0.6068073431952574,
+                "training_mean_distance": 1.2010124493778689
+              },
+              "joint_niche": {
+                "coverage": 0.4139285124372511,
+                "double_coverage": 0.08785647069546658,
+                "candidate_overlap": 0.1806211786354978,
+                "training_joint_coverage": 0.6571341401128624,
+                "training_mean_distance": 1.2464190770359553
+              }
+            },
+            "contrasts": {
+              "individual_minus_morphology": -0.011535465721045246,
+              "joint_minus_morphology": -0.014572631508739664,
+              "joint_minus_individual": -0.003037165787694418
+            },
+            "deletion_ranges": {
+              "individual_minus_morphology": [
+                -0.01442986413432834,
+                -0.006560230908992437
+              ],
+              "joint_minus_morphology": [
+                -0.016403209525129858,
+                -0.010603046496492519
+              ],
+              "joint_minus_individual": [
+                -0.007910978920477763,
+                -0.0011355489955696685
+              ]
+            },
+            "groups_positive": {
+              "individual_minus_morphology": 6,
+              "joint_minus_morphology": 4,
+              "joint_minus_individual": 3
+            },
+            "different_joint_morphology_selection_weight": 0.7744366580781544
+          },
+          "inverse_anchor_recurrence": {
+            "status": "descriptive",
+            "support": {
+              "webs": 430,
+              "groups": 13,
+              "anchor_species": 132,
+              "anchor_genera": 29,
+              "web_anchor_units": 5252,
+              "matched_strata": 88513,
+              "candidate_portfolio_rows": 972017
+            },
+            "means": {
+              "uniform": {
+                "coverage": 0.41745603639706313,
+                "double_coverage": 0.09158500407488011,
+                "candidate_overlap": 0.19298396291873116,
+                "training_joint_coverage": 0.5982086928692614,
+                "training_mean_distance": 1.291905691731978
+              },
+              "morphology": {
+                "coverage": 0.44010026249122336,
+                "double_coverage": 0.1025408632968091,
+                "candidate_overlap": 0.20234802974017965,
+                "training_joint_coverage": 0.5932907589481252,
+                "training_mean_distance": 1.025015060704352
+              },
+              "individual_niche": {
+                "coverage": 0.4358178543386382,
+                "double_coverage": 0.10377253130434987,
+                "candidate_overlap": 0.19037225556782517,
+                "training_joint_coverage": 0.6402707531369201,
+                "training_mean_distance": 1.2435634277625032
+              },
+              "joint_niche": {
+                "coverage": 0.4327134436377031,
+                "double_coverage": 0.09765405810301407,
+                "candidate_overlap": 0.18709590081953445,
+                "training_joint_coverage": 0.7163471796494248,
+                "training_mean_distance": 1.299284847696214
+              }
+            },
+            "contrasts": {
+              "individual_minus_morphology": -0.004282408152585182,
+              "joint_minus_morphology": -0.007386818853520272,
+              "joint_minus_individual": -0.0031044107009350896
+            },
+            "deletion_ranges": {
+              "individual_minus_morphology": [
+                -0.008741375168137333,
+                0.005038237273716439
+              ],
+              "joint_minus_morphology": [
+                -0.011596507965898506,
+                -0.0019164263253458325
+              ],
+              "joint_minus_individual": [
+                -0.013454384975134348,
+                0.0008592959675601808
+              ]
+            },
+            "groups_positive": {
+              "individual_minus_morphology": 7,
+              "joint_minus_morphology": 4,
+              "joint_minus_individual": 3
+            },
+            "different_joint_morphology_selection_weight": 0.8090345463785413
+          }
+        }
+      }
+    },
+    "scope": "Equal local roster and degree conditional candidate selection using other provenance host records; not actual availability, pollen transfer, realized replacement, or independent study replication."
+  }
+}

@@ -1,0 +1,44 @@
+name: FD v0.20 synchronized author-review export
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    paths:
+      - 'docs/manuscript_v0_19_context_20261207/tools/build_v020_author_review.py'
+      - '.github/workflows/build-fd-v020-author-review.yml'
+permissions:
+  contents: read
+jobs:
+  render:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.head.ref == 'docs/fd-ag-manuscript-v018-20261206'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install editorial tools
+        run: |
+          sudo apt-get update -qq
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends libreoffice-writer pandoc inkscape fonts-liberation
+          python -m pip install python-docx pymupdf
+      - name: Render pinned source without fitting
+        run: |
+          python docs/manuscript_v0_19_context_20261207/tools/build_v020_author_review.py --out "$RUNNER_TEMP/fd-review" --qa "$RUNNER_TEMP/fd-qa"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fd-v020-page-qa
+          path: ${{ runner.temp }}/fd-qa
+          if-no-files-found: warn
+          retention-days: 14
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fd-v020-author-review-only
+          path: ${{ runner.temp }}/FD_V020_AUTHOR_REVIEW_ONLY.zip
+          if-no-files-found: error
+          retention-days: 30
