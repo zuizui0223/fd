@@ -1,0 +1,673 @@
+{
+  "run": 47979140667,
+  "job": 147183916494,
+  "head": "224c5cc9a5a3c10a2dac6949958781fc81c41606",
+  "artifact_id": 16131292734,
+  "artifact_digest_reported": "sha256:400737b9bf8d73a4a1119ea65cb6d8490d01c15b4b90ec0b41d21c0c15edab54",
+  "receipt_source": "structured successful job log; artifact bytes not independently checked",
+  "result": {
+    "source": "guezen",
+    "requested": {
+      "doi": "10.5061/dryad.zs7h44j7m",
+      "published_version_date": "2021-10-08",
+      "files": [
+        "Bee_visits.csv",
+        "Floral_counts.csv",
+        "Full_dataset.csv",
+        "ReadMe_for_CSV_files.csv"
+      ]
+    },
+    "scope": "Publisher-digest-verified source/schema and observed independent-flower/visit support only. No ecological effect, predictive fit, absence inference or independent-replication claim.",
+    "pins": {
+      "doi": "10.5061/dryad.zs7h44j7m",
+      "version_id": "138475",
+      "version_number": 10,
+      "published_date": "2021-10-08",
+      "metadata_sha256": "44278ba93a12b7db9930b0ddacfb1fa6ad9684bca465461d9845d9217ec9f073",
+      "version_metadata_sha256": "55f35d2e6397c99be84386d47fd841084dfd8b6d293fb37ae88f51c49c39d10a",
+      "files_metadata_sha256": "51e813ecd51a39287bf5ddad891efb2f303a9c557e2e68f143e9f03d9a83d158",
+      "license": "https://spdx.org/licenses/CC0-1.0.html",
+      "archive_sha256": "f767238d615e80d73367e9bf70d5d7be2b1a2e7705582131b89111cd342ae657",
+      "archive_bytes": 966726,
+      "selected_members": {
+        "Bee_visits.csv": {
+          "bytes": 67483,
+          "sha256": "b10abc40153f4118c1be380c81ede83e7a8f901eac49c0d9550211f95122b356",
+          "publisher_digest": "b10abc40153f4118c1be380c81ede83e7a8f901eac49c0d9550211f95122b356",
+          "publisher_digest_type": "sha-256"
+        },
+        "Floral_counts.csv": {
+          "bytes": 51509,
+          "sha256": "23e9b9ce0b720a80daff9af391b1907794e24c890d41c4532444259b5017be5f",
+          "publisher_digest": "23e9b9ce0b720a80daff9af391b1907794e24c890d41c4532444259b5017be5f",
+          "publisher_digest_type": "sha-256"
+        },
+        "Full_dataset.csv": {
+          "bytes": 92596,
+          "sha256": "29c9c55799c013b32095107d426a308f63134b0301063ec364de256dfcc03826",
+          "publisher_digest": "29c9c55799c013b32095107d426a308f63134b0301063ec364de256dfcc03826",
+          "publisher_digest_type": "sha-256"
+        },
+        "ReadMe_for_CSV_files.csv": {
+          "bytes": 17381,
+          "sha256": "c1f8aa187dfa6f5cf0e85dafa7738a4707948fed62c797ca8348b4cd13f3a35a",
+          "publisher_digest": "c1f8aa187dfa6f5cf0e85dafa7738a4707948fed62c797ca8348b4cd13f3a35a",
+          "publisher_digest_type": "sha-256"
+        }
+      }
+    },
+    "tables": {
+      "Bee_visits.csv": {
+        "rows": 798,
+        "headers": [
+          "datePeriod",
+          "date",
+          "site",
+          "transect",
+          "time",
+          "Family",
+          "Genus",
+          "Species",
+          "flower",
+          "visits"
+        ],
+        "nonempty": {
+          "datePeriod": 798,
+          "date": 798,
+          "site": 798,
+          "transect": 798,
+          "time": 798,
+          "Family": 732,
+          "Genus": 730,
+          "Species": 787,
+          "flower": 787,
+          "visits": 798
+        },
+        "candidate_columns": [
+          {
+            "index": 0,
+            "header": "datePeriod",
+            "distinct_nonempty": 4,
+            "numeric": {
+              "finite": 798,
+              "positive": 798,
+              "zero": 0,
+              "negative": 0,
+              "integer_nonnegative": 798
+            }
+          },
+          {
+            "index": 1,
+            "header": "date",
+            "distinct_nonempty": 56,
+            "numeric": {
+              "finite": 0,
+              "positive": 0,
+              "zero": 0,
+              "negative": 0,
+              "integer_nonnegative": 0
+            }
+          },
+          {
+            "index": 2,
+            "header": "site",
+            "distinct_nonempty": 27,
+            "numeric": {
+              "finite": 798,
+              "positive": 798,
+              "zero": 0,
+              "negative": 0,
+              "integer_nonnegative": 798
+            }
+          },
+          {
+            "index": 3,
+            "header": "transect",
+            "distinct_nonempty": 113,
+            "numeric": {
+              "finite": 798,
+              "positive": 798,
+              "zero": 0,
+              "negative": 0,
+              "integer_nonnegative": 0
+            }
+          },
+          {
+            "index": 4,
+            "header": "time",
+            "distinct_nonempty": 132,
+            "numeric": {
+              "finite": 0,
+              "positive": 0,
+              "zero": 0,
+              "negative": 0,
+              "integer_nonnegative": 0
+            }
+          },
+          {
+            "index": 5,
+            "header": "Family",
+            "distinct_nonempty": 5,
+            "numeric": {
+              "finite": 0,
+              "positive": 0,
+              "zero": 0,
+              "negative": 0,
+              "integer_nonnegative": 0
+            }
+          },
+          {
+            "index": 6,
+            "header": "Genus",
+            "distinct_nonempty": 18,
+            "numeric": {
+              "finite": 0,
+              "positive": 0,
+              "zero": 0,
+              "negative": 0,
+              "integer_nonnegative": 0
+            }
+          },
+          {
+            "index": 7,
+            "header": "Species",
+            "distinct_nonempty": 61,
+            "numeric": {
+              "finite": 0,
+              "positive": 0,
+              "zero": 0,
+              "negative": 0,
+              "integer_nonnegative": 0
+            }
+          },
+          {
+            "index": 8,
+            "header": "flower",
+            "distinct_nonempty": 76,
+            "numeric": {
+              "finite": 0,
+              "positive": 0,
+              "zero": 0,
+              "negative": 0,
+              "integer_nonnegative": 0
+            }
+          },
+          {
+            "index": 9,
+            "header": "visits",
+            "distinct_nonempty": 74,
+            "numeric": {
+              "finite": 798,
+              "positive": 787,
+              "zero": 11,
+              "negative": 0,
+              "integer_nonnegative": 798
+            }
+          }
+        ]
+      },
+      "Floral_counts.csv": {
+        "rows": 944,
+        "headers": [
+          "datePeriod",
+          "date",
+          "site",
+          "landtype",
+          "transect",
+          "quadrat",
+          "flower",
+          "count_per_m2"
+        ],
+        "nonempty": {
+          "datePeriod": 944,
+          "date": 944,
+          "site": 944,
+          "landtype": 944,
+          "transect": 944,
+          "quadrat": 944,
+          "flower": 871,
+          "count_per_m2": 944
+        },
+        "candidate_columns": [
+          {
+            "index": 0,
+            "header": "datePeriod",
+            "distinct_nonempty": 4,
+            "numeric": {
+              "finite": 944,
+              "positive": 944,
+              "zero": 0,
+              "negative": 0,
+              "integer_nonnegative": 944
+            }
+          },
+          {
+            "index": 1,
+            "header": "date",
+            "distinct_nonempty": 57,
+            "numeric": {
+              "finite": 944,
+              "positive": 944,
+              "zero": 0,
+              "negative": 0,
+              "integer_nonnegative": 944
+            }
+          },
+          {
+            "index": 2,
+            "header": "site",
+            "distinct_nonempty": 27,
+            "numeric": {
+              "finite": 944,
+              "positive": 944,
+              "zero": 0,
+              "negative": 0,
+              "integer_nonnegative": 944
+            }
+          },
+          {
+            "index": 3,
+            "header": "landtype",
+            "distinct_nonempty": 14,
+            "numeric": {
+              "finite": 0,
+              "positive": 0,
+              "zero": 0,
+              "negative": 0,
+              "integer_nonnegative": 0
+            }
+          },
+          {
+            "index": 4,
+            "header": "transect",
+            "distinct_nonempty": 112,
+            "numeric": {
+              "finite": 944,
+              "positive": 944,
+              "zero": 0,
+              "negative": 0,
+              "integer_nonnegative": 0
+            }
+          },
+          {
+            "index": 5,
+            "header": "quadrat",
+            "distinct_nonempty": 8,
+            "numeric": {
+              "finite": 940,
+              "positive": 940,
+              "zero": 0,
+              "negative": 0,
+              "integer_nonnegative": 940
+            }
+          },
+          {
+            "index": 6,
+            "header": "flower",
+            "distinct_nonempty": 93,
+            "numeric": {
+              "finite": 0,
+              "positive": 0,
+              "zero": 0,
+              "negative": 0,
+              "integer_nonnegative": 0
+            }
+          },
+          {
+            "index": 7,
+            "header": "count_per_m2",
+            "distinct_nonempty": 192,
+            "numeric": {
+              "finite": 944,
+              "positive": 859,
+              "zero": 85,
+              "negative": 0,
+              "integer_nonnegative": 146
+            }
+          }
+        ]
+      },
+      "Full_dataset.csv": {
+        "rows": 147,
+        "candidate_columns": [
+          {
+            "index": 0,
+            "header": "datePeriod",
+            "distinct_nonempty": 4,
+            "numeric": {
+              "finite": 147,
+              "positive": 147,
+              "zero": 0,
+              "negative": 0,
+              "integer_nonnegative": 147
+            }
+          },
+          {
+            "index": 1,
+            "header": "date",
+            "distinct_nonempty": 56,
+            "numeric": {
+              "finite": 0,
+              "positive": 0,
+              "zero": 0,
+              "negative": 0,
+              "integer_nonnegative": 0
+            }
+          },
+          {
+            "index": 2,
+            "header": "site",
+            "distinct_nonempty": 27,
+            "numeric": {
+              "finite": 147,
+              "positive": 147,
+              "zero": 0,
+              "negative": 0,
+              "integer_nonnegative": 147
+            }
+          },
+          {
+            "index": 3,
+            "header": "transect",
+            "distinct_nonempty": 113,
+            "numeric": {
+              "finite": 147,
+              "positive": 147,
+              "zero": 0,
+              "negative": 0,
+              "integer_nonnegative": 0
+            }
+          },
+          {
+            "index": 4,
+            "header": "length",
+            "distinct_nonempty": 6,
+            "numeric": {
+              "finite": 147,
+              "positive": 147,
+              "zero": 0,
+              "negative": 0,
+              "integer_nonnegative": 147
+            }
+          },
+          {
+            "index": 5,
+            "header": "average_wind_m_per_s",
+            "distinct_nonempty": 17,
+            "numeric": {
+              "finite": 147,
+              "positive": 129,
+              "zero": 18,
+              "negative": 0,
+              "integer_nonnegative": 26
+            }
+          },
+          {
+            "index": 6,
+            "header": "max_wind_m_per_s",
+            "distinct_nonempty": 37,
+            "numeric": {
+              "finite": 147,
+              "positive": 138,
+              "zero": 9,
+              "negative": 0,
+              "integer_nonnegative": 25
+            }
+          },
+          {
+            "index": 7,
+            "header": "temp_shaded_C",
+            "distinct_nonempty": 88,
+            "numeric": {
+              "finite": 147,
+              "positive": 147,
+              "zero": 0,
+              "negative": 0,
+              "integer_nonnegative": 26
+            }
+          },
+          {
+            "index": 8,
+            "header": "temp_unshaded_C",
+            "distinct_nonempty": 95,
+            "numeric": {
+              "finite": 147,
+              "positive": 147,
+              "zero": 0,
+              "negative": 0,
+              "integer_nonnegative": 15
+            }
+          },
+          {
+            "index": 9,
+            "header": "All",
+            "distinct_nonempty": 83,
+            "numeric": {
+              "finite": 147,
+              "positive": 136,
+              "zero": 11,
+              "negative": 0,
+              "integer_nonnegative": 147
+            }
+          },
+          {
+            "index": 10,
+            "header": "Unknown",
+            "distinct_nonempty": 9,
+            "numeric": {
+              "finite": 147,
+              "positive": 39,
+              "zero": 108,
+              "negative": 0,
+              "integer_nonnegative": 147
+            }
+          },
+          {
+            "index": 11,
+            "header": "Andrena",
+            "distinct_nonempty": 23,
+            "numeric": {
+              "finite": 147,
+              "positive": 38,
+              "zero": 109,
+              "negative": 0,
+              "integer_nonnegative": 147
+            }
+          }
+        ],
+        "columns": 81,
+        "nonempty_column_count": 81,
+        "first_12_headers": [
+          "datePeriod",
+          "date",
+          "site",
+          "transect",
+          "length",
+          "average_wind_m_per_s",
+          "max_wind_m_per_s",
+          "temp_shaded_C",
+          "temp_unshaded_C",
+          "All",
+          "Unknown",
+          "Andrena"
+        ],
+        "numeric_header_count": 0
+      },
+      "ReadMe_for_CSV_files.csv": {
+        "rows": 99,
+        "headers": [
+          "File name",
+          "Column name",
+          "Description"
+        ],
+        "nonempty": {
+          "File name": 99,
+          "Column name": 99,
+          "Description": 99
+        },
+        "candidate_columns": [
+          {
+            "index": 0,
+            "header": "File name",
+            "distinct_nonempty": 3,
+            "numeric": {
+              "finite": 0,
+              "positive": 0,
+              "zero": 0,
+              "negative": 0,
+              "integer_nonnegative": 0
+            }
+          },
+          {
+            "index": 1,
+            "header": "Column name",
+            "distinct_nonempty": 90,
+            "numeric": {
+              "finite": 0,
+              "positive": 0,
+              "zero": 0,
+              "negative": 0,
+              "integer_nonnegative": 0
+            }
+          },
+          {
+            "index": 2,
+            "header": "Description",
+            "distinct_nonempty": 91,
+            "numeric": {
+              "finite": 0,
+              "positive": 0,
+              "zero": 0,
+              "negative": 0,
+              "integer_nonnegative": 0
+            }
+          }
+        ]
+      }
+    },
+    "audit": {
+      "status": "codebook_and_literal_key_audit_only",
+      "codebook_definition_rows": [
+        "Full_dataset.csv | datePeriod | Date ranges from column \"date\": 1 = 2016-05-20 to 2016-06-10; 2 = 2016-06-10 to 2016-07-04; 3 = 2016-07-05 to 2016-08-01; 4 = 2016-08-01 to 2016-09-01",
+        "Full_dataset.csv | date | YYYY-MM-DD",
+        "Full_dataset.csv | site | Farm site ID",
+        "Full_dataset.csv | transect | Transect ID",
+        "Full_dataset.csv | length | length of observation period (1 minute per 4 meters squared of transect)",
+        "Full_dataset.csv | All | Number of visits observed from all bees",
+        "Full_dataset.csv | Unknown | Number of visits observed from unknown bees",
+        "Full_dataset.csv | Andrena | Number of visits observed from Andrena",
+        "Full_dataset.csv | Apis | Number of visits observed from Apis",
+        "Full_dataset.csv | Augochlora | Number of visits observed from Augochlora",
+        "Full_dataset.csv | Augochlorella | Number of visits observed from Augochlorella",
+        "Full_dataset.csv | Bombus | Number of visits observed from Bombus",
+        "Full_dataset.csv | Ceratina | Number of visits observed from Ceratina",
+        "Full_dataset.csv | Colletes | Number of visits observed from Colletes",
+        "Full_dataset.csv | Halictus | Number of visits observed from Halictus",
+        "Full_dataset.csv | Heriades | Number of visits observed from Heriades",
+        "Full_dataset.csv | Hoplitis | Number of visits observed from Hoplitis",
+        "Full_dataset.csv | Hylaeus | Number of visits observed from Hylaeus",
+        "Full_dataset.csv | Lasioglossum | Number of visits observed from Lasioglossum",
+        "Full_dataset.csv | Megachile | Number of visits observed from Megachile",
+        "Full_dataset.csv | Melissodes | Number of visits observed from Melissodes",
+        "Full_dataset.csv | Osmia | Number of visits observed from Osmia",
+        "Full_dataset.csv | Peponapis | Number of visits observed from Peponapis",
+        "Full_dataset.csv | Perdita | Number of visits observed from Perdita",
+        "Full_dataset.csv | Sphecodes | Number of visits observed from Sphecodes",
+        "Full_dataset.csv | long | longitude of transect centroid",
+        "Full_dataset.csv | lat | latitude of transect centroid",
+        "Full_dataset.csv | local_Peponapis | Floral resource volume from Cucurbita or Cucumis flowers measured in transect (cube-root transformed)",
+        "Full_dataset.csv | local_unweight | Floral resource volume measured in transect (cube-root transformed)",
+        "Full_dataset.csv | 1_Peponapis_250_med | Floral resource volume from Cucurbita or Cucumis flowers measured in a 250 m radius around transect when dateperiod = 1 and unknown areas were assigned the median volume of floral resources across all land types providing floral resources (cube-root transformed)",
+        "Full_dataset.csv | 2_Peponapis_250_med | Floral resource volume from Cucurbita or Cucumis flowers measured in a 250 m radius around transect when dateperiod = 2 and unknown areas were assigned the median volume of floral resources across all land types providing floral resources (cube-root transformed)",
+        "Full_dataset.csv | 3_Peponapis_250_med | Floral resource volume from Cucurbita or Cucumis flowers measured in a 250 m radius around transect when dateperiod = 3 and unknown areas were assigned the median volume of floral resources across all land types providing floral resources (cube-root transformed)",
+        "Full_dataset.csv | 4_Peponapis_250_med | Floral resource volume from Cucurbita or Cucumis flowers measured in a 250 m radius around transect when dateperiod = 4 and unknown areas were assigned the median volume of floral resources across all land types providing floral resources (cube-root transformed)",
+        "Full_dataset.csv | 1_unweight_250_med | Floral resource volume measured in a 250 m radius around transect when dateperiod = 1 and unknown areas were assigned the median volume of floral resources across all land types providing floral resources (cube-root transformed)",
+        "Full_dataset.csv | 2_unweight_250_med | Floral resource volume measured in a 250 m radius around transect when dateperiod = 2 and unknown areas were assigned the median volume of floral resources across all land types providing floral resources (cube-root transformed)",
+        "Full_dataset.csv | 3_unweight_250_med | Floral resource volume measured in a 250 m radius around transect when dateperiod = 3 and unknown areas were assigned the median volume of floral resources across all land types providing floral resources (cube-root transformed)",
+        "Full_dataset.csv | 4_unweight_250_med | Floral resource volume measured in a 250 m radius around transect when dateperiod = 4 and unknown areas were assigned the median volume of floral resources across all land types providing floral resources (cube-root transformed)",
+        "Full_dataset.csv | 1_Peponapis_500_med | Floral resource volume from Cucurbita or Cucumis flowers measured in a 500 m radius around transect when dateperiod = 1 and unknown areas were assigned the median volume of floral resources across all land types providing floral resources (cube-root transformed)",
+        "Full_dataset.csv | 2_Peponapis_500_med | Floral resource volume from Cucurbita or Cucumis flowers measured in a 500 m radius around transect when dateperiod = 2 and unknown areas were assigned the median volume of floral resources across all land types providing floral resources (cube-root transformed)",
+        "Full_dataset.csv | 3_Peponapis_500_med | Floral resource volume from Cucurbita or Cucumis flowers measured in a 500 m radius around transect when dateperiod = 3 and unknown areas were assigned the median volume of floral resources across all land types providing floral resources (cube-root transformed)",
+        "Full_dataset.csv | 4_Peponapis_500_med | Floral resource volume from Cucurbita or Cucumis flowers measured in a 500 m radius around transect when dateperiod = 4 and unknown areas were assigned the median volume of floral resources across all land types providing floral resources (cube-root transformed)",
+        "Full_dataset.csv | 1_unweight_500_med | Floral resource volume measured in a 500 m radius around transect when dateperiod = 1 and unknown areas were assigned the median volume of floral resources across all land types providing floral resources (cube-root transformed)",
+        "Full_dataset.csv | 2_unweight_500_med | Floral resource volume measured in a 500 m radius around transect when dateperiod = 2 and unknown areas were assigned the median volume of floral resources across all land types providing floral resources (cube-root transformed)",
+        "Full_dataset.csv | 3_unweight_500_med | Floral resource volume measured in a 500 m radius around transect when dateperiod = 3 and unknown areas were assigned the median volume of floral resources across all land types providing floral resources (cube-root transformed)",
+        "Full_dataset.csv | 4_unweight_500_med | Floral resource volume measured in a 500 m radius around transect when dateperiod = 4 and unknown areas were assigned the median volume of floral resources across all land types providing floral resources (cube-root transformed)",
+        "Full_dataset.csv | 1_Peponapis_750_med | Floral resource volume from Cucurbita or Cucumis flowers measured in a 750 m radius around transect when dateperiod = 1 and unknown areas were assigned the median volume of floral resources across all land types providing floral resources (cube-root transformed)",
+        "Full_dataset.csv | 2_Peponapis_750_med | Floral resource volume from Cucurbita or Cucumis flowers measured in a 750 m radius around transect when dateperiod = 2 and unknown areas were assigned the median volume of floral resources across all land types providing floral resources (cube-root transformed)",
+        "Full_dataset.csv | 3_Peponapis_750_med | Floral resource volume from Cucurbita or Cucumis flowers measured in a 750 m radius around transect when dateperiod = 3 and unknown areas were assigned the median volume of floral resources across all land types providing floral resources (cube-root transformed)",
+        "Full_dataset.csv | 4_Peponapis_750_med | Floral resource volume from Cucurbita or Cucumis flowers measured in a 750 m radius around transect when dateperiod = 4 and unknown areas were assigned the median volume of floral resources across all land types providing floral resources (cube-root transformed)",
+        "Full_dataset.csv | 1_unweight_750_med | Floral resource volume measured in a 750 m radius around transect when dateperiod = 1 and unknown areas were assigned the median volume of floral resources across all land types providing floral resources (cube-root transformed)",
+        "Full_dataset.csv | 2_unweight_750_med | Floral resource volume measured in a 750 m radius around transect when dateperiod = 2 and unknown areas were assigned the median volume of floral resources across all land types providing floral resources (cube-root transformed)",
+        "Full_dataset.csv | 3_unweight_750_med | Floral resource volume measured in a 750 m radius around transect when dateperiod = 3 and unknown areas were assigned the median volume of floral resources across all land types providing floral resources (cube-root transformed)",
+        "Full_dataset.csv | 4_unweight_750_med | Floral resource volume measured in a 750 m radius around transect when dateperiod = 4 and unknown areas were assigned the median volume of floral resources across all land types providing floral resources (cube-root transformed)",
+        "Full_dataset.csv | 1_Peponapis_250_min | Floral resource volume from Cucurbita or Cucumis flowers measured in a 250 m radius around transect when dateperiod = 1 and unknown areas were assigned the minimum volume of floral resources across all land types providing floral resources (cube-root transformed)",
+        "Full_dataset.csv | 2_Peponapis_250_min | Floral resource volume from Cucurbita or Cucumis flowers measured in a 250 m radius around transect when dateperiod = 2 and unknown areas were assigned the minimum volume of floral resources across all land types providing floral resources (cube-root transformed)",
+        "Full_dataset.csv | 3_Peponapis_250_min | Floral resource volume from Cucurbita or Cucumis flowers measured in a 250 m radius around transect when dateperiod = 3 and unknown areas were assigned the minimum volume of floral resources across all land types providing floral resources (cube-root transformed)",
+        "Full_dataset.csv | 4_Peponapis_250_min | Floral resource volume from Cucurbita or Cucumis flowers measured in a 250 m radius around transect when dateperiod = 4 and unknown areas were assigned the minimum volume of floral resources across all land types providing floral resources (cube-root transformed)",
+        "Full_dataset.csv | 1_unweight_250_min | Floral resource volume measured in a 250 m radius around transect when dateperiod = 1 and unknown areas were assigned the minimum volume of floral resources across all land types providing floral resources (cube-root transformed)",
+        "Full_dataset.csv | 2_unweight_250_min | Floral resource volume measured in a 250 m radius around transect when dateperiod = 2 and unknown areas were assigned the minimum volume of floral resources across all land types providing floral resources (cube-root transformed)",
+        "Full_dataset.csv | 3_unweight_250_min | Floral resource volume measured in a 250 m radius around transect when dateperiod = 3 and unknown areas were assigned the minimum volume of floral resources across all land types providing floral resources (cube-root transformed)",
+        "Full_dataset.csv | 4_unweight_250_min | Floral resource volume measured in a 250 m radius around transect when dateperiod = 4 and unknown areas were assigned the minimum volume of floral resources across all land types providing floral resources (cube-root transformed)",
+        "Full_dataset.csv | 1_Peponapis_500_min | Floral resource volume from Cucurbita or Cucumis flowers measured in a 500 m radius around transect when dateperiod = 1 and unknown areas were assigned the minimum volume of floral resources across all land types providing floral resources (cube-root transformed)",
+        "Full_dataset.csv | 2_Peponapis_500_min | Floral resource volume from Cucurbita or Cucumis flowers measured in a 500 m radius around transect when dateperiod = 2 and unknown areas were assigned the minimum volume of floral resources across all land types providing floral resources (cube-root transformed)",
+        "Full_dataset.csv | 3_Peponapis_500_min | Floral resource volume from Cucurbita or Cucumis flowers measured in a 500 m radius around transect when dateperiod = 3 and unknown areas were assigned the minimum volume of floral resources across all land types providing floral resources (cube-root transformed)",
+        "Full_dataset.csv | 4_Peponapis_500_min | Floral resource volume from Cucurbita or Cucumis flowers measured in a 500 m radius around transect when dateperiod = 4 and unknown areas were assigned the minimum volume of floral resources across all land types providing floral resources (cube-root transformed)",
+        "Full_dataset.csv | 1_unweight_500_min | Floral resource volume measured in a 500 m radius around transect when dateperiod = 1 and unknown areas were assigned the minimum volume of floral resources across all land types providing floral resources (cube-root transformed)",
+        "Full_dataset.csv | 2_unweight_500_min | Floral resource volume measured in a 500 m radius around transect when dateperiod = 2 and unknown areas were assigned the minimum volume of floral resources across all land types providing floral resources (cube-root transformed)",
+        "Full_dataset.csv | 3_unweight_500_min | Floral resource volume measured in a 500 m radius around transect when dateperiod = 3 and unknown areas were assigned the minimum volume of floral resources across all land types providing floral resources (cube-root transformed)",
+        "Full_dataset.csv | 4_unweight_500_min | Floral resource volume measured in a 500 m radius around transect when dateperiod = 4 and unknown areas were assigned the minimum volume of floral resources across all land types providing floral resources (cube-root transformed)",
+        "Full_dataset.csv | 1_Peponapis_750_min | Floral resource volume from Cucurbita or Cucumis flowers measured in a 750 m radius around transect when dateperiod = 1 and unknown areas were assigned the minimum volume of floral resources across all land types providing floral resources (cube-root transformed)",
+        "Full_dataset.csv | 2_Peponapis_750_min | Floral resource volume from Cucurbita or Cucumis flowers measured in a 750 m radius around transect when dateperiod = 2 and unknown areas were assigned the minimum volume of floral resources across all land types providing floral resources (cube-root transformed)",
+        "Full_dataset.csv | 3_Peponapis_750_min | Floral resource volume from Cucurbita or Cucumis flowers measured in a 750 m radius around transect when dateperiod = 3 and unknown areas were assigned the minimum volume of floral resources across all land types providing floral resources (cube-root transformed)",
+        "Full_dataset.csv | 4_Peponapis_750_min | Floral resource volume from Cucurbita or Cucumis flowers measured in a 750 m radius around transect when dateperiod = 4 and unknown areas were assigned the minimum volume of floral resources across all land types providing floral resources (cube-root transformed)",
+        "Full_dataset.csv | 1_unweight_750_min | Floral resource volume measured in a 750 m radius around transect when dateperiod = 1 and unknown areas were assigned the minimum volume of floral resources across all land types providing floral resources (cube-root transformed)",
+        "Full_dataset.csv | 2_unweight_750_min | Floral resource volume measured in a 750 m radius around transect when dateperiod = 2 and unknown areas were assigned the minimum volume of floral resources across all land types providing floral resources (cube-root transformed)",
+        "Full_dataset.csv | 3_unweight_750_min | Floral resource volume measured in a 750 m radius around transect when dateperiod = 3 and unknown areas were assigned the minimum volume of floral resources across all land types providing floral resources (cube-root transformed)",
+        "Full_dataset.csv | 4_unweight_750_min | Floral resource volume measured in a 750 m radius around transect when dateperiod = 4 and unknown areas were assigned the minimum volume of floral resources across all land types providing floral resources (cube-root transformed)",
+        "Bee_visits.csv | datePeriod | Date ranges from column \"date\": 1 = 2016-05-20 to 2016-06-10; 2 = 2016-06-10 to 2016-07-04; 3 = 2016-07-05 to 2016-08-01; 4 = 2016-08-01 to 2016-09-01",
+        "Bee_visits.csv | date | YYYY-MM-DD",
+        "Bee_visits.csv | site | Farm site ID",
+        "Bee_visits.csv | transect | Transect ID",
+        "Bee_visits.csv | time | Time of observation period (hours:minutes)",
+        "Bee_visits.csv | Family | Family of bee in observation",
+        "Bee_visits.csv | Genus | Genus of bee in observation",
+        "Bee_visits.csv | Species | Species of bee in observation",
+        "Bee_visits.csv | flower | Flower that bee visited",
+        "Bee_visits.csv | visits | Number of visits observed from a given bee to a given flower",
+        "Floral_counts.csv | datePeriod | Date ranges from column \"date\": 1 = 2016-05-20 to 2016-06-10; 2 = 2016-06-10 to 2016-07-04; 3 = 2016-07-05 to 2016-08-01; 4 = 2016-08-01 to 2016-09-01",
+        "Floral_counts.csv | date | YYYY-MM-DD",
+        "Floral_counts.csv | site | Farm site ID",
+        "Floral_counts.csv | landtype | Land type within which transect was located (see Appendix Table A1 for description of land type categories)",
+        "Floral_counts.csv | transect | Transect ID",
+        "Floral_counts.csv | quadrat | Quadrat ID (locations along transect were randomly selected)",
+        "Floral_counts.csv | flower | Species of flower that was counted",
+        "Floral_counts.csv | count_per_m2 | The count of each flower encountered in a quadrat within a one meter squared area "
+      ],
+      "candidate_literal_overlaps": [
+        {
+          "a": "Bee_visits.csv",
+          "a_column": "flower",
+          "a_index": 8,
+          "a_unique": 76,
+          "b": "Floral_counts.csv",
+          "b_column": "flower",
+          "b_index": 6,
+          "b_unique": 93,
+          "exact_overlap": 63
+        },
+        {
+          "a": "Bee_visits.csv",
+          "a_column": "date",
+          "a_index": 1,
+          "a_unique": 56,
+          "b": "Full_dataset.csv",
+          "b_column": "date",
+          "b_index": 1,
+          "b_unique": 56,
+          "exact_overlap": 56
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,337 @@
+{
+  "run": 47979140667,
+  "job": 147183916146,
+  "head": "224c5cc9a5a3c10a2dac6949958781fc81c41606",
+  "artifact_id": 16130224464,
+  "artifact_digest_reported": "sha256:e0b3cbf0e95346d1965a815c7bcbad050981a5c0476f334f7b8d1378942a2d8e",
+  "receipt_source": "structured successful job log; artifact bytes not independently checked",
+  "result": {
+    "source": "maurer",
+    "requested": {
+      "doi": "10.5061/dryad.1zcrjdg0b",
+      "published_version_date": "2024-04-23",
+      "files": [
+        "FlowerData.csv",
+        "InteractionData.csv",
+        "LandscapeData.csv",
+        "README.md"
+      ]
+    },
+    "scope": "Publisher-digest-verified source/schema and observed independent-flower/visit support only. No ecological effect, predictive fit, absence inference or independent-replication claim.",
+    "pins": {
+      "doi": "10.5061/dryad.1zcrjdg0b",
+      "version_id": "307823",
+      "version_number": 7,
+      "published_date": "2024-04-23",
+      "metadata_sha256": "e62a9a5867c3636cd3406ee50e241bf86c47376cebd055571aa08b47afa59406",
+      "version_metadata_sha256": "c17985b49ff91504a618cf0410b97d219750b328593852e8ed75897d5643d0d4",
+      "files_metadata_sha256": "ff1d04886ec09cddd1b23d00d2c3652d3ccdccb2d81b319572e7716e7cfb927f",
+      "license": "https://spdx.org/licenses/CC0-1.0.html",
+      "archive_sha256": "0b1a490f1739a6e1cdfeff5afd0fa935d158b4399600dcb5ff36d602a5a4bc4b",
+      "archive_bytes": 1043389,
+      "selected_members": {
+        "FlowerData.csv": {
+          "bytes": 497748,
+          "sha256": "360f8158813170a5edbfa90d56d58cf870fe4987f54aa659363fadb04deb3337",
+          "publisher_digest": "360f8158813170a5edbfa90d56d58cf870fe4987f54aa659363fadb04deb3337",
+          "publisher_digest_type": "sha-256"
+        },
+        "InteractionData.csv": {
+          "bytes": 541472,
+          "sha256": "31cad5f87769348caca45ff0f2efdcb9ef3e34c13bd92a04b97f097821883480",
+          "publisher_digest": "31cad5f87769348caca45ff0f2efdcb9ef3e34c13bd92a04b97f097821883480",
+          "publisher_digest_type": "sha-256"
+        },
+        "LandscapeData.csv": {
+          "bytes": 660,
+          "sha256": "1015a24f006f95ba631b90d34625986bb1f28c9242da4fc6be45bfb9db97dedb",
+          "publisher_digest": "1015a24f006f95ba631b90d34625986bb1f28c9242da4fc6be45bfb9db97dedb",
+          "publisher_digest_type": "sha-256"
+        },
+        "README.md": {
+          "bytes": 2770,
+          "sha256": "fdccd0461707af4c5a45fdea94567a7e3042d36f08c86a52bf903660f729b9e3",
+          "publisher_digest": "fdccd0461707af4c5a45fdea94567a7e3042d36f08c86a52bf903660f729b9e3",
+          "publisher_digest_type": "sha-256"
+        }
+      }
+    },
+    "tables": {
+      "FlowerData.csv": {
+        "rows": 8320,
+        "headers": [
+          "Site",
+          "Sampling.Round",
+          "Flower.species",
+          "Flower.abundance.cm2",
+          "Landuse.Type",
+          "Country"
+        ],
+        "nonempty": {
+          "Site": 8320,
+          "Sampling.Round": 8320,
+          "Flower.species": 8320,
+          "Flower.abundance.cm2": 8320,
+          "Landuse.Type": 8320,
+          "Country": 8320
+        },
+        "candidate_columns": [
+          {
+            "index": 0,
+            "header": "Site",
+            "distinct_nonempty": 24,
+            "numeric": {
+              "finite": 0,
+              "positive": 0,
+              "zero": 0,
+              "negative": 0,
+              "integer_nonnegative": 0
+            }
+          },
+          {
+            "index": 1,
+            "header": "Sampling.Round",
+            "distinct_nonempty": 9,
+            "numeric": {
+              "finite": 8320,
+              "positive": 8320,
+              "zero": 0,
+              "negative": 0,
+              "integer_nonnegative": 4276
+            }
+          },
+          {
+            "index": 2,
+            "header": "Flower.species",
+            "distinct_nonempty": 434,
+            "numeric": {
+              "finite": 0,
+              "positive": 0,
+              "zero": 0,
+              "negative": 0,
+              "integer_nonnegative": 0
+            }
+          },
+          {
+            "index": 3,
+            "header": "Flower.abundance.cm2",
+            "distinct_nonempty": 2140,
+            "numeric": {
+              "finite": 8320,
+              "positive": 6401,
+              "zero": 1919,
+              "negative": 0,
+              "integer_nonnegative": 1946
+            }
+          },
+          {
+            "index": 4,
+            "header": "Landuse.Type",
+            "distinct_nonempty": 2,
+            "numeric": {
+              "finite": 0,
+              "positive": 0,
+              "zero": 0,
+              "negative": 0,
+              "integer_nonnegative": 0
+            }
+          },
+          {
+            "index": 5,
+            "header": "Country",
+            "distinct_nonempty": 3,
+            "numeric": {
+              "finite": 0,
+              "positive": 0,
+              "zero": 0,
+              "negative": 0,
+              "integer_nonnegative": 0
+            }
+          }
+        ]
+      },
+      "InteractionData.csv": {
+        "rows": 7858,
+        "headers": [
+          "Country",
+          "Sampling.Round",
+          "Site",
+          "Landuse.Type",
+          "Best.visited.flower.species",
+          "Best.insect.ID",
+          "Insect.abundance"
+        ],
+        "nonempty": {
+          "Country": 7858,
+          "Sampling.Round": 7858,
+          "Site": 7858,
+          "Landuse.Type": 7858,
+          "Best.visited.flower.species": 7815,
+          "Best.insect.ID": 7858,
+          "Insect.abundance": 7858
+        },
+        "candidate_columns": [
+          {
+            "index": 0,
+            "header": "Country",
+            "distinct_nonempty": 3,
+            "numeric": {
+              "finite": 0,
+              "positive": 0,
+              "zero": 0,
+              "negative": 0,
+              "integer_nonnegative": 0
+            }
+          },
+          {
+            "index": 1,
+            "header": "Sampling.Round",
+            "distinct_nonempty": 6,
+            "numeric": {
+              "finite": 7858,
+              "positive": 7858,
+              "zero": 0,
+              "negative": 0,
+              "integer_nonnegative": 5841
+            }
+          },
+          {
+            "index": 2,
+            "header": "Site",
+            "distinct_nonempty": 24,
+            "numeric": {
+              "finite": 0,
+              "positive": 0,
+              "zero": 0,
+              "negative": 0,
+              "integer_nonnegative": 0
+            }
+          },
+          {
+            "index": 3,
+            "header": "Landuse.Type",
+            "distinct_nonempty": 2,
+            "numeric": {
+              "finite": 0,
+              "positive": 0,
+              "zero": 0,
+              "negative": 0,
+              "integer_nonnegative": 0
+            }
+          },
+          {
+            "index": 4,
+            "header": "Best.visited.flower.species",
+            "distinct_nonempty": 227,
+            "numeric": {
+              "finite": 0,
+              "positive": 0,
+              "zero": 0,
+              "negative": 0,
+              "integer_nonnegative": 0
+            }
+          },
+          {
+            "index": 5,
+            "header": "Best.insect.ID",
+            "distinct_nonempty": 270,
+            "numeric": {
+              "finite": 0,
+              "positive": 0,
+              "zero": 0,
+              "negative": 0,
+              "integer_nonnegative": 0
+            }
+          },
+          {
+            "index": 6,
+            "header": "Insect.abundance",
+            "distinct_nonempty": 2,
+            "numeric": {
+              "finite": 7858,
+              "positive": 7820,
+              "zero": 38,
+              "negative": 0,
+              "integer_nonnegative": 7858
+            }
+          }
+        ]
+      },
+      "LandscapeData.csv": {
+        "rows": 24,
+        "headers": [
+          "Site",
+          "arable_PLAND_1000",
+          "arable_PLAND_500",
+          "Country"
+        ],
+        "nonempty": {
+          "Site": 24,
+          "arable_PLAND_1000": 24,
+          "arable_PLAND_500": 24,
+          "Country": 24
+        },
+        "candidate_columns": [
+          {
+            "index": 0,
+            "header": "Site",
+            "distinct_nonempty": 24,
+            "numeric": {
+              "finite": 0,
+              "positive": 0,
+              "zero": 0,
+              "negative": 0,
+              "integer_nonnegative": 0
+            }
+          },
+          {
+            "index": 1,
+            "header": "arable_PLAND_1000",
+            "distinct_nonempty": 24,
+            "numeric": {
+              "finite": 24,
+              "positive": 24,
+              "zero": 0,
+              "negative": 0,
+              "integer_nonnegative": 0
+            }
+          },
+          {
+            "index": 2,
+            "header": "arable_PLAND_500",
+            "distinct_nonempty": 24,
+            "numeric": {
+              "finite": 24,
+              "positive": 24,
+              "zero": 0,
+              "negative": 0,
+              "integer_nonnegative": 0
+            }
+          },
+          {
+            "index": 3,
+            "header": "Country",
+            "distinct_nonempty": 3,
+            "numeric": {
+              "finite": 0,
+              "positive": 0,
+              "zero": 0,
+              "negative": 0,
+              "integer_nonnegative": 0
+            }
+          }
+        ]
+      }
+    },
+    "audit": {
+      "status": "documented_headers_unresolved",
+      "missing": [
+        [],
+        [
+          "insect.abundance"
+        ],
+        []
+      ]
+    }
+  }
+}
