@@ -20,6 +20,30 @@ LAND={"Intensive.agriculture","Rural.habitat.mosaic"}
 def literal(x):
     if pd.isna(x):return None
     return str(x).strip() or None
+def source_label(v):
+    # Only two complete lexical tokens separated by whitespace, a single
+    # underscore, or a single period. No authority stripping or code expansion.
+    s=literal(v)
+    if s is None:return None
+    x=binomial(s)
+    if x is not None:return x
+    m=re.fullmatch(r"([A-Za-z][A-Za-z-]+)[._]([A-Za-z][A-Za-z-]+)",s)
+    return binomial(m.group(1)+" "+m.group(2)) if m else None
+def label_audit(s):
+    raw=sorted(set(x for x in s.map(literal) if x is not None))
+    enc=collections.Counter();ex=collections.defaultdict(list);by=collections.defaultdict(set)
+    for x in raw:
+        y=source_label(x)
+        if y is None:k="unresolved"
+        elif binomial(x) is not None:k="space"
+        elif "_" in x:k="underscore"
+        else:k="period"
+        enc[k]+=1
+        if len(ex[k])<8:ex[k].append(x)
+        if y is not None:by[y].add(x.casefold())
+    bad={y for y,z in by.items() if len(z)>1}
+    return {"distinct_nonempty":len(raw),"syntax_counts":dict(enc),"examples":dict(ex),
+            "within_table_canonical_collision_keys":len(bad)},bad
 def key(k):
     c,s,r,l=k
     return ((c,r),c,(c,s),l)
@@ -59,7 +83,14 @@ def frame(tabs):
                  all_valid_visit_count=int(v.loc[vo,"value"].sum()))
     if not fo.all() or not vo.all():return audit|{"status":"numeric_unresolved"},None,None
     # Exact deposited binomial labels, not taxonomic synonym resolution.
-    f["plant"]=f[FC].map(binomial);v["plant"]=v[VP].map(binomial);v["visitor"]=v[VB].map(binomial)
+    fa,fb=label_audit(f[FC]);va,vb=label_audit(v[VP]);ba,bb=label_audit(v[VB])
+    audit["source_label_syntax"]={"flower_survey":fa,"visited_flower":va,"visitor":ba}
+    f["plant"]=f[FC].map(source_label);v["plant"]=v[VP].map(source_label);v["visitor"]=v[VB].map(source_label)
+    # Quarantine ambiguous within-table labels across the corresponding
+    # plant frame; exact separator-only matching between tables is allowed.
+    f.loc[f.plant.isin(fb|vb),"plant"]=None
+    v.loc[v.plant.isin(fb|vb),"plant"]=None
+    v.loc[v.visitor.isin(bb),"visitor"]=None
     fp=f.loc[f.plant.notna()&f.value.gt(0)].copy()
     vp=v.loc[v.plant.notna()&v.visitor.notna()&v.value.gt(0)].copy()
     audit.update(status="exact_context_census",positive_flower_binomial_rows=len(fp),positive_visit_binomial_rows=len(vp),
@@ -161,6 +192,13 @@ def self_test():
     for mode in ("country","taxon"):assert np.isclose(weights(fake,mode).sum(),1.)
     z=np.log(np.array([[1.,2.],[2.,1.]]));y=np.exp(z)/np.exp(z).sum(1,keepdims=True)
     assert np.max(np.abs(fit(z,y,np.array([.5,.5]))))<1e-7
+    assert source_label("Bombus_terrestris")=="bombus terrestris"
+    assert source_label("Bombus.terrestris")=="bombus terrestris"
+    assert source_label("Bombus terrestris")=="bombus terrestris"
+    assert source_label("Bombus.sp") is None and source_label("B.terrestris") is None
+    assert source_label("Bombus.terrestris.aggregate") is None
+    q,b=label_audit(pd.Series(["Bombus_terrestris","Bombus.terrestris"]))
+    assert b=={"bombus terrestris"}
     print("FD_MAURER_SURVEY_TRANSFER_SELF_TEST_PASS",flush=True)
 def main():
     p=argparse.ArgumentParser();p.add_argument("--out",type=Path);p.add_argument("--self-test",action="store_true");a=p.parse_args()
