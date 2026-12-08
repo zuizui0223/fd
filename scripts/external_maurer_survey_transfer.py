@@ -30,7 +30,7 @@ def source_label(v):
     m=re.fullmatch(r"([A-Za-z][A-Za-z-]+)[._]([A-Za-z][A-Za-z-]+)",s)
     return binomial(m.group(1)+" "+m.group(2)) if m else None
 def label_audit(s):
-    raw=sorted(set(x for x in s.map(literal) if x is not None))
+    raw=sorted(set(x for v in s.tolist() if (x:=literal(v)) is not None))
     enc=collections.Counter();ex=collections.defaultdict(list);by=collections.defaultdict(set)
     for x in raw:
         y=source_label(x)
@@ -197,8 +197,8 @@ def self_test():
     assert source_label("Bombus terrestris")=="bombus terrestris"
     assert source_label("Bombus.sp") is None and source_label("B.terrestris") is None
     assert source_label("Bombus.terrestris.aggregate") is None
-    q,b=label_audit(pd.Series(["Bombus_terrestris","Bombus.terrestris"]))
-    assert b=={"bombus terrestris"}
+    q,b=label_audit(pd.Series(["Bombus_terrestris","Bombus.terrestris",None,np.nan,pd.NA]))
+    assert b=={"bombus terrestris"} and q["distinct_nonempty"]==2
     print("FD_MAURER_SURVEY_TRANSFER_SELF_TEST_PASS",flush=True)
 def main():
     p=argparse.ArgumentParser();p.add_argument("--out",type=Path);p.add_argument("--self-test",action="store_true");a=p.parse_args()
