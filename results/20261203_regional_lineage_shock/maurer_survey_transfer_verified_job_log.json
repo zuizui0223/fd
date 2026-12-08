@@ -1,0 +1,402 @@
+{
+  "run": 47981397878,
+  "job": 147191297669,
+  "head": "dbb1d0b9827bbb75a86ab362c980e011b658c8ec",
+  "artifact_id": 16133525006,
+  "artifact_digest_reported": "sha256:5b4865fe002222c43743e0fe97d08b44bb1e5c780e0001d4474f3d44e4b2acbc",
+  "receipt_source": "structured successful job log; artifact archive bytes not independently checked",
+  "result": {
+    "scope": "Maurer country-specific literal-round held-landscape conditional prediction; visitors are bees and hoverflies unless Bombus subset. No causal selection, function, or independent interaction replication.",
+    "pins": {
+      "doi": "10.5061/dryad.1zcrjdg0b",
+      "version_id": "307823",
+      "version_number": 7,
+      "published_date": "2024-04-23",
+      "metadata_sha256": "e62a9a5867c3636cd3406ee50e241bf86c47376cebd055571aa08b47afa59406",
+      "version_metadata_sha256": "c17985b49ff91504a618cf0410b97d219750b328593852e8ed75897d5643d0d4",
+      "files_metadata_sha256": "ff1d04886ec09cddd1b23d00d2c3652d3ccdccb2d81b319572e7716e7cfb927f",
+      "license": "https://spdx.org/licenses/CC0-1.0.html",
+      "archive_sha256": "6ddf4f75d189c33819f293e33da7e051466e74f13aa6eefce4348751a4d46231",
+      "archive_bytes": 1043394,
+      "selected_members": {
+        "FlowerData.csv": {
+          "bytes": 497748,
+          "sha256": "360f8158813170a5edbfa90d56d58cf870fe4987f54aa659363fadb04deb3337",
+          "publisher_digest": "360f8158813170a5edbfa90d56d58cf870fe4987f54aa659363fadb04deb3337",
+          "publisher_digest_type": "sha-256"
+        },
+        "InteractionData.csv": {
+          "bytes": 541472,
+          "sha256": "31cad5f87769348caca45ff0f2efdcb9ef3e34c13bd92a04b97f097821883480",
+          "publisher_digest": "31cad5f87769348caca45ff0f2efdcb9ef3e34c13bd92a04b97f097821883480",
+          "publisher_digest_type": "sha-256"
+        },
+        "LandscapeData.csv": {
+          "bytes": 660,
+          "sha256": "1015a24f006f95ba631b90d34625986bb1f28c9242da4fc6be45bfb9db97dedb",
+          "publisher_digest": "1015a24f006f95ba631b90d34625986bb1f28c9242da4fc6be45bfb9db97dedb",
+          "publisher_digest_type": "sha-256"
+        },
+        "README.md": {
+          "bytes": 2770,
+          "sha256": "fdccd0461707af4c5a45fdea94567a7e3042d36f08c86a52bf903660f729b9e3",
+          "publisher_digest": "fdccd0461707af4c5a45fdea94567a7e3042d36f08c86a52bf903660f729b9e3",
+          "publisher_digest_type": "sha-256"
+        }
+      }
+    },
+    "audit": {
+      "flower_rows": 8320,
+      "visit_rows": 7858,
+      "landscapes": 24,
+      "flower_contexts": 72,
+      "visit_contexts": 71,
+      "shared_contexts": 48,
+      "round_codes_by_country": {
+        "CH": {
+          "flower": [
+            "1",
+            "2",
+            "3"
+          ],
+          "visit": [
+            "1",
+            "2",
+            "3"
+          ]
+        },
+        "FR": {
+          "flower": [
+            "1.1",
+            "1.2",
+            "3.1"
+          ],
+          "visit": [
+            "1",
+            "2",
+            "3"
+          ]
+        },
+        "GE": {
+          "flower": [
+            "21.1",
+            "21.2",
+            "21.3"
+          ],
+          "visit": [
+            "21.1",
+            "21.2",
+            "21.3"
+          ]
+        }
+      },
+      "unknown_flower_site_keys": 0,
+      "unknown_visit_site_keys": 0,
+      "flower_missing_key_rows": 0,
+      "visit_missing_key_rows": 0,
+      "flower_literal_duplicate_rows": 3560,
+      "visit_literal_duplicate_rows": 6276,
+      "site_landuse_conflicts": 0,
+      "flower_invalid_numeric_rows": 0,
+      "visit_invalid_numeric_rows": 0,
+      "all_valid_visit_count": 7820,
+      "source_label_syntax": {
+        "flower_survey": {
+          "distinct_nonempty": 434,
+          "syntax_counts": {
+            "period": 369,
+            "unresolved": 65
+          },
+          "examples": {
+            "period": [
+              "Acer.campestre",
+              "Acer.opalus",
+              "Acer.pseudoplatanus",
+              "Achillea.millefolium",
+              "Aegopodium.podagraria",
+              "Aethusa.cynapium",
+              "Agrimonia.eupatoria",
+              "Ajuga.reptans"
+            ],
+            "unresolved": [
+              "Acer.sp",
+              "Alnus.sp",
+              "Anthriscus.sp",
+              "Arenaria.serpyllifolia.aggr",
+              "Barbarea.sp",
+              "Campanula.sp",
+              "Capsella.bursa.pastoris",
+              "Cardamine.sp"
+            ]
+          },
+          "within_table_canonical_collision_keys": 0
+        },
+        "visited_flower": {
+          "distinct_nonempty": 227,
+          "syntax_counts": {
+            "period": 195,
+            "unresolved": 32
+          },
+          "examples": {
+            "period": [
+              "Acer.campestre",
+              "Acer.pseudoplatanus",
+              "Achillea.millefolium",
+              "Aethusa.cynapium",
+              "Agrimonia.eupatoria",
+              "Ajuga.reptans",
+              "Althaea.officinalis",
+              "Anagallis.arvensis"
+            ],
+            "unresolved": [
+              "Asteraceae.sp",
+              "Barbarea.sp",
+              "Capsella.bursa.pastoris",
+              "Carduus.sp",
+              "Cerastium.sp",
+              "Crepis.sp",
+              "Dipsacus.sp",
+              "Epilobium.sp"
+            ]
+          },
+          "within_table_canonical_collision_keys": 0
+        },
+        "visitor": {
+          "distinct_nonempty": 270,
+          "syntax_counts": {
+            "period": 247,
+            "unresolved": 23
+          },
+          "examples": {
+            "period": [
+              "Andrena.alfkenella",
+              "Andrena.barbilabris",
+              "Andrena.bicolor",
+              "Andrena.bimaculata",
+              "Andrena.chrysosceles",
+              "Andrena.cineraria",
+              "Andrena.distinguenda",
+              "Andrena.dorsata"
+            ],
+            "unresolved": [
+              "Andrena.sp",
+              "Andrena.sp3",
+              "Bombus.cryptarum/lucorum/magnus/terrestris",
+              "Bombus.sp",
+              "Bombus.terrestris.aggr",
+              "Cheilosia.sp",
+              "Eucera.sp",
+              "Eupeodes.sp"
+            ]
+          },
+          "within_table_canonical_collision_keys": 0
+        }
+      },
+      "status": "exact_context_census",
+      "positive_flower_binomial_rows": 5915,
+      "positive_visit_binomial_rows": 6666,
+      "positive_binomial_visit_count": 6666,
+      "visitor_binomial_labels": 228,
+      "flower_binomial_labels": 327,
+      "visited_binomial_labels": 190,
+      "positive_matched_contexts": 48,
+      "positive_matched_landscapes": 16,
+      "species_visits_on_admitted_contexts": 5725,
+      "species_visits_on_positive_survey_labels": 5431,
+      "species_matched_fraction": 0.948646288209607,
+      "bombus_visits_on_admitted_contexts": 1044,
+      "bombus_visits_on_positive_survey_labels": 991,
+      "bombus_matched_fraction": 0.9492337164750958
+    },
+    "panels": {
+      "sum_rows": {
+        "species": {
+          "flow": {
+            "context_taxon_rows": 931,
+            "below_five_survey_matched_visits": 756,
+            "below_two_other_farms_on_common_frame": 39,
+            "below_two_other_farms": 63,
+            "below_five_test_visits_on_common_frame": 8,
+            "admitted_targets": 65
+          },
+          "result": {
+            "status": "insufficient_support",
+            "support": {
+              "target_rows": 65,
+              "landscapes": 16,
+              "countries": 2,
+              "country_rounds": 5,
+              "taxa": 9,
+              "genera": 5,
+              "by_country": {
+                "CH": {
+                  "targets": 50,
+                  "landscapes": 8,
+                  "rounds": 3
+                },
+                "GE": {
+                  "targets": 15,
+                  "landscapes": 8,
+                  "rounds": 2
+                }
+              },
+              "gates": {
+                "targets": true,
+                "landscapes": true,
+                "country_support": true,
+                "country_rounds": true,
+                "taxa": false,
+                "genera": true
+              }
+            },
+            "shared_survey_label_range": [
+              6,
+              42
+            ],
+            "conditional_test_visit_coverage_country_weighted": 0.7866181987864141
+          }
+        },
+        "bombus": {
+          "flow": {
+            "context_taxon_rows": 202,
+            "below_five_survey_matched_visits": 139,
+            "below_two_other_farms_on_common_frame": 13,
+            "below_two_other_farms": 17,
+            "below_five_test_visits_on_common_frame": 4,
+            "admitted_targets": 29
+          },
+          "result": {
+            "status": "insufficient_support",
+            "support": {
+              "target_rows": 29,
+              "landscapes": 14,
+              "countries": 2,
+              "country_rounds": 3,
+              "taxa": 5,
+              "genera": 1,
+              "by_country": {
+                "CH": {
+                  "targets": 21,
+                  "landscapes": 8,
+                  "rounds": 2
+                },
+                "GE": {
+                  "targets": 8,
+                  "landscapes": 6,
+                  "rounds": 1
+                }
+              },
+              "gates": {
+                "targets": false,
+                "landscapes": true,
+                "country_support": true,
+                "country_rounds": true,
+                "taxa": true,
+                "genera": true
+              }
+            },
+            "shared_survey_label_range": [
+              7,
+              37
+            ],
+            "conditional_test_visit_coverage_country_weighted": 0.8177541682049462
+          }
+        }
+      },
+      "collapse_identical_flower_rows": {
+        "species": {
+          "flow": {
+            "context_taxon_rows": 931,
+            "below_five_survey_matched_visits": 756,
+            "below_two_other_farms_on_common_frame": 39,
+            "below_two_other_farms": 63,
+            "below_five_test_visits_on_common_frame": 8,
+            "admitted_targets": 65
+          },
+          "result": {
+            "status": "insufficient_support",
+            "support": {
+              "target_rows": 65,
+              "landscapes": 16,
+              "countries": 2,
+              "country_rounds": 5,
+              "taxa": 9,
+              "genera": 5,
+              "by_country": {
+                "CH": {
+                  "targets": 50,
+                  "landscapes": 8,
+                  "rounds": 3
+                },
+                "GE": {
+                  "targets": 15,
+                  "landscapes": 8,
+                  "rounds": 2
+                }
+              },
+              "gates": {
+                "targets": true,
+                "landscapes": true,
+                "country_support": true,
+                "country_rounds": true,
+                "taxa": false,
+                "genera": true
+              }
+            },
+            "shared_survey_label_range": [
+              6,
+              42
+            ],
+            "conditional_test_visit_coverage_country_weighted": 0.7866181987864141
+          }
+        },
+        "bombus": {
+          "flow": {
+            "context_taxon_rows": 202,
+            "below_five_survey_matched_visits": 139,
+            "below_two_other_farms_on_common_frame": 13,
+            "below_two_other_farms": 17,
+            "below_five_test_visits_on_common_frame": 4,
+            "admitted_targets": 29
+          },
+          "result": {
+            "status": "insufficient_support",
+            "support": {
+              "target_rows": 29,
+              "landscapes": 14,
+              "countries": 2,
+              "country_rounds": 3,
+              "taxa": 5,
+              "genera": 1,
+              "by_country": {
+                "CH": {
+                  "targets": 21,
+                  "landscapes": 8,
+                  "rounds": 2
+                },
+                "GE": {
+                  "targets": 8,
+                  "landscapes": 6,
+                  "rounds": 1
+                }
+              },
+              "gates": {
+                "targets": false,
+                "landscapes": true,
+                "country_support": true,
+                "country_rounds": true,
+                "taxa": true,
+                "genera": true
+              }
+            },
+            "shared_survey_label_range": [
+              7,
+              37
+            ],
+            "conditional_test_visit_coverage_country_weighted": 0.8177541682049462
+          }
+        }
+      }
+    }
+  }
+}
