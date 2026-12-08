@@ -43,12 +43,20 @@ def dateval(x):
             lo=(dt.date(2016,1,1)-dt.date(1899,12,30)).days
             hi=(dt.date(2016,12,31)-dt.date(1899,12,30)).days
             if lo<=n<=hi:return dt.date(1899,12,30)+dt.timedelta(days=n),"excel_2016_serial"
+            # R Date uses integer days from 1970-01-01. Its 2016 value
+            # domain is disjoint from Excel serials and YYYYMMDD.
+            lo=(dt.date(2016,1,1)-dt.date(1970,1,1)).days
+            hi=(dt.date(2016,12,31)-dt.date(1970,1,1)).days
+            if lo<=n<=hi:return dt.date(1970,1,1)+dt.timedelta(days=n),"unix_2016_days"
     except ValueError:pass
     return None,None
 def context(t):
     t=t.copy()
-    for a,b in [("datePeriod","period"),("site","site_key"),("transect","transect_key")]:
-        t[b]=t[a].map(integer)
+    t["period"]=t["datePeriod"].map(integer)
+    # Source codebook defines site and transect as identifiers, not
+    # integers. Keep the exact trimmed string; no numerical collapse.
+    t["site_key"]=t["site"].map(literal)
+    t["transect_key"]=t["transect"].map(literal)
     dd=t.date.map(dateval)
     t["date_key"]=dd.map(lambda z:z[0].isoformat() if z[0] else None)
     t["date_encoding"]=dd.map(lambda z:z[1])
@@ -77,7 +85,36 @@ def validnum(s,integer=False):
 def audit(tabs):
     v=context(tabs["Bee_visits.csv"]);f=context(tabs["Floral_counts.csv"]);a=context(tabs["Full_dataset.csv"])
     enc={k:dict(collections.Counter(str(x) for x in z.date_encoding)) for k,z in [("visit",v),("floral",f),("aggregate",a)]}
-    out={"date_encoding":enc,"invalid_date_or_context_rows":{k:int((~z.key_valid).sum()) for k,z in [("visit",v),("floral",f),("aggregate",a)]}}
+    def key_profile(z):
+        # Bounded aggregate encoding diagnostics, not visit outcomes or
+        # geography. Date-period mismatches are distinct from missing IDs.
+        raw_dates=[literal(x) for x in z.date]
+        numeric=pd.to_numeric(z.date,errors="coerce")
+        num=numeric[np.isfinite(numeric)]
+        failures=collections.Counter()
+        for p,day,site,transect in z[K].itertuples(index=False,name=None):
+            if pd.isna(p) or p not in PERIODS:failures["period_unresolved"]+=1
+            if pd.isna(day):failures["date_unresolved"]+=1
+            if pd.isna(site):failures["site_missing"]+=1
+            if pd.isna(transect):failures["transect_missing"]+=1
+            if not pd.isna(p) and p in PERIODS and not pd.isna(day):
+                lo,hi=PERIODS[p]
+                if not lo<=day<=hi:failures["date_period_mismatch"]+=1
+        def id_profile(x):
+            s=x.map(literal).dropna()
+            return {"distinct_literal":int(s.nunique()),"noninteger_rows":int(s.map(integer).isna().sum()),
+                    "trim_collisions":int((pd.DataFrame({"raw":x,"norm":x.map(literal)}).dropna().groupby("norm").raw.nunique()>1).sum())}
+        return {"raw_date_examples":sorted(set(v for v in raw_dates if v))[:5],
+                "numeric_date_range":[float(num.min()),float(num.max())] if len(num) else None,
+                "parsed_date_range":[str(z.date_key.dropna().min()),str(z.date_key.dropna().max())] if z.date_key.notna().any() else None,
+                "literal_period_values":sorted(set(str(x) for x in z.datePeriod.dropna())),
+                "site":id_profile(z.site),"transect":id_profile(z.transect),"failure_reasons":dict(failures)}
+    out={"date_encoding":enc,"key_encoding_profile":{k:key_profile(z) for k,z in [("visit",v),("floral",f),("aggregate",a)]},
+         "invalid_date_or_context_rows":{k:int((~z.key_valid).sum()) for k,z in [("visit",v),("floral",f),("aggregate",a)]}}
+    # Literal key whitespace variants that collapse would make a
+    # source identifier ambiguous; fail before the analysis.
+    if any(x[y]["trim_collisions"] for x in out["key_encoding_profile"].values() for y in ("site","transect")):
+        return out|{"status":"context_identifier_trim_collision"},None,None
     if any(out["invalid_date_or_context_rows"].values()):
         # No silent correction of dates outside documented bounds.
         return out|{"status":"context_date_or_key_unresolved"},None,None
@@ -233,6 +270,10 @@ def score(rows,grain):
 def self_test():
     day=dt.date(2016,5,20);serial=(day-dt.date(1899,12,30)).days
     assert dateval(str(serial))[0]==day and dateval("20160520")[0]==day and dateval("2016-05-20")[0]==day
+    unix=(day-dt.date(1970,1,1)).days
+    assert dateval(str(unix))==(day,"unix_2016_days")
+    q=context(pd.DataFrame({"datePeriod":[1],"date":[str(unix)],"site":["farm-A"],"transect":["2.1"]}))
+    assert q.key_valid.all() and q.site_key.iloc[0]=="farm-A" and q.transect_key.iloc[0]=="2.1"
     assert taxon("Bombus","terrestris")=="bombus terrestris" and taxon("Bombus","Apis mellifera") is None
     la=np.log(np.array([[1.,2.],[2.,1.]]));y=np.exp(la)/np.exp(la).sum(1,keepdims=True)
     t=fit(la,y,np.array([.5,.5]));assert np.max(np.abs(t))<1e-7
