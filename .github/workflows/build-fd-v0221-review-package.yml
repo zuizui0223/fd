@@ -1,4 +1,4 @@
-name: FD v0.22.1 citation-linked review package
+name: FD v0.22.1 source-credit review package
 on:
   pull_request:
     types: [opened]
@@ -9,7 +9,7 @@ permissions:
   contents: read
 jobs:
   render:
-    if: github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.head.ref == 'docs/fd-v0221-citation-links-20261209'
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.head.ref == 'docs/fd-v0221-source-credit-20261209'
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
@@ -32,21 +32,21 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: fd-v0221-citation-page-qa
+          name: fd-v0221-source-credit-page-qa
           path: ${{ runner.temp }}/fd-qa
           if-no-files-found: warn
           retention-days: 14
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: fd-v0221-citation-review-candidate
+          name: fd-v0221-source-credit-review-candidate
           path: ${{ runner.temp }}/fd-review/FD_V0221_REVIEW_CANDIDATE.zip
           if-no-files-found: warn
           retention-days: 30
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: fd-v0221-citation-author-only
+          name: fd-v0221-source-credit-author-only
           path: ${{ runner.temp }}/fd-review/FD_V0221_AUTHOR_ONLY.zip
           if-no-files-found: warn
           retention-days: 30
