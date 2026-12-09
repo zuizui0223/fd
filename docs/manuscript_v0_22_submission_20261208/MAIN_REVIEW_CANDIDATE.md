@@ -146,11 +146,11 @@ The conclusion is therefore narrower and more informative than general functiona
 
 ## Data and code availability
 
-All analyses use external-source published data. Original source versions, exact accession names, source and aggregate hashes, protocols, complete sensitivity outputs and prior source manuscripts are preserved in the accompanying author evidence ledger. Original European data: EuPPollNet v1.3.0, https://doi.org/10.5281/zenodo.15183272; EuPollTrait v1.0, https://doi.org/10.5281/zenodo.18032357. The geographic bee source is Dryad v4, https://doi.org/10.5061/dryad.5tb2rbp8n. The South African measured-trait source is https://doi.org/10.5061/dryad.fb96h; the Villavicencio trait dataset is https://doi.org/10.5061/dryad.8cz8w9gm1; the unestimated New Zealand reproductive source is https://doi.org/10.5061/dryad.5qfttdz9q. The separately published Zurich and hummingbird sources are https://doi.org/10.16904/envidat.676 and https://doi.org/10.5281/zenodo.16760450. The source datasets are available through the cited accessions. The anonymous code and derived-evidence archive is not yet available; its reviewer access and source permissions must be resolved before submission.
+All analyses use external-source published data. Original source versions, exact accession names, source and aggregate hashes, protocols, complete sensitivity outputs and prior source manuscripts are preserved in the accompanying author evidence ledger. Original European data: EuPPollNet v1.3.0, https://doi.org/10.5281/zenodo.15183272; EuPollTrait v1.0, https://doi.org/10.5281/zenodo.18032357. The geographic bee source is Dryad v4, https://doi.org/10.5061/dryad.5tb2rbp8n. The South African measured-trait source is https://doi.org/10.5061/dryad.fb96h; the Villavicencio trait dataset is https://doi.org/10.5061/dryad.8cz8w9gm1; the unestimated New Zealand reproductive source is https://doi.org/10.5061/dryad.5qfttdz9q. The separately published Zurich and hummingbird sources are https://doi.org/10.16904/envidat.676 and https://doi.org/10.5281/zenodo.16760450. The source datasets are identified by the cited accessions and the Data sources list; additional diagnostic-source records are identified in Supporting Information. The anonymous code and derived-evidence archive is not yet available; its reviewer access and source permissions must be resolved before submission.
 
 ## References
 
-Araujo AC, Hartley B, Brummit N. 2026. Angiosperm functional traits extracted from botanical descriptions. Natural History Museum dataset. https://doi.org/10.5519/p3dm31kc
+Araujo, A. C., Hartley, B., & Brummit, N. (2026). Angiosperm functional traits extracted from botanical descriptions [Data set]. Natural History Museum. https://doi.org/10.5519/p3dm31kc
 
 Cantwell-Jones, A., Larson, K., Ward, A., Bates, O. K., Cox, T., Gibbons, C., Richardson, R., Al-Hayali, A. M. R., Svedin, J., Aronsson, M., Brannlund, F., Tylianakis, J. M., Johansson, J., & Gill, R. J. (2023). Mapping trait versus species turnover reveals spatiotemporal variation in functional redundancy and network robustness in a plant-pollinator community. *Functional Ecology, 37(3)*, 748–762. https://doi.org/10.1111/1365-2435.14253
 
@@ -166,11 +166,11 @@ Dalsgaard, B., Maruyama, P. K., Sonne, J., Hansen, K., Zanata, T. B., Abrahamczy
 
 de Bello, F., Lavergne, S., Meynard, C. N., Lepš, J., & Thuiller, W. (2010). The partitioning of diversity: showing Theseus a way out of the labyrinth. *Journal of Vegetation Science, 21(5)*, 992–1000. https://doi.org/10.1111/j.1654-1103.2010.01195.x
 
-Elmqvist T et al. 2003. Response diversity, ecosystem change, and resilience. Frontiers in Ecology and the Environment 1:488–494. https://doi.org/10.1890/1540-9295(2003)001%5B0488:RDECAR%5D2.0.CO;2
+Elmqvist, T., Folke, C., Nyström, M., Peterson, G., Bengtsson, J., Walker, B., & Norberg, J. (2003). Response diversity, ecosystem change, and resilience. *Frontiers in Ecology and the Environment, 1(9)*, 488–494. https://doi.org/10.1890/1540-9295(2003)001%5B0488:RDECAR%5D2.0.CO;2
 
 Fang, Q., & Huang, S.-Q. (2012). Relative Stability of Core Groups in Pollination Networks in a Biodiversity Hotspot over Four Years. *PLoS ONE, 7(3)*, e32663. https://doi.org/10.1371/journal.pone.0032663
 
-Govaerts R. 2026. World Checklist of Vascular Plants, version 16, 4 June 2026. Royal Botanic Gardens, Kew. https://doi.org/10.34885/egs6-cp24
+Govaerts, R. (2026). World Checklist of Vascular Plants (WCVP) – v16 4th June 2026 [Data set]. Board of Trustees of the Royal Botanic Gardens, Kew. https://doi.org/10.34885/egs6-cp24
 
 Grass, I., Berens, D. G., & Farwig, N. (2014). Natural habitat loss and exotic plants reduce the functional diversity of flower visitors in a heterogeneous subtropical landscape. *Functional Ecology, 28(5)*, 1117–1126. https://doi.org/10.1111/1365-2435.12285
 
@@ -180,11 +180,11 @@ Lanuza, J. B., Knight, T. M., Montes-Perez, N., Glenny, W., Acuña, P., Albrecht
 
 Leclercq, N., Marshall, L., Caruso, G., Schiel, K., Weekers, T., Carvalheiro, L. G., Dathe, H. H., Kuhlmann, M., Michez, D., Potts, S. G., Rasmont, P., Roberts, S. P. M., Smagghe, G., Vandamme, P., & Vereecken, N. J. (2023). European bee diversity: Taxonomic and phylogenetic patterns. *Journal of Biogeography, 50(7)*, 1244–1256. https://doi.org/10.1111/jbi.14614
 
-Loreau M, Mouquet N, Gonzalez A. 2003. Biodiversity as spatial insurance in heterogeneous landscapes. PNAS 100:12765–12770. https://doi.org/10.1073/pnas.2235465100
+Loreau, M., Mouquet, N., & Gonzalez, A. (2003). Biodiversity as spatial insurance in heterogeneous landscapes. *Proceedings of the National Academy of Sciences, 100(22)*, 12765–12770. https://doi.org/10.1073/pnas.2235465100
 
 Miličić, M., Sentil, A., Ačanski, J., Bartholomée, O., Benrezkallah, J., Bogusch, P., Brau, T., Breuer, L., Carion, F., de Manincor, N., De Tandt, B., Devorsine, R., Dorchin, A., Đorđević, A., Dorio, L., Dormal, A., Duez, T., Fiordaliso, W., Flaminio, S., … Andrić, A. (2026). Trait Dataset for 3,000 European Wild Bee and Hoverfly Species. *Scientific Data, 13(1)*, 1260. https://doi.org/10.1038/s41597-026-07513-8
 
-Mouquet N et al. 2025. Spatial Insurance of Distinct Ecological Functions. Ecology Letters 28:e70266. https://doi.org/10.1111/ele.70266
+Mouquet, N., Mahaut, L., Thuiller, W., Auber, A., Casajus, N., Enquist, B. J., Gaüzère, P., Loiseau, N., Mouillot, D., Munoz, F., Villéger, S., & Violle, C. (2025). Spatial Insurance of Distinct Ecological Functions. *Ecology Letters, 28(11)*, e70266. https://doi.org/10.1111/ele.70266
 
 Peralta, G., Vázquez, D. P., Chacoff, N. P., Lomáscolo, S. B., Perry, G. L. W., & Tylianakis, J. M. (2020). Trait matching and phenological overlap increase the spatio-temporal stability and functionality of plant–pollinator interactions. *Ecology Letters, 23(7)*, 1107–1116. https://doi.org/10.1111/ele.13510
 
@@ -200,9 +200,29 @@ Trøjelsgaard, K., Jordano, P., Carstensen, D. W., & Olesen, J. M. (2015). Geogr
 
 Vollstädt, M. G. R., Jensen, R. D., Maruyama, P. K., Schleuning, M., Araújo-Hoffmann, F. P., Sazima, M., Sonne, J., Schrøder, T. S. O., Møller-Stranges, F., Abrahamczyk, S., Ramírez-Burbano, M. B., de Vasconcelos, M. F., Tinoco, B. A., Maglianesi, M. A., Partida-Lara, R., Vázquez-Pérez, J. R., Enríquez, P. L., Rech, A. R., Coelho, A. G., … Dalsgaard, B. (2025). The role of insularity: Plants have few ornithophilous traits but are visited by morphologically more distinct hummingbirds in the Caribbean islands. *Functional Ecology, 39(7)*, 1678–1692. https://doi.org/10.1111/1365-2435.70068
 
-Winfree R et al. 2018. Species turnover promotes the importance of bee diversity for crop pollination at regional scales. Science 359:791–793. https://doi.org/10.1126/science.aao2117
+Winfree, R., Reilly, J. R., Bartomeus, I., Cariveau, D. P., Williams, N. M., & Gibbs, J. (2018). Species turnover promotes the importance of bee diversity for crop pollination at regional scales. *Science, 359(6377)*, 791–793. https://doi.org/10.1126/science.aao2117
 
-Yachi S, Loreau M. 1999. Biodiversity and ecosystem productivity in a fluctuating environment: the insurance hypothesis. PNAS 96:1463–1468. https://doi.org/10.1073/pnas.96.4.1463
+Yachi, S., & Loreau, M. (1999). Biodiversity and ecosystem productivity in a fluctuating environment: the insurance hypothesis. *Proceedings of the National Academy of Sciences, 96(4)*, 1463–1468. https://doi.org/10.1073/pnas.96.4.1463
+
+## Data sources
+
+The version-specific records below complement the article references and the NHM and WCVP dataset citations in the preceding reference list. The additional diagnostic sources are identified in Supporting Information, Parts M and R.
+
+Chacoff, N. P., Vázquez, D. P., & Lomáscolo, S. B. (2020). Data from: Trait matching and phenological overlap increase the spatio-temporal stability and functionality of plant-pollinator interactions [Data set, version 5]. Dryad. https://doi.org/10.5061/dryad.8cz8w9gm1
+
+Grass, I., Berens, D. G., & Farwig, N. (2015). Data from: Natural habitat loss and exotic plants reduce the functional diversity of flower visitors in a heterogeneous subtropical landscape [Data set, version 1]. Dryad. https://doi.org/10.5061/dryad.fb96h
+
+Lanuza, J. B., Knight, T., Montes-Perez, N., Glenny, W., & Bartomeus, I. (2025). JoseBSL/EuPPollNet: EuPPollNet: A European database of plant-pollinator networks [Data set, v1.3.0]. Zenodo. https://doi.org/10.5281/zenodo.15183272
+
+Leclercq, N., Marshall, L., Caruso, G., Schiel, K., Weekers, T., Carvalheiro, L. G., Dathe, H. H., Kuhlmann, M., Michez, D., Potts, S. G., Rasmont, P., Roberts, S. P. M., Smagghe, G., Vandamme, P., & Vereecken, N. (2023). Data from: European bee diversity: Taxonomic and phylogenetic patterns [Data set, version 4]. Dryad. https://doi.org/10.5061/dryad.5tb2rbp8n
+
+Miličić, M., Sentil, A., Ačanski, J., Bartholomée, O., Benrezkallah, J., Bogusch, P., Brau, T., Breuer, L., Carion, F., de Manincor, N., De Tandt, B., Devorsine, R., Dorchin, A., Đorđević, A., Dorio, L., Dormal, A., Duez, T., Fiordaliso, W., Flaminio, S., … Andrić, A. (2025). Dataset for EuPollTrait - Trait Data for 3,000 European Wild Bee and Hoverfly Species [Data set, version 1.0]. Zenodo. https://doi.org/10.5281/zenodo.18032357
+
+Reji Chacko, M., Moretti, M., & Frey, D. J. (2025). Comprehensive dataset of pollinator diversity and visitation rates with individual-based traits and pollination success across four urban garden plant species [Data set]. EnviDat. https://doi.org/10.16904/envidat.676
+
+Vollstaedt, M., Jensen, R. D., Maruyama Mendonça, P. K., Schleuning, M., Araújo-Hoffmann, F. P. de, Sazima, M., Sonne, J., Schrøder, T. S. O., Møller-Stranges, F., Abrahamczyk, S., Ramírez-Burbano, M. B., de Vasconcelos, M. F., Tinoco, B., Maglianesi, M. A., Partida-Lara, R., Vázquez-Pérez, J. R., Enriquéz, P. L., Rech, R., Coelho, A. G., … Dalsgard, B. (2025). The role of insularity: plants have few ornithophilous traits but are visited by morphologically more distinct hummingbirds in the Caribbean islands [Data set, v2]. Zenodo. https://doi.org/10.5281/zenodo.16760450
+
+Webber, C. (2023). Data from: Scale-dependent effects of landscape structure on pollinator traits, species interactions and pollination success [Data set]. Dryad. https://doi.org/10.5061/dryad.5qfttdz9q
 
 ## Figure legends
 
