@@ -12,7 +12,7 @@ from docx.shared import Mm, Pt
 ROOT = Path(__file__).resolve().parents[3]
 P = Path("docs/manuscript_v0_22_submission_20261208")
 SCIENCE_PIN = "a4b25b15d6d106889c8f6cd89912d1a2efaea1cd"
-PACKAGE_PIN = "dd55050e3d62503d81effe9910ca9ff372004d43"
+PACKAGE_PIN = "09c120cca7a7a5458c518ff6132b6050a46b22f0"
 TITLE = "Taxonomic structure of morphological continuity across spatial turnover of flower visitors"
 BAD = re.compile(r"zuizui0223|github\.com/zuizui0223/|(?<![a-f0-9])[a-f0-9]{40}(?![a-f0-9])|\bPR\s*#?\s*\d+\b", re.I)
 def require(ok, msg):
