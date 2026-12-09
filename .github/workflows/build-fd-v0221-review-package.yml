@@ -1,4 +1,4 @@
-name: FD v0.22.1 editorial review package
+name: FD v0.22.1 layout-corrected review package
 on:
   pull_request:
     types: [opened]
@@ -9,7 +9,7 @@ permissions:
   contents: read
 jobs:
   render:
-    if: github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.head.ref == 'docs/fd-v0221-review-package-20261208'
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.head.ref == 'docs/fd-v0221-layout-proof-20261208'
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
@@ -32,21 +32,21 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: fd-v0221-page-qa
+          name: fd-v0221-layout-page-qa
           path: ${{ runner.temp }}/fd-qa
           if-no-files-found: warn
           retention-days: 14
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: fd-v0221-review-candidate
+          name: fd-v0221-layout-review-candidate
           path: ${{ runner.temp }}/fd-review/FD_V0221_REVIEW_CANDIDATE.zip
           if-no-files-found: warn
           retention-days: 30
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: fd-v0221-author-only
+          name: fd-v0221-layout-author-only
           path: ${{ runner.temp }}/fd-review/FD_V0221_AUTHOR_ONLY.zip
           if-no-files-found: warn
           retention-days: 30

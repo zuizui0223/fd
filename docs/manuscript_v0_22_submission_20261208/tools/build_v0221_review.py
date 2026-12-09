@@ -12,7 +12,7 @@ from docx.shared import Mm, Pt
 ROOT = Path(__file__).resolve().parents[3]
 P = Path("docs/manuscript_v0_22_submission_20261208")
 SCIENCE_PIN = "a4b25b15d6d106889c8f6cd89912d1a2efaea1cd"
-PACKAGE_PIN = "ebd1f03aa21243cb7ce18d6e23a7d40ed5bb42bb"
+PACKAGE_PIN = "dd55050e3d62503d81effe9910ca9ff372004d43"
 TITLE = "Taxonomic structure of morphological continuity across spatial turnover of flower visitors"
 BAD = re.compile(r"zuizui0223|github\.com/zuizui0223/|(?<![a-f0-9])[a-f0-9]{40}(?![a-f0-9])|\bPR\s*#?\s*\d+\b", re.I)
 def require(ok, msg):
@@ -69,6 +69,7 @@ def render_doc(src,out,work,main):
                         rr.font.name="Liberation Sans";rr.font.size=Pt(10 if main else (8 if len(t.columns)>=10 else 9))
     for sec in d.sections:
         p=sec.footer.paragraphs[0]
+        p._p.get_or_add_pPr().append(OxmlElement("w:suppressLineNumbers"))
         p.alignment=1
         field=OxmlElement("w:fldSimple");field.set(qn("w:instr"),"PAGE");p._p.append(field)
         if main:
@@ -148,12 +149,22 @@ def build(out,qa):
             doc=review/(name+".docx")
             checks[name]=render_doc(src,doc,work,is_main)
             pdf=pdf_export(doc,work);pages[name]=audit_pdf(pdf,qa)
+            if is_main:
+                with fitz.open(pdf) as d:
+                    for i,page in enumerate(d,1):
+                        duplicates=[w for w in page.get_text("words") if w[1]>page.rect.height-75 and w[4]==str(i)]
+                        require(len(duplicates)==1,f"missing or duplicated page number at page {i}")
         # Only editorial identifiers are removed from copies of the original vectors.
         pr_map={v["value"]:k for k,v in mapping["neutral_evidence_mapping"].items() if v["kind"]=="Analysis"}
         for name,path in figmap.items():
             raw=pinned(path,SCIENCE_PIN)
             svg=raw.decode()
             svg=re.sub(r"<metadata\b[^>]*>.*?</metadata>", "",svg,flags=re.S|re.I)
+            if name == "Figure_4":
+                # Remove only redundant editorial identifiers in the narrow panel headings.
+                for label in ("Local selection", "Geographic masking", "Conditional remote transfer"):
+                    svg,n=re.subn(re.escape(label)+r" \(PR\d+\)",label,svg)
+                    require(n==1,"expected one original panel title "+label)
             for old,new in pr_map.items():svg=re.sub(r"\b"+re.escape(old)+r"\b",new,svg)
             for k in range(1,6):
                 if name==f"Figure_R{k+3}":
@@ -165,6 +176,10 @@ def build(out,qa):
             run("inkscape",str(cleaned),"--export-type=pdf","--export-filename="+str(pdf),capture_output=True)
             with fitz.open(pdf) as d:require(len(d)==1,"figure page count")
             pages[name]=audit_pdf(pdf,qa)
+            if name == "Figure_4":
+                with fitz.open(pdf) as d:
+                    text=d[0].get_text()
+                    require(all(t in text for t in ("Local selection","Geographic masking","Conditional remote transfer")),"clipped Figure 4 panel heading")
             figures[name]={"original_sha256":sha(raw),"rendered_svg_sha256":sha(svg.encode()),"pdf_sha256":sha(pdf.read_bytes())}
             target=author/"SOURCE"/path;target.parent.mkdir(parents=True,exist_ok=True);target.write_bytes(raw)
     flags={k:[p for p in v if p["outside_text_spans"] or not p["text_chars"]] for k,v in pages.items()}
