@@ -1,0 +1,696 @@
+{
+  "date": "2026-12-09",
+  "base_commit": "957576fd99bafd7f293abbe3748e4f3afe49e431",
+  "scope": "First targeted scientific crosswalk, not full scientific admission, not original-artifact reanalysis; all imported variants inventoried; title triage is not evidence review",
+  "ledger": [
+    {
+      "id": "VIS01",
+      "family": "visual_geography",
+      "status": "descriptive_direction_stable",
+      "stage": "Stage87E/F; Stage88E",
+      "endpoint": "Documented yellow hue share vs recorded Bombus richness, genus-balanced regions",
+      "support": "139 regions; five quality definitions (76–139 regions)",
+      "result": "beta +0.02255 per SD; two geographic bootstrap intervals [+0.01042,+0.03093], [+0.00269,+0.02876]; five sensitivity betas +0.0168 to +0.0255; family-exclusion checks remain positive",
+      "limit": "No preference or selection inference; recorded richness/coverage rho +0.767; textual hue, repeated native species, source effort; plant-side composition distinct from FD visitor continuity",
+      "source_reports": [
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE87E_GLOBAL_SPATIAL_HUE_WIND_BOMBUS_20261118.md",
+          "git_blob": "9c2881636324b729a1faf90f0ee27e28f8354108"
+        },
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE87F_ORIGINAL_BOMBUS_RECORDING_EFFORT_SENSITIVITY_20261118.md",
+          "git_blob": "d76cd6cc90dc3a03f0fe1589ce7fc589b3f50419"
+        },
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE88E_SPATIAL_PAIRED_FAMILY_COMPOSITION_20261118.md",
+          "git_blob": "c5b3373ea9316bbf93c8d188ec95135b7c269132"
+        }
+      ],
+      "reported_original_runs": [],
+      "fd_disposition": "contextual association; not independent replication of FD's visit data",
+      "verification_level": "reviewed archived source report; not rerun or independently re-extracted numerical artifacts in this audit"
+    },
+    {
+      "id": "VIS02",
+      "family": "visual_geography",
+      "status": "descriptive_direction_stable_effort_sensitive",
+      "stage": "Stage87E/F; Stage88E",
+      "endpoint": "Documented purple hue share vs recorded Bombus richness",
+      "support": "139 regions; five quality definitions",
+      "result": "beta -0.01346; geographic bootstrap intervals [-0.01757,-0.00730], [-0.02026,-0.00486]; all five negative, q=.165 at >=20 recorded cells",
+      "limit": "Effort-sensitive; not bee aversion or local flower trait",
+      "source_reports": [
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE87E_GLOBAL_SPATIAL_HUE_WIND_BOMBUS_20261118.md",
+          "git_blob": "9c2881636324b729a1faf90f0ee27e28f8354108"
+        },
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE87F_ORIGINAL_BOMBUS_RECORDING_EFFORT_SENSITIVITY_20261118.md",
+          "git_blob": "d76cd6cc90dc3a03f0fe1589ce7fc589b3f50419"
+        },
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE88E_SPATIAL_PAIRED_FAMILY_COMPOSITION_20261118.md",
+          "git_blob": "c5b3373ea9316bbf93c8d188ec95135b7c269132"
+        }
+      ],
+      "reported_original_runs": [],
+      "fd_disposition": "contextual",
+      "verification_level": "reviewed archived source report; not rerun or independently re-extracted numerical artifacts in this audit"
+    },
+    {
+      "id": "VIS03",
+      "family": "visual_geography",
+      "status": "not_generalized",
+      "stage": "Stage66",
+      "endpoint": "Coarse photo colour fraction vs modelled Bombus share",
+      "support": "4,475 photo-source species; original artifact 92,010 species×HEX rows; stricter photo filter and zone analyses",
+      "result": "Red-pink >=3 photos/cell -0.663 pp per +10 pp modelled Bombus [−1.225,−0.100]; within-species incremental R2 .000333; north/south/tropical intervals cross zero",
+      "limit": "Photo colour is not UV/nectar guide or native local phenotype; modelled guild not actual visits; posthoc regional intervals; no regional replication",
+      "source_reports": [
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE66_REAL_GLOBAL_FCP4475_BOMBUS_HEX_MACRO_RESULTS_AND_REGIONAL_NONREPLICATION_20261117.md",
+          "git_blob": "db6245b6ed82dd1efe226447e199f58be4af3db3"
+        }
+      ],
+      "reported_original_runs": [
+        44025370724
+      ],
+      "fd_disposition": "historical exploratory evidence; not new field data",
+      "verification_level": "reviewed archived source report; not rerun or independently re-extracted numerical artifacts in this audit"
+    },
+    {
+      "id": "VIS04",
+      "family": "visual_geography",
+      "status": "unsupported",
+      "stage": "Stage55",
+      "endpoint": "Measured UV pattern vs modelled Bombus proportion in matched congeners",
+      "support": "159-source-plant audit; strict tier 24 pairs, only two covered genera",
+      "result": "mean +0.0038944; median -0.0014947; 7 positive/17 negative; >=20 names each n20 mean -.008832; >=100 n14 mean -.000681",
+      "limit": "Limited lineages and uneven occurrence/denominator; not evidence of biological absence",
+      "source_reports": [
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE55_FULL_159_NATIVE_CONGENERIC_BOMBUS_COVERAGE_20261117.md",
+          "git_blob": "94a5be27ae6f8d154039891c0fd3e39ac0baae25"
+        }
+      ],
+      "reported_original_runs": [],
+      "fd_disposition": "retain falsification",
+      "verification_level": "reviewed archived source report; not rerun or independently re-extracted numerical artifacts in this audit"
+    },
+    {
+      "id": "VIS05",
+      "family": "visual_geography",
+      "status": "unsupported",
+      "stage": "Stage71",
+      "endpoint": "Garden measured UV mean vs actual recorded Bombus component",
+      "support": "EuPPollNet; repaired native-geography source sensitivity",
+      "result": "positive first-order null-score association in conservative cohort disappears under source-preserving geography correction",
+      "limit": "Not fitted preference coefficient; overlapping plant species and study composition; shared EuPPollNet with FD",
+      "source_reports": [
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE71_OUTCOME_BLIND_UV_BOMBUSBEE_ASSOCIATION_20261117.md",
+          "git_blob": "992d7ca78d0f5cd3ed5324ef57af5cad078baeab"
+        }
+      ],
+      "reported_original_runs": [
+        44075425920
+      ],
+      "fd_disposition": "same compilation; distinct endpoint",
+      "verification_level": "reviewed archived source report; not rerun or independently re-extracted numerical artifacts in this audit"
+    },
+    {
+      "id": "WIND01",
+      "family": "wind_geography",
+      "status": "descriptive_direction_stable",
+      "stage": "Stage87E/88E",
+      "endpoint": "Documented green hue share vs mean wind",
+      "support": "274 native flora regions; genus-balanced",
+      "result": "beta +.00567; geographic intervals [.00200,.00984], [.00219,.00917]; three-family exclusion +.005530 [.00269,.00906]",
+      "limit": "Pollination mode nearly absent in NHM source; cannot infer wind-shaped sensory signals; 1970–2000 mean wind not gusts",
+      "source_reports": [
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE87E_GLOBAL_SPATIAL_HUE_WIND_BOMBUS_20261118.md",
+          "git_blob": "9c2881636324b729a1faf90f0ee27e28f8354108"
+        },
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE88E_SPATIAL_PAIRED_FAMILY_COMPOSITION_20261118.md",
+          "git_blob": "c5b3373ea9316bbf93c8d188ec95135b7c269132"
+        }
+      ],
+      "reported_original_runs": [],
+      "fd_disposition": "plant-side contextual association only",
+      "verification_level": "reviewed archived source report; not rerun or independently re-extracted numerical artifacts in this audit"
+    },
+    {
+      "id": "WIND02",
+      "family": "wind_geography",
+      "status": "sensitivity_failure",
+      "stage": "Stage87E/F/88E",
+      "endpoint": "Brown lexical hue vs mean wind",
+      "support": "274-region source, paired family exclusion sensitivity",
+      "result": "+ .00763 global; after twelve-family exclusions -.000905; paired all/filter difference - .004902 as reported by Stage88E",
+      "limit": "Taxonomic composition sensitive; report distinct matching support; no wind adaptation",
+      "source_reports": [
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE87E_GLOBAL_SPATIAL_HUE_WIND_BOMBUS_20261118.md",
+          "git_blob": "9c2881636324b729a1faf90f0ee27e28f8354108"
+        },
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE87F_ORIGINAL_BOMBUS_RECORDING_EFFORT_SENSITIVITY_20261118.md",
+          "git_blob": "d76cd6cc90dc3a03f0fe1589ce7fc589b3f50419"
+        },
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE88E_SPATIAL_PAIRED_FAMILY_COMPOSITION_20261118.md",
+          "git_blob": "c5b3373ea9316bbf93c8d188ec95135b7c269132"
+        }
+      ],
+      "reported_original_runs": [],
+      "fd_disposition": "retain falsification",
+      "verification_level": "reviewed archived source report; not rerun or independently re-extracted numerical artifacts in this audit"
+    },
+    {
+      "id": "WIND03",
+      "family": "wind_geography",
+      "status": "unsupported",
+      "stage": "Stage87E/F",
+      "endpoint": "Wind × recorded Bombus richness vs white hue",
+      "support": "139 region exploratory; five recording/trait quality variants",
+      "result": "genus-balanced beta +.00807 q=.0483; >=10 cells q~.818; >=20 cells q~.292; >=100 hue taxa q~.177; species-pooled q>=.17 across five",
+      "limit": "Exploratory multiplicity; no stable moderation",
+      "source_reports": [
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE87E_GLOBAL_SPATIAL_HUE_WIND_BOMBUS_20261118.md",
+          "git_blob": "9c2881636324b729a1faf90f0ee27e28f8354108"
+        },
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE87F_ORIGINAL_BOMBUS_RECORDING_EFFORT_SENSITIVITY_20261118.md",
+          "git_blob": "d76cd6cc90dc3a03f0fe1589ce7fc589b3f50419"
+        }
+      ],
+      "reported_original_runs": [],
+      "fd_disposition": "retain falsification",
+      "verification_level": "reviewed archived source report; not rerun or independently re-extracted numerical artifacts in this audit"
+    },
+    {
+      "id": "WIND04",
+      "family": "wind_geography",
+      "status": "sensitivity_failure",
+      "stage": "Stage105/107/114/115",
+      "endpoint": "Gust vs textual floral marking and fragrance",
+      "support": "33 exploration regions/15 blocks, then 72 source points",
+      "result": "33-region marking/native rho .679 -> partial .082; fragrance/description .677 -> .344; explicit fragrance fraction -.512 -> -.116; 72-region marking/colour .326786 -> geographic FE .056287",
+      "limit": "Source coverage correlates with wind; unknown not absence; point source not true land-area gust; no causal adjustment",
+      "source_reports": [
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE105_50POINT_MAINLAND_CUE_REPORTING_BIAS_20261120.md",
+          "git_blob": "bed4ca26b5cde5c1dac36443c72748d96d4e10cd"
+        },
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE107_WORLDCLIM72_MAINLAND_REPORTING_20261120.md",
+          "git_blob": "ffbf91d0a69f62ccb9bbe74693b5c0406b398480"
+        },
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE114_ERA5_72_SOURCE_CUE_REPORTING_20261121.md",
+          "git_blob": "86fa95324e4447e663efd85ffcc30c3c98918c82"
+        },
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE115_SAME_SPECIES_CUE_SUPPORT_20261126.md",
+          "git_blob": "f2306931add6aa8126d811453fc5e873a398dcc0"
+        }
+      ],
+      "reported_original_runs": [
+        44679591129,
+        45717330106
+      ],
+      "fd_disposition": "retain reporting sensitivity",
+      "verification_level": "reviewed archived source report; not rerun or independently re-extracted numerical artifacts in this audit"
+    },
+    {
+      "id": "WIND05",
+      "family": "wind_geography",
+      "status": "unsupported",
+      "stage": "Stage116–118",
+      "endpoint": "Marking × gust/Bombus association under lineage/range/source-report null",
+      "support": "72 regions, 11,133 colour-documented species, 302 positive word labels; 37 positive-record regions/10 blocks",
+      "result": "initial block-FE product +.0905; lineage correction unstable; conditional null two-sided centered tails for within-block product .225/.369/.849/.912; no excess under all four reported references",
+      "limit": "Word reports not observed guides; fixed strata constrain mobility; no general wind–Bombus effect",
+      "source_reports": [
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE116_MARKING_GUST_BOMBUS_TAXONOMY_20261126.md",
+          "git_blob": "77d46f8dda8543da3f277726b08092f7a20750d5"
+        },
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE117_LINEAGE_SOURCE_NULL_20261126.md",
+          "git_blob": "c1b94160da84e3e9b6c1000ae31de4eae96fabfc"
+        },
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE118_REWARD_INFORMATION_SOURCE_20261126.md",
+          "git_blob": "8af14ac6426545df1b75bc27d0cbd30e25f7d8f1"
+        }
+      ],
+      "reported_original_runs": [
+        45719071666
+      ],
+      "fd_disposition": "terminal falsification; no repeat tuning",
+      "verification_level": "reviewed archived source report; not rerun or independently re-extracted numerical artifacts in this audit"
+    },
+    {
+      "id": "WIND06",
+      "family": "wind_geography",
+      "status": "unsupported",
+      "stage": "Stage77",
+      "endpoint": "Visited-flora hue composition × wind → recorded Bombus share",
+      "support": "421 field network units",
+      "result": "visual→Bombus +.0194 [−.2286,.2675]; alternate climate wind×visual +.0806 [−.1366,.2978]; four-path intervals cross zero",
+      "limit": "Observed visited plants and bee guild share arise from same sampling process; climatology not wind at visit; no SEM causal path",
+      "source_reports": [
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE77_VISUAL_BOMBUS_SCENT_WIND_CLIMATE_PIECEWISE_20261118.md",
+          "git_blob": "ec206f900b11845336be901bd7ffb7977e418c21"
+        }
+      ],
+      "reported_original_runs": [
+        44206960082
+      ],
+      "fd_disposition": "same EuPPollNet source; not independent",
+      "verification_level": "reviewed archived source report; not rerun or independently re-extracted numerical artifacts in this audit"
+    },
+    {
+      "id": "WIND07",
+      "family": "wind_geography",
+      "status": "unsupported",
+      "stage": "Stage79I/J",
+      "endpoint": "Strong gust moderation of petal-width association with recorded Bombus",
+      "support": "37 networks/15 study IDs; effective information study count 1.51",
+      "result": "15 m/s score ratio slope +1.4384 per 10 pp gust days [−1.1804,+4.0573]; equal-study +.7340 [−1.5099,+2.9778]; largest study 81.07% information",
+      "limit": "First-order null score ratio not fitted preference beta; low effective independent support",
+      "source_reports": [
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE79_STRONG_GUST_FAR_NEAR_VISUAL_SIGNAL_MACRO_POWER_20261118.md",
+          "git_blob": "6d1d20e9cb77b09c9f429eb3f48f1f70b26010b2"
+        }
+      ],
+      "reported_original_runs": [
+        44242382680,
+        44243071676
+      ],
+      "fd_disposition": "near/far mechanism not established",
+      "verification_level": "reviewed archived source report; not rerun or independently re-extracted numerical artifacts in this audit"
+    },
+    {
+      "id": "WIND08",
+      "family": "wind_behavior",
+      "status": "source_specific_association",
+      "stage": "Wind Stage36/37",
+      "endpoint": "Natural wind and male orchid-bee fragrance-bait arrivals",
+      "support": "70 sessions, nine sites, 29 dates",
+      "result": "site-conditioned +turbulence IRR per wind doubling 1.39852 (model-based 1.18842–1.64576); 9/9 site and 29/29 date deletion positive; site mean r=-.510405",
+      "limit": "Known source-specific reanalysis, all scented baits; no flower visits/pollination or wind manipulation; clustered uncertainty limited",
+      "source_reports": [
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/research/floral_wind_refit_stage36/RESULTS_ORIGINAL_70_SESSION_WIND_REFIT_20261115.md",
+          "git_blob": "8ab922eec1b9c4bd0bf8ddfd1204f59a7879f820"
+        },
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/research/floral_wind_robust_stage37/RESULTS_DAY_TWOWAY_ORIGINAL_WIND_20261115.md",
+          "git_blob": "8fec943deafedff7c389825b1c76911a1effde69"
+        }
+      ],
+      "reported_original_runs": [
+        43696348023,
+        43701883787
+      ],
+      "fd_disposition": "behavioral background; not pooled with landing",
+      "verification_level": "reviewed archived source report; not rerun or independently re-extracted numerical artifacts in this audit"
+    },
+    {
+      "id": "WIND09",
+      "family": "wind_behavior",
+      "status": "source_specific_association",
+      "stage": "Wind Stage40",
+      "endpoint": "Wind and approach/near-flower velocity in Bombus impatiens",
+      "support": "157 source tracks; 142 eligible; 23 matched bees",
+      "result": "wind-still approach - .01606 m/s [−.04629,.01483]; near +.12143 [.08906,.15452]; landing-minus-approach +.13749 [.09579,.17868]; source-style peak deceleration -9.98690 m/s²",
+      "limit": "Descriptive bee bootstrap; author selected 112-track cohort unavailable; no failed approaches or landing probability; not independent of other original-track reanalyses",
+      "source_reports": [
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/research/floral_landing_source_stage40/RESULTS_REAL_SOURCE_157_TRACKS_KINEMATICS_20261115.md",
+          "git_blob": "4d2893f4c3ce4bea6d835ce6f3a2c8bb9019d80c"
+        }
+      ],
+      "reported_original_runs": [
+        43711962109
+      ],
+      "fd_disposition": "source-specific kinematic endpoint",
+      "verification_level": "reviewed archived source report; not rerun or independently re-extracted numerical artifacts in this audit"
+    },
+    {
+      "id": "WIND10",
+      "family": "wind_behavior",
+      "status": "source_specific_association",
+      "stage": "Stage61/62",
+      "endpoint": "Visual availability under windy scented conditions",
+      "support": "72 bees in four source arms; shared F colony 29 bees across A/B/C",
+      "result": "C−B shared-colony/odor-standardized learning visits -5.0171; correct choices +5.3944; rewarding landings +5.0491",
+      "limit": "Known Lawson sensory-backup result; unverified randomization/exchangeability; no complete factorial or conditional order/fitness",
+      "source_reports": [
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE61_ORIGINAL_2017_WIND_SENSORY_BACKUP_VS_CONDITIONAL_ROUTING_20261117.md",
+          "git_blob": "d56231d911c76756752e29214aa36919f3683a16"
+        },
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE62_ORIGINAL_LAWSON2017_COMMON_COLONY_ODOR_CONFOUNDED_BACKUP_20261117.md",
+          "git_blob": "fdf7f947238fb768b40e4943299d685a4c2d9c89"
+        }
+      ],
+      "reported_original_runs": [
+        44012536196,
+        44012944003,
+        44018425376
+      ],
+      "fd_disposition": "known source reanalysis; not novel mechanism",
+      "verification_level": "reviewed archived source report; not rerun or independently re-extracted numerical artifacts in this audit"
+    },
+    {
+      "id": "WIND11",
+      "family": "wind_behavior",
+      "status": "unsupported",
+      "stage": "Behavior Stage10",
+      "endpoint": "Early heading increment for late heading prediction",
+      "support": "28 evaluable bees, 133 source files",
+      "result": "held-bee MSE gain -.014177; 8/28 positive; wind and still-air increments both negative",
+      "limit": "Different target from flower-identity sequences; no inference of absent heading memory or wind interaction",
+      "source_reports": [
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/STAGE10_SOURCE_VERIFIED_3D_HEADING_RESULTS_2026_10_29.md",
+          "git_blob": "8fd2aad59cd5bce96c648e2441ac46f865c59e59"
+        }
+      ],
+      "reported_original_runs": [
+        40866068451
+      ],
+      "fd_disposition": "retain predictive non-support",
+      "verification_level": "reviewed archived source report; not rerun or independently re-extracted numerical artifacts in this audit"
+    },
+    {
+      "id": "CUE01",
+      "family": "cue_coverage",
+      "status": "support_failure",
+      "stage": "Stage54/59/115",
+      "endpoint": "Joint far/near visual and chemical cue information source coverage",
+      "support": "583 unique accepted visual-related source keys; 817-source visual registry distinct; NHM/WFO 16 both explicit marking/scent; zero all three (size)",
+      "result": "Only one measured spatial UV/VOC accepted-name overlap; no matched three-cue support",
+      "limit": "Cross-study names not same individual/time; no lexical-negative imputation; no SEM or cue-order coefficient",
+      "source_reports": [
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE115_SAME_SPECIES_CUE_SUPPORT_20261126.md",
+          "git_blob": "f2306931add6aa8126d811453fc5e873a398dcc0"
+        },
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE54_VISUAL_INFORMATION_NATIVE_CONGENERS_WIND_20261117.md",
+          "git_blob": "fe79678062b9a483bce36023e12c40a384a7cd4d"
+        },
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE59_AUTHENTIC_VOC305_VISUAL817_JOINT_IDENTIFIABILITY_20261117.md",
+          "git_blob": "cf010cb4c8e573327765ef9bfef65177abe3249b"
+        }
+      ],
+      "reported_original_runs": [
+        43904836644,
+        45717658125
+      ],
+      "fd_disposition": "source boundary",
+      "verification_level": "reviewed archived source report; not rerun or independently re-extracted numerical artifacts in this audit"
+    },
+    {
+      "id": "COG01",
+      "family": "cognition",
+      "status": "source_specific_association",
+      "stage": "Stage157–159",
+      "endpoint": "Serial olfactory error excess under fixed individual/trial margins",
+      "support": "Kimball & Muth field source, code >4 cohort and other cohort sensitivity",
+      "result": "workers 21 observed vs 14.814563 expected/203 opportunities, excess .030470133, centered .0024; queens 0/1.117023/220, excess -.005077379; direct caste contrast positive in text/raw sensitivities",
+      "limit": "Caste/season/context confounded; no modality interaction or causal serial mechanism; text/code cohort discrepancy retained",
+      "source_reports": [
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE157_ERROR_HETEROGENEITY_20261204.md",
+          "git_blob": "0345115c2dc24fe9d7a2d12da45e34332525f689"
+        },
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE158_FIXED_MARGINS_20261204.md",
+          "git_blob": "bd526bda330241d87b9e5c32fa9f99f1c4203939"
+        },
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE159_FORWARD_ERROR_PREDICTION_20261204.md",
+          "git_blob": "4520b3771faa3eaf7cc2eae8e7f6b78395290c9b"
+        }
+      ],
+      "reported_original_runs": [
+        47277979274
+      ],
+      "fd_disposition": "source-specific pattern",
+      "verification_level": "reviewed archived source report; not rerun or independently re-extracted numerical artifacts in this audit"
+    },
+    {
+      "id": "COG02",
+      "family": "cognition",
+      "status": "unsupported",
+      "stage": "Stage159/160",
+      "endpoint": "Order-specific error recency improves held-individual forward prediction",
+      "support": "olfaction 89 individuals/345 predictions; visual 99/379",
+      "result": "recency log-loss gain -.001578640 / +.001590094; resampling ranges both cross zero",
+      "limit": "Serial clustering not prediction; separate protocols; no tuning",
+      "source_reports": [
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE159_FORWARD_ERROR_PREDICTION_20261204.md",
+          "git_blob": "4520b3771faa3eaf7cc2eae8e7f6b78395290c9b"
+        },
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE160_STRESS_DISTRIBUTIONAL_TAIL_20261204.md",
+          "git_blob": "0f69ea84af83a0ee4348ecacdd2b82ab6f787e4e"
+        }
+      ],
+      "reported_original_runs": [
+        47290438219
+      ],
+      "fd_disposition": "retain falsification",
+      "verification_level": "reviewed archived source report; not rerun or independently re-extracted numerical artifacts in this audit"
+    },
+    {
+      "id": "COG03",
+      "family": "cognition",
+      "status": "sensitivity_failure",
+      "stage": "Stage160–162",
+      "endpoint": "Stress changes upper score-tail beyond mean/variance",
+      "support": "66 arms, 21 studies; same 64 feasible arms for matched support comparison",
+      "result": "all66 upper .19390796 vs affine .12979782; same64 upper .195142816 vs support-KL .192819644, residual .002323172; leave-study [-.003466599,.005084792]",
+      "limit": "Original stress mean/CV prior work; discrete support and chosen reference; no individual resilience",
+      "source_reports": [
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE161_DISCRETE_MOMENT_REFERENCE_20261204.md",
+          "git_blob": "04c04ac09b9297fa0c27eb5716e8346debea2956"
+        },
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE162_THRESHOLD_RETENTION_20261204.md",
+          "git_blob": "056c6509431b7afdf9385852f58459586d2a25c3"
+        }
+      ],
+      "reported_original_runs": [
+        47302472814,
+        47305972869
+      ],
+      "fd_disposition": "retain matched reference sensitivity",
+      "verification_level": "reviewed archived source report; not rerun or independently re-extracted numerical artifacts in this audit"
+    },
+    {
+      "id": "COG04",
+      "family": "cognition",
+      "status": "unsupported",
+      "stage": "Stage162/163",
+      "endpoint": "Proportional retention of cognitive competence thresholds",
+      "support": "66 arms/21 studies",
+      "result": "relative losses q=.10/.25/.50/.75/.90: .1308/.2264/.2646/.2244/.1727; median-anchor q75 MAE gain -.00165338",
+      "limit": "Score rank is not field task success or intrinsic skill; no universal retention law",
+      "source_reports": [
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE163_COGNITION_NETWORK_COVERAGE_20261205.md",
+          "git_blob": "91f9a0e34b207ae20824044e7dcaf0da35753cd7"
+        }
+      ],
+      "reported_original_runs": [
+        47307619736
+      ],
+      "fd_disposition": "retain predictive non-support",
+      "verification_level": "reviewed archived source report; not rerun or independently re-extracted numerical artifacts in this audit"
+    },
+    {
+      "id": "COG05",
+      "family": "cognition",
+      "status": "support_limit",
+      "stage": "Stage163",
+      "endpoint": "Exact species coverage of cognitive experiments across recorded interactions",
+      "support": "19,428 distinct nonholdout links, 1,388 bee species, 142 regions",
+      "result": "four tested species 17.04% of links; excluding iNaturalist 10.20%; separate visual+olfactory task coverage 10.63% all-source; greedy vs degree heldblock +.001351 all-source, -.045511 excluding iNaturalist",
+      "limit": "Same genus not evidence of cognition; no field cognitive imputation; source overlap; FD admission already reviews Stage163",
+      "source_reports": [
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE163_COGNITION_NETWORK_COVERAGE_20261205.md",
+          "git_blob": "91f9a0e34b207ae20824044e7dcaf0da35753cd7"
+        }
+      ],
+      "reported_original_runs": [],
+      "fd_disposition": "FD existing admission, do not double count",
+      "verification_level": "reviewed archived source report; not rerun or independently re-extracted numerical artifacts in this audit"
+    },
+    {
+      "id": "REW01",
+      "family": "reward",
+      "status": "descriptive_predictive_asymmetry",
+      "stage": "Stage119/120/121",
+      "endpoint": "Tube-length prediction of nectar vs pollen across lineages",
+      "support": "82 identical plants, 68 genera, 28 families",
+      "result": "genus-heldout tube-only skill nectar .262701 vs pollen -.025174, paired diff .287875 [.091707,.487653]; family .227934 vs -.024653, diff .252587 [.023936,.481167]",
+      "limit": "Extends known morphology/reward asymmetry from Keasar & Bodner; fixed OOF group ranges, no behavior",
+      "source_reports": [
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE120_PAIRED_REWARD_TRANSFER_20261126.md",
+          "git_blob": "ac4b829c3823122ed8cc8dd29705b3f351d98b7f"
+        },
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE121_REGIONAL_REWARD_TRANSFER_20261127.md",
+          "git_blob": "a6f098b222dfb0f6ba2bb6c42c25969e4b9dde66"
+        }
+      ],
+      "reported_original_runs": [
+        45758337830,
+        45759608027
+      ],
+      "fd_disposition": "target-dependent information; plant-side scope review",
+      "verification_level": "reviewed archived source report; not rerun or independently re-extracted numerical artifacts in this audit"
+    },
+    {
+      "id": "REW02",
+      "family": "reward",
+      "status": "unsupported",
+      "stage": "Stage119/120",
+      "endpoint": "Conditional two-feature reward prediction vs fixed cues",
+      "support": "452 nectar/188 pollen complete cases",
+      "result": "nectar genus no-cue MSE 1.565724 vs fixed/adaptive both .796480; all ten nectar folds choose tube regardless of symmetry; pollen adaptive worse than no cue",
+      "limit": "Declared abstract feature budget; no measured cognitive cost; no adaptive gain",
+      "source_reports": [
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE120_PAIRED_REWARD_TRANSFER_20261126.md",
+          "git_blob": "ac4b829c3823122ed8cc8dd29705b3f351d98b7f"
+        }
+      ],
+      "reported_original_runs": [
+        45758337830
+      ],
+      "fd_disposition": "theoretical comparison grounded in data; not animal policy",
+      "verification_level": "reviewed archived source report; not rerun or independently re-extracted numerical artifacts in this audit"
+    },
+    {
+      "id": "REW03",
+      "family": "reward",
+      "status": "unsupported",
+      "stage": "Stage121–123",
+      "endpoint": "Regional reward prediction skill vs wind and recorded Bombus",
+      "support": "49 nectar regions/12 blocks; 37 positive-record regions/10 blocks; paired cohort insufficient",
+      "result": "nectar genus gust -.338160 -> block FE -.067538 -> variance sensitivity -.016380; Bombus block FE +.235362; species-preserving null tails gust .790/.490/.820, Bombus .573/.732/.571",
+      "limit": "Repeated species range membership, not local rewards/flowering; no environmental effect beyond specified nulls",
+      "source_reports": [
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE122_REWARD_ENVIRONMENT_SPECIES_NULL_20261127.md",
+          "git_blob": "1cbc887193cb8d5cb96699c330ab08dc291c1d26"
+        },
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE123_REWARD_STUDY_SITE_TRANSFER_20261129.md",
+          "git_blob": "dc66033c9eb3ffe08cf16b17826610eccc9d62d7"
+        }
+      ],
+      "reported_original_runs": [
+        45971128429
+      ],
+      "fd_disposition": "retain terminal falsification",
+      "verification_level": "reviewed archived source report; not rerun or independently re-extracted numerical artifacts in this audit"
+    },
+    {
+      "id": "REW04",
+      "family": "reward",
+      "status": "source_specific_association_external_transfer_unsupported",
+      "stage": "Stage123/124",
+      "endpoint": "Measured nectar and pollen mass vs tube length in new compilation",
+      "support": "89 nectar species/6 source labels; 66 pollen mass/3 labels",
+      "result": "median within-source nectar Kendall tau +.258666 (5/6 positive); mass -.211891 (3/3 negative); target-new nectar n10 pair skill -.4886, absolute -.6446",
+      "limit": "Different species sets, small source counts, no matched daily sugar/pollen grain pairs; no robust external transfer",
+      "source_reports": [
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE124_POLLEN_COMPONENTS_20261129.md",
+          "git_blob": "201e770a7dad0477c0d7174dca543cf7d3b1da38"
+        }
+      ],
+      "reported_original_runs": [
+        46272746138
+      ],
+      "fd_disposition": "resource target distinction; no causal trade-off",
+      "verification_level": "reviewed archived source report; not rerun or independently re-extracted numerical artifacts in this audit"
+    },
+    {
+      "id": "REW05",
+      "family": "reward",
+      "status": "descriptive_association",
+      "stage": "UK reward decomposition",
+      "endpoint": "Pollen component cancellation and prediction",
+      "support": "68 matched plants; fixed ordinal tube bins",
+      "result": "log total grain number vs log grain volume r=-.327623; genus skill stamens .12496, grains/stamen -.02013, grain volume .00038, total volume -.03858; family total volume -.05091",
+      "limit": "Arithmetic component covariance, no causal compensation; source-local numerical report; allocation bootstrap ranges cross zero",
+      "source_reports": [
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_REWARD_UK_COMPONENT_DECOMPOSITION_20261202.md",
+          "git_blob": "068802b91a21ded5f383ecf5f27bbc6fbd8ff80f"
+        }
+      ],
+      "reported_original_runs": [],
+      "fd_disposition": "plant-side context; distinct from FD function",
+      "verification_level": "reviewed archived source report; not rerun or independently re-extracted numerical artifacts in this audit"
+    }
+  ],
+  "summary": {
+    "entries": 27,
+    "unique_reviewed_source_reports": 36,
+    "inventory_total": 1397,
+    "by_status": {
+      "descriptive_association": 1,
+      "descriptive_direction_stable": 2,
+      "descriptive_direction_stable_effort_sensitive": 1,
+      "descriptive_predictive_asymmetry": 1,
+      "not_generalized": 1,
+      "sensitivity_failure": 3,
+      "source_specific_association": 4,
+      "source_specific_association_external_transfer_unsupported": 1,
+      "support_failure": 1,
+      "support_limit": 1,
+      "unsupported": 11
+    },
+    "by_family": {
+      "cognition": 5,
+      "cue_coverage": 1,
+      "reward": 5,
+      "visual_geography": 5,
+      "wind_behavior": 4,
+      "wind_geography": 7
+    },
+    "inventory_by_kind": {
+      "code_or_inert_workflow": 1073,
+      "data_or_receipt": 81,
+      "report_or_protocol": 243
+    }
+  },
+  "remaining": [
+    "All other original source reports, receipts, data and dependencies must receive individual dispositions; path triage not review.",
+    "Audit source runs and original artifact identity, source overlap, licensing and exact outcome definitions before any scientific promotion.",
+    "Plant-side independent composition results require ownership decision under FD/island boundary; no own-flora transfer.",
+    "AG #223 latest result already archived in FD; compare missing code/report version separately. AG #255 latest seven files are mixed observed-count/constructed order analyses: theory stays AG, empirical support can be linked rather than importing proof/simulation.",
+    "No main/active manuscript changes; no new effect or inferred independent replication."
+  ]
+}
