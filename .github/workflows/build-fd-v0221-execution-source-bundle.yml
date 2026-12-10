@@ -1,4 +1,4 @@
-name: FD v0.22.1 author-only execution source bundle
+name: FD v0.22.1 author-only execution source bundle — member classification corrected
 on:
   pull_request:
     types: [opened]
@@ -10,7 +10,7 @@ permissions:
   contents: read
 jobs:
   stage:
-    if: github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.head.ref == 'docs/fd-v0221-execution-source-bundle-20261211'
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.head.ref == 'docs/fd-v0221-execution-source-member-fix-20261211'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -26,7 +26,7 @@ jobs:
         run: python docs/manuscript_v0_22_submission_20261208/reproducibility/build_execution_source_bundle.py --out "$RUNNER_TEMP/fd-execution-source"
       - uses: actions/upload-artifact@v4
         with:
-          name: fd-v0221-author-only-execution-source-bundle-do-not-submit
+          name: fd-v0221-author-only-execution-source-bundle-corrected-do-not-submit
           path: ${{ runner.temp }}/fd-execution-source/FD_V0221_AUTHOR_ONLY_EXECUTION_SOURCE_BUNDLE.zip
           if-no-files-found: error
           retention-days: 30
