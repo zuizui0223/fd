@@ -16,6 +16,7 @@ def main(out):
     out=out.resolve();out.mkdir(parents=True,exist_ok=False)
     folder=out/"AUTHOR_ONLY_NOT_FOR_REVIEW";folder.mkdir()
     plan=json.loads(PLAN.read_bytes())
+    allowed=set(json.loads(git("show",plan["editorial_baseline"]+":config/external_db_ownership.json"))["allowed_paths"])
     require(len(plan["identifier_routes"])==109,"neutral identifiers")
     require(len(plan["core_numeric_checks"])==10,"core receipts")
     put(folder/"PLAN.json",PLAN.read_bytes())
@@ -29,6 +30,10 @@ def main(out):
         require(p.suffix in (".md",".json",".csv",".svg",".py",".yml",".yaml"),"unexpected file type")
         spec=pin+":"+path
         rec=dict(item)
+        require(item["stage_author_only"] == (path in allowed),"ownership plan mismatch "+path)
+        if not item["stage_author_only"]:
+            rec.update(status="withheld_ownership_review")
+            records.append(rec);continue
         try:
             raw=git("show",spec)
             actual=git("rev-parse",spec).decode().strip()
@@ -53,11 +58,12 @@ def main(out):
                 val=obj
                 status="match" if isinstance(val,(float,int)) and math.isclose(val,test["value"],rel_tol=0,abs_tol=1e-14) else "mismatch"
             checks.append({"claim":claim["name"],"file":claim["file"],"path":test["json_path"],"expected":test["value"],"observed_saved":val,"status":status})
+    statuses={x["id"]:x["status"] for x in records}
     routes={}
     for k,v in plan["identifier_routes"].items():
         routes[k]=dict(v)
-        if "file" in v:routes[k]["actual_status"]="staged_author_only" if v["file"] in staged else "unavailable_at_exact_pin"
-    report={"planned_files":len(records),"staged_files":len(staged),"missing_files":[x for x in records if x["status"]!="staged_author_only"],"identifier_counts":plan["identifier_counts"],"numeric_checks":checks,"empirical_rerun":False,"anonymous_access":False,"ready_to_submit":False,"rights_cleared":False}
+        if "file" in v:routes[k]["actual_status"]=statuses[v["file"]]
+    report={"planned_files":len(records),"eligible_files":sum(x["stage_author_only"] for x in records),"staged_files":len(staged),"withheld_files":[x for x in records if x["status"]=="withheld_ownership_review"],"missing_files":[x for x in records if x["status"]=="unavailable_at_exact_pin"],"identifier_counts":plan["identifier_counts"],"numeric_checks":checks,"empirical_rerun":False,"anonymous_access":False,"ready_to_submit":False,"rights_cleared":False}
     put(folder/"STAGED_FILES.json",(json.dumps(records,indent=2)+"\n").encode())
     put(folder/"IDENTIFIER_ROUTES.json",(json.dumps(routes,indent=2)+"\n").encode())
     put(folder/"STAGING_REPORT.json",(json.dumps(report,indent=2)+"\n").encode())
