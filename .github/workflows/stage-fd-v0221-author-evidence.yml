@@ -1,0 +1,32 @@
+name: FD v0.22.1 author-only evidence staging
+on:
+  pull_request:
+    types: [opened]
+    paths:
+      - 'docs/manuscript_v0_22_submission_20261208/reproducibility/**'
+      - '.github/workflows/stage-fd-v0221-author-evidence.yml'
+permissions:
+  contents: read
+jobs:
+  stage:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.head.ref == 'docs/fd-v0221-reproducibility-staging-20261209'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Stage exact tracked author-side evidence without fitting
+        run: python docs/manuscript_v0_22_submission_20261208/reproducibility/stage_author_evidence.py --out "$RUNNER_TEMP/fd-author-evidence"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fd-v0221-author-only-evidence-do-not-submit
+          path: ${{ runner.temp }}/fd-author-evidence/FD_V0221_AUTHOR_ONLY_EVIDENCE.zip
+          if-no-files-found: warn
+          retention-days: 14
