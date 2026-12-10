@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Author-only, read-only evidence staging; never execute empirical code."""
 from pathlib import Path, PurePosixPath
-import argparse, hashlib, json, math, re, subprocess, zipfile
+import argparse, csv, hashlib, json, math, re, subprocess, zipfile
 ROOT=Path(__file__).resolve().parents[3]
 PLAN=Path(__file__).with_name("AUTHOR_ONLY_EVIDENCE_STAGING_PLAN.json")
 def git(*a):
@@ -76,8 +76,68 @@ def main(out):
     with zipfile.ZipFile(dest) as z:
         require(z.testzip() is None,"ZIP CRC")
         require(all(sha(z.read(n))==h for n,h in manifest.items()),"archive manifest")
+    require(all(x["status"]=="match" for x in checks),"core saved value mismatch or missing receipt")
+    require(not report["missing_files"],"missing exact pinned evidence; inspect report, no fallback")
+    report["neutral_aggregate_candidate"]=neutral_export(plan,checks,out)
     print("FD_V0221_STAGING_RESULT "+json.dumps(report),flush=True)
     require(all(x["status"]=="match" for x in checks),"core saved value mismatch or missing receipt")
     require(not report["missing_files"],"missing exact pinned evidence; inspect report, no fallback")
+def neutral_export(plan,checks,out):
+    # Only previously saved scalar fields and explicit arithmetic leave the author-side receipts.
+    # No Git references, raw source data, scripts, logs or identifying metadata are copied.
+    folder=out/"NEUTRAL_AGGREGATE_CANDIDATE_NOT_FOR_SUBMISSION";folder.mkdir()
+    rows=[];cursor=0
+    for i,claim in enumerate(plan["core_numeric_checks"],1):
+        for j,test in enumerate(claim["checks"],1):
+            check=checks[cursor];cursor+=1
+            require(check["claim"]==claim["name"] and check["path"]==test["json_path"] and check["status"]=="match","scalar export alignment")
+            rows.append({"id":f"Core-{i:02d}-{j:02d}","claim":claim["name"],"quantity":".".join(test["json_path"]),"saved_value":check["observed_saved"]})
+    require(cursor==len(checks)==16,"scalar count")
+    values={r["id"]:r["saved_value"] for r in rows}
+    arithmetic=[]
+    for f in plan["neutral_aggregate_candidate"]["formulas"]:
+        n=values[f["numerator"]];d=values[f["denominator"]] if f["denominator"] else 1
+        value=n/d*f["scale"]
+        require(round(value,f["decimals"])==f["display"],"headline rounding "+f["label"])
+        arithmetic.append(dict(f,unrounded=value,check="match"))
+    with (folder/"SAVED_AGGREGATES.csv").open("w",newline="",encoding="utf-8") as f:
+        writer=csv.DictWriter(f,fieldnames=["id","claim","quantity","saved_value"]);writer.writeheader();writer.writerows(rows)
+    put(folder/"HEADLINE_ARITHMETIC.json",(json.dumps(arithmetic,indent=2)+"\n").encode())
+    put(folder/"README.txt",("AUTHOR-SIDE SCREENING COPY — NOT FOR SUBMISSION OR PUBLIC REDISTRIBUTION.\n"
+        "These 16 scalar fields are extracted from ten existing aggregate result records; seven arithmetic conversions reproduce reported rounded values. No empirical models or resampling were run. This is not a complete reproduction archive, independent replication, or a permission clearance.\n"
+        "Genus and Bombus shares are ratios of signed gains for different comparison sets, not variance explained or causal fractions. The resource contrasts use distinct F and U denominators; neither demonstrates compensatory pollination. The loss scenarios are hypothetical. See the manuscript for denominators, intervals, failed gates, and limitations.\n"
+        "The original execution records and identifying provenance map remain author-only. Anonymous reviewer access and rights review remain pending.\n").encode())
+    verifier='''import csv,json,math
+from pathlib import Path
+p=Path(__file__).resolve().parent
+with (p/"SAVED_AGGREGATES.csv").open(newline="",encoding="utf-8") as f:
+    rows=list(csv.DictReader(f))
+values={r["id"]:float(r["saved_value"]) for r in rows}
+assert len(rows)==len(values)==16
+arithmetic=json.loads((p/"HEADLINE_ARITHMETIC.json").read_text())
+for f in arithmetic:
+    value=values[f["numerator"]]/(values[f["denominator"]] if f["denominator"] else 1)*f["scale"]
+    assert math.isclose(value,f["unrounded"],rel_tol=0,abs_tol=1e-12)
+    assert round(value,f["decimals"])==f["display"]
+assert len(arithmetic)==7
+print("16 saved scalar fields; 7 arithmetic checks match. No model rerun.")
+'''
+    put(folder/"verify_arithmetic.py",verifier.encode())
+    # Fail closed on known account, original Git pins, and run/revision identifiers.
+    for p in folder.iterdir():
+        content=p.read_text()
+        require(not re.search(r"zuizui0223|github\.com|sandbox:|[a-f0-9]{40}|(?:Evidence|Execution|Revision)-\d{3}",content,re.I),"identifying source token in neutral candidate")
+    subprocess.run(["python",str(folder/"verify_arithmetic.py")],check=True)
+    manifest={p.name:sha(p.read_bytes()) for p in sorted(folder.iterdir()) if p.is_file()}
+    put(folder/"MANIFEST_SHA256.json",(json.dumps(manifest,indent=2)+"\n").encode())
+    dest=out/"FD_V0221_NEUTRAL_AGGREGATE_CANDIDATE.zip"
+    with zipfile.ZipFile(dest,"w",zipfile.ZIP_DEFLATED) as z:
+        for p in sorted(folder.iterdir()):
+            if p.is_file():z.write(p,p.name)
+    with zipfile.ZipFile(dest) as z:
+        require(z.testzip() is None,"neutral ZIP CRC")
+        require(all(sha(z.read(n))==h for n,h in manifest.items()),"neutral archive manifest")
+    return {"saved_scalar_fields":len(rows),"arithmetic_checks":len(arithmetic),"all_match":True,"anonymous_access":False,"released":False,"ready_to_submit":False}
+
 if __name__=="__main__":
     p=argparse.ArgumentParser();p.add_argument("--out",type=Path,required=True);a=p.parse_args();main(a.out)
