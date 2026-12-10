@@ -747,7 +747,8 @@
     "results/20261203_regional_lineage_shock/resource_niche_portfolio_transfer_verified_job_log.json"
   ],
   "external_archive_member_candidates": [
-    "data/BEE_mat7_fulltree_tplo35_sf20lp.nwk"
+    "data/BEE_mat7_fulltree_tplo35_sf20lp.nwk",
+    "data/bee_presence_only_matrix_15deg.csv"
   ],
   "nested_resolution": {
     "head": "e49dc3e08e869610ac06189e291c75bb7930a5c1",
@@ -766,5 +767,24 @@
     "Environment observations are not a full lockfile or wheel/OS/BLAS checksum manifest. Nonstdlib imports appearing in static conditional branches are not proof that they were installed or invoked.",
     "Only existing admitted JSON path candidates are staged, not raw biological data or external ZIP members. They are not certified as a complete required-input set.",
     "Source/software permissions and reviewer anonymity remain pending; no public release."
-  ]
+  ],
+  "external_archive_member_classification": [
+    {
+      "member": "data/BEE_mat7_fulltree_tplo35_sf20lp.nwk",
+      "source_module": "scripts/external_bee_host_phylogeny.py",
+      "scope": "Original external archive tree member in an imported module; static reference only, not proof of retrieval or use in the ten selected entrypoints. Not copied or acquired."
+    },
+    {
+      "member": "data/bee_presence_only_matrix_15deg.csv",
+      "source_module": "imports/adaptive_gain_empirical/snapshot/research/floral_visual_macro_stage46/extract_bee_pa_matrix.py",
+      "source_blob": "6c94fda10ed4476c59b1980c1355f2b317d77b2f",
+      "source_line": 24,
+      "scope": "SOURCE_NAME is an external archive member selected only by this helper's own main() path. The parent phylogeny module imports decompress_original_member, not main(). The literal is not a new local input requirement; no raw modeled matrix is acquired or copied. The existing builder requires that it is not a tracked repository file at the original execution pin."
+    }
+  ],
+  "packaging_correction": {
+    "failed_run": 48649477408,
+    "failed_job": 149520630683,
+    "reason": "The conservative AST literal check stopped at data/bee_presence_only_matrix_15deg.csv, which is a second external archive member literal in a nested helper, not an admitted local JSON file. Classify only this reviewed literal as external and excluded. Preserve every exact code version, original execution head, input candidate, existing ownership policy, and the fail-closed builder."
+  }
 }
