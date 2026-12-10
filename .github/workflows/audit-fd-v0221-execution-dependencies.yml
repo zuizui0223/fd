@@ -1,0 +1,32 @@
+name: FD v0.22.1 author-only execution dependency audit
+on:
+  pull_request:
+    types: [opened]
+    paths:
+      - 'docs/manuscript_v0_22_submission_20261208/reproducibility/AUTHOR_ONLY_EXECUTION_AUDIT.json'
+      - 'docs/manuscript_v0_22_submission_20261208/reproducibility/audit_execution_dependencies.py'
+      - '.github/workflows/audit-fd-v0221-execution-dependencies.yml'
+permissions:
+  contents: read
+jobs:
+  audit:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.head.ref == 'docs/fd-v0221-execution-dependency-audit-20261211'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Static metadata audit only
+        run: python docs/manuscript_v0_22_submission_20261208/reproducibility/audit_execution_dependencies.py --out "$RUNNER_TEMP/fd-execution-audit"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fd-v0221-author-only-static-execution-audit
+          path: ${{ runner.temp }}/fd-execution-audit/AUTHOR_ONLY_STATIC_DEPENDENCY_AUDIT.json
+          if-no-files-found: error
+          retention-days: 30
