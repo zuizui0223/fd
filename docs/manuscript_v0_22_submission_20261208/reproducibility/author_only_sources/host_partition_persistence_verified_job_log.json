@@ -1,0 +1,206 @@
+{
+  "run": 47976718607,
+  "job": 147175778610,
+  "head": "0b4376058775f2b63c4ec4c602bab048135c98ea",
+  "artifact_id": 16129639356,
+  "artifact_digest_reported": "sha256:ff1a940996ad3db825051f9ea70c399402e319992a5c202a70c29b8a450aba72",
+  "receipt_source": "structured JSON in verified successful job log; artifact archive bytes not independently checked",
+  "result": {
+    "network_pins": {
+      "Interaction_data.csv.gz": {
+        "sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+        "expected_sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+        "bytes": 2374060,
+        "git_blob": "6e639d4af81feee76eefa6804622f8b901c39feb"
+      },
+      "Metadata.csv": {
+        "sha256": "adb396f31e7e7e3257425872b92d56c1051ca05849c6228a39675a71364d4833",
+        "expected_sha256": null,
+        "bytes": 28483,
+        "git_blob": "f9708e2f2b142ab2437a8be9d16e33aaefdef0ed"
+      }
+    },
+    "provenance_audit": {
+      "all_studies": 54,
+      "components": 26,
+      "component_sizes": [
+        9,
+        7,
+        5,
+        4,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "studies_without_valid_orcid": 2,
+      "studies_without_doi": 16,
+      "studies_without_either": 1,
+      "invalid_orcid_study_token_count": 0
+    },
+    "name_audit": {
+      "name_collisions": 0,
+      "family_conflicts": 0
+    },
+    "source_flow": {
+      "linked_rows": 439009,
+      "bee_species": 512,
+      "plants": 821,
+      "groups": 15,
+      "ambiguous_plant_labels": 0,
+      "eligible_webs": 634,
+      "eligible_blocks": 17
+    },
+    "parent_receipt_commit": "45c1999b209fef681212ffe52355c92b0516e606",
+    "panels": {
+      "validation": {
+        "flow": {
+          "pairs_in_multiple_components": 8752,
+          "eligible_web_pair_rows_before_cap": 528979,
+          "selected_web_pair_rows": 98556,
+          "fewer_than_two_shared_background_plants": 49116,
+          "retained_web_pair_rows": 49440
+        },
+        "weights": {
+          "pair": {
+            "status": "insufficient_joint_degree_stratum_variation",
+            "support": {
+              "web_pair_rows": 49440,
+              "webs": 569,
+              "groups": 15,
+              "blocks": 17,
+              "bee_pairs": 5407,
+              "bee_species": 210,
+              "bee_genera": 35,
+              "pair_component_dyad_units": 16717,
+              "component_dyads": 61
+            },
+            "informative_support": {
+              "web_pair_rows": 4901,
+              "webs": 363,
+              "groups": 14,
+              "blocks": 16,
+              "bee_pairs": 1738,
+              "bee_species": 169,
+              "bee_genera": 32,
+              "pair_component_dyad_units": 3170,
+              "component_dyads": 54
+            },
+            "weighted_degree_informative_fraction": 0.0777725828207969,
+            "weighted_unstratified_informative_fraction": 0.22489596756449118
+          },
+          "dyad": {
+            "status": "insufficient_joint_degree_stratum_variation",
+            "support": {
+              "web_pair_rows": 49440,
+              "webs": 569,
+              "groups": 15,
+              "blocks": 17,
+              "bee_pairs": 5407,
+              "bee_species": 210,
+              "bee_genera": 35,
+              "pair_component_dyad_units": 16717,
+              "component_dyads": 61
+            },
+            "informative_support": {
+              "web_pair_rows": 4901,
+              "webs": 363,
+              "groups": 14,
+              "blocks": 16,
+              "bee_pairs": 1738,
+              "bee_species": 169,
+              "bee_genera": 32,
+              "pair_component_dyad_units": 3170,
+              "component_dyads": 54
+            },
+            "weighted_degree_informative_fraction": 0.06548274566624723,
+            "weighted_unstratified_informative_fraction": 0.2512239811217747
+          }
+        }
+      },
+      "strict": {
+        "flow": {
+          "pairs_in_multiple_components": 7368,
+          "eligible_web_pair_rows_before_cap": 366383,
+          "selected_web_pair_rows": 71678,
+          "fewer_than_two_shared_background_plants": 33361,
+          "retained_web_pair_rows": 38317
+        },
+        "weights": {
+          "pair": {
+            "status": "insufficient_joint_degree_stratum_variation",
+            "support": {
+              "web_pair_rows": 38317,
+              "webs": 433,
+              "groups": 13,
+              "blocks": 15,
+              "bee_pairs": 4869,
+              "bee_species": 203,
+              "bee_genera": 35,
+              "pair_component_dyad_units": 12934,
+              "component_dyads": 47
+            },
+            "informative_support": {
+              "web_pair_rows": 3301,
+              "webs": 283,
+              "groups": 13,
+              "blocks": 15,
+              "bee_pairs": 1313,
+              "bee_species": 157,
+              "bee_genera": 30,
+              "pair_component_dyad_units": 2264,
+              "component_dyads": 42
+            },
+            "weighted_degree_informative_fraction": 0.0633617888584558,
+            "weighted_unstratified_informative_fraction": 0.21455510292200705
+          },
+          "dyad": {
+            "status": "insufficient_joint_degree_stratum_variation",
+            "support": {
+              "web_pair_rows": 38317,
+              "webs": 433,
+              "groups": 13,
+              "blocks": 15,
+              "bee_pairs": 4869,
+              "bee_species": 203,
+              "bee_genera": 35,
+              "pair_component_dyad_units": 12934,
+              "component_dyads": 47
+            },
+            "informative_support": {
+              "web_pair_rows": 3301,
+              "webs": 283,
+              "groups": 13,
+              "blocks": 15,
+              "bee_pairs": 1313,
+              "bee_species": 157,
+              "bee_genera": 30,
+              "pair_component_dyad_units": 2264,
+              "component_dyads": 42
+            },
+            "weighted_degree_informative_fraction": 0.06291177090735733,
+            "weighted_unstratified_informative_fraction": 0.26171538973385666
+          }
+        }
+      }
+    }
+  }
+}
