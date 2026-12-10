@@ -1,4 +1,4 @@
-name: FD v0.22.1 exact-copy reconciliation and neutral aggregate screening
+name: FD v0.22.1 complete bounded evidence inventory and boundary screening
 on:
   pull_request:
     types: [opened]
@@ -9,7 +9,7 @@ permissions:
   contents: read
 jobs:
   stage:
-    if: github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.head.ref == 'docs/fd-v0221-reproducibility-reconcile-20261210'
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.head.ref == 'docs/fd-v0221-reproducibility-boundaries-20261210'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -26,13 +26,13 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: fd-v0221-reconciled-author-only-evidence-do-not-submit
+          name: fd-v0221-complete-bounded-author-evidence-do-not-submit
           path: ${{ runner.temp }}/fd-author-evidence/FD_V0221_AUTHOR_ONLY_EVIDENCE.zip
           if-no-files-found: warn
           retention-days: 14
       - uses: actions/upload-artifact@v4
         with:
-          name: fd-v0221-neutral-aggregate-screening-not-for-submission
+          name: fd-v0221-neutral-boundary-screening-not-for-submission
           path: ${{ runner.temp }}/fd-author-evidence/FD_V0221_NEUTRAL_AGGREGATE_CANDIDATE.zip
           if-no-files-found: error
           retention-days: 14
