@@ -1,0 +1,32 @@
+name: FD v0.22.1 author-only execution source bundle
+on:
+  pull_request:
+    types: [opened]
+    paths:
+      - 'docs/manuscript_v0_22_submission_20261208/reproducibility/AUTHOR_ONLY_EXECUTION_SOURCE_PLAN.json'
+      - 'docs/manuscript_v0_22_submission_20261208/reproducibility/build_execution_source_bundle.py'
+      - '.github/workflows/build-fd-v0221-execution-source-bundle.yml'
+permissions:
+  contents: read
+jobs:
+  stage:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.head.ref == 'docs/fd-v0221-execution-source-bundle-20261211'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify and stage historical source without executing it
+        run: python docs/manuscript_v0_22_submission_20261208/reproducibility/build_execution_source_bundle.py --out "$RUNNER_TEMP/fd-execution-source"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fd-v0221-author-only-execution-source-bundle-do-not-submit
+          path: ${{ runner.temp }}/fd-execution-source/FD_V0221_AUTHOR_ONLY_EXECUTION_SOURCE_BUNDLE.zip
+          if-no-files-found: error
+          retention-days: 30
