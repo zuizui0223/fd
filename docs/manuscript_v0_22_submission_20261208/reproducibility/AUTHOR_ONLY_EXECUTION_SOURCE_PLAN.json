@@ -1,0 +1,770 @@
+{
+  "format": "fd-v0221-execution-source-bundle-v1",
+  "scope": "Author-only exact static code snapshots and admitted JSON path candidates; no empirical execution or raw dataset acquisition.",
+  "ownership_pin": "923e80faaf2b1b7a91699a7868ba5c95ee098d94",
+  "science_pin": "a4b25b15d6d106889c8f6cd89912d1a2efaea1cd",
+  "static_audit": {
+    "run": 48587489578,
+    "artifact": 16426270020,
+    "outer_sha256": "c077d33f694520be6c2927dabb230aad76792187f7745c7f986977e8c2dbd5a1",
+    "independently_verified": true,
+    "root_module_paths": 48,
+    "root_module_versions": 49
+  },
+  "versions": [
+    {
+      "id": 1,
+      "path": "scripts/external_emln_spatial_audit.py",
+      "blob": "056ef05ca34e8422a2d0f7c250badca85372eef4"
+    },
+    {
+      "id": 2,
+      "path": "scripts/external_eupolltrait_disjoint_validation.py",
+      "blob": "ea0e84134c432a8dae3711357be9c51ecbc6c200"
+    },
+    {
+      "id": 3,
+      "path": "scripts/external_eupolltrait_intake.py",
+      "blob": "ad0236e9d3ec41db718646a9c63059d1e31b3aee"
+    },
+    {
+      "id": 4,
+      "path": "scripts/external_eupolltrait_size_qc_family.py",
+      "blob": "249c4a6546f3ae57fd0f6eba115a95942de1b733"
+    },
+    {
+      "id": 5,
+      "path": "scripts/external_eupolltrait_size_turnover.py",
+      "blob": "77b55fa7bd61fce838a57ef0b6300a2bf0b3ccc0"
+    },
+    {
+      "id": 6,
+      "path": "scripts/external_euppollnet_bee_loss.py",
+      "blob": "2861000839798fa54c33622968287570a0a0100d"
+    },
+    {
+      "id": 7,
+      "path": "scripts/external_euppollnet_channel_retention.py",
+      "blob": "51d95ffaa54fb1e62831d05b8597b94fee6d6e17"
+    },
+    {
+      "id": 8,
+      "path": "scripts/external_euppollnet_curveball.py",
+      "blob": "200bb7af0819b8f7cbbc46fc1da9b0a8adb1f067"
+    },
+    {
+      "id": 9,
+      "path": "scripts/external_euppollnet_spatial_scaling.py",
+      "blob": "8a30e5150f6a4a720d527515264f8c2a229c4c47"
+    },
+    {
+      "id": 10,
+      "path": "scripts/external_floral_replication_intake.py",
+      "blob": "73a510f0d6a37cd8d5d470096994c29d40531f59"
+    },
+    {
+      "id": 11,
+      "path": "scripts/tropical_pollinator_source_preflight.py",
+      "blob": "a13920efd2fd77cbcce7a165494b8f2e71b5bf9f"
+    },
+    {
+      "id": 12,
+      "path": "scripts/external_eupolltrait_local_dispersion.py",
+      "blob": "f72204606ec4c2967b1726a1c8550ba28e2aec7e"
+    },
+    {
+      "id": 13,
+      "path": "scripts/external_eupolltrait_provenance.py",
+      "blob": "83cf64c591459e949f92645fb1709bff2529a554"
+    },
+    {
+      "id": 14,
+      "path": "scripts/external_eupolltrait_visitor_genus.py",
+      "blob": "a798ff53492659dc76064e192082858293e6d72b"
+    },
+    {
+      "id": 15,
+      "path": "scripts/eupolltrait_matched_alternatives.py",
+      "blob": "9b3c1de03cf257982d68f9bfbd3865679474bc0b"
+    },
+    {
+      "id": 16,
+      "path": "scripts/eupolltrait_plant_swap.py",
+      "blob": "ccb0bd8f081425023266194b5dd2c5662afa3fd2"
+    },
+    {
+      "id": 17,
+      "path": "scripts/eupolltrait_plant_swap_summary.py",
+      "blob": "7d35d5465da6fe641c41dc473b387e6ec388ea16"
+    },
+    {
+      "id": 18,
+      "path": "scripts/external_eupolltrait_month_match.py",
+      "blob": "6d999af61231eef0031b12b2570d770fa4b42a29"
+    },
+    {
+      "id": 19,
+      "path": "scripts/external_eupolltrait_plant_identity.py",
+      "blob": "7a7dc4c4fbafbf264268b66a034245801a951f37"
+    },
+    {
+      "id": 20,
+      "path": "scripts/eupolltrait_plant_swap.py",
+      "blob": "f2b83d9eff698078915f2cf9c1b98d383d9975d2"
+    },
+    {
+      "id": 21,
+      "path": "scripts/external_eupolltrait_normalized_alignment.py",
+      "blob": "da3542d5d62352cf31ff94e3530c8ee2d7858a10"
+    },
+    {
+      "id": 22,
+      "path": "scripts/external_reciprocal_visitor_genus.py",
+      "blob": "0d2b73c32f0717371c737e7d898694283cb4acba"
+    },
+    {
+      "id": 23,
+      "path": "scripts/external_eupolltrait_bombus_composition.py",
+      "blob": "bca60821ca98844f102162fb7bb3e3668ec918c1"
+    },
+    {
+      "id": 24,
+      "path": "scripts/external_macro_genus_conditioned_buffering.py",
+      "blob": "4209e98aee1227c692c539f5ab751789bef85281"
+    },
+    {
+      "id": 25,
+      "path": "scripts/external_macro_trait_loss_buffering.py",
+      "blob": "d0dad49c31671169461541ec93353b00b0563eb3"
+    },
+    {
+      "id": 26,
+      "path": "scripts/external_macro_genus_coloss.py",
+      "blob": "7fe3e18da023f887c5419b4dc4aec060928500a8"
+    },
+    {
+      "id": 27,
+      "path": "scripts/external_bee_host_opportunity.py",
+      "blob": "e484a25b681f915d71a01c40cb9d64dfc1dfbbc7"
+    },
+    {
+      "id": 28,
+      "path": "scripts/external_bee_host_phylogeny.py",
+      "blob": "7a65f10fd3eb9fcf260458fa5c7a10016953efc4"
+    },
+    {
+      "id": 29,
+      "path": "scripts/external_bee_multitrait_resource_niche.py",
+      "blob": "569ae3b43313f91b51d7b3dc6a4d9fefda5e4ed0"
+    },
+    {
+      "id": 30,
+      "path": "scripts/external_bee_partner_climate.py",
+      "blob": "8f0950cdaa4da744c23f56d52c21df43b1cc1504"
+    },
+    {
+      "id": 31,
+      "path": "scripts/external_eupolltrait_energy.py",
+      "blob": "882f7f01224dd8a212984d9f2d7b8dc64a4e804a"
+    },
+    {
+      "id": 32,
+      "path": "scripts/external_eupolltrait_multivariate.py",
+      "blob": "156e8785456bd9f9d322503010918e25aed29b5e"
+    },
+    {
+      "id": 33,
+      "path": "scripts/external_joint_common_record_grid.py",
+      "blob": "f4e6a369a93312cdcddc65b6e3dc033d587671bc"
+    },
+    {
+      "id": 34,
+      "path": "scripts/external_joint_common_tdwg_geography.py",
+      "blob": "a83011a0fe9ae6a4ec9ca0721fa13e71450ef957"
+    },
+    {
+      "id": 35,
+      "path": "scripts/external_joint_local_partner_overlap.py",
+      "blob": "7be72fa7e4cce970c14882679ae9e1f3196801da"
+    },
+    {
+      "id": 36,
+      "path": "scripts/external_macro_climate_distribution.py",
+      "blob": "dc931541d9a614269d57699b0721685b0c8da65d"
+    },
+    {
+      "id": 37,
+      "path": "scripts/external_macro_climate_distribution_intake.py",
+      "blob": "a9d8c50e537e65086c508196811a01ff339cfcfd"
+    },
+    {
+      "id": 38,
+      "path": "scripts/external_macro_climate_gradient.py",
+      "blob": "d66699e3f963342f2dffc852994ef8b09b073d4d"
+    },
+    {
+      "id": 39,
+      "path": "scripts/external_macro_climatic_backup.py",
+      "blob": "141ee49843a81a4abceb3b2a19611230fe00e838"
+    },
+    {
+      "id": 40,
+      "path": "scripts/external_macro_grid_genus_climate.py",
+      "blob": "9481587454ddbb5148fafeec5edbd71f81e3c02b"
+    },
+    {
+      "id": 41,
+      "path": "scripts/external_macro_host_conditional_covariance.py",
+      "blob": "7beae3e9003d8714ff7f731e04b88c0d8699d0a7"
+    },
+    {
+      "id": 42,
+      "path": "scripts/external_macro_roster_climate_space.py",
+      "blob": "fd19e589f6e8184ad693cf8b196daae4bf4144aa"
+    },
+    {
+      "id": 43,
+      "path": "scripts/external_macro_species_pool_genus_coherence.py",
+      "blob": "23463621cbf72dd6aa3ed3fe379ebac6e5b5bb76"
+    },
+    {
+      "id": 44,
+      "path": "scripts/external_north_american_measured_intake.py",
+      "blob": "4bdee79f48f8c345ab8f20d436b8fb150eebce36"
+    },
+    {
+      "id": 45,
+      "path": "scripts/external_resource_niche_geographic_coverage.py",
+      "blob": "af97c9ab7397e797eada8aac335a99a9140a9e72"
+    },
+    {
+      "id": 46,
+      "path": "scripts/external_resource_niche_portfolio_transfer.py",
+      "blob": "e4603b67e64d3390196b80ce7e77da877acd2de6"
+    },
+    {
+      "id": 47,
+      "path": "scripts/external_resource_niche_remote_link_transfer.py",
+      "blob": "7db695aadb55cf523c68aad9f67eddac5130f694"
+    },
+    {
+      "id": 48,
+      "path": "scripts/external_emln_trait_turnover.py",
+      "blob": "0ce8dc89c8a3aa641d147bffd5657c26c3e9a750"
+    },
+    {
+      "id": 49,
+      "path": "scripts/external_grass_measured_case.py",
+      "blob": "0c5816168394fa7d721ac252e76e07d5f9c0dfea"
+    },
+    {
+      "id": 50,
+      "path": "imports/adaptive_gain_empirical/snapshot/research/floral_visual_macro_stage46/discover_pollinator_sdm_sources.py",
+      "blob": "1cff6a0632f093247f18bf50e8b29b11245a0ff7"
+    },
+    {
+      "id": 51,
+      "path": "imports/adaptive_gain_empirical/snapshot/research/floral_visual_macro_stage46/extract_bee_pa_matrix.py",
+      "blob": "6c94fda10ed4476c59b1980c1355f2b317d77b2f"
+    },
+    {
+      "id": 52,
+      "path": "imports/adaptive_gain_empirical/snapshot/research/floral_visual_macro_stage46/zip_range_catalog.py",
+      "blob": "49edb084641f93a09d066ba5133bb6518a491432"
+    }
+  ],
+  "runs": [
+    {
+      "name": "cross-site validation",
+      "receipt": "File-054",
+      "entry_id": "File-084",
+      "run": 46120805115,
+      "job": 140904661010,
+      "head": "b9801ad6691d63c181f26880faae4e0a0521b36f",
+      "entry": "scripts/external_eupolltrait_disjoint_validation.py",
+      "entry_blob": "ea0e84134c432a8dae3711357be9c51ecbc6c200",
+      "observed_environment": {
+        "python": "3.11.18",
+        "runner": "ubuntu-26.04",
+        "pip_successfully_installed": {
+          "numpy": "2.4.6",
+          "pandas": "3.1.1",
+          "python-dateutil": "4.0.0",
+          "tzdata": "2026.6"
+        },
+        "scope": "Verbatim versions reported in original job setup/install logs; not a complete lockfile, wheel hash or system library record."
+      },
+      "code_versions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "original_workflow": {
+        "path": ".github/workflows/external-eupolltrait-disjoint-validation.yml",
+        "blob": "89496c434c71c1d215e466b01c9ec08d8104eef5"
+      }
+    },
+    {
+      "name": "local size dispersion",
+      "receipt": "File-055",
+      "entry_id": "File-095",
+      "run": 46214743873,
+      "job": 141196151977,
+      "head": "d196ae46ad2a87e548550700dbc0dda70f736ada",
+      "entry": "scripts/external_eupolltrait_local_dispersion.py",
+      "entry_blob": "f72204606ec4c2967b1726a1c8550ba28e2aec7e",
+      "observed_environment": {
+        "python": "3.11.18",
+        "runner": "ubuntu-26.04",
+        "pip_successfully_installed": {
+          "numpy": "2.4.6",
+          "pandas": "3.1.1",
+          "python-dateutil": "4.0.0",
+          "tzdata": "2026.6"
+        },
+        "scope": "Verbatim versions reported in original job setup/install logs; not a complete lockfile, wheel hash or system library record."
+      },
+      "code_versions": [
+        1,
+        2,
+        3,
+        12,
+        13,
+        4,
+        5,
+        14,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "original_workflow": {
+        "path": ".github/workflows/external-eupolltrait-local-dispersion.yml",
+        "blob": "7a4afb9b3be7d07dceaf54a8a5ba8d06d99cb036"
+      }
+    },
+    {
+      "name": "reciprocal plant identity",
+      "receipt": "File-056",
+      "entry_id": "File-106",
+      "run": 46234075342,
+      "job": 141256073912,
+      "head": "98b334ea8046dac91e4d5a27d7097d70503ddd61",
+      "entry": "scripts/external_eupolltrait_plant_identity.py",
+      "entry_blob": "7a7dc4c4fbafbf264268b66a034245801a951f37",
+      "observed_environment": {
+        "python": "3.11.18",
+        "runner": "ubuntu-26.04",
+        "pip_successfully_installed": {
+          "numpy": "2.4.6",
+          "pandas": "3.1.1",
+          "python-dateutil": "4.0.0",
+          "tzdata": "2026.6"
+        },
+        "scope": "Verbatim versions reported in original job setup/install logs; not a complete lockfile, wheel hash or system library record."
+      },
+      "code_versions": [
+        15,
+        16,
+        17,
+        1,
+        2,
+        3,
+        18,
+        19,
+        13,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "original_workflow": {
+        "path": ".github/workflows/external-eupolltrait-plant-identity.yml",
+        "blob": "94e0a616fe29e5ece66b50423209f164041bed93"
+      }
+    },
+    {
+      "name": "normalized CDF alignment",
+      "receipt": "File-057",
+      "entry_id": "File-134",
+      "run": 46665138453,
+      "job": 142704913013,
+      "head": "ad15d8115dd05da9cd9336ae99782f829abe9ed3",
+      "entry": "scripts/external_eupolltrait_normalized_alignment.py",
+      "entry_blob": "da3542d5d62352cf31ff94e3530c8ee2d7858a10",
+      "observed_environment": {
+        "python": "3.11.18",
+        "runner": "ubuntu-26.04",
+        "pip_successfully_installed": {
+          "numpy": "2.4.6",
+          "pandas": "3.1.2",
+          "python-dateutil": "4.0.0",
+          "tzdata": "2026.6"
+        },
+        "scope": "Verbatim versions reported in original job setup/install logs; not a complete lockfile, wheel hash or system library record."
+      },
+      "code_versions": [
+        15,
+        20,
+        17,
+        1,
+        2,
+        3,
+        18,
+        21,
+        19,
+        13,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "original_workflow": {
+        "path": ".github/workflows/external-eupolltrait-normalized-alignment.yml",
+        "blob": "0de1932ef41bad64cde61e65ea71d9269fb2c190"
+      }
+    },
+    {
+      "name": "visitor genus reference",
+      "receipt": "File-058",
+      "entry_id": "File-149",
+      "run": 46789670620,
+      "job": 143148593994,
+      "head": "70763b560de125c237d88805622b200f8cd84baf",
+      "entry": "scripts/external_reciprocal_visitor_genus.py",
+      "entry_blob": "0d2b73c32f0717371c737e7d898694283cb4acba",
+      "observed_environment": {
+        "python": "3.11.18",
+        "runner": "ubuntu-26.04",
+        "pip_successfully_installed": {
+          "numpy": "2.4.6",
+          "pandas": "3.1.2",
+          "python-dateutil": "4.0.0",
+          "tzdata": "2026.6"
+        },
+        "scope": "Verbatim versions reported in original job setup/install logs; not a complete lockfile, wheel hash or system library record."
+      },
+      "code_versions": [
+        15,
+        20,
+        17,
+        1,
+        2,
+        3,
+        18,
+        21,
+        19,
+        13,
+        4,
+        5,
+        14,
+        6,
+        7,
+        8,
+        9,
+        10,
+        22,
+        11
+      ],
+      "original_workflow": {
+        "path": ".github/workflows/external-reciprocal-visitor-genus.yml",
+        "blob": "66e42d4a79a51c9b287ad72a74646a45c06946d6"
+      }
+    },
+    {
+      "name": "Bombus composition",
+      "receipt": "File-059",
+      "entry_id": "File-192",
+      "run": 46280507633,
+      "job": 141401368230,
+      "head": "0b0cea1dc4f624402fdb6d55ed1d421480d48bf9",
+      "entry": "scripts/external_eupolltrait_bombus_composition.py",
+      "entry_blob": "bca60821ca98844f102162fb7bb3e3668ec918c1",
+      "observed_environment": {
+        "python": "3.11.18",
+        "runner": "ubuntu-26.04",
+        "pip_successfully_installed": {
+          "numpy": "2.4.6",
+          "pandas": "3.1.1",
+          "python-dateutil": "4.0.0",
+          "tzdata": "2026.6"
+        },
+        "scope": "Verbatim versions reported in original job setup/install logs; not a complete lockfile, wheel hash or system library record."
+      },
+      "code_versions": [
+        1,
+        23,
+        2,
+        3,
+        13,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "original_workflow": {
+        "path": ".github/workflows/external-eupolltrait-bombus-composition.yml",
+        "blob": "6522174b647f1c6f8d3bebc66bdd0567820d5c15"
+      }
+    },
+    {
+      "name": "genus-count reference",
+      "receipt": "File-060",
+      "entry_id": "File-159",
+      "run": 46843712411,
+      "job": 143330532110,
+      "head": "68e364998f0f0e638a46bc8be37616f9f385de35",
+      "entry": "scripts/external_macro_genus_conditioned_buffering.py",
+      "entry_blob": "4209e98aee1227c692c539f5ab751789bef85281",
+      "observed_environment": {
+        "python": "3.11.18",
+        "runner": "ubuntu-26.04",
+        "pip_successfully_installed": {
+          "numpy": "2.4.6",
+          "pandas": "3.1.2",
+          "python-dateutil": "4.0.0",
+          "tzdata": "2026.6"
+        },
+        "scope": "Verbatim versions reported in original job setup/install logs; not a complete lockfile, wheel hash or system library record."
+      },
+      "code_versions": [
+        1,
+        2,
+        3,
+        12,
+        13,
+        4,
+        5,
+        14,
+        6,
+        7,
+        8,
+        9,
+        10,
+        24,
+        25,
+        11
+      ],
+      "original_workflow": {
+        "path": ".github/workflows/external-macro-genus-conditioned-buffering.yml",
+        "blob": "4c8f6ba52cffb2f77c3061b4646aa00cb1c5e5c0"
+      }
+    },
+    {
+      "name": "genus-synchronous loss",
+      "receipt": "File-061",
+      "entry_id": "File-156",
+      "run": 46837811620,
+      "job": 143310506829,
+      "head": "f4dad632481682c1e02526c443779d6e72543958",
+      "entry": "scripts/external_macro_genus_coloss.py",
+      "entry_blob": "7fe3e18da023f887c5419b4dc4aec060928500a8",
+      "observed_environment": {
+        "python": "3.11.18",
+        "runner": "ubuntu-26.04",
+        "pip_successfully_installed": {
+          "numpy": "2.4.6",
+          "pandas": "3.1.2",
+          "python-dateutil": "4.0.0",
+          "tzdata": "2026.6"
+        },
+        "scope": "Verbatim versions reported in original job setup/install logs; not a complete lockfile, wheel hash or system library record."
+      },
+      "code_versions": [
+        1,
+        2,
+        3,
+        12,
+        13,
+        4,
+        5,
+        14,
+        6,
+        7,
+        8,
+        9,
+        10,
+        26,
+        25,
+        11
+      ],
+      "original_workflow": {
+        "path": ".github/workflows/external-macro-genus-coloss.yml",
+        "blob": "98645bb5d746e086c6a19fe43ae2a60b604dd2be"
+      }
+    },
+    {
+      "name": "resource comparison",
+      "receipt": "File-062",
+      "entry_id": "File-186",
+      "run": 47606118016,
+      "job": 145944962304,
+      "head": "e49dc3e08e869610ac06189e291c75bb7930a5c1",
+      "entry": "scripts/external_resource_niche_remote_link_transfer.py",
+      "entry_blob": "7db695aadb55cf523c68aad9f67eddac5130f694",
+      "observed_environment": {
+        "python": "3.11.18",
+        "runner": "ubuntu-26.04",
+        "pip_successfully_installed": {
+          "numpy": "2.4.6",
+          "pandas": "3.1.2",
+          "python-dateutil": "4.0.0",
+          "tzdata": "2026.6",
+          "biopython": "1.88",
+          "certifi": "2026.11.20",
+          "pyproj": "3.7.2",
+          "pyshp": "3.1.11",
+          "scipy": "1.17.1",
+          "shapely": "2.2.0"
+        },
+        "scope": "Verbatim versions reported in original job setup/install logs; not a complete lockfile, wheel hash or system library record."
+      },
+      "code_versions": [
+        27,
+        28,
+        29,
+        30,
+        1,
+        2,
+        31,
+        3,
+        12,
+        32,
+        13,
+        4,
+        5,
+        14,
+        6,
+        7,
+        8,
+        9,
+        10,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        24,
+        40,
+        41,
+        42,
+        43,
+        25,
+        44,
+        45,
+        46,
+        47,
+        11,
+        50,
+        51,
+        52
+      ],
+      "original_workflow": {
+        "path": ".github/workflows/external-resource-niche-remote-link-transfer.yml",
+        "blob": "eb1c71a442aad0593fdbd70e901718e2df42b2f7"
+      }
+    },
+    {
+      "name": "South African measured trait case",
+      "receipt": "File-063",
+      "entry_id": "File-152",
+      "run": 46811070470,
+      "job": 143221119370,
+      "head": "896157429550a981678a86d107bb7102e6c732ce",
+      "entry": "scripts/external_grass_measured_case.py",
+      "entry_blob": "0c5816168394fa7d721ac252e76e07d5f9c0dfea",
+      "observed_environment": {
+        "python": "3.11.18",
+        "runner": "ubuntu-26.04",
+        "pip_successfully_installed": {
+          "numpy": "2.4.6",
+          "pandas": "3.1.2",
+          "python-dateutil": "4.0.0",
+          "tzdata": "2026.6",
+          "xlrd": "2.0.2"
+        },
+        "scope": "Verbatim versions reported in original job setup/install logs; not a complete lockfile, wheel hash or system library record."
+      },
+      "code_versions": [
+        1,
+        48,
+        6,
+        7,
+        8,
+        10,
+        49,
+        44,
+        11
+      ],
+      "original_workflow": {
+        "path": ".github/workflows/external-grass-measured-case.yml",
+        "blob": "d3708e9879fc810071d4ebfd208b08026f18d48b"
+      }
+    }
+  ],
+  "admitted_json_path_candidates": [
+    "config/external_emln_spatial_source_manifest_20261128.json",
+    "results/20261128_external_euppollnet/eupolltrait_local_dispersion_verified.json",
+    "results/20261128_external_euppollnet/eupolltrait_multivariate_from_verified_job_log.json",
+    "results/20261128_external_euppollnet/eupolltrait_plant_identity_verified.json",
+    "results/20261202_external_macro_trait_loss/climate_distribution_from_verified_job_log.json",
+    "results/20261202_external_macro_trait_loss/climate_grid_schema_from_verified_job_log.json",
+    "results/20261202_external_macro_trait_loss/genus_coloss_from_verified_job_log.json",
+    "results/20261202_external_macro_trait_loss/macro_trait_loss_from_verified_job_log.json",
+    "results/20261202_external_macro_trait_loss/roster_climate_space_from_verified_job_log.json",
+    "results/20261202_external_macro_trait_loss/roster_genus_climate_from_verified_job_log.json",
+    "results/20261202_external_macro_trait_loss/species_pool_genus_coherence_from_verified_job_log.json",
+    "results/20261203_regional_lineage_shock/bee_host_opportunity_verified_job_log.json",
+    "results/20261203_regional_lineage_shock/bee_multitrait_resource_niche_verified_job_log.json",
+    "results/20261203_regional_lineage_shock/bee_partner_climate_verified_job_log.json",
+    "results/20261203_regional_lineage_shock/joint_local_partner_overlap_verified_job_log.json",
+    "results/20261203_regional_lineage_shock/local_host_covariance_verified_job_log.json",
+    "results/20261203_regional_lineage_shock/resource_niche_geographic_coverage_verified_job_log.json",
+    "results/20261203_regional_lineage_shock/resource_niche_portfolio_transfer_verified_job_log.json"
+  ],
+  "external_archive_member_candidates": [
+    "data/BEE_mat7_fulltree_tplo35_sf20lp.nwk"
+  ],
+  "nested_resolution": {
+    "head": "e49dc3e08e869610ac06189e291c75bb7930a5c1",
+    "path": "imports/adaptive_gain_empirical/snapshot/research/floral_visual_macro_stage46/",
+    "via": "scripts/external_bee_host_phylogeny.py explicitly inserts STAGE46 on sys.path",
+    "modules": [
+      50,
+      51,
+      52
+    ],
+    "dynamic_imports": "Three __import__('io') calls in external_macro_grid_genus_climate.py are standard-library imports."
+  },
+  "limitations": [
+    "The original workflow is preserved as inert text, not a runnable CI definition. Its repository ownership guard and full checkout are not reproduced.",
+    "All static imports are inventoried conservatively, including conditional/unused branches. This is not a proven runtime call graph. Source download, generated inputs and dynamic file dependencies remain untested.",
+    "Environment observations are not a full lockfile or wheel/OS/BLAS checksum manifest. Nonstdlib imports appearing in static conditional branches are not proof that they were installed or invoked.",
+    "Only existing admitted JSON path candidates are staged, not raw biological data or external ZIP members. They are not certified as a complete required-input set.",
+    "Source/software permissions and reviewer anonymity remain pending; no public release."
+  ]
+}
