@@ -1,0 +1,906 @@
+{
+  "run": 47968535955,
+  "job": 147148399310,
+  "head": "2f355a1e1a79508ae39e086f3645c0f46dbb8bd2",
+  "first_synthetic_failure_run": 47968426842,
+  "artifact_id": 16126881837,
+  "artifact_digest_reported": "sha256:c95f66abbcdad20b6199fde241dfdf0fb156e4b8351a175d7290bbda4eac3b6c",
+  "receipt_source": "structured JSON in verified successful job log; artifact archive bytes not independently checked",
+  "result": {
+    "parent_receipt_commit": "45c1999b209fef681212ffe52355c92b0516e606",
+    "network_pins": {
+      "Interaction_data.csv.gz": {
+        "sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+        "expected_sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+        "bytes": 2374060,
+        "git_blob": "6e639d4af81feee76eefa6804622f8b901c39feb"
+      },
+      "Metadata.csv": {
+        "sha256": "adb396f31e7e7e3257425872b92d56c1051ca05849c6228a39675a71364d4833",
+        "expected_sha256": null,
+        "bytes": 28483,
+        "git_blob": "f9708e2f2b142ab2437a8be9d16e33aaefdef0ed"
+      }
+    },
+    "provenance_audit": {
+      "all_studies": 54,
+      "components": 26,
+      "component_sizes": [
+        9,
+        7,
+        5,
+        4,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "studies_without_valid_orcid": 2,
+      "studies_without_doi": 16,
+      "studies_without_either": 1,
+      "invalid_orcid_study_token_count": 0
+    },
+    "name_audit": {
+      "name_collisions": 0,
+      "family_conflicts": 0
+    },
+    "flow": {
+      "linked_rows": 439009,
+      "bee_species": 512,
+      "plants": 821,
+      "groups": 15,
+      "ambiguous_plant_labels": 0,
+      "eligible_webs": 634,
+      "eligible_blocks": 17
+    },
+    "panels": {
+      "validation": {
+        "flow": {
+          "candidate_anchors": 3767,
+          "remote_target_hits_no_matched_strata": 2375,
+          "both_context_target_hits_no_matched_strata": 2770,
+          "no_donor_opportunity": 1650,
+          "anchor_no_training_profile": 31,
+          "below_three_candidates": 6
+        },
+        "conditions": {
+          "remote_target_hits": {
+            "False": {
+              "status": "descriptive",
+              "support": {
+                "focal_webs": 326,
+                "focal_groups": 13,
+                "focal_blocks": 14,
+                "donor_webs": 482,
+                "donor_groups": 14,
+                "donor_blocks": 16,
+                "anchor_species": 130,
+                "anchor_genera": 26,
+                "web_anchor_units": 1274,
+                "anchor_donor_group_units": 2207,
+                "matched_strata": 23138,
+                "candidate_portfolio_rows": 53037
+              },
+              "unweighted_informative_strata": {
+                "training_varies": 12106,
+                "remote_overlap_varies": 1,
+                "training_and_remote_vary": 1,
+                "focal_overlap_varies": 2700,
+                "training_and_focal_vary": 1486
+              },
+              "weighted_informative_fraction": {
+                "training_varies": 0.5222288053572616,
+                "remote_overlap_varies": 0.000013354700854700855,
+                "training_and_remote_vary": 0.000013354700854700855,
+                "focal_overlap_varies": 0.15948613535823578,
+                "training_and_focal_vary": 0.07305964229262389
+              },
+              "means": {
+                "individual_uniform": {
+                  "train_sum": 0.604331680281676,
+                  "train_union": 0.5342490786530952,
+                  "train_double": 0.0700826016285805,
+                  "remote_sum": 0.21124254721702881,
+                  "remote_union": 0.21118210410765934,
+                  "remote_double": 0.00006044310936946847,
+                  "focal_sum": 0.3592652098382619,
+                  "focal_union": 0.31231857088155623,
+                  "focal_double": 0.046946638956705304,
+                  "remote_minus_focal_union": -0.10113646677389684,
+                  "remote_any": 0.8358395593463401
+                },
+                "joint": {
+                  "train_sum": 0.604331680281676,
+                  "train_union": 0.5408284245853697,
+                  "train_double": 0.06350325569630524,
+                  "remote_sum": 0.21124254721702881,
+                  "remote_union": 0.21118544278287302,
+                  "remote_double": 0.000057104434155793253,
+                  "focal_sum": 0.36220960057856677,
+                  "focal_union": 0.31440096725140154,
+                  "focal_double": 0.04780863332716504,
+                  "remote_minus_focal_union": -0.10321552446852829,
+                  "remote_any": 0.8358395593463401
+                }
+              },
+              "joint_minus_individual_uniform": {
+                "train_sum": 0,
+                "train_union": 0.006579345932274494,
+                "train_double": -0.006579345932275257,
+                "remote_sum": 0,
+                "remote_union": 0.0000033386752136821407,
+                "remote_double": -0.0000033386752136752154,
+                "focal_sum": 0.002944390740304892,
+                "focal_union": 0.0020823963698453074,
+                "focal_double": 0.0008619943704597371,
+                "remote_minus_focal_union": -0.002079057694631445,
+                "remote_any": 0
+              },
+              "both_role_component_deletions": 14,
+              "required_component_deletions": 14,
+              "focal_block_deletions": 14,
+              "required_block_deletions": 14,
+              "both_role_component_deletion_ranges": {
+                "train_sum": [
+                  0,
+                  0
+                ],
+                "train_union": [
+                  0.006173618388377378,
+                  0.007135699176630261
+                ],
+                "train_double": [
+                  -0.0071356991766302336,
+                  -0.006173618388377149
+                ],
+                "remote_sum": [
+                  0,
+                  0
+                ],
+                "remote_union": [
+                  0,
+                  0.000006313131313134823
+                ],
+                "remote_double": [
+                  -0.000006313131313131313,
+                  0
+                ],
+                "focal_sum": [
+                  -0.0012711694250284733,
+                  0.003969174253781016
+                ],
+                "focal_union": [
+                  -0.00043977357363655933,
+                  0.003761063753773608
+                ],
+                "focal_double": [
+                  -0.0010861030478880943,
+                  0.001532443890670844
+                ],
+                "remote_minus_focal_union": [
+                  -0.0037547506224603067,
+                  0.00044363159832799814
+                ],
+                "remote_any": [
+                  0,
+                  0
+                ]
+              },
+              "focal_block_deletion_ranges": {
+                "train_sum": [
+                  0,
+                  0
+                ],
+                "train_union": [
+                  0.006188710172900902,
+                  0.007393658859282448
+                ],
+                "train_double": [
+                  -0.007393658859282698,
+                  -0.0061887101729008465
+                ],
+                "remote_sum": [
+                  0,
+                  0
+                ],
+                "remote_union": [
+                  0,
+                  0.000006677350427364281
+                ],
+                "remote_double": [
+                  -0.000006677350427350431,
+                  0
+                ],
+                "focal_sum": [
+                  0.0009552815311679175,
+                  0.00519624819541431
+                ],
+                "focal_union": [
+                  0.00031799993343661903,
+                  0.0042242499334365635
+                ],
+                "focal_double": [
+                  -0.000793988535523163,
+                  0.002903687027060703
+                ],
+                "remote_minus_focal_union": [
+                  -0.004220911258222576,
+                  -0.0003146612582226038
+                ],
+                "remote_any": [
+                  0,
+                  0
+                ]
+              }
+            },
+            "True": {
+              "status": "descriptive",
+              "support": {
+                "focal_webs": 326,
+                "focal_groups": 13,
+                "focal_blocks": 14,
+                "donor_webs": 482,
+                "donor_groups": 14,
+                "donor_blocks": 16,
+                "anchor_species": 130,
+                "anchor_genera": 26,
+                "web_anchor_units": 1274,
+                "anchor_donor_group_units": 2207,
+                "matched_strata": 23138,
+                "candidate_portfolio_rows": 53037
+              },
+              "unweighted_informative_strata": {
+                "training_varies": 12106,
+                "remote_overlap_varies": 1,
+                "training_and_remote_vary": 1,
+                "focal_overlap_varies": 2700,
+                "training_and_focal_vary": 1486
+              },
+              "weighted_informative_fraction": {
+                "training_varies": 0.45116591631072095,
+                "remote_overlap_varies": 0.00003632642195937575,
+                "training_and_remote_vary": 0.00003632642195937575,
+                "focal_overlap_varies": 0.1483083422465813,
+                "training_and_focal_vary": 0.05775816103598038
+              },
+              "means": {
+                "individual_uniform": {
+                  "train_sum": 0.6350194268116993,
+                  "train_union": 0.5569864523702532,
+                  "train_double": 0.0780329744414456,
+                  "remote_sum": 0.2121664270202209,
+                  "remote_union": 0.21209938797274186,
+                  "remote_double": 0.00006703904747902542,
+                  "focal_sum": 0.3551537081268404,
+                  "focal_union": 0.3107685862349033,
+                  "focal_double": 0.04438512189193694,
+                  "remote_minus_focal_union": -0.09866919826216135,
+                  "remote_any": 0.8454232346134498
+                },
+                "joint": {
+                  "train_sum": 0.6350194268116993,
+                  "train_union": 0.5646417431552228,
+                  "train_double": 0.07037768365647587,
+                  "remote_sum": 0.2121664270202209,
+                  "remote_union": 0.2121084695782317,
+                  "remote_double": 0.00005795744198918148,
+                  "focal_sum": 0.359489733799772,
+                  "focal_union": 0.3135042034813178,
+                  "focal_double": 0.04598553031845404,
+                  "remote_minus_focal_union": -0.10139573390308615,
+                  "remote_any": 0.8454232346134498
+                }
+              },
+              "joint_minus_individual_uniform": {
+                "train_sum": 0,
+                "train_union": 0.007655290784969515,
+                "train_double": -0.007655290784969723,
+                "remote_sum": 0,
+                "remote_union": 0.000009081605489846822,
+                "remote_double": -0.000009081605489843942,
+                "focal_sum": 0.0043360256729316204,
+                "focal_union": 0.0027356172464145234,
+                "focal_double": 0.001600408426517097,
+                "remote_minus_focal_union": -0.0027265356409248015,
+                "remote_any": 0
+              },
+              "both_role_component_deletions": 14,
+              "required_component_deletions": 14,
+              "focal_block_deletions": 14,
+              "required_block_deletions": 14,
+              "both_role_component_deletion_ranges": {
+                "train_sum": [
+                  0,
+                  0
+                ],
+                "train_union": [
+                  0.007249960268662647,
+                  0.008293601165768272
+                ],
+                "train_double": [
+                  -0.008293601165767897,
+                  -0.007249960268662675
+                ],
+                "remote_sum": [
+                  0,
+                  0
+                ],
+                "remote_union": [
+                  0,
+                  0.000011894305372572855
+                ],
+                "remote_double": [
+                  -0.000011894305372566242,
+                  0
+                ],
+                "focal_sum": [
+                  0.00027564222895037904,
+                  0.004960600375609192
+                ],
+                "focal_union": [
+                  -0.00037507528280761315,
+                  0.005194199952651635
+                ],
+                "focal_double": [
+                  -0.0009762398427581101,
+                  0.0027655233387027037
+                ],
+                "remote_minus_focal_union": [
+                  -0.00518230564727884,
+                  0.0003855336118679803
+                ],
+                "remote_any": [
+                  0,
+                  0
+                ]
+              },
+              "focal_block_deletion_ranges": {
+                "train_sum": [
+                  0,
+                  0
+                ],
+                "train_union": [
+                  0.0072260096994791745,
+                  0.008589877669024304
+                ],
+                "train_double": [
+                  -0.008589877669024457,
+                  -0.007226009699478966
+                ],
+                "remote_sum": [
+                  0,
+                  0
+                ],
+                "remote_union": [
+                  0,
+                  0.000017684185611654968
+                ],
+                "remote_double": [
+                  -0.000017684185611640792,
+                  0
+                ],
+                "focal_sum": [
+                  0.002553215685263399,
+                  0.00635176628343509
+                ],
+                "focal_union": [
+                  0.0010538625480991382,
+                  0.004846230359004611
+                ],
+                "focal_double": [
+                  0.0003119478458105951,
+                  0.0030119561937717865
+                ],
+                "remote_minus_focal_union": [
+                  -0.00483716259614643,
+                  -0.001044780942609319
+                ],
+                "remote_any": [
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          "both_context_target_hits": {
+            "False": {
+              "status": "descriptive",
+              "support": {
+                "focal_webs": 292,
+                "focal_groups": 12,
+                "focal_blocks": 14,
+                "donor_webs": 466,
+                "donor_groups": 14,
+                "donor_blocks": 16,
+                "anchor_species": 129,
+                "anchor_genera": 26,
+                "web_anchor_units": 1092,
+                "anchor_donor_group_units": 1812,
+                "matched_strata": 17428,
+                "candidate_portfolio_rows": 39757
+              },
+              "unweighted_informative_strata": {
+                "training_varies": 8583,
+                "remote_overlap_varies": 0,
+                "training_and_remote_vary": 0,
+                "focal_overlap_varies": 182,
+                "training_and_focal_vary": 96
+              },
+              "weighted_informative_fraction": {
+                "training_varies": 0.5318707294108445,
+                "remote_overlap_varies": 0,
+                "training_and_remote_vary": 0,
+                "focal_overlap_varies": 0.029639192495236798,
+                "training_and_focal_vary": 0.020872255665278897
+              },
+              "means": {
+                "individual_uniform": {
+                  "train_sum": 0.582553685165046,
+                  "train_union": 0.5161162062209027,
+                  "train_double": 0.06643747894414392,
+                  "remote_sum": 0.21672633038582906,
+                  "remote_union": 0.21665955688155555,
+                  "remote_double": 0.00006677350427350428,
+                  "focal_sum": 0.3129197122177452,
+                  "focal_union": 0.28624166201128093,
+                  "focal_double": 0.02667805020646423,
+                  "remote_minus_focal_union": -0.06958210512972565,
+                  "remote_any": 0.8261881564127694
+                },
+                "joint": {
+                  "train_sum": 0.582553685165046,
+                  "train_union": 0.5228498758036291,
+                  "train_double": 0.059703809361417615,
+                  "remote_sum": 0.21672633038582906,
+                  "remote_union": 0.21665955688155555,
+                  "remote_double": 0.00006677350427350428,
+                  "focal_sum": 0.3129197122177452,
+                  "focal_union": 0.28187021146797797,
+                  "focal_double": 0.03104950074976723,
+                  "remote_minus_focal_union": -0.06521065458642267,
+                  "remote_any": 0.8261881564127694
+                }
+              },
+              "joint_minus_individual_uniform": {
+                "train_sum": 0,
+                "train_union": 0.006733669582726365,
+                "train_double": -0.006733669582726309,
+                "remote_sum": 0,
+                "remote_union": 0,
+                "remote_double": 0,
+                "focal_sum": 0,
+                "focal_union": -0.004371450543302957,
+                "focal_double": 0.004371450543303002,
+                "remote_minus_focal_union": 0.004371450543302985,
+                "remote_any": 0
+              },
+              "both_role_component_deletions": 14,
+              "required_component_deletions": 14,
+              "focal_block_deletions": 14,
+              "required_block_deletions": 14,
+              "both_role_component_deletion_ranges": {
+                "train_sum": [
+                  0,
+                  0
+                ],
+                "train_union": [
+                  0.006358917478526238,
+                  0.007161799850022854
+                ],
+                "train_double": [
+                  -0.007161799850022854,
+                  -0.006358917478526564
+                ],
+                "remote_sum": [
+                  0,
+                  0
+                ],
+                "remote_union": [
+                  0,
+                  0
+                ],
+                "remote_double": [
+                  0,
+                  0
+                ],
+                "focal_sum": [
+                  0,
+                  0
+                ],
+                "focal_union": [
+                  -0.006059417406652334,
+                  -0.00007912321302683267
+                ],
+                "focal_double": [
+                  0.00007912321302678063,
+                  0.006059417406652237
+                ],
+                "remote_minus_focal_union": [
+                  0.00007912321302679104,
+                  0.006059417406652209
+                ],
+                "remote_any": [
+                  0,
+                  0
+                ]
+              },
+              "focal_block_deletion_ranges": {
+                "train_sum": [
+                  0,
+                  0
+                ],
+                "train_union": [
+                  0.0063001494102613576,
+                  0.007377226639112999
+                ],
+                "train_double": [
+                  -0.007377226639112958,
+                  -0.006300149410261149
+                ],
+                "remote_sum": [
+                  0,
+                  0
+                ],
+                "remote_union": [
+                  0,
+                  0
+                ],
+                "remote_double": [
+                  0,
+                  0
+                ],
+                "focal_sum": [
+                  0,
+                  0
+                ],
+                "focal_union": [
+                  -0.007127526932191708,
+                  -0.00021925146922890937
+                ],
+                "focal_double": [
+                  0.00021925146922892325,
+                  0.007127526932191878
+                ],
+                "remote_minus_focal_union": [
+                  0.00021925146922893018,
+                  0.007127526932191874
+                ],
+                "remote_any": [
+                  0,
+                  0
+                ]
+              }
+            },
+            "True": {
+              "status": "descriptive",
+              "support": {
+                "focal_webs": 292,
+                "focal_groups": 12,
+                "focal_blocks": 14,
+                "donor_webs": 466,
+                "donor_groups": 14,
+                "donor_blocks": 16,
+                "anchor_species": 129,
+                "anchor_genera": 26,
+                "web_anchor_units": 1092,
+                "anchor_donor_group_units": 1812,
+                "matched_strata": 17428,
+                "candidate_portfolio_rows": 39757
+              },
+              "unweighted_informative_strata": {
+                "training_varies": 8583,
+                "remote_overlap_varies": 0,
+                "training_and_remote_vary": 0,
+                "focal_overlap_varies": 182,
+                "training_and_focal_vary": 96
+              },
+              "weighted_informative_fraction": {
+                "training_varies": 0.4653268043760136,
+                "remote_overlap_varies": 0,
+                "training_and_remote_vary": 0,
+                "focal_overlap_varies": 0.029866805412494722,
+                "training_and_focal_vary": 0.021210501956014392
+              },
+              "means": {
+                "individual_uniform": {
+                  "train_sum": 0.6088625320598045,
+                  "train_union": 0.535627433112954,
+                  "train_double": 0.0732350989468507,
+                  "remote_sum": 0.21945732285665728,
+                  "remote_union": 0.21939212730836274,
+                  "remote_double": 0.00006519554829456115,
+                  "focal_sum": 0.31175752960022535,
+                  "focal_union": 0.2859117743554341,
+                  "focal_double": 0.025845755244791335,
+                  "remote_minus_focal_union": -0.06651964704707128,
+                  "remote_any": 0.8333297500480797
+                },
+                "joint": {
+                  "train_sum": 0.6088625320598045,
+                  "train_union": 0.5431908590826912,
+                  "train_double": 0.06567167297711358,
+                  "remote_sum": 0.21945732285665728,
+                  "remote_union": 0.21939212730836274,
+                  "remote_double": 0.00006519554829456115,
+                  "focal_sum": 0.31175752960022535,
+                  "focal_union": 0.28159603967950664,
+                  "focal_double": 0.030161489920718834,
+                  "remote_minus_focal_union": -0.06220391237114379,
+                  "remote_any": 0.8333297500480797
+                }
+              },
+              "joint_minus_individual_uniform": {
+                "train_sum": 0,
+                "train_union": 0.0075634259697371364,
+                "train_double": -0.007563425969737109,
+                "remote_sum": 0,
+                "remote_union": 0,
+                "remote_double": 0,
+                "focal_sum": 0,
+                "focal_union": -0.004315734675927441,
+                "focal_double": 0.0043157346759275,
+                "remote_minus_focal_union": 0.004315734675927489,
+                "remote_any": 0
+              },
+              "both_role_component_deletions": 14,
+              "required_component_deletions": 14,
+              "focal_block_deletions": 14,
+              "required_block_deletions": 14,
+              "both_role_component_deletion_ranges": {
+                "train_sum": [
+                  0,
+                  0
+                ],
+                "train_union": [
+                  0.007187694278223078,
+                  0.008064504436896325
+                ],
+                "train_double": [
+                  -0.00806450443689613,
+                  -0.007187694278223342
+                ],
+                "remote_sum": [
+                  0,
+                  0
+                ],
+                "remote_union": [
+                  0,
+                  0
+                ],
+                "remote_double": [
+                  0,
+                  0
+                ],
+                "focal_sum": [
+                  0,
+                  0
+                ],
+                "focal_union": [
+                  -0.0058991666958230216,
+                  0.00017066173288082798
+                ],
+                "focal_double": [
+                  -0.0001706617328808245,
+                  0.005899166695823011
+                ],
+                "remote_minus_focal_union": [
+                  -0.00017066173288082104,
+                  0.005899166695822994
+                ],
+                "remote_any": [
+                  0,
+                  0
+                ]
+              },
+              "focal_block_deletion_ranges": {
+                "train_sum": [
+                  0,
+                  0
+                ],
+                "train_union": [
+                  0.007159957584230714,
+                  0.00831177906840197
+                ],
+                "train_double": [
+                  -0.008311779068402178,
+                  -0.007159957584230159
+                ],
+                "remote_sum": [
+                  0,
+                  0
+                ],
+                "remote_union": [
+                  0,
+                  0
+                ],
+                "remote_double": [
+                  0,
+                  0
+                ],
+                "focal_sum": [
+                  0,
+                  0
+                ],
+                "focal_union": [
+                  -0.007041912703138586,
+                  -0.00017639718242218327
+                ],
+                "focal_double": [
+                  0.00017639718242225613,
+                  0.0070419127031384685
+                ],
+                "remote_minus_focal_union": [
+                  0.00017639718242225266,
+                  0.007041912703138489
+                ],
+                "remote_any": [
+                  0,
+                  0
+                ]
+              }
+            }
+          }
+        }
+      },
+      "strict": {
+        "flow": {
+          "candidate_anchors": 2936,
+          "remote_target_hits_no_matched_strata": 1761,
+          "both_context_target_hits_no_matched_strata": 2066,
+          "no_donor_opportunity": 1285,
+          "anchor_no_training_profile": 34,
+          "below_three_candidates": 5
+        },
+        "conditions": {
+          "remote_target_hits": {
+            "False": {
+              "status": "insufficient_support",
+              "support": {
+                "focal_webs": 247,
+                "focal_groups": 12,
+                "focal_blocks": 11,
+                "donor_webs": 382,
+                "donor_groups": 13,
+                "donor_blocks": 15,
+                "anchor_species": 112,
+                "anchor_genera": 25,
+                "web_anchor_units": 996,
+                "anchor_donor_group_units": 1771,
+                "matched_strata": 20147,
+                "candidate_portfolio_rows": 46503
+              },
+              "unweighted_informative_strata": {
+                "training_varies": 10187,
+                "remote_overlap_varies": 0,
+                "training_and_remote_vary": 0,
+                "focal_overlap_varies": 2532,
+                "training_and_focal_vary": 1384
+              },
+              "weighted_informative_fraction": {
+                "training_varies": 0.5552990886345733,
+                "remote_overlap_varies": 0,
+                "training_and_remote_vary": 0,
+                "focal_overlap_varies": 0.12337470379478961,
+                "training_and_focal_vary": 0.05607309170213508
+              }
+            },
+            "True": {
+              "status": "insufficient_support",
+              "support": {
+                "focal_webs": 247,
+                "focal_groups": 12,
+                "focal_blocks": 11,
+                "donor_webs": 382,
+                "donor_groups": 13,
+                "donor_blocks": 15,
+                "anchor_species": 112,
+                "anchor_genera": 25,
+                "web_anchor_units": 996,
+                "anchor_donor_group_units": 1771,
+                "matched_strata": 20147,
+                "candidate_portfolio_rows": 46503
+              },
+              "unweighted_informative_strata": {
+                "training_varies": 10187,
+                "remote_overlap_varies": 0,
+                "training_and_remote_vary": 0,
+                "focal_overlap_varies": 2532,
+                "training_and_focal_vary": 1384
+              },
+              "weighted_informative_fraction": {
+                "training_varies": 0.512490882307099,
+                "remote_overlap_varies": 0,
+                "training_and_remote_vary": 0,
+                "focal_overlap_varies": 0.14599124816535952,
+                "training_and_focal_vary": 0.050489429838674674
+              }
+            }
+          },
+          "both_context_target_hits": {
+            "False": {
+              "status": "insufficient_support",
+              "support": {
+                "focal_webs": 223,
+                "focal_groups": 11,
+                "focal_blocks": 11,
+                "donor_webs": 372,
+                "donor_groups": 13,
+                "donor_blocks": 15,
+                "anchor_species": 112,
+                "anchor_genera": 25,
+                "web_anchor_units": 870,
+                "anchor_donor_group_units": 1466,
+                "matched_strata": 15070,
+                "candidate_portfolio_rows": 34505
+              },
+              "unweighted_informative_strata": {
+                "training_varies": 7070,
+                "remote_overlap_varies": 0,
+                "training_and_remote_vary": 0,
+                "focal_overlap_varies": 185,
+                "training_and_focal_vary": 80
+              },
+              "weighted_informative_fraction": {
+                "training_varies": 0.5534554289405755,
+                "remote_overlap_varies": 0,
+                "training_and_remote_vary": 0,
+                "focal_overlap_varies": 0.01246513431116314,
+                "training_and_focal_vary": 0.005741345946834932
+              }
+            },
+            "True": {
+              "status": "insufficient_support",
+              "support": {
+                "focal_webs": 223,
+                "focal_groups": 11,
+                "focal_blocks": 11,
+                "donor_webs": 372,
+                "donor_groups": 13,
+                "donor_blocks": 15,
+                "anchor_species": 112,
+                "anchor_genera": 25,
+                "web_anchor_units": 870,
+                "anchor_donor_group_units": 1466,
+                "matched_strata": 15070,
+                "candidate_portfolio_rows": 34505
+              },
+              "unweighted_informative_strata": {
+                "training_varies": 7070,
+                "remote_overlap_varies": 0,
+                "training_and_remote_vary": 0,
+                "focal_overlap_varies": 185,
+                "training_and_focal_vary": 80
+              },
+              "weighted_informative_fraction": {
+                "training_varies": 0.48866533703525694,
+                "remote_overlap_varies": 0,
+                "training_and_remote_vary": 0,
+                "focal_overlap_varies": 0.012666066016107305,
+                "training_and_focal_vary": 0.005327082810488642
+              }
+            }
+          }
+        }
+      }
+    },
+    "scope": "New outcome-conditioned exact target-hit diagnostic in PR131 network-only source frame; no morphology comparator or causal transfer claim."
+  }
+}
