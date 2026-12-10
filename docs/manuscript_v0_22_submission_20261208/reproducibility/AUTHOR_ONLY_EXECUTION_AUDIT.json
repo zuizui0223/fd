@@ -1,0 +1,248 @@
+{
+  "format": "fd-execution-audit-v1",
+  "scope": "Author-side static audit of ten core original execution heads; no biological execution, external source acquisition or release.",
+  "science_pin": "a4b25b15d6d106889c8f6cd89912d1a2efaea1cd",
+  "author_evidence_baseline": "2dd23452f654e8021bc87954f4f41e5270fa88a8",
+  "runs": [
+    {
+      "name": "cross-site validation",
+      "receipt": "File-054",
+      "entry_id": "File-084",
+      "run": 46120805115,
+      "job": 140904661010,
+      "head": "b9801ad6691d63c181f26880faae4e0a0521b36f",
+      "entry": "scripts/external_eupolltrait_disjoint_validation.py",
+      "entry_blob": "ea0e84134c432a8dae3711357be9c51ecbc6c200",
+      "observed_environment": {
+        "python": "3.11.18",
+        "runner": "ubuntu-26.04",
+        "pip_successfully_installed": {
+          "numpy": "2.4.6",
+          "pandas": "3.1.1",
+          "python-dateutil": "4.0.0",
+          "tzdata": "2026.6"
+        },
+        "scope": "Verbatim versions reported in original job setup/install logs; not a complete lockfile, wheel hash or system library record."
+      }
+    },
+    {
+      "name": "local size dispersion",
+      "receipt": "File-055",
+      "entry_id": "File-095",
+      "run": 46214743873,
+      "job": 141196151977,
+      "head": "d196ae46ad2a87e548550700dbc0dda70f736ada",
+      "entry": "scripts/external_eupolltrait_local_dispersion.py",
+      "entry_blob": "f72204606ec4c2967b1726a1c8550ba28e2aec7e",
+      "observed_environment": {
+        "python": "3.11.18",
+        "runner": "ubuntu-26.04",
+        "pip_successfully_installed": {
+          "numpy": "2.4.6",
+          "pandas": "3.1.1",
+          "python-dateutil": "4.0.0",
+          "tzdata": "2026.6"
+        },
+        "scope": "Verbatim versions reported in original job setup/install logs; not a complete lockfile, wheel hash or system library record."
+      }
+    },
+    {
+      "name": "reciprocal plant identity",
+      "receipt": "File-056",
+      "entry_id": "File-106",
+      "run": 46234075342,
+      "job": 141256073912,
+      "head": "98b334ea8046dac91e4d5a27d7097d70503ddd61",
+      "entry": "scripts/external_eupolltrait_plant_identity.py",
+      "entry_blob": "7a7dc4c4fbafbf264268b66a034245801a951f37",
+      "observed_environment": {
+        "python": "3.11.18",
+        "runner": "ubuntu-26.04",
+        "pip_successfully_installed": {
+          "numpy": "2.4.6",
+          "pandas": "3.1.1",
+          "python-dateutil": "4.0.0",
+          "tzdata": "2026.6"
+        },
+        "scope": "Verbatim versions reported in original job setup/install logs; not a complete lockfile, wheel hash or system library record."
+      }
+    },
+    {
+      "name": "normalized CDF alignment",
+      "receipt": "File-057",
+      "entry_id": "File-134",
+      "run": 46665138453,
+      "job": 142704913013,
+      "head": "ad15d8115dd05da9cd9336ae99782f829abe9ed3",
+      "entry": "scripts/external_eupolltrait_normalized_alignment.py",
+      "entry_blob": "da3542d5d62352cf31ff94e3530c8ee2d7858a10",
+      "observed_environment": {
+        "python": "3.11.18",
+        "runner": "ubuntu-26.04",
+        "pip_successfully_installed": {
+          "numpy": "2.4.6",
+          "pandas": "3.1.2",
+          "python-dateutil": "4.0.0",
+          "tzdata": "2026.6"
+        },
+        "scope": "Verbatim versions reported in original job setup/install logs; not a complete lockfile, wheel hash or system library record."
+      }
+    },
+    {
+      "name": "visitor genus reference",
+      "receipt": "File-058",
+      "entry_id": "File-149",
+      "run": 46789670620,
+      "job": 143148593994,
+      "head": "70763b560de125c237d88805622b200f8cd84baf",
+      "entry": "scripts/external_reciprocal_visitor_genus.py",
+      "entry_blob": "0d2b73c32f0717371c737e7d898694283cb4acba",
+      "observed_environment": {
+        "python": "3.11.18",
+        "runner": "ubuntu-26.04",
+        "pip_successfully_installed": {
+          "numpy": "2.4.6",
+          "pandas": "3.1.2",
+          "python-dateutil": "4.0.0",
+          "tzdata": "2026.6"
+        },
+        "scope": "Verbatim versions reported in original job setup/install logs; not a complete lockfile, wheel hash or system library record."
+      }
+    },
+    {
+      "name": "Bombus composition",
+      "receipt": "File-059",
+      "entry_id": "File-192",
+      "run": 46280507633,
+      "job": 141401368230,
+      "head": "0b0cea1dc4f624402fdb6d55ed1d421480d48bf9",
+      "entry": "scripts/external_eupolltrait_bombus_composition.py",
+      "entry_blob": "bca60821ca98844f102162fb7bb3e3668ec918c1",
+      "observed_environment": {
+        "python": "3.11.18",
+        "runner": "ubuntu-26.04",
+        "pip_successfully_installed": {
+          "numpy": "2.4.6",
+          "pandas": "3.1.1",
+          "python-dateutil": "4.0.0",
+          "tzdata": "2026.6"
+        },
+        "scope": "Verbatim versions reported in original job setup/install logs; not a complete lockfile, wheel hash or system library record."
+      }
+    },
+    {
+      "name": "genus-count reference",
+      "receipt": "File-060",
+      "entry_id": "File-159",
+      "run": 46843712411,
+      "job": 143330532110,
+      "head": "68e364998f0f0e638a46bc8be37616f9f385de35",
+      "entry": "scripts/external_macro_genus_conditioned_buffering.py",
+      "entry_blob": "4209e98aee1227c692c539f5ab751789bef85281",
+      "observed_environment": {
+        "python": "3.11.18",
+        "runner": "ubuntu-26.04",
+        "pip_successfully_installed": {
+          "numpy": "2.4.6",
+          "pandas": "3.1.2",
+          "python-dateutil": "4.0.0",
+          "tzdata": "2026.6"
+        },
+        "scope": "Verbatim versions reported in original job setup/install logs; not a complete lockfile, wheel hash or system library record."
+      }
+    },
+    {
+      "name": "genus-synchronous loss",
+      "receipt": "File-061",
+      "entry_id": "File-156",
+      "run": 46837811620,
+      "job": 143310506829,
+      "head": "f4dad632481682c1e02526c443779d6e72543958",
+      "entry": "scripts/external_macro_genus_coloss.py",
+      "entry_blob": "7fe3e18da023f887c5419b4dc4aec060928500a8",
+      "observed_environment": {
+        "python": "3.11.18",
+        "runner": "ubuntu-26.04",
+        "pip_successfully_installed": {
+          "numpy": "2.4.6",
+          "pandas": "3.1.2",
+          "python-dateutil": "4.0.0",
+          "tzdata": "2026.6"
+        },
+        "scope": "Verbatim versions reported in original job setup/install logs; not a complete lockfile, wheel hash or system library record."
+      }
+    },
+    {
+      "name": "resource comparison",
+      "receipt": "File-062",
+      "entry_id": "File-186",
+      "run": 47606118016,
+      "job": 145944962304,
+      "head": "e49dc3e08e869610ac06189e291c75bb7930a5c1",
+      "entry": "scripts/external_resource_niche_remote_link_transfer.py",
+      "entry_blob": "7db695aadb55cf523c68aad9f67eddac5130f694",
+      "observed_environment": {
+        "python": "3.11.18",
+        "runner": "ubuntu-26.04",
+        "pip_successfully_installed": {
+          "numpy": "2.4.6",
+          "pandas": "3.1.2",
+          "python-dateutil": "4.0.0",
+          "tzdata": "2026.6",
+          "biopython": "1.88",
+          "certifi": "2026.11.20",
+          "pyproj": "3.7.2",
+          "pyshp": "3.1.11",
+          "scipy": "1.17.1",
+          "shapely": "2.2.0"
+        },
+        "scope": "Verbatim versions reported in original job setup/install logs; not a complete lockfile, wheel hash or system library record."
+      }
+    },
+    {
+      "name": "South African measured trait case",
+      "receipt": "File-063",
+      "entry_id": "File-152",
+      "run": 46811070470,
+      "job": 143221119370,
+      "head": "896157429550a981678a86d107bb7102e6c732ce",
+      "entry": "scripts/external_grass_measured_case.py",
+      "entry_blob": "0c5816168394fa7d721ac252e76e07d5f9c0dfea",
+      "observed_environment": {
+        "python": "3.11.18",
+        "runner": "ubuntu-26.04",
+        "pip_successfully_installed": {
+          "numpy": "2.4.6",
+          "pandas": "3.1.2",
+          "python-dateutil": "4.0.0",
+          "tzdata": "2026.6",
+          "xlrd": "2.0.2"
+        },
+        "scope": "Verbatim versions reported in original job setup/install logs; not a complete lockfile, wheel hash or system library record."
+      }
+    }
+  ],
+  "initial_archive_missing_static_module_names": [
+    "external_bee_host_phylogeny",
+    "external_emln_spatial_audit",
+    "external_emln_trait_turnover",
+    "external_eupolltrait_energy",
+    "external_eupolltrait_intake",
+    "external_eupolltrait_visitor_genus",
+    "external_euppollnet_bee_loss",
+    "external_euppollnet_curveball",
+    "external_euppollnet_spatial_scaling",
+    "external_macro_climate_gradient",
+    "external_macro_grid_genus_climate",
+    "external_macro_host_conditional_covariance",
+    "external_macro_trait_loss_buffering",
+    "external_north_american_measured_intake"
+  ],
+  "initial_missing_count": 14,
+  "initial_method": "AST recursive traversal within archived science-pin scripts; missing local-name prefixes external_/eupolltrait_. Stops at missing modules; lower bound only.",
+  "known_limitations": [
+    "Original job-log install lines do not provide full transitive environment hashes, OS library versions, BLAS build or wheel provenance.",
+    "Static imports include unused conditional branches and cannot prove a complete runtime dependency closure. Dynamic imports, constructed paths and original data acquisition must be checked separately.",
+    "This audit outputs metadata only; never executes historical scripts, installs empirical dependencies, retrieves datasets, releases source code or widens ownership admission."
+  ]
+}
