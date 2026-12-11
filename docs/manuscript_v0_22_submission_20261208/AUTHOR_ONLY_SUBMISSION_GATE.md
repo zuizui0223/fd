@@ -70,3 +70,23 @@ For the NHM source, confirm the precise CC BY version. For EuPollTrait and Zuric
 - https://doi.org/10.6084/m9.figshare.25025000.v1
 
 The inventory is an extraction of DOI-shaped strings in the current supplement, not an exhaustive list of all inputs or an independent metadata verification. Auxiliary case sources, EMLN network provenance, internal tree/recovery receipts, derived artifacts and code require a separate file-level review. No anonymous access URL, licence agreement, author approval or permission is inferred. Before any submission, establish anonymous reviewer access with code and permitted derived evidence, audit linked content and author metadata with a reviewer-equivalent session, and prepare a separate author-approved title page. Do not upload this author-only gate as supporting information.
+
+## 11 December 2026 — verified source metadata and release decision (supersedes earlier unresolved source-record entries)
+
+The metadata-only audit in PR #165, run 48703643976, succeeded. All ten saved input-pin comparisons matched, and all seven official metadata queries returned identity-checked records. The artifact was independently downloaded; SHA-256 and ZIP CRC matched. The structured receipt is retained in `reproducibility/AUTHOR_ONLY_INPUT_RIGHTS_VERIFIED_20261211.json`. No original data archive was downloaded or historical analysis executed.
+
+| Source | Exact record-level result | Decision for proposed reviewer/archive material |
+|---|---|---|
+| EuPollTrait 1.0, 10.5281/zenodo.18032357 | DataCite CC BY 4.0; Zenodo cc-by-4.0, version 1.0 | Confirmed record-level licence; preserve creator/source/version and licence attribution, modifications and any supplied notices. Link to original archive rather than copying it. |
+| EuPPollNet 1.3.0, 10.5281/zenodo.15183272 | Zenodo cc-by-4.0, v1.3.0 | Same conditions; retain correction/version citation. |
+| Zurich, 10.16904/envidat.676 | DataCite CC BY 4.0; EnviDat package DOI and CC BY 4.0 agree | Confirmed record-level licence; preserve attribution and original accession. No assumption that third-party or sensitive fields can be released indiscriminately. |
+| NHM, 10.5519/p3dm31kc | DataCite and CKAN both generic cc-by; neither specifies a version | Attribution family confirmed; exact version still unresolved. Do not assert CC BY 4.0 or grant broader rights. |
+| Other cited sources | Retain the earlier exact-version records and rights observations | Auxiliary source/file-level rights and original attribution remain to be checked. |
+
+CC BY 4.0 permits reuse under its terms, including credit, licence link and indication of changes (https://creativecommons.org/licenses/by/4.0/). Rights outside the licence and third-party contributions still require review. All ten previously screened primary/comparative records now have a recorded licence family or repository policy, but NHM's exact version, auxiliary inputs and all release-level permissions remain open. This is not a claim of unrestricted rights for the whole archive.
+
+The root paths LICENSE, LICENSE.md, LICENSE.txt and COPYING returned not-found at the current FD pin, as did imports/adaptive_gain_empirical/snapshot/LICENSE. This is a bounded path check, not proof that no licence exists anywhere. The migrated code provenance remains documented in imports/adaptive_gain_empirical/README.md. The 52 exact historical code versions have not been assigned a public software licence by this audit. The actual rightsholders must confirm their authority, upstream terms, third-party notices, and the selected code licence before distribution. No licence is chosen on their behalf.
+
+The initial-submission and editorial-policy pages were rechecked (https://besjournals.onlinelibrary.wiley.com/hub/journal/13652435/author-guidelines ; https://besjournals.onlinelibrary.wiley.com/hub/editorial-policies). Prepare a separate title page, anonymized main and supplementary material, replication table, full data citations and archive statement. Do not upload datasets as supporting information. The journal requires data supporting results to be archived and novel/nonstandard analysis code made freely available on acceptance. All author/institution approvals and third-party reuse assurances are genuine submission requirements. AI use in manuscript development beyond routine editing must be transparently described; authors must verify the actual use and remain accountable. The author-only decision sheet below is not an approval or a reviewer package.
+
+See `AUTHOR_ONLY_APPROVAL_AND_TITLE_PAGE_DRAFT.md` for the author-controlled next decisions. The existing manuscript, source receipts, previous archives and scientific conclusions are unchanged.
