@@ -1,0 +1,32 @@
+name: FD v0.22.1 author-only input and rights metadata preflight
+on:
+  pull_request:
+    types: [opened]
+    paths:
+      - 'docs/manuscript_v0_22_submission_20261208/reproducibility/AUTHOR_ONLY_INPUT_RIGHTS_PLAN.json'
+      - 'docs/manuscript_v0_22_submission_20261208/reproducibility/audit_input_rights_preflight.py'
+      - '.github/workflows/audit-fd-v0221-input-rights-preflight.yml'
+permissions:
+  contents: read
+jobs:
+  audit:
+    if: github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.head.ref == 'docs/fd-v0221-input-rights-preflight-20261211'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Check prior saved pins and official metadata only
+        run: python docs/manuscript_v0_22_submission_20261208/reproducibility/audit_input_rights_preflight.py --out "$RUNNER_TEMP/fd-input-rights" --metadata
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fd-v0221-author-only-input-rights-preflight
+          path: ${{ runner.temp }}/fd-input-rights/AUTHOR_ONLY_INPUT_RIGHTS_PREFLIGHT.json
+          if-no-files-found: error
+          retention-days: 30
