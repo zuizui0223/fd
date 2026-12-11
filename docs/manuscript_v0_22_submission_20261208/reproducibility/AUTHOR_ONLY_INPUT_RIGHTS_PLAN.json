@@ -1,0 +1,243 @@
+{
+  "format": "fd-v0221-input-rights-preflight-v1",
+  "scope": "Author-only, bounded four primary source bundles for ten original core receipts; metadata only. Not all manuscript sources or runnable reproduction.",
+  "parent": "e7e50b7776f90658b1a014fa7c5260974ad3d347",
+  "inputs": {
+    "traits": {
+      "doi": "10.5281/zenodo.18032357",
+      "version": "1.0",
+      "archive": "pollinator_traits_bees_hoverflies_repository.zip",
+      "url": "https://zenodo.org/records/18032357/files/pollinator_traits_bees_hoverflies_repository.zip?download=1",
+      "archive_sha256": "b6e6b2c0b9f4c348e11185382d3f604610d1aad4181b0088b18a146f6180f782",
+      "archive_md5": "7a50cc03e2c5a287e663dc5d029f8026",
+      "members": {
+        "dwc_taxon_core_bees_hoverflies.csv": {
+          "sha256": "17e487ecfe775858b786ca0e4e0e60529d5b7adfc670d18bde00d8f2ee193a2c",
+          "encoding": "utf-8-sig"
+        },
+        "dwc_mof_bees_hoverflies.csv": {
+          "sha256": "4c8f13913775483d458ed5e4f7946e6518873ed3b455a209b775bfa9c1cc310d",
+          "encoding": "cp1252"
+        },
+        "trait_metadata.csv": {
+          "sha256": "fae52c364472e36958e49864d509fb3e8c7828aee8b795ae6a4c7ce470292378",
+          "encoding": "utf-8-sig"
+        }
+      },
+      "rights": "exact dataset rights unresolved; no redistribution"
+    },
+    "networks": {
+      "doi": "10.5281/zenodo.15183272",
+      "version": "v1.3.0",
+      "base_url": "https://raw.githubusercontent.com/joseblanuza/EuPPollNet/v1.3.0/Data/3_Final_data/",
+      "files": {
+        "Interaction_data.csv.gz": {
+          "sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+          "expected_sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+          "bytes": 2374060,
+          "git_blob": "6e639d4af81feee76eefa6804622f8b901c39feb"
+        },
+        "Metadata.csv": {
+          "sha256": "adb396f31e7e7e3257425872b92d56c1051ca05849c6228a39675a71364d4833",
+          "expected_sha256": null,
+          "bytes": 28483,
+          "git_blob": "f9708e2f2b142ab2437a8be9d16e33aaefdef0ed"
+        }
+      },
+      "rights": "CC BY 4.0 in prior record screen; no raw redistribution proposed"
+    },
+    "geography": {
+      "doi": "10.5061/dryad.5tb2rbp8n",
+      "version_id": "229629",
+      "url": "https://datadryad.org/api/v2/versions/229629/download",
+      "archive_bytes": 101473665,
+      "members": {
+        "Aggregated_Data.csv": "13db98622515f3db172cf429682f307ce6f7170916d2759f65131932feac8bb2",
+        "Diversity_Env_All.csv": "9c74b779bd11423494583417a17f86b2bb0d058bed41eb409d7dca8e4538d170",
+        "Grid.dbf": "780c3512665737a621720b7ac08c6b8d0b2d8b462fcc7c8f0f064ca8ebca8d6c",
+        "Grid.prj": "da5ba59a3aab0d7f6ee209750f35a3642f308afee1f6313cee3707ef7a62c18b",
+        "Grid.shp": "19a15db3c50fa41e86dd34d40bea8f27dd477595a912bfd1cd25fc8318028f83",
+        "Grid.shx": "63ac00af0d9e8b8bbf3f7c9a98813738ce969c06cf5009760ce4b2af2513e3de"
+      },
+      "rights": "Dryad CC0 data policy prior screen; no raw redistribution proposed"
+    },
+    "grass": {
+      "doi": "10.5061/dryad.fb96h",
+      "version_id": 15227,
+      "url": "https://datadryad.org/api/v2/versions/15227/download",
+      "nested_archive": "Grass_data.zip",
+      "nested_sha256": "d70593c18646eefbdf55b0aecc7b4329414980d09895f2a24bbb1b899c81c0dd",
+      "members": {
+        "Pollinator_traits.csv": "f5af554a7bb60dcd9473574611eec773a78af541c427f4bc99b74fa266a9b0df",
+        "Plant_visitor_networks.xls": "e5143b14f34f850412798fdf601a0db9095d0215eee2036a1f18e34bc121118f"
+      },
+      "rights": "Dryad CC0 data policy prior screen; no raw redistribution proposed"
+    }
+  },
+  "runs": [
+    {
+      "name": "cross-site validation",
+      "ref": "a4b25b15d6d106889c8f6cd89912d1a2efaea1cd",
+      "path": "results/20261128_external_euppollnet/eupolltrait_disjoint_validation_from_verified_job_log.json",
+      "inputs": [
+        "traits",
+        "networks"
+      ],
+      "trait_key": "source_pins",
+      "network_key": "network_source_pins"
+    },
+    {
+      "name": "local size dispersion",
+      "ref": "a4b25b15d6d106889c8f6cd89912d1a2efaea1cd",
+      "path": "results/20261128_external_euppollnet/eupolltrait_local_dispersion_verified.json",
+      "inputs": [
+        "traits",
+        "networks"
+      ],
+      "trait_key": "source_pins",
+      "network_key": "network_source_pins"
+    },
+    {
+      "name": "reciprocal plant identity",
+      "ref": "a4b25b15d6d106889c8f6cd89912d1a2efaea1cd",
+      "path": "results/20261128_external_euppollnet/eupolltrait_plant_identity_verified.json",
+      "inputs": [
+        "traits",
+        "networks"
+      ],
+      "trait_key": "trait_source_pins",
+      "network_key": "network_source_pins"
+    },
+    {
+      "name": "normalized CDF alignment",
+      "ref": "a4b25b15d6d106889c8f6cd89912d1a2efaea1cd",
+      "path": "results/20261201_external_normalized_alignment/normalized_alignment_from_verified_job_log.json",
+      "inputs": [
+        "traits",
+        "networks"
+      ],
+      "trait_key": "source_pins",
+      "network_key": "network_source_pins"
+    },
+    {
+      "name": "visitor genus reference",
+      "ref": "a4b25b15d6d106889c8f6cd89912d1a2efaea1cd",
+      "path": "results/20261202_external_reciprocal_visitor_genus/reciprocal_visitor_genus_from_verified_job_log.json",
+      "inputs": [
+        "traits",
+        "networks"
+      ],
+      "trait_key": "source_pins",
+      "network_key": "network_source_pins"
+    },
+    {
+      "name": "Bombus composition",
+      "ref": "a4b25b15d6d106889c8f6cd89912d1a2efaea1cd",
+      "path": "results/20261128_external_euppollnet/eupolltrait_bombus_composition_from_verified_job_log.json",
+      "inputs": [
+        "traits",
+        "networks"
+      ],
+      "trait_key": "source_pins",
+      "network_key": "network_source_pins"
+    },
+    {
+      "name": "genus-count reference",
+      "ref": "a4b25b15d6d106889c8f6cd89912d1a2efaea1cd",
+      "path": "results/20261202_external_macro_trait_loss/genus_conditioned_from_verified_job_log.json",
+      "inputs": [
+        "traits",
+        "networks"
+      ],
+      "trait_key": "source_pins",
+      "network_key": "network_source_pins"
+    },
+    {
+      "name": "genus-synchronous loss",
+      "ref": "a4b25b15d6d106889c8f6cd89912d1a2efaea1cd",
+      "path": "results/20261202_external_macro_trait_loss/genus_coloss_from_verified_job_log.json",
+      "inputs": [
+        "traits",
+        "networks"
+      ],
+      "trait_key": "source_pins",
+      "network_key": "network_source_pins"
+    },
+    {
+      "name": "resource comparison",
+      "ref": "a4b25b15d6d106889c8f6cd89912d1a2efaea1cd",
+      "path": "results/20261203_regional_lineage_shock/resource_niche_remote_link_transfer_verified_job_log.json",
+      "inputs": [
+        "traits",
+        "networks",
+        "geography"
+      ],
+      "trait_key": "trait_pins",
+      "network_key": "network_pins"
+    },
+    {
+      "name": "South African measured trait case",
+      "ref": "a4b25b15d6d106889c8f6cd89912d1a2efaea1cd",
+      "path": "results/20261202_external_grass_dopi_readiness/grass_case_from_verified_job_log.json",
+      "inputs": [
+        "grass"
+      ],
+      "trait_key": null,
+      "network_key": null
+    }
+  ],
+  "metadata_queries": [
+    {
+      "id": "eupolltrait-datacite",
+      "kind": "datacite",
+      "doi": "10.5281/zenodo.18032357",
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.18032357"
+    },
+    {
+      "id": "eupolltrait-zenodo",
+      "kind": "zenodo",
+      "doi": "10.5281/zenodo.18032357",
+      "record": 18032357,
+      "url": "https://zenodo.org/api/records/18032357"
+    },
+    {
+      "id": "zurich-datacite",
+      "kind": "datacite",
+      "doi": "10.16904/envidat.676",
+      "url": "https://api.datacite.org/dois/10.16904/envidat.676"
+    },
+    {
+      "id": "zurich-ckan",
+      "kind": "ckan",
+      "doi": "10.16904/envidat.676",
+      "slug": "comprehensive-dataset-of-pollinator-diversity-and-visitation-rates-with-individu",
+      "url": "https://www.envidat.ch/api/3/action/package_show?id=comprehensive-dataset-of-pollinator-diversity-and-visitation-rates-with-individu"
+    },
+    {
+      "id": "nhm-datacite",
+      "kind": "datacite",
+      "doi": "10.5519/p3dm31kc",
+      "url": "https://api.datacite.org/dois/10.5519/p3dm31kc"
+    },
+    {
+      "id": "nhm-ckan",
+      "kind": "ckan",
+      "doi": "10.5519/p3dm31kc",
+      "slug": "angiosperm-functional-traits-extracted-from-botanical-descriptions",
+      "url": "https://data.nhm.ac.uk/api/3/action/package_show?id=angiosperm-functional-traits-extracted-from-botanical-descriptions"
+    },
+    {
+      "id": "euppollnet-control",
+      "kind": "zenodo",
+      "doi": "10.5281/zenodo.15183272",
+      "record": 15183272,
+      "url": "https://zenodo.org/api/records/15183272"
+    }
+  ],
+  "limitations": [
+    "Directly matching saved pins is not a fresh download or biological reproduction.",
+    "Official rights metadata may be absent, ambiguous or differ across resources. A metadata response is not a blanket permissions decision.",
+    "Exact source rights, derived data rights, code licences, actual retrieval, full runtime locks and auxiliary case sources remain open. No raw files are requested or copied by the workflow.",
+    "Prior public records show dataset accessions; EuPollTrait's paper licence and a third-party R package's CC BY description do not establish exact dataset licence. Zurich data-paper licence is not the data archive licence. NHM displays attribution family, precise version unresolved."
+  ]
+}
