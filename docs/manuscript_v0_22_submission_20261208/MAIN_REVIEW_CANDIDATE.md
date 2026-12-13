@@ -26,21 +26,22 @@ We therefore investigate three linked questions using already completed, externa
 
 ### Replication statement and sources
 
-All analyses re-use published observations and archived aggregate results. Plant–site records, plant-pair quartets, donor comparisons and sampled taxon pairs are nested or repeated observations, not independent experimental replicates. Table 1 defines the major comparison units. We do not pool percentages across endpoints or treat shared-source sensitivities as new observations.
+All analyses re-use published observations and archived aggregate results. There is no imposed treatment. Table 1 states the intended inference scale, the observational comparison or conditional reference at which the factor is applied, and the supported units. The counts are not independent experimental replicates: taxa, plant identities, sites and source records recur. The primary European tests share a network compilation and species-level traits; they do not constitute independent-source replications. The uncertainty and sensitivity procedures for each comparison are specified below and in Supporting Information.
 
-**Table 1. Principal analysis units and source structure.**
+**Table 1. Replication statement: inference scales, comparison factors and supported observational units.**
 
-| Analysis | Primary comparison units | Source structure |
+| Scale of inference | Scale of comparison or factor | Number of supported units (not independent experiments) |
 |---|---|---|
-| Cross-site exclusive visitor size | 19,618 plant–site-pair comparisons, 405 plants | 29 surveys, 14 linked groups |
-| Local visitor size | 4,390 plant–site records, 571 plants | 33 surveys, 15 linked groups |
-| Reciprocal plant identity and genus labels | 23,633 quartets, 397 plants | 28 surveys, 14 linked groups |
-| Bombus composition | 19,257 common-support comparisons | Nested in cross-site cohort; 14 linked groups |
-| Hypothetical nearest-size gap | 2,724 local records, 436 plants | 33 surveys, 15 linked groups |
-| Genus-synchronous complete-partner loss | 4,390 local records; matched 2,724 degree ≥3 sensitivity | Nested in local cohort |
-| Geographic record portfolios | 34 bee focal blocks; separate 31 native-plant regions | Different data frames; no pooled effect |
-| Recorded resource portfolios | 595 local webs; 464 focal and 448 donor webs in remote comparison | Excluded provenance and spatial blocks; overlapping European source |
-| Comparative benchmarks | Zurich 329 quartets; hummingbirds 946 local records in 70 webs | Separately sourced, non-equivalent endpoints |
+| Plant-associated visitor-size continuity across sites in the European compilation | Same plant within study-year: cross-exclusive visitor rosters versus fixed-degree and shared-count reference | 19,618 plant–site-pair comparisons, 405 plants, 29 surveys, 14 linked groups |
+| Local plant-associated visitor-size dispersion in the same compilation | Plant within site: observed distinct-visitor distances versus fixed-degree reference | 4,390 plant–site records, 571 plants, 33 surveys, 15 linked groups |
+| Plant-identity alignment and conditional visitor-genus organization | Four fixed rosters in a plant-pair × site-pair quartet: same versus exchanged identities; coherent species-label reference within family × genus | 23,633 quartets, 397 plants, 28 surveys, 14 linked groups; 22,523 informative normalized quartets; label pool 501 species in 52 family–genus groups |
+| Cross-site size gain conditional on Bombus pair composition | Cross-exclusive pairs in unchanged parent networks: observed versus null composition and within-class distance | 19,257 common-support comparisons nested within 19,618 parent comparisons; 14 linked groups |
+| Conditional nearest-size buffering, not observed functional replacement | Local roster: hypothetical independent species deletion and nested genus-count reference | 2,724 records, 436 plants, 33 surveys, 15 linked groups |
+| Conditional complete recorded-partner loss, not observed extinction | Local roster: independent versus genus-synchronous hypothetical deletion and fixed-margin reference | 4,390 local records; 2,724 degree ≥3 matched sensitivity; same local source |
+| Geographic record coverage within each source frame | Matched two-species portfolios within focal geographic units, congeneric versus mixed-genus | Bees: 34 blocks, 447 focal-target rows; plants: 31 native regions, 324 rows; distinct frames, no pooled effect |
+| Conditional recorded-resource coverage, local and eligible distant webs | Fixed candidate pairs within anchor and focal web, four selection rules; remote comparison additionally conditions on donor web and provenance exclusions | 595 local webs; remote comparison 464 focal and 448 donor webs; overlapping source, repeated anchors and donors |
+| Source-specific comparative morphology, not a cross-guild population effect | Zurich reciprocal plant-pair × garden-pair quartets; natural-community cross-exclusive plant–site comparisons; hummingbird local plant rosters | Zurich: 329 quartets, 22 gardens, three fixed plant-pair types; South Africa: 207 comparisons, 18 plants, 15 sites; Argentina: 32, 13, four; hummingbirds: 946 local records, 70 webs |
+
 
 We used corrected EuPPollNet v1.3.0 (Lanuza et al., 2025; Correction to EuPPollNet, 2025; DOI 10.5281/zenodo.15183272) and EuPollTrait v1.0 (Miličić et al., 2026; DOI 10.5281/zenodo.18032357). Eligible intertegular distance (ITD) values use the publisher's female/worker F/ITD_F_mm definition and were log2-transformed. After the initial discovery test failed its registered effect criterion, we corrected an overstrict exclusion of social bees using the published definition of female ITD as worker ITD for social species, restoring 86 species (1,668 to 1,754 eligible source species); the correction was post-outcome, and the subsequent validation scope was fixed before its outcomes but was not an independent external holdout. Trait joins required exact accepted binomial and family agreement, with collision quarantine. These are species-level measurements, not measured caste or body size for each visitor record. Binary links were defined within survey, year and coordinate; primary carrier webs retained at least five plant and five trait-linked bee species. The interaction source contained 623,476 rows. Broad four-order protocols formed discovery; separately selected bee-inclusive study IDs, excluding discovery study and overlapping DOI identifiers, formed validation. Source-component sensitivity also excludes groups connected by DOI or valid ORCID. This is a conservative provenance split, not independent field replication.
 

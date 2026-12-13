@@ -12,7 +12,7 @@ from docx.shared import Mm, Pt
 ROOT = Path(__file__).resolve().parents[3]
 P = Path("docs/manuscript_v0_22_submission_20261208")
 SCIENCE_PIN = "a4b25b15d6d106889c8f6cd89912d1a2efaea1cd"
-PACKAGE_PIN = "a32cd3e047fbff65b0803a7cde9272c44355b77f"
+PACKAGE_PIN = "d88431351d10b22ce3f30c0fc357ee3454bb3563"
 TITLE = "Taxonomic structure of morphological continuity across spatial turnover of flower visitors"
 BAD = re.compile(r"zuizui0223|github\.com/zuizui0223/|(?<![a-f0-9])[a-f0-9]{40}(?![a-f0-9])|\bPR\s*#?\s*\d+\b", re.I)
 def require(ok, msg):
@@ -129,6 +129,7 @@ def build(out,qa):
     mapping=json.loads(pinned(P/"AUTHOR_ONLY_EVIDENCE_MAP.json",PACKAGE_PIN))
     figmap=json.loads(pinned(P/"FIGURE_MAP.json",PACKAGE_PIN))
     require(shapes(main)==[[10,3]] and len(shapes(si))==52,"source table counts")
+    require("| Scale of inference | Scale of comparison or factor | Number of supported units (not independent experiments) |" in main,"replication table headings")
     require(all(x in main for x in ("16.7%","21.4%","19.6%","93.4%","60.7%","0.005251","0.199314","0.025314","0.056387","0.110649","0.092491","0.031788","0.098272","0.069004")),"main audit values")
     require(not BAD.search(main+si),"identity in reviewer sources")
     require(len(figmap)==15,"figure inventory")
