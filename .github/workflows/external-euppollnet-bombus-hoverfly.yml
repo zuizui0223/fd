@@ -1,0 +1,37 @@
+name: External EuPPollNet Bombus and hoverfly visitation
+on:
+  pull_request:
+    paths:
+      - scripts/external_euppollnet_bombus_hoverfly.py
+      - scripts/euppollnet_hoverfly_holdout.py
+      - scripts/external_euppollnet_bee_loss.py
+      - scripts/external_euppollnet_channel_retention.py
+      - scripts/external_euppollnet_spatial_scaling.py
+      - scripts/external_floral_replication_intake.py
+      - scripts/external_eupolltrait_intake.py
+      - scripts/external_eupolltrait_disjoint_validation.py
+      - scripts/external_eupolltrait_month_match.py
+      - scripts/external_eupolltrait_provenance.py
+      - scripts/external_eupolltrait_bombus_replacement.py
+      - scripts/eupolltrait_plant_swap_summary.py
+      - .github/workflows/external-euppollnet-bombus-hoverfly.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install numpy pandas
+      - run: python scripts/external_euppollnet_bombus_hoverfly.py --self-test
+      - run: python -u scripts/external_euppollnet_bombus_hoverfly.py --out /tmp/bombus_hoverfly.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: external-euppollnet-bombus-hoverfly
+          path: /tmp/bombus_hoverfly.json
+          if-no-files-found: error

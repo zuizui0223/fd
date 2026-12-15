@@ -1,0 +1,680 @@
+{
+  "receipt": {
+    "head_sha": "529e2ae0309723e1704ea6fdc88f4821725880c5",
+    "run_id": 46235890693,
+    "job_id": 141261728432,
+    "artifact_id": 15300116755,
+    "artifact_zip_sha256": "59a78e2c37b026236040ca9bfead90a898f18cca5fe2088b46c8aa2bd7233544",
+    "artifact_member": "floral_symmetry.json",
+    "artifact_member_sha256": "bede1a3f3dbe0126112d2e870f4c2aaae2eeebdefc1c757a6da5f3d841a5c9fc",
+    "artifact_matches_complete_job_result": true,
+    "local_full_panel_tolerance": 1e-12,
+    "local_and_independent_checked_max_absolute_numeric_difference": 1.1102230246251565e-16,
+    "independent_check": "Rebuilt different-genus visitor rosters from trait-linked visits, evaluated matching gains by empirical cumulative distribution functions, recomputed signed bilateral minus radial mean log2 ITD, and verified the cohort, calendar and alternative-family contrasts through independent aggregation."
+  },
+  "result": {
+    "source_pins": {
+      "bee_traits": {
+        "archive_sha256": "b6e6b2c0b9f4c348e11185382d3f604610d1aad4181b0088b18a146f6180f782",
+        "dwc_taxon_core_bees_hoverflies.csv": {
+          "sha256": "17e487ecfe775858b786ca0e4e0e60529d5b7adfc670d18bde00d8f2ee193a2c",
+          "encoding": "utf-8-sig"
+        },
+        "dwc_mof_bees_hoverflies.csv": {
+          "sha256": "4c8f13913775483d458ed5e4f7946e6518873ed3b455a209b775bfa9c1cc310d",
+          "encoding": "cp1252"
+        },
+        "trait_metadata.csv": {
+          "sha256": "fae52c364472e36958e49864d509fb3e8c7828aee8b795ae6a4c7ce470292378",
+          "encoding": "utf-8-sig"
+        }
+      },
+      "network": {
+        "Interaction_data.csv.gz": {
+          "sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+          "expected_sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+          "bytes": 2374060,
+          "git_blob": "6e639d4af81feee76eefa6804622f8b901c39feb"
+        },
+        "Metadata.csv": {
+          "sha256": "adb396f31e7e7e3257425872b92d56c1051ca05849c6228a39675a71364d4833",
+          "expected_sha256": null,
+          "bytes": 28483,
+          "git_blob": "f9708e2f2b142ab2437a8be9d16e33aaefdef0ed"
+        }
+      },
+      "flowers": {
+        "AngSplist_Symmetry20230625_Updated.rdata": {
+          "md5": "548c12e053d348696f4481d7d2c7104f",
+          "sha256": "c381206d3f99825fc766e66425a123cea055682432e448358727ecf831d5c45b"
+        },
+        "README.txt": {
+          "md5": "e3cea11344201ef4d385be0c6ecb8b75",
+          "sha256": "33f58031d1d6fab535e2e3cf13502d87fbe4d2c4d956ef8c27589307caad8baa"
+        }
+      }
+    },
+    "group_bootstrap": {
+      "draws": 9999,
+      "seed": 20261129
+    },
+    "validation": {
+      "coverage": {
+        "input_quartets": 23633,
+        "input_plants": 397,
+        "plants_with_label": 219,
+        "both_plants_labelled": 5976,
+        "eligible_different_genus_quartets": 5585,
+        "eligible_plants": 209,
+        "eligible_states": {
+          "radial": 107,
+          "bilateral": 102
+        },
+        "taxonomic_variation": {
+          "genera": {
+            "total": 109,
+            "with_both_states": 2
+          },
+          "families": {
+            "total": 45,
+            "with_both_states": 8
+          }
+        },
+        "quartets_by_symmetry": {
+          "opposite_symmetry": 2964,
+          "same_symmetry": 2621
+        }
+      },
+      "matched": {
+        "contexts": 1613,
+        "focal_species": 154,
+        "focal_genera": 90,
+        "study_year_site_pairs": 590,
+        "studies": 20,
+        "groups": 12,
+        "same_symmetry_gain": 0.053542195992975626,
+        "opposite_symmetry_gain": 0.1998634743578,
+        "difference": 0.1463212783648244,
+        "ci95": [
+          0.037455452024328255,
+          0.23925216974668492
+        ],
+        "study_directions": {
+          "positive": 15,
+          "negative": 4,
+          "tie": 1
+        },
+        "delete_group_difference_range": [
+          0.10854358532116909,
+          0.1625543200608175
+        ]
+      },
+      "both_alternatives_outside_focal_family": {
+        "contexts": 1275,
+        "focal_species": 150,
+        "focal_genera": 89,
+        "study_year_site_pairs": 470,
+        "studies": 17,
+        "groups": 12,
+        "same_symmetry_gain": 0.0492153355680131,
+        "opposite_symmetry_gain": 0.19436906003775334,
+        "difference": 0.14515372446974026,
+        "ci95": [
+          0.04645183439618991,
+          0.2453070765895682
+        ],
+        "study_directions": {
+          "positive": 13,
+          "negative": 4,
+          "tie": 0
+        },
+        "delete_group_difference_range": [
+          0.09897120225080085,
+          0.1599736334575718
+        ]
+      },
+      "exact_alternative_family": {
+        "contexts": 7,
+        "focal_species": 6,
+        "focal_genera": 5,
+        "study_year_site_pairs": 5,
+        "studies": 3,
+        "groups": 3,
+        "same_symmetry_gain": -0.08898196468194926,
+        "opposite_symmetry_gain": 0.04445267310411327,
+        "difference": 0.13343463778606252,
+        "ci95": [
+          -0.43483556709919374,
+          0.6796824855398165
+        ],
+        "study_directions": {
+          "positive": 2,
+          "negative": 1,
+          "tie": 0
+        },
+        "delete_group_difference_range": [
+          -0.13968928609081444,
+          0.41756974022869064
+        ],
+        "contributing_alternative_families": [
+          "boraginaceae",
+          "campanulaceae",
+          "caryophyllaceae"
+        ]
+      },
+      "one_plant_family_omitted": {
+        "amaryllidaceae": {
+          "difference": 0.14771280439009585,
+          "studies": 20,
+          "groups": 12,
+          "contexts": 1604
+        },
+        "apocynaceae": {
+          "difference": 0.14623609021642142,
+          "studies": 20,
+          "groups": 12,
+          "contexts": 1610
+        },
+        "asparagaceae": {
+          "difference": 0.1416741076760109,
+          "studies": 20,
+          "groups": 12,
+          "contexts": 1608
+        },
+        "balsaminaceae": {
+          "difference": 0.1462520605561804,
+          "studies": 20,
+          "groups": 12,
+          "contexts": 1606
+        },
+        "boraginaceae": {
+          "difference": 0.16191155448206557,
+          "studies": 20,
+          "groups": 12,
+          "contexts": 1521
+        },
+        "buxaceae": {
+          "difference": 0.14667590120623247,
+          "studies": 20,
+          "groups": 12,
+          "contexts": 1612
+        },
+        "campanulaceae": {
+          "difference": 0.13909476377195035,
+          "studies": 20,
+          "groups": 12,
+          "contexts": 1406
+        },
+        "caprifoliaceae": {
+          "difference": 0.14541000014262173,
+          "studies": 20,
+          "groups": 12,
+          "contexts": 1611
+        },
+        "caryophyllaceae": {
+          "difference": 0.13782969271880413,
+          "studies": 20,
+          "groups": 12,
+          "contexts": 1570
+        },
+        "celastraceae": {
+          "difference": 0.14636585918645484,
+          "studies": 20,
+          "groups": 12,
+          "contexts": 1610
+        },
+        "cistaceae": {
+          "difference": 0.14687065038785524,
+          "studies": 19,
+          "groups": 11,
+          "contexts": 1561
+        },
+        "convolvulaceae": {
+          "difference": 0.1366945485146095,
+          "studies": 19,
+          "groups": 12,
+          "contexts": 1410
+        },
+        "cornaceae": {
+          "difference": 0.1460222267657591,
+          "studies": 20,
+          "groups": 12,
+          "contexts": 1612
+        },
+        "crassulaceae": {
+          "difference": 0.13863004804402462,
+          "studies": 20,
+          "groups": 12,
+          "contexts": 1581
+        },
+        "cucurbitaceae": {
+          "difference": 0.1456160661492952,
+          "studies": 20,
+          "groups": 12,
+          "contexts": 1612
+        },
+        "ericaceae": {
+          "difference": 0.14620494401941192,
+          "studies": 20,
+          "groups": 12,
+          "contexts": 1609
+        },
+        "escalloniaceae": {
+          "difference": 0.1463212783648244,
+          "studies": 20,
+          "groups": 12,
+          "contexts": 1613
+        },
+        "euphorbiaceae": {
+          "difference": 0.14820210816505658,
+          "studies": 20,
+          "groups": 12,
+          "contexts": 1609
+        },
+        "fabaceae": {
+          "difference": 0.18670007678817133,
+          "studies": 15,
+          "groups": 9,
+          "contexts": 507
+        },
+        "gentianaceae": {
+          "difference": 0.14633524422080565,
+          "studies": 20,
+          "groups": 12,
+          "contexts": 1606
+        },
+        "geraniaceae": {
+          "difference": 0.16963872650182454,
+          "studies": 19,
+          "groups": 11,
+          "contexts": 1574
+        },
+        "hypericaceae": {
+          "difference": 0.16778420772189018,
+          "studies": 19,
+          "groups": 11,
+          "contexts": 1398
+        },
+        "iridaceae": {
+          "difference": 0.14708734034104817,
+          "studies": 20,
+          "groups": 12,
+          "contexts": 1611
+        },
+        "lamiaceae": {
+          "difference": 0.17173863757690752,
+          "studies": 20,
+          "groups": 12,
+          "contexts": 1217
+        },
+        "linaceae": {
+          "difference": 0.14642691129534624,
+          "studies": 20,
+          "groups": 12,
+          "contexts": 1610
+        },
+        "lythraceae": {
+          "difference": 0.14835458391382422,
+          "studies": 20,
+          "groups": 12,
+          "contexts": 1548
+        },
+        "malvaceae": {
+          "difference": 0.1496958893775941,
+          "studies": 20,
+          "groups": 12,
+          "contexts": 1589
+        },
+        "oleaceae": {
+          "difference": 0.14757291857842597,
+          "studies": 20,
+          "groups": 12,
+          "contexts": 1608
+        },
+        "onagraceae": {
+          "difference": 0.14638907950518584,
+          "studies": 20,
+          "groups": 12,
+          "contexts": 1587
+        },
+        "orchidaceae": {
+          "difference": 0.14412450154429268,
+          "studies": 20,
+          "groups": 12,
+          "contexts": 1606
+        },
+        "orobanchaceae": {
+          "difference": 0.14724271547992754,
+          "studies": 20,
+          "groups": 12,
+          "contexts": 1579
+        },
+        "oxalidaceae": {
+          "difference": 0.14722096505923302,
+          "studies": 20,
+          "groups": 12,
+          "contexts": 1608
+        },
+        "papaveraceae": {
+          "difference": 0.14907618675170642,
+          "studies": 20,
+          "groups": 12,
+          "contexts": 1608
+        },
+        "plantaginaceae": {
+          "difference": 0.12310634678786746,
+          "studies": 19,
+          "groups": 12,
+          "contexts": 1251
+        },
+        "polygalaceae": {
+          "difference": 0.14295034960269487,
+          "studies": 20,
+          "groups": 12,
+          "contexts": 1605
+        },
+        "polygonaceae": {
+          "difference": 0.14495341897538286,
+          "studies": 20,
+          "groups": 12,
+          "contexts": 1602
+        },
+        "portulacaceae": {
+          "difference": 0.1463212783648244,
+          "studies": 20,
+          "groups": 12,
+          "contexts": 1613
+        },
+        "primulaceae": {
+          "difference": 0.14585925476635414,
+          "studies": 20,
+          "groups": 12,
+          "contexts": 1608
+        },
+        "ranunculaceae": {
+          "difference": 0.11458989311237959,
+          "studies": 20,
+          "groups": 12,
+          "contexts": 1258
+        },
+        "resedaceae": {
+          "difference": 0.14360102406634112,
+          "studies": 20,
+          "groups": 12,
+          "contexts": 1596
+        },
+        "rubiaceae": {
+          "difference": 0.14260809538856148,
+          "studies": 20,
+          "groups": 12,
+          "contexts": 1555
+        },
+        "sapindaceae": {
+          "difference": 0.1463212783648244,
+          "studies": 20,
+          "groups": 12,
+          "contexts": 1613
+        },
+        "scrophulariaceae": {
+          "difference": 0.13923186018956482,
+          "studies": 20,
+          "groups": 12,
+          "contexts": 1580
+        },
+        "verbenaceae": {
+          "difference": 0.14423550180955644,
+          "studies": 20,
+          "groups": 12,
+          "contexts": 1531
+        },
+        "violaceae": {
+          "difference": 0.1463212783648244,
+          "studies": 20,
+          "groups": 12,
+          "contexts": 1613
+        }
+      },
+      "directional_size": {
+        "same_family_quartets": 4,
+        "same_family_plant_pairs": 3,
+        "same_family_studies": 2,
+        "quartets": 2964,
+        "plant_pairs": 646,
+        "studies": 21,
+        "groups": 13,
+        "study_directions": {
+          "positive": 18,
+          "negative": 3,
+          "tie": 0
+        },
+        "bilateral_minus_radial_log2_itd": 0.45361354195763925,
+        "ci95": [
+          0.2679742476463644,
+          0.6018772522210639
+        ],
+        "delete_group_difference_range": [
+          0.3711969453983388,
+          0.4864873940756687
+        ]
+      }
+    },
+    "validation_all_publisher_labels": {
+      "coverage": {
+        "input_quartets": 23633,
+        "input_plants": 397,
+        "plants_with_label": 309,
+        "both_plants_labelled": 17524,
+        "eligible_different_genus_quartets": 17042,
+        "eligible_plants": 304,
+        "eligible_states": {
+          "radial": 179,
+          "bilateral": 125
+        },
+        "taxonomic_variation": {
+          "genera": {
+            "total": 173,
+            "with_both_states": 2
+          },
+          "families": {
+            "total": 49,
+            "with_both_states": 9
+          }
+        },
+        "quartets_by_symmetry": {
+          "opposite_symmetry": 8948,
+          "same_symmetry": 8094
+        }
+      },
+      "matched": {
+        "contexts": 5709,
+        "focal_species": 254,
+        "focal_genera": 152,
+        "study_year_site_pairs": 1710,
+        "studies": 23,
+        "groups": 13,
+        "same_symmetry_gain": 0.11485219319081849,
+        "opposite_symmetry_gain": 0.21770278780519567,
+        "difference": 0.10285059461437716,
+        "ci95": [
+          0.018032108078205104,
+          0.22126050580576861
+        ],
+        "study_directions": {
+          "positive": 18,
+          "negative": 4,
+          "tie": 1
+        },
+        "delete_group_difference_range": [
+          0.056587344085888294,
+          0.12806009209780486
+        ]
+      }
+    },
+    "validation_same_month": {
+      "coverage": {
+        "input_quartets": 4172,
+        "input_plants": 175,
+        "plants_with_label": 93,
+        "both_plants_labelled": 1050,
+        "eligible_different_genus_quartets": 963,
+        "eligible_plants": 88,
+        "eligible_states": {
+          "bilateral": 44,
+          "radial": 44
+        },
+        "taxonomic_variation": {
+          "genera": {
+            "total": 61,
+            "with_both_states": 1
+          },
+          "families": {
+            "total": 29,
+            "with_both_states": 4
+          }
+        },
+        "quartets_by_symmetry": {
+          "opposite_symmetry": 510,
+          "same_symmetry": 453
+        }
+      },
+      "matched": {
+        "contexts": 256,
+        "focal_species": 59,
+        "focal_genera": 45,
+        "study_year_site_pairs": 98,
+        "studies": 9,
+        "groups": 8,
+        "same_symmetry_gain": 0.1382923833311673,
+        "opposite_symmetry_gain": 0.1429575117101364,
+        "difference": 0.0046651283789690785,
+        "ci95": [
+          -0.17440244527096455,
+          0.15794155987006434
+        ],
+        "study_directions": {
+          "positive": 4,
+          "negative": 4,
+          "tie": 1
+        },
+        "delete_group_difference_range": [
+          -0.04559024527027755,
+          0.07477990283289372
+        ]
+      },
+      "directional_size": {
+        "same_family_quartets": 0,
+        "same_family_plant_pairs": 0,
+        "same_family_studies": 0,
+        "quartets": 510,
+        "plant_pairs": 142,
+        "studies": 10,
+        "groups": 8,
+        "study_directions": {
+          "positive": 9,
+          "negative": 1,
+          "tie": 0
+        },
+        "bilateral_minus_radial_log2_itd": 0.4594336041771282,
+        "ci95": [
+          0.23704430244463448,
+          0.6835649558181197
+        ],
+        "delete_group_difference_range": [
+          0.3647415099164223,
+          0.5220390351776012
+        ]
+      }
+    },
+    "identical_annual_month_contexts": {
+      "contexts": 204,
+      "studies": 9,
+      "groups": 8,
+      "month_difference": -0.005631172200554553,
+      "annual_difference": -0.009907134665276256,
+      "annual_minus_month": -0.004275962464721706,
+      "ci95": [
+        -0.05186183518749609,
+        0.03856890788432684
+      ],
+      "delete_group_difference_range": [
+        -0.013238788951141164,
+        0.015095650983409575
+      ]
+    },
+    "discovery": {
+      "coverage": {
+        "input_quartets": 1210,
+        "input_plants": 167,
+        "plants_with_label": 93,
+        "both_plants_labelled": 401,
+        "eligible_different_genus_quartets": 354,
+        "eligible_plants": 82,
+        "eligible_states": {
+          "radial": 44,
+          "bilateral": 38
+        },
+        "taxonomic_variation": {
+          "genera": {
+            "total": 54,
+            "with_both_states": 0
+          },
+          "families": {
+            "total": 26,
+            "with_both_states": 0
+          }
+        },
+        "quartets_by_symmetry": {
+          "opposite_symmetry": 218,
+          "same_symmetry": 136
+        }
+      },
+      "matched": {
+        "contexts": 77,
+        "focal_species": 38,
+        "focal_genera": 29,
+        "study_year_site_pairs": 41,
+        "studies": 9,
+        "groups": 7,
+        "same_symmetry_gain": 0.044195615030559784,
+        "opposite_symmetry_gain": 0.11739240469956891,
+        "difference": 0.07319678966900912,
+        "ci95": [
+          -0.09702318853512445,
+          0.2712656024473326
+        ],
+        "study_directions": {
+          "positive": 5,
+          "negative": 4,
+          "tie": 0
+        },
+        "delete_group_difference_range": [
+          0.005684493100374756,
+          0.13417676295065936
+        ]
+      },
+      "directional_size": {
+        "same_family_quartets": 0,
+        "same_family_plant_pairs": 0,
+        "same_family_studies": 0,
+        "quartets": 218,
+        "plant_pairs": 67,
+        "studies": 12,
+        "groups": 9,
+        "study_directions": {
+          "positive": 8,
+          "negative": 4,
+          "tie": 0
+        },
+        "bilateral_minus_radial_log2_itd": 0.2073279079862365,
+        "ci95": [
+          -0.11429984458647187,
+          0.5167567279119181
+        ],
+        "delete_group_difference_range": [
+          0.1423615515366665,
+          0.3229972850950274
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+name: External global bee local size dispersion
+on:
+  pull_request:
+    paths:
+      - scripts/external_global_bee_local_dispersion.py
+      - .github/workflows/external-global-bee-local-dispersion.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install numpy pandas
+      - run: python scripts/external_global_bee_local_dispersion.py --self-test
+      - run: python -u scripts/external_global_bee_local_dispersion.py --out /tmp/global_bee_local.json
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: external-global-bee-local-dispersion
+          path: /tmp/global_bee_local.json
+          if-no-files-found: error

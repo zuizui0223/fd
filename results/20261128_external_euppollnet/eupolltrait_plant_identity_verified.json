@@ -1,0 +1,2545 @@
+{
+  "receipt": {
+    "head_sha": "98b334ea8046dac91e4d5a27d7097d70503ddd61",
+    "run_id": 46234075342,
+    "job_id": 141256073912,
+    "artifact_id": 15298928928,
+    "artifact_zip_sha256": "54c9db7fa13c96c72f9f8658cea1df683b9bd0f32d51ecd77e0a14176910093e",
+    "artifact_zip_verified": true,
+    "artifact_member": "plant_identity.json",
+    "artifact_member_sha256": "c530e911d0623372aeae78ff1c6c38de54e27c851409f575181246d940a10532",
+    "artifact_matches_complete_job_result": true,
+    "local_full_object_tolerance": 1e-12,
+    "local_max_absolute_numeric_difference": 3.907985046680551e-14,
+    "original_run_before_matched_alternatives": 46233869811,
+    "original_run_head": "d6db1d18a5ac6049f11f35805304a2a486e2ed93",
+    "independent_check": "The auxiliary calculation grouped original trait-linked records independently, evaluated size distributions using their empirical cumulative distribution functions, and verified the annual and monthly comparisons, genus subsets and matched-alternative contrast using the survey-group bootstrap."
+  },
+  "result": {
+    "trait_source_pins": {
+      "archive_sha256": "b6e6b2c0b9f4c348e11185382d3f604610d1aad4181b0088b18a146f6180f782",
+      "dwc_taxon_core_bees_hoverflies.csv": {
+        "sha256": "17e487ecfe775858b786ca0e4e0e60529d5b7adfc670d18bde00d8f2ee193a2c",
+        "encoding": "utf-8-sig"
+      },
+      "dwc_mof_bees_hoverflies.csv": {
+        "sha256": "4c8f13913775483d458ed5e4f7946e6518873ed3b455a209b775bfa9c1cc310d",
+        "encoding": "cp1252"
+      },
+      "trait_metadata.csv": {
+        "sha256": "fae52c364472e36958e49864d509fb3e8c7828aee8b795ae6a4c7ce470292378",
+        "encoding": "utf-8-sig"
+      }
+    },
+    "network_source_pins": {
+      "Interaction_data.csv.gz": {
+        "sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+        "expected_sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+        "bytes": 2374060,
+        "git_blob": "6e639d4af81feee76eefa6804622f8b901c39feb"
+      },
+      "Metadata.csv": {
+        "sha256": "adb396f31e7e7e3257425872b92d56c1051ca05849c6228a39675a71364d4833",
+        "expected_sha256": null,
+        "bytes": 28483,
+        "git_blob": "f9708e2f2b142ab2437a8be9d16e33aaefdef0ed"
+      }
+    },
+    "validation_candidate_studies": 34,
+    "intake": {
+      "validation": {
+        "trait_linked_rows": 438950,
+        "exact_plant_rows": 438924,
+        "exact_plant_names": {
+          "input_pairs": 831,
+          "exact_name_pairs": 821,
+          "colliding_exact_names": 0
+        },
+        "calendar_rows": 438924,
+        "rows_at_site_months_with_two_recorded_days": 226768
+      },
+      "discovery": {
+        "trait_linked_rows": 45164,
+        "exact_plant_rows": 44885,
+        "exact_plant_names": {
+          "input_pairs": 617,
+          "exact_name_pairs": 614,
+          "colliding_exact_names": 0
+        },
+        "calendar_rows": 44885,
+        "rows_at_site_months_with_two_recorded_days": 36401
+      }
+    },
+    "validation_annual": {
+      "flow": {
+        "input_visits": 438924,
+        "binary_links": 22103,
+        "input_site_networks": 910,
+        "eligible_site_networks": 632,
+        "site_pairs": 10900,
+        "site_pairs_with_two_shared_plants": 6650,
+        "candidate_quartets": 61945,
+        "excluded_empty_after_turnover": 38312,
+        "eligible_quartets": 23633,
+        "eligible_with_shared_bees_removed": 16855,
+        "eligible_with_identical_plant_sets_at_either_site": 1079
+      },
+      "all_plants": {
+        "monthly": false,
+        "support": {
+          "quartets": 23633,
+          "studies": 28,
+          "plant_species": 397,
+          "plant_genera": 211,
+          "plant_pairs": 4949,
+          "study_years": 35,
+          "study_year_site_pairs": 4695,
+          "study_year_month_site_pairs": null,
+          "plant_pair_periods": 6583,
+          "groups": 14
+        },
+        "estimate": {
+          "same": 0.558014106784927,
+          "swapped": 0.694238050448879,
+          "gain": 0.13622394366395196,
+          "percent": 19.622079713993287
+        },
+        "component_bootstrap": {
+          "draws": 9999,
+          "seed": 20261129,
+          "valid_gain_draws": 9999,
+          "valid_percent_draws": 9999,
+          "gain_ci95": [
+            0.08733566692179164,
+            0.18920171011802736
+          ],
+          "percent_ci95": [
+            13.842164929652533,
+            25.57391210227635
+          ]
+        },
+        "tie_absolute_tolerance": 1e-12,
+        "study_directions": {
+          "positive": 24,
+          "negative": 2,
+          "tie": 2
+        },
+        "group_directions": {
+          "positive": 13,
+          "negative": 0,
+          "tie": 1
+        },
+        "leave_one_group": {
+          "total": 14,
+          "valid": 14,
+          "gain_range": [
+            0.12105754683905612,
+            0.1571824997233342
+          ]
+        },
+        "leave_one_plant_genus": {
+          "total": 211,
+          "valid": 211,
+          "gain_range": [
+            0.12336859795233934,
+            0.1444181254354907
+          ]
+        },
+        "study_records": [
+          {
+            "study_id": "12_Ockinger",
+            "component": "C03",
+            "support": {
+              "quartets": 11,
+              "studies": 1,
+              "plant_species": 8,
+              "plant_genera": 6,
+              "plant_pairs": 10,
+              "study_years": 1,
+              "study_year_site_pairs": 7,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 10
+            },
+            "same": 0.3742450064758167,
+            "swapped": 0.7930992892177982,
+            "gain": 0.41885428274198144,
+            "percent": 52.81233868650678
+          },
+          {
+            "study_id": "16_Manincor",
+            "component": "C07",
+            "support": {
+              "quartets": 1372,
+              "studies": 1,
+              "plant_species": 82,
+              "plant_genera": 65,
+              "plant_pairs": 1085,
+              "study_years": 1,
+              "study_year_site_pairs": 15,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 1085
+            },
+            "same": 0.6233643970977615,
+            "swapped": 0.6904681047168861,
+            "gain": 0.06710370761912465,
+            "percent": 9.718581808589015
+          },
+          {
+            "study_id": "19_Jauker",
+            "component": "C09",
+            "support": {
+              "quartets": 2731,
+              "studies": 1,
+              "plant_species": 52,
+              "plant_genera": 45,
+              "plant_pairs": 424,
+              "study_years": 1,
+              "study_year_site_pairs": 367,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 424
+            },
+            "same": 0.6983041441921009,
+            "swapped": 0.9970978334650926,
+            "gain": 0.29879368927299177,
+            "percent": 29.966336225466506
+          },
+          {
+            "study_id": "21_Hopfenmuller",
+            "component": "C09",
+            "support": {
+              "quartets": 1364,
+              "studies": 1,
+              "plant_species": 50,
+              "plant_genera": 42,
+              "plant_pairs": 410,
+              "study_years": 1,
+              "study_year_site_pairs": 230,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 410
+            },
+            "same": 0.5875733475959022,
+            "swapped": 0.838997562276567,
+            "gain": 0.2514242146806648,
+            "percent": 29.967216352624558
+          },
+          {
+            "study_id": "23_Holzschuh",
+            "component": "C09",
+            "support": {
+              "quartets": 112,
+              "studies": 1,
+              "plant_species": 32,
+              "plant_genera": 27,
+              "plant_pairs": 74,
+              "study_years": 2,
+              "study_year_site_pairs": 52,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 77
+            },
+            "same": 0.8029067319844019,
+            "swapped": 0.9627298078973736,
+            "gain": 0.15982307591297173,
+            "percent": 16.601031213734764
+          },
+          {
+            "study_id": "25_Holzschuh",
+            "component": "C09",
+            "support": {
+              "quartets": 799,
+              "studies": 1,
+              "plant_species": 47,
+              "plant_genera": 42,
+              "plant_pairs": 255,
+              "study_years": 2,
+              "study_year_site_pairs": 173,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 311
+            },
+            "same": 0.7002448602509704,
+            "swapped": 0.934241677123367,
+            "gain": 0.2339968168723966,
+            "percent": 25.04671142406091
+          },
+          {
+            "study_id": "28_Sutter",
+            "component": "C11",
+            "support": {
+              "quartets": 401,
+              "studies": 1,
+              "plant_species": 41,
+              "plant_genera": 36,
+              "plant_pairs": 148,
+              "study_years": 2,
+              "study_year_site_pairs": 101,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 149
+            },
+            "same": 0.6806590836973844,
+            "swapped": 0.8291671978074153,
+            "gain": 0.14850811411003095,
+            "percent": 17.910514851857883
+          },
+          {
+            "study_id": "29_Magrach",
+            "component": "C06",
+            "support": {
+              "quartets": 984,
+              "studies": 1,
+              "plant_species": 27,
+              "plant_genera": 21,
+              "plant_pairs": 109,
+              "study_years": 2,
+              "study_year_site_pairs": 205,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 149
+            },
+            "same": 0.551906721385548,
+            "swapped": 0.5982854937888091,
+            "gain": 0.04637877240326116,
+            "percent": 7.751946668396504
+          },
+          {
+            "study_id": "30_Smith",
+            "component": "C09",
+            "support": {
+              "quartets": 8,
+              "studies": 1,
+              "plant_species": 8,
+              "plant_genera": 7,
+              "plant_pairs": 8,
+              "study_years": 2,
+              "study_year_site_pairs": 8,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 8
+            },
+            "same": 0.4630646401045855,
+            "swapped": 0.5440617627142605,
+            "gain": 0.08099712260967507,
+            "percent": 14.887486708418892
+          },
+          {
+            "study_id": "31_Roberts",
+            "component": "C09",
+            "support": {
+              "quartets": 29,
+              "studies": 1,
+              "plant_species": 18,
+              "plant_genera": 15,
+              "plant_pairs": 26,
+              "study_years": 2,
+              "study_year_site_pairs": 22,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 26
+            },
+            "same": 0.4286677563472978,
+            "swapped": 0.5546372291300116,
+            "gain": 0.12596947278271375,
+            "percent": 22.712047833555268
+          },
+          {
+            "study_id": "32_ORourke",
+            "component": "C13",
+            "support": {
+              "quartets": 23,
+              "studies": 1,
+              "plant_species": 9,
+              "plant_genera": 9,
+              "plant_pairs": 15,
+              "study_years": 1,
+              "study_year_site_pairs": 11,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 15
+            },
+            "same": 0.34102231446373615,
+            "swapped": 0.5861832684450388,
+            "gain": 0.2451609539813026,
+            "percent": 41.82326026323442
+          },
+          {
+            "study_id": "35_Mullen",
+            "component": "C14",
+            "support": {
+              "quartets": 50,
+              "studies": 1,
+              "plant_species": 12,
+              "plant_genera": 11,
+              "plant_pairs": 23,
+              "study_years": 2,
+              "study_year_site_pairs": 26,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 30
+            },
+            "same": 0.3579584783680726,
+            "swapped": 0.6810628603627806,
+            "gain": 0.32310438199470803,
+            "percent": 47.44119827978882
+          },
+          {
+            "study_id": "36_Larkin",
+            "component": "C13",
+            "support": {
+              "quartets": 4,
+              "studies": 1,
+              "plant_species": 4,
+              "plant_genera": 4,
+              "plant_pairs": 3,
+              "study_years": 1,
+              "study_year_site_pairs": 3,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 3
+            },
+            "same": 0.148593163250794,
+            "swapped": 0.15476066855620066,
+            "gain": 0.006167505305406662,
+            "percent": 3.9851891071192673
+          },
+          {
+            "study_id": "37_White",
+            "component": "C13",
+            "support": {
+              "quartets": 175,
+              "studies": 1,
+              "plant_species": 37,
+              "plant_genera": 32,
+              "plant_pairs": 101,
+              "study_years": 1,
+              "study_year_site_pairs": 67,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 101
+            },
+            "same": 0.4043546071735491,
+            "swapped": 0.4195513324621665,
+            "gain": 0.01519672528861743,
+            "percent": 3.6221372959142752
+          },
+          {
+            "study_id": "38_Maurer",
+            "component": "C11",
+            "support": {
+              "quartets": 2302,
+              "studies": 1,
+              "plant_species": 62,
+              "plant_genera": 47,
+              "plant_pairs": 790,
+              "study_years": 1,
+              "study_year_site_pairs": 65,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 790
+            },
+            "same": 0.7113184258804505,
+            "swapped": 0.949599159176451,
+            "gain": 0.23828073329600052,
+            "percent": 25.0927700381129
+          },
+          {
+            "study_id": "39_Schweiger",
+            "component": "C15",
+            "support": {
+              "quartets": 2230,
+              "studies": 1,
+              "plant_species": 113,
+              "plant_genera": 85,
+              "plant_pairs": 694,
+              "study_years": 1,
+              "study_year_site_pairs": 872,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 694
+            },
+            "same": 0.6832187824588482,
+            "swapped": 0.8449498344072165,
+            "gain": 0.16173105194836834,
+            "percent": 19.140905810323343
+          },
+          {
+            "study_id": "3_Michez",
+            "component": "C16",
+            "support": {
+              "quartets": 918,
+              "studies": 1,
+              "plant_species": 58,
+              "plant_genera": 51,
+              "plant_pairs": 243,
+              "study_years": 1,
+              "study_year_site_pairs": 401,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 243
+            },
+            "same": 0.6901251567264067,
+            "swapped": 0.8138829330553148,
+            "gain": 0.12375777632890805,
+            "percent": 15.20584488291475
+          },
+          {
+            "study_id": "41_Knight",
+            "component": "C17",
+            "support": {
+              "quartets": 11,
+              "studies": 1,
+              "plant_species": 10,
+              "plant_genera": 8,
+              "plant_pairs": 9,
+              "study_years": 1,
+              "study_year_site_pairs": 7,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 9
+            },
+            "same": 0.6748120310361289,
+            "swapped": 0.6128340276128716,
+            "gain": -0.06197800342325721,
+            "percent": -10.113342378306843
+          },
+          {
+            "study_id": "42_Knight",
+            "component": "C17",
+            "support": {
+              "quartets": 3,
+              "studies": 1,
+              "plant_species": 3,
+              "plant_genera": 3,
+              "plant_pairs": 3,
+              "study_years": 1,
+              "study_year_site_pairs": 1,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 3
+            },
+            "same": 0.6759585607275013,
+            "swapped": 0.6759585607275013,
+            "gain": 0,
+            "percent": 0
+          },
+          {
+            "study_id": "43_Knight",
+            "component": "C17",
+            "support": {
+              "quartets": 21,
+              "studies": 1,
+              "plant_species": 9,
+              "plant_genera": 8,
+              "plant_pairs": 14,
+              "study_years": 1,
+              "study_year_site_pairs": 9,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 14
+            },
+            "same": 0.23429680983528803,
+            "swapped": 0.233243560309586,
+            "gain": -0.0010532495257020158,
+            "percent": -0.451566390216317
+          },
+          {
+            "study_id": "44_Knight",
+            "component": "C17",
+            "support": {
+              "quartets": 873,
+              "studies": 1,
+              "plant_species": 50,
+              "plant_genera": 42,
+              "plant_pairs": 318,
+              "study_years": 1,
+              "study_year_site_pairs": 98,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 318
+            },
+            "same": 0.6174796457738201,
+            "swapped": 0.7401670150346301,
+            "gain": 0.12268736926081003,
+            "percent": 16.575633170450033
+          },
+          {
+            "study_id": "45_Knight",
+            "component": "C17",
+            "support": {
+              "quartets": 2,
+              "studies": 1,
+              "plant_species": 3,
+              "plant_genera": 3,
+              "plant_pairs": 2,
+              "study_years": 1,
+              "study_year_site_pairs": 2,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 2
+            },
+            "same": 0.3598559286575022,
+            "swapped": 0.4992727412996194,
+            "gain": 0.1394168126421172,
+            "percent": 27.9239784409643
+          },
+          {
+            "study_id": "47_Benadi",
+            "component": "C18",
+            "support": {
+              "quartets": 232,
+              "studies": 1,
+              "plant_species": 31,
+              "plant_genera": 30,
+              "plant_pairs": 171,
+              "study_years": 1,
+              "study_year_site_pairs": 14,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 171
+            },
+            "same": 0.4812171103011241,
+            "swapped": 0.7270127386290232,
+            "gain": 0.24579562832789908,
+            "percent": 33.80898507932783
+          },
+          {
+            "study_id": "4_Marini",
+            "component": "C21",
+            "support": {
+              "quartets": 1929,
+              "studies": 1,
+              "plant_species": 72,
+              "plant_genera": 59,
+              "plant_pairs": 642,
+              "study_years": 1,
+              "study_year_site_pairs": 133,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 642
+            },
+            "same": 0.7567127006786898,
+            "swapped": 0.8823741640362269,
+            "gain": 0.12566146335753714,
+            "percent": 14.241289974167689
+          },
+          {
+            "study_id": "53_Libran-embid",
+            "component": "C23",
+            "support": {
+              "quartets": 3,
+              "studies": 1,
+              "plant_species": 3,
+              "plant_genera": 3,
+              "plant_pairs": 3,
+              "study_years": 1,
+              "study_year_site_pairs": 1,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 3
+            },
+            "same": 0.6759585607275013,
+            "swapped": 0.6759585607275013,
+            "gain": 0,
+            "percent": 0
+          },
+          {
+            "study_id": "5_Marini",
+            "component": "C21",
+            "support": {
+              "quartets": 577,
+              "studies": 1,
+              "plant_species": 64,
+              "plant_genera": 47,
+              "plant_pairs": 182,
+              "study_years": 1,
+              "study_year_site_pairs": 267,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 182
+            },
+            "same": 0.5915940940008968,
+            "swapped": 0.7397049015885716,
+            "gain": 0.1481108075876748,
+            "percent": 20.022958786618254
+          },
+          {
+            "study_id": "6_Marini",
+            "component": "C21",
+            "support": {
+              "quartets": 5734,
+              "studies": 1,
+              "plant_species": 56,
+              "plant_genera": 48,
+              "plant_pairs": 531,
+              "study_years": 1,
+              "study_year_site_pairs": 1260,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 531
+            },
+            "same": 0.7019040084903395,
+            "swapped": 0.769443054341333,
+            "gain": 0.06753904585099346,
+            "percent": 8.77765358591858
+          },
+          {
+            "study_id": "7_Scheper",
+            "component": "C25",
+            "support": {
+              "quartets": 735,
+              "studies": 1,
+              "plant_species": 38,
+              "plant_genera": 34,
+              "plant_pairs": 183,
+              "study_years": 1,
+              "study_year_site_pairs": 278,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 183
+            },
+            "same": 0.6070779222955391,
+            "swapped": 0.6899200736589943,
+            "gain": 0.08284215136345519,
+            "percent": 12.007499785315922
+          }
+        ]
+      },
+      "congeneric_focal_plants": {
+        "monthly": false,
+        "support": {
+          "quartets": 570,
+          "studies": 20,
+          "plant_species": 55,
+          "plant_genera": 21,
+          "plant_pairs": 42,
+          "study_years": 23,
+          "study_year_site_pairs": 482,
+          "study_year_month_site_pairs": null,
+          "plant_pair_periods": 68,
+          "groups": 13
+        },
+        "estimate": {
+          "same": 0.6118795968867603,
+          "swapped": 0.6131380545337923,
+          "gain": 0.0012584576470320297,
+          "percent": 0.2052486610032572
+        },
+        "component_bootstrap": {
+          "draws": 9999,
+          "seed": 20261129,
+          "valid_gain_draws": 9999,
+          "valid_percent_draws": 9999,
+          "gain_ci95": [
+            -0.02605811276845893,
+            0.038748154956991826
+          ],
+          "percent_ci95": [
+            -5.03349716745338,
+            6.05735992786501
+          ]
+        },
+        "tie_absolute_tolerance": 1e-12,
+        "study_directions": {
+          "positive": 8,
+          "negative": 9,
+          "tie": 3
+        },
+        "group_directions": {
+          "positive": 5,
+          "negative": 7,
+          "tie": 1
+        },
+        "leave_one_group": {
+          "total": 13,
+          "valid": 13,
+          "gain_range": [
+            -0.01264382754224913,
+            0.00832488603653525
+          ]
+        },
+        "leave_one_plant_genus": {
+          "total": 21,
+          "valid": 21,
+          "gain_range": [
+            -0.01993531502462509,
+            0.03980547089345332
+          ]
+        },
+        "study_records": [
+          {
+            "study_id": "12_Ockinger",
+            "component": "C03",
+            "support": {
+              "quartets": 1,
+              "studies": 1,
+              "plant_species": 2,
+              "plant_genera": 1,
+              "plant_pairs": 1,
+              "study_years": 1,
+              "study_year_site_pairs": 1,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 1
+            },
+            "same": 0.3537620979936723,
+            "swapped": 0.28606233776200224,
+            "gain": -0.06769976023167007,
+            "percent": -23.666086476575895
+          },
+          {
+            "study_id": "16_Manincor",
+            "component": "C07",
+            "support": {
+              "quartets": 18,
+              "studies": 1,
+              "plant_species": 11,
+              "plant_genera": 5,
+              "plant_pairs": 7,
+              "study_years": 1,
+              "study_year_site_pairs": 8,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 7
+            },
+            "same": 0.5793018875137307,
+            "swapped": 0.6030986746079472,
+            "gain": 0.02379678709421651,
+            "percent": 3.9457535053755417
+          },
+          {
+            "study_id": "19_Jauker",
+            "component": "C09",
+            "support": {
+              "quartets": 11,
+              "studies": 1,
+              "plant_species": 2,
+              "plant_genera": 1,
+              "plant_pairs": 1,
+              "study_years": 1,
+              "study_year_site_pairs": 11,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 1
+            },
+            "same": 0.8712288174974436,
+            "swapped": 0.7515844074732215,
+            "gain": -0.1196444100242221,
+            "percent": -15.91895851411539
+          },
+          {
+            "study_id": "21_Hopfenmuller",
+            "component": "C09",
+            "support": {
+              "quartets": 24,
+              "studies": 1,
+              "plant_species": 6,
+              "plant_genera": 3,
+              "plant_pairs": 3,
+              "study_years": 1,
+              "study_year_site_pairs": 24,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 3
+            },
+            "same": 0.6155832067022575,
+            "swapped": 0.8315640795954078,
+            "gain": 0.21598087289315027,
+            "percent": 25.972847816879533
+          },
+          {
+            "study_id": "25_Holzschuh",
+            "component": "C09",
+            "support": {
+              "quartets": 5,
+              "studies": 1,
+              "plant_species": 4,
+              "plant_genera": 2,
+              "plant_pairs": 2,
+              "study_years": 2,
+              "study_year_site_pairs": 5,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 2
+            },
+            "same": 0.9708567800473802,
+            "swapped": 0.91156531273651,
+            "gain": -0.059291467310870205,
+            "percent": -6.504357557537793
+          },
+          {
+            "study_id": "28_Sutter",
+            "component": "C11",
+            "support": {
+              "quartets": 5,
+              "studies": 1,
+              "plant_species": 2,
+              "plant_genera": 1,
+              "plant_pairs": 1,
+              "study_years": 1,
+              "study_year_site_pairs": 5,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 1
+            },
+            "same": 0.8497041326236789,
+            "swapped": 0.7218036846405047,
+            "gain": -0.12790044798317424,
+            "percent": -17.719561524110983
+          },
+          {
+            "study_id": "29_Magrach",
+            "component": "C06",
+            "support": {
+              "quartets": 185,
+              "studies": 1,
+              "plant_species": 5,
+              "plant_genera": 1,
+              "plant_pairs": 9,
+              "study_years": 2,
+              "study_year_site_pairs": 120,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 16
+            },
+            "same": 0.6384997470213111,
+            "swapped": 0.6420919936525271,
+            "gain": 0.003592246631216045,
+            "percent": 0.5594598074306493
+          },
+          {
+            "study_id": "31_Roberts",
+            "component": "C09",
+            "support": {
+              "quartets": 1,
+              "studies": 1,
+              "plant_species": 2,
+              "plant_genera": 1,
+              "plant_pairs": 1,
+              "study_years": 1,
+              "study_year_site_pairs": 1,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 1
+            },
+            "same": 0.4698195868896213,
+            "swapped": 0.4698195868896213,
+            "gain": 0,
+            "percent": 0
+          },
+          {
+            "study_id": "35_Mullen",
+            "component": "C14",
+            "support": {
+              "quartets": 4,
+              "studies": 1,
+              "plant_species": 2,
+              "plant_genera": 1,
+              "plant_pairs": 1,
+              "study_years": 2,
+              "study_year_site_pairs": 4,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 2
+            },
+            "same": 0.23813622051489994,
+            "swapped": 0.23615367357033737,
+            "gain": -0.0019825469445625687,
+            "percent": -0.8395156063376146
+          },
+          {
+            "study_id": "37_White",
+            "component": "C13",
+            "support": {
+              "quartets": 2,
+              "studies": 1,
+              "plant_species": 2,
+              "plant_genera": 1,
+              "plant_pairs": 1,
+              "study_years": 1,
+              "study_year_site_pairs": 2,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 1
+            },
+            "same": 0.2797912255687734,
+            "swapped": 0.2217267990508808,
+            "gain": -0.05806442651789259,
+            "percent": -26.187374176888852
+          },
+          {
+            "study_id": "38_Maurer",
+            "component": "C11",
+            "support": {
+              "quartets": 37,
+              "studies": 1,
+              "plant_species": 14,
+              "plant_genera": 6,
+              "plant_pairs": 9,
+              "study_years": 1,
+              "study_year_site_pairs": 28,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 9
+            },
+            "same": 0.6792624460881654,
+            "swapped": 0.7574344575171902,
+            "gain": 0.07817201142902475,
+            "percent": 10.320630472142286
+          },
+          {
+            "study_id": "39_Schweiger",
+            "component": "C15",
+            "support": {
+              "quartets": 17,
+              "studies": 1,
+              "plant_species": 14,
+              "plant_genera": 6,
+              "plant_pairs": 8,
+              "study_years": 1,
+              "study_year_site_pairs": 17,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 8
+            },
+            "same": 0.8439564492367679,
+            "swapped": 0.8438287300762631,
+            "gain": -0.00012771916050480225,
+            "percent": -0.015135673384012336
+          },
+          {
+            "study_id": "3_Michez",
+            "component": "C16",
+            "support": {
+              "quartets": 27,
+              "studies": 1,
+              "plant_species": 2,
+              "plant_genera": 1,
+              "plant_pairs": 1,
+              "study_years": 1,
+              "study_year_site_pairs": 27,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 1
+            },
+            "same": 0.6702312419735408,
+            "swapped": 0.935633118216915,
+            "gain": 0.2654018762433742,
+            "percent": 28.366019872101628
+          },
+          {
+            "study_id": "43_Knight",
+            "component": "C17",
+            "support": {
+              "quartets": 3,
+              "studies": 1,
+              "plant_species": 2,
+              "plant_genera": 1,
+              "plant_pairs": 1,
+              "study_years": 1,
+              "study_year_site_pairs": 3,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 1
+            },
+            "same": 0.2321722509342706,
+            "swapped": 0.2321722509342706,
+            "gain": 0,
+            "percent": 0
+          },
+          {
+            "study_id": "44_Knight",
+            "component": "C17",
+            "support": {
+              "quartets": 7,
+              "studies": 1,
+              "plant_species": 4,
+              "plant_genera": 2,
+              "plant_pairs": 2,
+              "study_years": 1,
+              "study_year_site_pairs": 7,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 2
+            },
+            "same": 0.777785671903189,
+            "swapped": 0.6531068761861962,
+            "gain": -0.12467879571699281,
+            "percent": -19.090106116329995
+          },
+          {
+            "study_id": "47_Benadi",
+            "component": "C18",
+            "support": {
+              "quartets": 1,
+              "studies": 1,
+              "plant_species": 2,
+              "plant_genera": 1,
+              "plant_pairs": 1,
+              "study_years": 1,
+              "study_year_site_pairs": 1,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 1
+            },
+            "same": 0.034563754808366265,
+            "swapped": 0.034563754808366265,
+            "gain": 0,
+            "percent": 0
+          },
+          {
+            "study_id": "4_Marini",
+            "component": "C21",
+            "support": {
+              "quartets": 12,
+              "studies": 1,
+              "plant_species": 2,
+              "plant_genera": 1,
+              "plant_pairs": 1,
+              "study_years": 1,
+              "study_year_site_pairs": 12,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 1
+            },
+            "same": 0.9515646079830512,
+            "swapped": 0.8932488809163845,
+            "gain": -0.058315727066666656,
+            "percent": -6.528497075399694
+          },
+          {
+            "study_id": "5_Marini",
+            "component": "C21",
+            "support": {
+              "quartets": 22,
+              "studies": 1,
+              "plant_species": 4,
+              "plant_genera": 2,
+              "plant_pairs": 2,
+              "study_years": 1,
+              "study_year_site_pairs": 22,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 2
+            },
+            "same": 0.7994129604773522,
+            "swapped": 0.8179572631611798,
+            "gain": 0.018544302683827563,
+            "percent": 2.267148116291423
+          },
+          {
+            "study_id": "6_Marini",
+            "component": "C21",
+            "support": {
+              "quartets": 185,
+              "studies": 1,
+              "plant_species": 11,
+              "plant_genera": 5,
+              "plant_pairs": 7,
+              "study_years": 1,
+              "study_year_site_pairs": 181,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 7
+            },
+            "same": 0.757364798405181,
+            "swapped": 0.7708265640986259,
+            "gain": 0.013461765693444927,
+            "percent": 1.7464065615313327
+          },
+          {
+            "study_id": "7_Scheper",
+            "component": "C25",
+            "support": {
+              "quartets": 3,
+              "studies": 1,
+              "plant_species": 2,
+              "plant_genera": 1,
+              "plant_pairs": 1,
+              "study_years": 1,
+              "study_year_site_pairs": 3,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 1
+            },
+            "same": 0.624594053552553,
+            "swapped": 0.6485186447814965,
+            "gain": 0.023924591228943415,
+            "percent": 3.689113863026137
+          }
+        ]
+      },
+      "different_focal_genera": {
+        "monthly": false,
+        "support": {
+          "quartets": 23063,
+          "studies": 28,
+          "plant_species": 397,
+          "plant_genera": 211,
+          "plant_pairs": 4907,
+          "study_years": 35,
+          "study_year_site_pairs": 4651,
+          "study_year_month_site_pairs": null,
+          "plant_pair_periods": 6515,
+          "groups": 14
+        },
+        "estimate": {
+          "same": 0.5576813038164102,
+          "swapped": 0.6980018637179474,
+          "gain": 0.14032055990153713,
+          "percent": 20.10317840042884
+        },
+        "component_bootstrap": {
+          "draws": 9999,
+          "seed": 20261129,
+          "valid_gain_draws": 9999,
+          "valid_percent_draws": 9999,
+          "gain_ci95": [
+            0.08928049197192449,
+            0.19751556727545622
+          ],
+          "percent_ci95": [
+            14.081831048629539,
+            26.541444133389945
+          ]
+        },
+        "tie_absolute_tolerance": 1e-12,
+        "study_directions": {
+          "positive": 24,
+          "negative": 2,
+          "tie": 2
+        },
+        "group_directions": {
+          "positive": 13,
+          "negative": 0,
+          "tie": 1
+        },
+        "leave_one_group": {
+          "total": 14,
+          "valid": 14,
+          "gain_range": [
+            0.12559091502854125,
+            0.16210513734105458
+          ]
+        },
+        "leave_one_plant_genus": {
+          "total": 211,
+          "valid": 211,
+          "gain_range": [
+            0.12699825970369083,
+            0.14756537152273408
+          ]
+        },
+        "study_records": [
+          {
+            "study_id": "12_Ockinger",
+            "component": "C03",
+            "support": {
+              "quartets": 10,
+              "studies": 1,
+              "plant_species": 7,
+              "plant_genera": 6,
+              "plant_pairs": 9,
+              "study_years": 1,
+              "study_year_site_pairs": 6,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 9
+            },
+            "same": 0.376520885196055,
+            "swapped": 0.8494367282684421,
+            "gain": 0.4729158430723871,
+            "percent": 55.67405167850648
+          },
+          {
+            "study_id": "16_Manincor",
+            "component": "C07",
+            "support": {
+              "quartets": 1354,
+              "studies": 1,
+              "plant_species": 82,
+              "plant_genera": 65,
+              "plant_pairs": 1078,
+              "study_years": 1,
+              "study_year_site_pairs": 15,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 1078
+            },
+            "same": 0.6236505172898655,
+            "swapped": 0.6910354386786326,
+            "gain": 0.06738492138876706,
+            "percent": 9.75129749027308
+          },
+          {
+            "study_id": "19_Jauker",
+            "component": "C09",
+            "support": {
+              "quartets": 2720,
+              "studies": 1,
+              "plant_species": 52,
+              "plant_genera": 45,
+              "plant_pairs": 423,
+              "study_years": 1,
+              "study_year_site_pairs": 367,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 423
+            },
+            "same": 0.6978953388178566,
+            "swapped": 0.9976782434556171,
+            "gain": 0.2997829046377605,
+            "percent": 30.048054731494872
+          },
+          {
+            "study_id": "21_Hopfenmuller",
+            "component": "C09",
+            "support": {
+              "quartets": 1340,
+              "studies": 1,
+              "plant_species": 50,
+              "plant_genera": 42,
+              "plant_pairs": 407,
+              "study_years": 1,
+              "study_year_site_pairs": 228,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 407
+            },
+            "same": 0.5873668867179683,
+            "swapped": 0.8390523545322021,
+            "gain": 0.25168546781423373,
+            "percent": 29.99639610743435
+          },
+          {
+            "study_id": "23_Holzschuh",
+            "component": "C09",
+            "support": {
+              "quartets": 112,
+              "studies": 1,
+              "plant_species": 32,
+              "plant_genera": 27,
+              "plant_pairs": 74,
+              "study_years": 2,
+              "study_year_site_pairs": 52,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 77
+            },
+            "same": 0.8029067319844019,
+            "swapped": 0.9627298078973736,
+            "gain": 0.15982307591297173,
+            "percent": 16.601031213734764
+          },
+          {
+            "study_id": "25_Holzschuh",
+            "component": "C09",
+            "support": {
+              "quartets": 794,
+              "studies": 1,
+              "plant_species": 47,
+              "plant_genera": 42,
+              "plant_pairs": 253,
+              "study_years": 2,
+              "study_year_site_pairs": 172,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 309
+            },
+            "same": 0.69854769316732,
+            "swapped": 0.9344855218529332,
+            "gain": 0.2359378286856132,
+            "percent": 25.24788487014617
+          },
+          {
+            "study_id": "28_Sutter",
+            "component": "C11",
+            "support": {
+              "quartets": 396,
+              "studies": 1,
+              "plant_species": 41,
+              "plant_genera": 36,
+              "plant_pairs": 147,
+              "study_years": 2,
+              "study_year_site_pairs": 101,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 148
+            },
+            "same": 0.6800022605857692,
+            "swapped": 0.8294086657915138,
+            "gain": 0.14940640520574466,
+            "percent": 18.013605520164717
+          },
+          {
+            "study_id": "29_Magrach",
+            "component": "C06",
+            "support": {
+              "quartets": 799,
+              "studies": 1,
+              "plant_species": 27,
+              "plant_genera": 21,
+              "plant_pairs": 100,
+              "study_years": 2,
+              "study_year_site_pairs": 196,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 133
+            },
+            "same": 0.5416242567245786,
+            "swapped": 0.5929655663441067,
+            "gain": 0.0513413096195281,
+            "percent": 8.658396462389854
+          },
+          {
+            "study_id": "30_Smith",
+            "component": "C09",
+            "support": {
+              "quartets": 8,
+              "studies": 1,
+              "plant_species": 8,
+              "plant_genera": 7,
+              "plant_pairs": 8,
+              "study_years": 2,
+              "study_year_site_pairs": 8,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 8
+            },
+            "same": 0.4630646401045855,
+            "swapped": 0.5440617627142605,
+            "gain": 0.08099712260967507,
+            "percent": 14.887486708418892
+          },
+          {
+            "study_id": "31_Roberts",
+            "component": "C09",
+            "support": {
+              "quartets": 28,
+              "studies": 1,
+              "plant_species": 18,
+              "plant_genera": 15,
+              "plant_pairs": 25,
+              "study_years": 2,
+              "study_year_site_pairs": 21,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 25
+            },
+            "same": 0.42600532358204646,
+            "swapped": 0.5637544705369253,
+            "gain": 0.13774914695487883,
+            "percent": 24.434244720699986
+          },
+          {
+            "study_id": "32_ORourke",
+            "component": "C13",
+            "support": {
+              "quartets": 23,
+              "studies": 1,
+              "plant_species": 9,
+              "plant_genera": 9,
+              "plant_pairs": 15,
+              "study_years": 1,
+              "study_year_site_pairs": 11,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 15
+            },
+            "same": 0.34102231446373615,
+            "swapped": 0.5861832684450388,
+            "gain": 0.2451609539813026,
+            "percent": 41.82326026323442
+          },
+          {
+            "study_id": "35_Mullen",
+            "component": "C14",
+            "support": {
+              "quartets": 46,
+              "studies": 1,
+              "plant_species": 12,
+              "plant_genera": 11,
+              "plant_pairs": 22,
+              "study_years": 2,
+              "study_year_site_pairs": 26,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 28
+            },
+            "same": 0.3638434041405379,
+            "swapped": 0.7168951507541458,
+            "gain": 0.3530517466136079,
+            "percent": 49.24733362224744
+          },
+          {
+            "study_id": "36_Larkin",
+            "component": "C13",
+            "support": {
+              "quartets": 4,
+              "studies": 1,
+              "plant_species": 4,
+              "plant_genera": 4,
+              "plant_pairs": 3,
+              "study_years": 1,
+              "study_year_site_pairs": 3,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 3
+            },
+            "same": 0.148593163250794,
+            "swapped": 0.15476066855620066,
+            "gain": 0.006167505305406662,
+            "percent": 3.9851891071192673
+          },
+          {
+            "study_id": "37_White",
+            "component": "C13",
+            "support": {
+              "quartets": 173,
+              "studies": 1,
+              "plant_species": 37,
+              "plant_genera": 32,
+              "plant_pairs": 100,
+              "study_years": 1,
+              "study_year_site_pairs": 67,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 100
+            },
+            "same": 0.40560024098959685,
+            "swapped": 0.4215295777962794,
+            "gain": 0.01592933680668257,
+            "percent": 3.778936911132021
+          },
+          {
+            "study_id": "38_Maurer",
+            "component": "C11",
+            "support": {
+              "quartets": 2265,
+              "studies": 1,
+              "plant_species": 62,
+              "plant_genera": 47,
+              "plant_pairs": 781,
+              "study_years": 1,
+              "study_year_site_pairs": 65,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 781
+            },
+            "same": 0.7116878289766483,
+            "swapped": 0.9518136051622811,
+            "gain": 0.2401257761856328,
+            "percent": 25.228235327093497
+          },
+          {
+            "study_id": "39_Schweiger",
+            "component": "C15",
+            "support": {
+              "quartets": 2213,
+              "studies": 1,
+              "plant_species": 113,
+              "plant_genera": 85,
+              "plant_pairs": 686,
+              "study_years": 1,
+              "study_year_site_pairs": 868,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 686
+            },
+            "same": 0.6813442907179977,
+            "swapped": 0.8449629085102015,
+            "gain": 0.16361861779220377,
+            "percent": 19.364000022283623
+          },
+          {
+            "study_id": "3_Michez",
+            "component": "C16",
+            "support": {
+              "quartets": 891,
+              "studies": 1,
+              "plant_species": 58,
+              "plant_genera": 51,
+              "plant_pairs": 242,
+              "study_years": 1,
+              "study_year_site_pairs": 396,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 242
+            },
+            "same": 0.6902073629857162,
+            "swapped": 0.8133798331166304,
+            "gain": 0.12317247013091426,
+            "percent": 15.143290393487364
+          },
+          {
+            "study_id": "41_Knight",
+            "component": "C17",
+            "support": {
+              "quartets": 11,
+              "studies": 1,
+              "plant_species": 10,
+              "plant_genera": 8,
+              "plant_pairs": 9,
+              "study_years": 1,
+              "study_year_site_pairs": 7,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 9
+            },
+            "same": 0.6748120310361289,
+            "swapped": 0.6128340276128716,
+            "gain": -0.06197800342325721,
+            "percent": -10.113342378306843
+          },
+          {
+            "study_id": "42_Knight",
+            "component": "C17",
+            "support": {
+              "quartets": 3,
+              "studies": 1,
+              "plant_species": 3,
+              "plant_genera": 3,
+              "plant_pairs": 3,
+              "study_years": 1,
+              "study_year_site_pairs": 1,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 3
+            },
+            "same": 0.6759585607275013,
+            "swapped": 0.6759585607275013,
+            "gain": 0,
+            "percent": 0
+          },
+          {
+            "study_id": "43_Knight",
+            "component": "C17",
+            "support": {
+              "quartets": 18,
+              "studies": 1,
+              "plant_species": 9,
+              "plant_genera": 8,
+              "plant_pairs": 13,
+              "study_years": 1,
+              "study_year_site_pairs": 9,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 13
+            },
+            "same": 0.23446023744305863,
+            "swapped": 0.2333259687230718,
+            "gain": -0.0011342687199868418,
+            "percent": -0.48613050925894763
+          },
+          {
+            "study_id": "44_Knight",
+            "component": "C17",
+            "support": {
+              "quartets": 866,
+              "studies": 1,
+              "plant_species": 50,
+              "plant_genera": 42,
+              "plant_pairs": 316,
+              "study_years": 1,
+              "study_year_site_pairs": 98,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 316
+            },
+            "same": 0.6164650506717353,
+            "swapped": 0.7407180285716455,
+            "gain": 0.12425297789991019,
+            "percent": 16.774666351717116
+          },
+          {
+            "study_id": "45_Knight",
+            "component": "C17",
+            "support": {
+              "quartets": 2,
+              "studies": 1,
+              "plant_species": 3,
+              "plant_genera": 3,
+              "plant_pairs": 2,
+              "study_years": 1,
+              "study_year_site_pairs": 2,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 2
+            },
+            "same": 0.3598559286575022,
+            "swapped": 0.4992727412996194,
+            "gain": 0.1394168126421172,
+            "percent": 27.9239784409643
+          },
+          {
+            "study_id": "47_Benadi",
+            "component": "C18",
+            "support": {
+              "quartets": 231,
+              "studies": 1,
+              "plant_species": 31,
+              "plant_genera": 30,
+              "plant_pairs": 170,
+              "study_years": 1,
+              "study_year_site_pairs": 14,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 170
+            },
+            "same": 0.48384448298049326,
+            "swapped": 0.7310859679456153,
+            "gain": 0.24724148496512205,
+            "percent": 33.818387413436724
+          },
+          {
+            "study_id": "4_Marini",
+            "component": "C21",
+            "support": {
+              "quartets": 1917,
+              "studies": 1,
+              "plant_species": 72,
+              "plant_genera": 59,
+              "plant_pairs": 641,
+              "study_years": 1,
+              "study_year_site_pairs": 133,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 641
+            },
+            "same": 0.7564087195440495,
+            "swapped": 0.8823571987992845,
+            "gain": 0.125948479255235,
+            "percent": 14.274092105399744
+          },
+          {
+            "study_id": "53_Libran-embid",
+            "component": "C23",
+            "support": {
+              "quartets": 3,
+              "studies": 1,
+              "plant_species": 3,
+              "plant_genera": 3,
+              "plant_pairs": 3,
+              "study_years": 1,
+              "study_year_site_pairs": 1,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 3
+            },
+            "same": 0.6759585607275013,
+            "swapped": 0.6759585607275013,
+            "gain": 0,
+            "percent": 0
+          },
+          {
+            "study_id": "5_Marini",
+            "component": "C21",
+            "support": {
+              "quartets": 555,
+              "studies": 1,
+              "plant_species": 64,
+              "plant_genera": 47,
+              "plant_pairs": 180,
+              "study_years": 1,
+              "study_year_site_pairs": 258,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 180
+            },
+            "same": 0.5892849954844918,
+            "swapped": 0.7388354309044317,
+            "gain": 0.14955043541993995,
+            "percent": 20.241372999244305
+          },
+          {
+            "study_id": "6_Marini",
+            "component": "C21",
+            "support": {
+              "quartets": 5549,
+              "studies": 1,
+              "plant_species": 56,
+              "plant_genera": 48,
+              "plant_pairs": 524,
+              "study_years": 1,
+              "study_year_site_pairs": 1248,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 524
+            },
+            "same": 0.7011631200754467,
+            "swapped": 0.7694245723407586,
+            "gain": 0.06826145226531188,
+            "percent": 8.871753609017913
+          },
+          {
+            "study_id": "7_Scheper",
+            "component": "C25",
+            "support": {
+              "quartets": 732,
+              "studies": 1,
+              "plant_species": 38,
+              "plant_genera": 34,
+              "plant_pairs": 182,
+              "study_years": 1,
+              "study_year_site_pairs": 278,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 182
+            },
+            "same": 0.606981679816105,
+            "swapped": 0.6901475540374421,
+            "gain": 0.08316587422133714,
+            "percent": 12.050448304106459
+          }
+        ]
+      },
+      "matched_alternatives": {
+        "support": {
+          "input_quartets": 23633,
+          "eligible_focal_contexts": 16201,
+          "matched_contexts": 909,
+          "focal_species": 54,
+          "focal_genera": 21,
+          "study_year_site_pairs": 438,
+          "study_years": 21,
+          "studies": 18,
+          "groups": 12
+        },
+        "estimate": {
+          "congeneric_gain": 0.008458574229022475,
+          "heterogeneric_gain": 0.10692969613876149,
+          "difference": 0.09847112190973902
+        },
+        "component_bootstrap": {
+          "draws": 9999,
+          "seed": 20261129,
+          "valid_draws": 9999,
+          "difference_ci95": [
+            0.03372756262291136,
+            0.15976648392634574
+          ]
+        },
+        "study_directions": {
+          "positive": 13,
+          "negative": 5,
+          "tie": 0
+        },
+        "leave_one_group_difference_range": [
+          0.0667487143850993,
+          0.1105089415842469
+        ],
+        "study_records": [
+          {
+            "study_id": "16_Manincor",
+            "matched_contexts": 27,
+            "congeneric_gain": 0.036356918548875225,
+            "heterogeneric_gain": 0.0948205546613409,
+            "difference": 0.058463636112465675
+          },
+          {
+            "study_id": "19_Jauker",
+            "matched_contexts": 22,
+            "congeneric_gain": -0.11964441002422217,
+            "heterogeneric_gain": 0.3820610112272324,
+            "difference": 0.5017054212514546
+          },
+          {
+            "study_id": "21_Hopfenmuller",
+            "matched_contexts": 43,
+            "congeneric_gain": 0.20199910634804608,
+            "heterogeneric_gain": 0.16348749378715885,
+            "difference": -0.038511612560887226
+          },
+          {
+            "study_id": "25_Holzschuh",
+            "matched_contexts": 8,
+            "congeneric_gain": -0.021938819646341763,
+            "heterogeneric_gain": 0.2861168502619037,
+            "difference": 0.30805566990824546
+          },
+          {
+            "study_id": "28_Sutter",
+            "matched_contexts": 9,
+            "congeneric_gain": -0.14030217554857966,
+            "heterogeneric_gain": 0.16236891725399594,
+            "difference": 0.3026710928025756
+          },
+          {
+            "study_id": "29_Magrach",
+            "matched_contexts": 247,
+            "congeneric_gain": 0.026578334846947566,
+            "heterogeneric_gain": 0.05586771948541244,
+            "difference": 0.029289384638464876
+          },
+          {
+            "study_id": "35_Mullen",
+            "matched_contexts": 8,
+            "congeneric_gain": -0.0019825469445625687,
+            "heterogeneric_gain": 0.05022069664516821,
+            "difference": 0.05220324358973078
+          },
+          {
+            "study_id": "37_White",
+            "matched_contexts": 3,
+            "congeneric_gain": -0.028740637095044416,
+            "heterogeneric_gain": 0.0029182592696697374,
+            "difference": 0.031658896364714154
+          },
+          {
+            "study_id": "38_Maurer",
+            "matched_contexts": 71,
+            "congeneric_gain": 0.09146608277999903,
+            "heterogeneric_gain": 0.1811511831721248,
+            "difference": 0.08968510039212578
+          },
+          {
+            "study_id": "39_Schweiger",
+            "matched_contexts": 25,
+            "congeneric_gain": -0.018177049352525537,
+            "heterogeneric_gain": 0.008570381325354353,
+            "difference": 0.02674743067787989
+          },
+          {
+            "study_id": "3_Michez",
+            "matched_contexts": 40,
+            "congeneric_gain": 0.23329951575731883,
+            "heterogeneric_gain": 0.12712770320042407,
+            "difference": -0.10617181255689476
+          },
+          {
+            "study_id": "43_Knight",
+            "matched_contexts": 6,
+            "congeneric_gain": 0,
+            "heterogeneric_gain": -0.018493605975816414,
+            "difference": -0.018493605975816414
+          },
+          {
+            "study_id": "44_Knight",
+            "matched_contexts": 14,
+            "congeneric_gain": -0.12467879571699289,
+            "heterogeneric_gain": 0.05170799272195066,
+            "difference": 0.17638678843894356
+          },
+          {
+            "study_id": "47_Benadi",
+            "matched_contexts": 2,
+            "congeneric_gain": 0,
+            "heterogeneric_gain": 0.1842275799029098,
+            "difference": 0.1842275799029098
+          },
+          {
+            "study_id": "4_Marini",
+            "matched_contexts": 24,
+            "congeneric_gain": -0.05831572706666663,
+            "heterogeneric_gain": 0.11267581210966933,
+            "difference": 0.17099153917633597
+          },
+          {
+            "study_id": "5_Marini",
+            "matched_contexts": 24,
+            "congeneric_gain": 0.021952002468957003,
+            "heterogeneric_gain": 0.006954237549608102,
+            "difference": -0.014997764919348901
+          },
+          {
+            "study_id": "6_Marini",
+            "matched_contexts": 330,
+            "congeneric_gain": 0.030457945538252994,
+            "heterogeneric_gain": 0.030247690921320545,
+            "difference": -0.00021025461693244957
+          },
+          {
+            "study_id": "7_Scheper",
+            "matched_contexts": 6,
+            "congeneric_gain": 0.023924591228943453,
+            "heterogeneric_gain": 0.042704052978279415,
+            "difference": 0.018779461749335962
+          }
+        ]
+      }
+    },
+    "annual_support_checks": {
+      "sample_criteria_met": true,
+      "positive_interval_and_deletions": true
+    },
+    "validation_month": {
+      "flow": {
+        "input_visits": 226768,
+        "binary_links": 7406,
+        "input_site_networks": 371,
+        "eligible_site_networks": 242,
+        "site_pairs": 1972,
+        "site_pairs_with_two_shared_plants": 1535,
+        "candidate_quartets": 10704,
+        "excluded_empty_after_turnover": 6532,
+        "eligible_quartets": 4172,
+        "eligible_with_shared_bees_removed": 2948,
+        "eligible_with_identical_plant_sets_at_either_site": 175
+      },
+      "all_plants": {
+        "monthly": true,
+        "support": {
+          "quartets": 4172,
+          "studies": 13,
+          "plant_species": 175,
+          "plant_genera": 117,
+          "plant_pairs": 1081,
+          "study_years": 14,
+          "study_year_site_pairs": 906,
+          "study_year_month_site_pairs": 1082,
+          "plant_pair_periods": 1342,
+          "groups": 8
+        },
+        "estimate": {
+          "same": 0.5998687170252333,
+          "swapped": 0.7899738493858728,
+          "gain": 0.19010513236063953,
+          "percent": 24.06473739712114
+        },
+        "component_bootstrap": {
+          "draws": 9999,
+          "seed": 20261129,
+          "valid_gain_draws": 9999,
+          "valid_percent_draws": 9999,
+          "gain_ci95": [
+            0.08148428793799865,
+            0.2759076296014897
+          ],
+          "percent_ci95": [
+            12.664507128214535,
+            31.48508606827673
+          ]
+        },
+        "tie_absolute_tolerance": 1e-12,
+        "study_directions": {
+          "positive": 11,
+          "negative": 1,
+          "tie": 1
+        },
+        "group_directions": {
+          "positive": 7,
+          "negative": 1,
+          "tie": 0
+        },
+        "leave_one_group": {
+          "total": 8,
+          "valid": 8,
+          "gain_range": [
+            0.1218704744488266,
+            0.2067410181302568
+          ]
+        },
+        "leave_one_plant_genus": {
+          "total": 117,
+          "valid": 117,
+          "gain_range": [
+            0.15154313684695386,
+            0.22232515799703523
+          ]
+        },
+        "study_records": [
+          {
+            "study_id": "16_Manincor",
+            "component": "C07",
+            "support": {
+              "quartets": 100,
+              "studies": 1,
+              "plant_species": 15,
+              "plant_genera": 14,
+              "plant_pairs": 100,
+              "study_years": 1,
+              "study_year_site_pairs": 1,
+              "study_year_month_site_pairs": 1,
+              "plant_pair_periods": 100
+            },
+            "same": 0.6459241001741621,
+            "swapped": 0.6543634049741996,
+            "gain": 0.008439304800037517,
+            "percent": 1.289696938411503
+          },
+          {
+            "study_id": "21_Hopfenmuller",
+            "component": "C09",
+            "support": {
+              "quartets": 137,
+              "studies": 1,
+              "plant_species": 24,
+              "plant_genera": 22,
+              "plant_pairs": 81,
+              "study_years": 1,
+              "study_year_site_pairs": 33,
+              "study_year_month_site_pairs": 33,
+              "plant_pair_periods": 81
+            },
+            "same": 0.6687804701867608,
+            "swapped": 0.8637759622060919,
+            "gain": 0.19499549201933108,
+            "percent": 22.57477639471591
+          },
+          {
+            "study_id": "23_Holzschuh",
+            "component": "C09",
+            "support": {
+              "quartets": 2,
+              "studies": 1,
+              "plant_species": 3,
+              "plant_genera": 3,
+              "plant_pairs": 2,
+              "study_years": 1,
+              "study_year_site_pairs": 2,
+              "study_year_month_site_pairs": 2,
+              "plant_pair_periods": 2
+            },
+            "same": 0.524288383351642,
+            "swapped": 0.9560941488936682,
+            "gain": 0.4318057655420262,
+            "percent": 45.16351930839495
+          },
+          {
+            "study_id": "25_Holzschuh",
+            "component": "C09",
+            "support": {
+              "quartets": 41,
+              "studies": 1,
+              "plant_species": 10,
+              "plant_genera": 10,
+              "plant_pairs": 18,
+              "study_years": 1,
+              "study_year_site_pairs": 15,
+              "study_year_month_site_pairs": 15,
+              "plant_pair_periods": 18
+            },
+            "same": 0.7132316259369181,
+            "swapped": 0.8118918980129366,
+            "gain": 0.09866027207601846,
+            "percent": 12.151897600836314
+          },
+          {
+            "study_id": "28_Sutter",
+            "component": "C11",
+            "support": {
+              "quartets": 2,
+              "studies": 1,
+              "plant_species": 3,
+              "plant_genera": 3,
+              "plant_pairs": 2,
+              "study_years": 1,
+              "study_year_site_pairs": 1,
+              "study_year_month_site_pairs": 1,
+              "plant_pair_periods": 2
+            },
+            "same": 0.85109349989706,
+            "swapped": 0.85109349989706,
+            "gain": 0,
+            "percent": 0
+          },
+          {
+            "study_id": "29_Magrach",
+            "component": "C06",
+            "support": {
+              "quartets": 143,
+              "studies": 1,
+              "plant_species": 14,
+              "plant_genera": 10,
+              "plant_pairs": 32,
+              "study_years": 2,
+              "study_year_site_pairs": 45,
+              "study_year_month_site_pairs": 45,
+              "plant_pair_periods": 40
+            },
+            "same": 0.4725630421785049,
+            "swapped": 0.5764016143466701,
+            "gain": 0.10383857216816522,
+            "percent": 18.014969004877337
+          },
+          {
+            "study_id": "31_Roberts",
+            "component": "C09",
+            "support": {
+              "quartets": 1,
+              "studies": 1,
+              "plant_species": 2,
+              "plant_genera": 2,
+              "plant_pairs": 1,
+              "study_years": 1,
+              "study_year_site_pairs": 1,
+              "study_year_month_site_pairs": 1,
+              "plant_pair_periods": 1
+            },
+            "same": 0.649497887584976,
+            "swapped": 1.2985688085964744,
+            "gain": 0.6490709210114984,
+            "percent": 49.98356010976657
+          },
+          {
+            "study_id": "38_Maurer",
+            "component": "C11",
+            "support": {
+              "quartets": 322,
+              "studies": 1,
+              "plant_species": 49,
+              "plant_genera": 38,
+              "plant_pairs": 202,
+              "study_years": 1,
+              "study_year_site_pairs": 26,
+              "study_year_month_site_pairs": 30,
+              "plant_pair_periods": 209
+            },
+            "same": 0.6398238991314987,
+            "swapped": 0.8784537724215463,
+            "gain": 0.2386298732900476,
+            "percent": 27.164761627950018
+          },
+          {
+            "study_id": "43_Knight",
+            "component": "C17",
+            "support": {
+              "quartets": 13,
+              "studies": 1,
+              "plant_species": 5,
+              "plant_genera": 4,
+              "plant_pairs": 9,
+              "study_years": 1,
+              "study_year_site_pairs": 3,
+              "study_year_month_site_pairs": 3,
+              "plant_pair_periods": 9
+            },
+            "same": 0.26984463677987286,
+            "swapped": 0.26031913990510547,
+            "gain": -0.009525496874767392,
+            "percent": -3.659161165882668
+          },
+          {
+            "study_id": "47_Benadi",
+            "component": "C18",
+            "support": {
+              "quartets": 101,
+              "studies": 1,
+              "plant_species": 23,
+              "plant_genera": 23,
+              "plant_pairs": 72,
+              "study_years": 1,
+              "study_year_site_pairs": 14,
+              "study_year_month_site_pairs": 20,
+              "plant_pair_periods": 79
+            },
+            "same": 0.4435916430358926,
+            "swapped": 0.6904545037397206,
+            "gain": 0.246862860703828,
+            "percent": 35.75367520477315
+          },
+          {
+            "study_id": "4_Marini",
+            "component": "C21",
+            "support": {
+              "quartets": 868,
+              "studies": 1,
+              "plant_species": 56,
+              "plant_genera": 49,
+              "plant_pairs": 348,
+              "study_years": 1,
+              "study_year_site_pairs": 110,
+              "study_year_month_site_pairs": 159,
+              "plant_pair_periods": 389
+            },
+            "same": 0.7086656019797535,
+            "swapped": 0.8708173432997095,
+            "gain": 0.16215174131995602,
+            "percent": 18.620637561664665
+          },
+          {
+            "study_id": "6_Marini",
+            "component": "C21",
+            "support": {
+              "quartets": 2403,
+              "studies": 1,
+              "plant_species": 43,
+              "plant_genera": 36,
+              "plant_pairs": 301,
+              "study_years": 1,
+              "study_year_site_pairs": 632,
+              "study_year_month_site_pairs": 749,
+              "plant_pair_periods": 380
+            },
+            "same": 0.6410265265247126,
+            "swapped": 0.7642688983334308,
+            "gain": 0.12324237180871822,
+            "percent": 16.125524939908093
+          },
+          {
+            "study_id": "7_Scheper",
+            "component": "C25",
+            "support": {
+              "quartets": 39,
+              "studies": 1,
+              "plant_species": 22,
+              "plant_genera": 20,
+              "plant_pairs": 32,
+              "study_years": 1,
+              "study_year_site_pairs": 23,
+              "study_year_month_site_pairs": 23,
+              "plant_pair_periods": 32
+            },
+            "same": 0.5699620045662777,
+            "swapped": 0.793157047389732,
+            "gain": 0.22319504282345437,
+            "percent": 28.140081911644852
+          }
+        ]
+      }
+    },
+    "discovery_annual": {
+      "flow": {
+        "input_visits": 44885,
+        "binary_links": 4612,
+        "input_site_networks": 195,
+        "eligible_site_networks": 126,
+        "site_pairs": 585,
+        "site_pairs_with_two_shared_plants": 482,
+        "candidate_quartets": 3575,
+        "excluded_empty_after_turnover": 2365,
+        "eligible_quartets": 1210,
+        "eligible_with_shared_bees_removed": 864,
+        "eligible_with_identical_plant_sets_at_either_site": 60
+      },
+      "all_plants": {
+        "monthly": false,
+        "support": {
+          "quartets": 1210,
+          "studies": 13,
+          "plant_species": 167,
+          "plant_genera": 112,
+          "plant_pairs": 586,
+          "study_years": 16,
+          "study_year_site_pairs": 340,
+          "study_year_month_site_pairs": null,
+          "plant_pair_periods": 622,
+          "groups": 10
+        },
+        "estimate": {
+          "same": 0.6436408768793138,
+          "swapped": 0.7633508428217447,
+          "gain": 0.11970996594243088,
+          "percent": 15.682168568769784
+        },
+        "component_bootstrap": {
+          "draws": 9999,
+          "seed": 20261129,
+          "valid_gain_draws": 9999,
+          "valid_percent_draws": 9999,
+          "gain_ci95": [
+            0.06717148503833284,
+            0.17564014399798508
+          ],
+          "percent_ci95": [
+            8.548954060137833,
+            23.143969897366368
+          ]
+        },
+        "tie_absolute_tolerance": 1e-12,
+        "study_directions": {
+          "positive": 12,
+          "negative": 1,
+          "tie": 0
+        },
+        "group_directions": {
+          "positive": 9,
+          "negative": 1,
+          "tie": 0
+        },
+        "leave_one_group": {
+          "total": 10,
+          "valid": 10,
+          "gain_range": [
+            0.1014258073028439,
+            0.13647081395860017
+          ]
+        },
+        "leave_one_plant_genus": {
+          "total": 112,
+          "valid": 112,
+          "gain_range": [
+            0.10035144730605394,
+            0.13376464910264796
+          ]
+        },
+        "study_records": [
+          {
+            "study_id": "10_Vanbergen",
+            "component": "C01",
+            "support": {
+              "quartets": 113,
+              "studies": 1,
+              "plant_species": 24,
+              "plant_genera": 21,
+              "plant_pairs": 72,
+              "study_years": 1,
+              "study_year_site_pairs": 32,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 72
+            },
+            "same": 0.6947617873938824,
+            "swapped": 0.8859403573684245,
+            "gain": 0.19117856997454208,
+            "percent": 21.579169340745942
+          },
+          {
+            "study_id": "11_Clough",
+            "component": "C02",
+            "support": {
+              "quartets": 3,
+              "studies": 1,
+              "plant_species": 5,
+              "plant_genera": 4,
+              "plant_pairs": 3,
+              "study_years": 1,
+              "study_year_site_pairs": 3,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 3
+            },
+            "same": 0.9874224742463108,
+            "swapped": 1.087680291375233,
+            "gain": 0.10025781712892223,
+            "percent": 9.217581482712996
+          },
+          {
+            "study_id": "14_Dupont",
+            "component": "C05",
+            "support": {
+              "quartets": 24,
+              "studies": 1,
+              "plant_species": 10,
+              "plant_genera": 8,
+              "plant_pairs": 22,
+              "study_years": 2,
+              "study_year_site_pairs": 2,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 24
+            },
+            "same": 1.1309909695929954,
+            "swapped": 1.0495707593413939,
+            "gain": -0.08142021025160151,
+            "percent": -7.757476999711075
+          },
+          {
+            "study_id": "15_Magrach",
+            "component": "C06",
+            "support": {
+              "quartets": 18,
+              "studies": 1,
+              "plant_species": 10,
+              "plant_genera": 10,
+              "plant_pairs": 16,
+              "study_years": 1,
+              "study_year_site_pairs": 6,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 16
+            },
+            "same": 0.725301285087234,
+            "swapped": 0.846356822999009,
+            "gain": 0.12105553791177504,
+            "percent": 14.303132511276129
+          },
+          {
+            "study_id": "18_Bartomeus",
+            "component": "C06",
+            "support": {
+              "quartets": 175,
+              "studies": 1,
+              "plant_species": 17,
+              "plant_genera": 11,
+              "plant_pairs": 41,
+              "study_years": 1,
+              "study_year_site_pairs": 77,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 41
+            },
+            "same": 0.5230223570273128,
+            "swapped": 0.6361773754111356,
+            "gain": 0.1131550183838228,
+            "percent": 17.786708983590515
+          },
+          {
+            "study_id": "1_Bartomeus",
+            "component": "C06",
+            "support": {
+              "quartets": 75,
+              "studies": 1,
+              "plant_species": 18,
+              "plant_genera": 15,
+              "plant_pairs": 41,
+              "study_years": 1,
+              "study_year_site_pairs": 24,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 41
+            },
+            "same": 0.5248738124159553,
+            "swapped": 0.5965735027345835,
+            "gain": 0.07169969031862822,
+            "percent": 12.018584464440675
+          },
+          {
+            "study_id": "20_Hoiss",
+            "component": "C09",
+            "support": {
+              "quartets": 216,
+              "studies": 1,
+              "plant_species": 26,
+              "plant_genera": 23,
+              "plant_pairs": 86,
+              "study_years": 1,
+              "study_year_site_pairs": 52,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 86
+            },
+            "same": 0.46108926543169293,
+            "swapped": 0.8002091350491667,
+            "gain": 0.33911986961747376,
+            "percent": 42.37890505919274
+          },
+          {
+            "study_id": "2_Petanidou",
+            "component": "C12",
+            "support": {
+              "quartets": 111,
+              "studies": 1,
+              "plant_species": 21,
+              "plant_genera": 20,
+              "plant_pairs": 82,
+              "study_years": 1,
+              "study_year_site_pairs": 11,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 82
+            },
+            "same": 0.5587307164312363,
+            "swapped": 0.7126607774670837,
+            "gain": 0.1539300610358474,
+            "percent": 21.599345144676086
+          },
+          {
+            "study_id": "48_Lara-Romero",
+            "component": "C19",
+            "support": {
+              "quartets": 40,
+              "studies": 1,
+              "plant_species": 8,
+              "plant_genera": 8,
+              "plant_pairs": 23,
+              "study_years": 1,
+              "study_year_site_pairs": 5,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 23
+            },
+            "same": 0.6057253732907055,
+            "swapped": 0.6616220068113364,
+            "gain": 0.0558966335206309,
+            "percent": 8.448424167452156
+          },
+          {
+            "study_id": "50_Hervias-Parejo",
+            "component": "C20",
+            "support": {
+              "quartets": 31,
+              "studies": 1,
+              "plant_species": 18,
+              "plant_genera": 17,
+              "plant_pairs": 28,
+              "study_years": 1,
+              "study_year_site_pairs": 15,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 28
+            },
+            "same": 0.7208677792768056,
+            "swapped": 0.9256782790568969,
+            "gain": 0.20481049978009136,
+            "percent": 22.1254516189747
+          },
+          {
+            "study_id": "51_Petanidou",
+            "component": "C12",
+            "support": {
+              "quartets": 133,
+              "studies": 1,
+              "plant_species": 24,
+              "plant_genera": 23,
+              "plant_pairs": 107,
+              "study_years": 3,
+              "study_year_site_pairs": 7,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 123
+            },
+            "same": 0.6700667744357823,
+            "swapped": 0.7598088491266249,
+            "gain": 0.08974207469084261,
+            "percent": 11.811138392767885
+          },
+          {
+            "study_id": "54_Lazaro",
+            "component": "C24",
+            "support": {
+              "quartets": 267,
+              "studies": 1,
+              "plant_species": 26,
+              "plant_genera": 24,
+              "plant_pairs": 79,
+              "study_years": 1,
+              "study_year_site_pairs": 105,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 79
+            },
+            "same": 0.6696462198279561,
+            "swapped": 0.8273485542523752,
+            "gain": 0.15770233442441906,
+            "percent": 19.0611724180657
+          },
+          {
+            "study_id": "8_Biella",
+            "component": "C26",
+            "support": {
+              "quartets": 4,
+              "studies": 1,
+              "plant_species": 5,
+              "plant_genera": 5,
+              "plant_pairs": 4,
+              "study_years": 1,
+              "study_year_site_pairs": 1,
+              "study_year_month_site_pairs": null,
+              "plant_pair_periods": 4
+            },
+            "same": 0.09483258497321051,
+            "swapped": 0.13393424568941933,
+            "gain": 0.039101660716208825,
+            "percent": 29.194669753755004
+          }
+        ]
+      }
+    }
+  }
+}

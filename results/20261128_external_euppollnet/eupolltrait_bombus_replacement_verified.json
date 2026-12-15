@@ -1,0 +1,2613 @@
+{
+  "receipt": {
+    "head_sha": "954ed79d7c047dffd017516934d8c8ddafaf0760",
+    "run_id": 46239681490,
+    "job_id": 141273425946,
+    "artifact_id": 15301527428,
+    "artifact_zip_sha256": "d2f42111d4de4a2c0a03978ce3036dab4b6894693c6cbeae1f939285463490d4",
+    "artifact_member": "bombus_replacement.json",
+    "artifact_member_sha256": "58a34da582d608fa8a347ef7f96d9f20a9bd44de1b9a9373db467885823b7162",
+    "artifact_matches_complete_job_result": true,
+    "numerical_tolerance": 1e-12,
+    "local_and_independent_max_absolute_difference": 3.3306690738754696e-16,
+    "reproduction": "The full local analysis matches the downloaded hosted aggregate. Independent reconstructions checked the all-visitor gap, non-Bombus decomposition and ratio, rarefied nearest size distances and threshold probabilities, background and shared-flora contrasts and their available group intervals across the three cohorts."
+  },
+  "result": {
+    "source_pins": {
+      "bee_traits": {
+        "archive_sha256": "b6e6b2c0b9f4c348e11185382d3f604610d1aad4181b0088b18a146f6180f782",
+        "dwc_taxon_core_bees_hoverflies.csv": {
+          "sha256": "17e487ecfe775858b786ca0e4e0e60529d5b7adfc670d18bde00d8f2ee193a2c",
+          "encoding": "utf-8-sig"
+        },
+        "dwc_mof_bees_hoverflies.csv": {
+          "sha256": "4c8f13913775483d458ed5e4f7946e6518873ed3b455a209b775bfa9c1cc310d",
+          "encoding": "cp1252"
+        },
+        "trait_metadata.csv": {
+          "sha256": "fae52c364472e36958e49864d509fb3e8c7828aee8b795ae6a4c7ce470292378",
+          "encoding": "utf-8-sig"
+        }
+      },
+      "flowers": {
+        "AngSplist_Symmetry20230625_Updated.rdata": {
+          "md5": "548c12e053d348696f4481d7d2c7104f",
+          "sha256": "c381206d3f99825fc766e66425a123cea055682432e448358727ecf831d5c45b"
+        },
+        "README.txt": {
+          "md5": "e3cea11344201ef4d385be0c6ecb8b75",
+          "sha256": "33f58031d1d6fab535e2e3cf13502d87fbe4d2c4d956ef8c27589307caad8baa"
+        }
+      },
+      "network": {
+        "Interaction_data.csv.gz": {
+          "sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+          "expected_sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+          "bytes": 2374060,
+          "git_blob": "6e639d4af81feee76eefa6804622f8b901c39feb"
+        },
+        "Metadata.csv": {
+          "sha256": "adb396f31e7e7e3257425872b92d56c1051ca05849c6228a39675a71364d4833",
+          "expected_sha256": null,
+          "bytes": 28483,
+          "git_blob": "f9708e2f2b142ab2437a8be9d16e33aaefdef0ed"
+        }
+      }
+    },
+    "bootstrap": {
+      "seed": 20261129,
+      "draws": 9999
+    },
+    "size_match_factor": 1.2,
+    "validation": {
+      "all_discordant": {
+        "plant_site_pairs": 6986,
+        "plants": 242,
+        "study_year_site_pairs": 4678,
+        "studies": 27,
+        "groups": 14,
+        "metrics": {
+          "all_gap": {
+            "estimate": 0.6366182248352941,
+            "ci95": [
+              0.5118321909400848,
+              0.7367325862491677
+            ],
+            "positive_studies": 27,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.573419170639647,
+              0.6561443494095501
+            ]
+          }
+        }
+      },
+      "excluded_bombus_only_at_recorded_site": 1703,
+      "primary": {
+        "plant_site_pairs": 5283,
+        "plants": 200,
+        "study_year_site_pairs": 3770,
+        "studies": 24,
+        "groups": 14,
+        "metrics": {
+          "all_gap": {
+            "estimate": 0.45456942775092085,
+            "ci95": [
+              0.3632553792084058,
+              0.543795165465574
+            ],
+            "positive_studies": 24,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.4122249880977395,
+              0.47325531403906274
+            ]
+          },
+          "mechanical": {
+            "estimate": 0.3788350248199069,
+            "ci95": [
+              0.3215786515068883,
+              0.4285671996106783
+            ],
+            "positive_studies": 24,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.35591184155544575,
+              0.38710165371321476
+            ]
+          },
+          "offset": {
+            "estimate": -0.07573440293101395,
+            "ci95": [
+              -0.1546618604537418,
+              -0.012407910788874155
+            ],
+            "positive_studies": 9,
+            "negative_studies": 15,
+            "delete_group_range": [
+              -0.08659699840996365,
+              -0.047088267837969766
+            ]
+          },
+          "distance_p": {
+            "estimate": 0.8561031359528638,
+            "ci95": [
+              0.7290338991278144,
+              0.9732544052683669
+            ],
+            "positive_studies": 24,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.8095055724729278,
+              0.8786245058154175
+            ]
+          },
+          "distance_n": {
+            "estimate": 0.9436706647025619,
+            "ci95": [
+              0.8059854433012446,
+              1.0751956887992302
+            ],
+            "positive_studies": 24,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.8830274476763377,
+              0.9739608700672051
+            ]
+          },
+          "distance_gain": {
+            "estimate": -0.08756752874969805,
+            "ci95": [
+              -0.16256283360990265,
+              -0.031188467650966122
+            ],
+            "positive_studies": 7,
+            "negative_studies": 17,
+            "delete_group_range": [
+              -0.09682028702932334,
+              -0.059435877387901
+            ]
+          },
+          "close_p": {
+            "estimate": 0.050230762587132244,
+            "ci95": [
+              0.02808750574056843,
+              0.07659003620877713
+            ],
+            "positive_studies": 16,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.04214651937140906,
+              0.05479719554959881
+            ]
+          },
+          "close_n": {
+            "estimate": 0.08422538825308491,
+            "ci95": [
+              0.03537315948194002,
+              0.14917200662672467
+            ],
+            "positive_studies": 17,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.06614823122061034,
+              0.09979538158804227
+            ]
+          },
+          "close_gain": {
+            "estimate": 0.033994625665952655,
+            "ci95": [
+              -0.011809371788832942,
+              0.09971704765189199
+            ],
+            "positive_studies": 8,
+            "negative_studies": 10,
+            "delete_group_range": [
+              0.013733522434037557,
+              0.04676000351322734
+            ]
+          }
+        },
+        "offset_over_mechanical": {
+          "estimate": -0.19991394134430174,
+          "ci95": [
+            -0.42619276144503804,
+            -0.03387975716496626
+          ],
+          "positive_denominator_draws": 9999
+        }
+      },
+      "minimum_richness_one": 3211,
+      "two_other_bees_each": {
+        "plant_site_pairs": 2072,
+        "plants": 118,
+        "study_year_site_pairs": 1739,
+        "studies": 20,
+        "groups": 12,
+        "metrics": {
+          "all_gap": {
+            "estimate": 0.3436574109974539,
+            "ci95": [
+              0.2656200423581001,
+              0.390074320758374
+            ],
+            "positive_studies": 20,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.3259424915731015,
+              0.3615818698040206
+            ]
+          },
+          "mechanical": {
+            "estimate": 0.3246358609481594,
+            "ci95": [
+              0.2900232476203033,
+              0.35759448843636593
+            ],
+            "positive_studies": 20,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.3161368186953479,
+              0.3329284246678359
+            ]
+          },
+          "offset": {
+            "estimate": -0.019021550049294515,
+            "ci95": [
+              -0.06612328510304841,
+              0.063153405201549
+            ],
+            "positive_studies": 10,
+            "negative_studies": 10,
+            "delete_group_range": [
+              -0.04230567741252891,
+              -0.0053392182530884935
+            ]
+          },
+          "distance_p": {
+            "estimate": 0.8074950766504934,
+            "ci95": [
+              0.6939503488526979,
+              0.9178395000596911
+            ],
+            "positive_studies": 20,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.7721795840593055,
+              0.8381351851384596
+            ]
+          },
+          "distance_n": {
+            "estimate": 0.8726176566619885,
+            "ci95": [
+              0.7580397277297728,
+              0.9805522140079452
+            ],
+            "positive_studies": 20,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.8421240643706983,
+              0.901786420510612
+            ]
+          },
+          "distance_gain": {
+            "estimate": -0.06512258001149493,
+            "ci95": [
+              -0.1072648299459906,
+              -0.0329666611513258
+            ],
+            "positive_studies": 6,
+            "negative_studies": 13,
+            "delete_group_range": [
+              -0.07051145218841466,
+              -0.050438568186589657
+            ]
+          },
+          "close_p": {
+            "estimate": 0.07619575243291761,
+            "ci95": [
+              0.04620056355875683,
+              0.11373876859956232
+            ],
+            "positive_studies": 15,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.06663370298943606,
+              0.08614460112748802
+            ]
+          },
+          "close_n": {
+            "estimate": 0.056972230006845495,
+            "ci95": [
+              0.035176980024497394,
+              0.08982465097592987
+            ],
+            "positive_studies": 14,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.04949531888165236,
+              0.0653181320726194
+            ]
+          },
+          "close_gain": {
+            "estimate": -0.01922352242607211,
+            "ci95": [
+              -0.04401832878667234,
+              0.007622940963672913
+            ],
+            "positive_studies": 6,
+            "negative_studies": 8,
+            "delete_group_range": [
+              -0.024922263307040737,
+              -0.007387382537008469
+            ]
+          }
+        },
+        "offset_over_mechanical": {
+          "estimate": -0.0585934960904767,
+          "ci95": [
+            -0.20999663149102427,
+            0.1856245788829284
+          ],
+          "positive_denominator_draws": 9999
+        }
+      },
+      "equal_non_bombus_richness": {
+        "plant_site_pairs": 1344,
+        "plants": 157,
+        "study_year_site_pairs": 1200,
+        "studies": 22,
+        "groups": 13,
+        "metrics": {
+          "all_gap": {
+            "estimate": 0.49968765765078743,
+            "ci95": [
+              0.38979390213547865,
+              0.5933593516490272
+            ],
+            "positive_studies": 22,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.4510318900833845,
+              0.5204614068502277
+            ]
+          },
+          "mechanical": {
+            "estimate": 0.44785436716301275,
+            "ci95": [
+              0.38315042041335956,
+              0.5163557879662398
+            ],
+            "positive_studies": 22,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.426553337892172,
+              0.459585409794967
+            ]
+          },
+          "offset": {
+            "estimate": -0.05183329048777462,
+            "ci95": [
+              -0.1456979753841896,
+              0.07468179064055754
+            ],
+            "positive_studies": 8,
+            "negative_studies": 14,
+            "delete_group_range": [
+              -0.08924840093936089,
+              -0.01620201549437716
+            ]
+          }
+        },
+        "offset_over_mechanical": {
+          "estimate": -0.11573693211058501,
+          "ci95": [
+            -0.3431944777640716,
+            0.15144804356577757
+          ],
+          "positive_denominator_draws": 9999
+        }
+      },
+      "strict_bilateral": {
+        "plant_site_pairs": 2282,
+        "plants": 59,
+        "study_year_site_pairs": 1983,
+        "studies": 19,
+        "groups": 11,
+        "metrics": {
+          "all_gap": {
+            "estimate": 0.35039533348915625,
+            "ci95": [
+              0.27421653714594224,
+              0.40873749074825927
+            ],
+            "positive_studies": 19,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.3220584724223415,
+              0.36410037893527913
+            ]
+          },
+          "mechanical": {
+            "estimate": 0.34211128012994746,
+            "ci95": [
+              0.2768810773797101,
+              0.4109325240944816
+            ],
+            "positive_studies": 19,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.3194710159056175,
+              0.3531213209900445
+            ]
+          },
+          "offset": {
+            "estimate": -0.008284053359208794,
+            "ci95": [
+              -0.05917636641930414,
+              0.0740960596312637
+            ],
+            "positive_studies": 7,
+            "negative_studies": 12,
+            "delete_group_range": [
+              -0.03592127936139258,
+              0.0018369526896857464
+            ]
+          }
+        },
+        "offset_over_mechanical": {
+          "estimate": -0.024214499317479918,
+          "ci95": [
+            -0.18424229979877457,
+            0.19468698891497432
+          ],
+          "positive_denominator_draws": 9999
+        }
+      },
+      "strict_radial": {
+        "plant_site_pairs": 946,
+        "plants": 57,
+        "study_year_site_pairs": 845,
+        "studies": 18,
+        "groups": 12,
+        "metrics": {
+          "all_gap": {
+            "estimate": 0.5549952613160667,
+            "ci95": [
+              0.435627701352362,
+              0.6486836271687698
+            ],
+            "positive_studies": 18,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.5084006571670654,
+              0.5818938867372471
+            ]
+          },
+          "mechanical": {
+            "estimate": 0.4136182809268997,
+            "ci95": [
+              0.3473883552761454,
+              0.46207938191533393
+            ],
+            "positive_studies": 18,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.3962045315869074,
+              0.4260956814583659
+            ]
+          },
+          "offset": {
+            "estimate": -0.14137698038916696,
+            "ci95": [
+              -0.25132150140521203,
+              -0.01795966216532759
+            ],
+            "positive_studies": 5,
+            "negative_studies": 12,
+            "delete_group_range": [
+              -0.17813120352084036,
+              -0.11219612558015792
+            ]
+          }
+        },
+        "offset_over_mechanical": {
+          "estimate": -0.341805444557111,
+          "ci95": [
+            -0.6707178372488729,
+            -0.04058312113996227
+          ],
+          "positive_denominator_draws": 9999
+        }
+      },
+      "background": {
+        "all": {
+          "plant_site_pairs": 4641,
+          "plants": 185,
+          "study_year_site_pairs": 3230,
+          "studies": 16,
+          "groups": 10,
+          "metrics": {
+            "offset": {
+              "estimate": -0.06645946123325189,
+              "ci95": [
+                -0.11367092519120021,
+                -0.014322681102011306
+              ],
+              "positive_studies": 5,
+              "negative_studies": 11,
+              "delete_group_range": [
+                -0.0772308648061278,
+                -0.03353232430340573
+              ]
+            },
+            "background_difference": {
+              "estimate": -0.011643438965995092,
+              "ci95": [
+                -0.0314832241434302,
+                0.0074625610621576665
+              ],
+              "positive_studies": 7,
+              "negative_studies": 9,
+              "delete_group_range": [
+                -0.017260827306324743,
+                -0.0060107156086478064
+              ]
+            },
+            "adjusted_offset": {
+              "estimate": -0.054816022267256785,
+              "ci95": [
+                -0.10597219406813471,
+                0.010054817199298021
+              ],
+              "positive_studies": 6,
+              "negative_studies": 10,
+              "delete_group_range": [
+                -0.07122014919747997,
+                -0.021827022232976848
+              ]
+            }
+          }
+        },
+        "bombus_on_other_flowers_at_both": {
+          "plant_site_pairs": 3933,
+          "plants": 178,
+          "study_year_site_pairs": 2674,
+          "studies": 16,
+          "groups": 10,
+          "metrics": {
+            "offset": {
+              "estimate": -0.10117970138194941,
+              "ci95": [
+                -0.156686262541711,
+                -0.043442457059199205
+              ],
+              "positive_studies": 4,
+              "negative_studies": 12,
+              "delete_group_range": [
+                -0.11009645124228577,
+                -0.07982597783500243
+              ]
+            },
+            "background_difference": {
+              "estimate": -0.0260747944538318,
+              "ci95": [
+                -0.051771433504075884,
+                -0.01014712794461408
+              ],
+              "positive_studies": 6,
+              "negative_studies": 10,
+              "delete_group_range": [
+                -0.03181272606036185,
+                -0.01971230254597479
+              ]
+            },
+            "adjusted_offset": {
+              "estimate": -0.07510490692811761,
+              "ci95": [
+                -0.12257693381581161,
+                -0.01596798693922111
+              ],
+              "positive_studies": 5,
+              "negative_studies": 11,
+              "delete_group_range": [
+                -0.08535480913852454,
+                -0.048878868447457945
+              ]
+            }
+          }
+        },
+        "bombus_on_other_flowers_at_recorded_site_only": {
+          "plant_site_pairs": 407,
+          "plants": 50,
+          "study_year_site_pairs": 317,
+          "studies": 7,
+          "groups": 6,
+          "metrics": {
+            "offset": {
+              "estimate": -0.010471312246888123,
+              "ci95": [
+                -0.13413179585584337,
+                0.18892781542887685
+              ],
+              "positive_studies": 2,
+              "negative_studies": 5,
+              "delete_group_range": [
+                -0.09703550397747696,
+                0.02158919595902219
+              ]
+            },
+            "background_difference": {
+              "estimate": -0.07672780643202536,
+              "ci95": [
+                -0.148237244881765,
+                -0.02483572934814769
+              ],
+              "positive_studies": 2,
+              "negative_studies": 5,
+              "delete_group_range": [
+                -0.10075796431260531,
+                -0.05114344077422839
+              ]
+            },
+            "adjusted_offset": {
+              "estimate": 0.06625649418513725,
+              "ci95": [
+                -0.09548062290288739,
+                0.32898813865466026
+              ],
+              "positive_studies": 4,
+              "negative_studies": 3,
+              "delete_group_range": [
+                -0.045892063203248595,
+                0.10838621704448718
+              ]
+            }
+          }
+        },
+        "two_other_bees_each": {
+          "plant_site_pairs": 1982,
+          "plants": 114,
+          "study_year_site_pairs": 1654,
+          "studies": 16,
+          "groups": 10,
+          "metrics": {
+            "offset": {
+              "estimate": -0.051944797485672545,
+              "ci95": [
+                -0.08642385300534401,
+                -0.004428922639861934
+              ],
+              "positive_studies": 7,
+              "negative_studies": 9,
+              "delete_group_range": [
+                -0.0632997771883525,
+                -0.042131561552852796
+              ]
+            },
+            "background_difference": {
+              "estimate": -0.019264535601347083,
+              "ci95": [
+                -0.051924078627538395,
+                0.012403637563714664
+              ],
+              "positive_studies": 5,
+              "negative_studies": 11,
+              "delete_group_range": [
+                -0.02984748319257365,
+                -0.008449430568136615
+              ]
+            },
+            "adjusted_offset": {
+              "estimate": -0.03268026188432546,
+              "ci95": [
+                -0.0645347916214903,
+                0.0083126034491524
+              ],
+              "positive_studies": 7,
+              "negative_studies": 9,
+              "delete_group_range": [
+                -0.039634670923542566,
+                -0.018096337103783822
+              ]
+            }
+          }
+        }
+      },
+      "shared": {
+        "all": {
+          "plant_site_pairs": 2179,
+          "plants": 151,
+          "study_year_site_pairs": 1239,
+          "studies": 16,
+          "groups": 10,
+          "metrics": {
+            "offset": {
+              "estimate": -0.06142827966515053,
+              "ci95": [
+                -0.082441760647862,
+                -0.0278790111111787
+              ],
+              "positive_studies": 5,
+              "negative_studies": 11,
+              "delete_group_range": [
+                -0.06791697320612376,
+                -0.05397088924770277
+              ]
+            },
+            "background_difference": {
+              "estimate": -0.02214440488492772,
+              "ci95": [
+                -0.04477622957008207,
+                0.0032793173064295566
+              ],
+              "positive_studies": 6,
+              "negative_studies": 10,
+              "delete_group_range": [
+                -0.033937345491646856,
+                -0.015510076251005677
+              ]
+            },
+            "adjusted_offset": {
+              "estimate": -0.0392838747802228,
+              "ci95": [
+                -0.07501882047013843,
+                0.005032934720133899
+              ],
+              "positive_studies": 7,
+              "negative_studies": 9,
+              "delete_group_range": [
+                -0.0473784690424951,
+                -0.021586781385439516
+              ]
+            }
+          }
+        },
+        "bombus_on_other_flowers_at_both": {
+          "plant_site_pairs": 1543,
+          "plants": 144,
+          "study_year_site_pairs": 837,
+          "studies": 16,
+          "groups": 10,
+          "metrics": {
+            "offset": {
+              "estimate": -0.10013221757604665,
+              "ci95": [
+                -0.1476693751638952,
+                -0.04553339595880644
+              ],
+              "positive_studies": 3,
+              "negative_studies": 13,
+              "delete_group_range": [
+                -0.109201173644413,
+                -0.07634522197880357
+              ]
+            },
+            "background_difference": {
+              "estimate": -0.02226388943752455,
+              "ci95": [
+                -0.03698401645418126,
+                -0.011505762914625529
+              ],
+              "positive_studies": 5,
+              "negative_studies": 11,
+              "delete_group_range": [
+                -0.0263523206246922,
+                -0.018528537952538386
+              ]
+            },
+            "adjusted_offset": {
+              "estimate": -0.07786832813852212,
+              "ci95": [
+                -0.12748104634698307,
+                -0.01948724244024833
+              ],
+              "positive_studies": 5,
+              "negative_studies": 11,
+              "delete_group_range": [
+                -0.08541415345864646,
+                -0.049992901354111385
+              ]
+            }
+          }
+        },
+        "bombus_on_other_flowers_at_recorded_site_only": {
+          "plant_site_pairs": 289,
+          "plants": 48,
+          "study_year_site_pairs": 131,
+          "studies": 10,
+          "groups": 8,
+          "metrics": {
+            "offset": {
+              "estimate": -0.09814940871873104,
+              "ci95": [
+                -0.40212418283521784,
+                0.2533078999215174
+              ],
+              "positive_studies": 4,
+              "negative_studies": 6,
+              "delete_group_range": [
+                -0.1791432312398608,
+                0.07644763818693856
+              ]
+            },
+            "background_difference": {
+              "estimate": -0.04097475048951912,
+              "ci95": [
+                -0.09154470141646479,
+                0.026818573397935554
+              ],
+              "positive_studies": 3,
+              "negative_studies": 7,
+              "delete_group_range": [
+                -0.06141515763631406,
+                -0.025464246921218382
+              ]
+            },
+            "adjusted_offset": {
+              "estimate": -0.05717465822921192,
+              "ci95": [
+                -0.3314551125457824,
+                0.23441001335695397
+              ],
+              "positive_studies": 6,
+              "negative_studies": 4,
+              "delete_group_range": [
+                -0.1226376496009182,
+                0.10191188510815692
+              ]
+            }
+          }
+        },
+        "two_other_bees_each": {
+          "plant_site_pairs": 1066,
+          "plants": 93,
+          "study_year_site_pairs": 800,
+          "studies": 16,
+          "groups": 10,
+          "metrics": {
+            "offset": {
+              "estimate": -0.08636385921741459,
+              "ci95": [
+                -0.12211496655183038,
+                -0.02542752981874973
+              ],
+              "positive_studies": 5,
+              "negative_studies": 11,
+              "delete_group_range": [
+                -0.0978186238312202,
+                -0.07111864503056507
+              ]
+            },
+            "background_difference": {
+              "estimate": -0.003970316105665779,
+              "ci95": [
+                -0.034200369861259426,
+                0.03479645440814822
+              ],
+              "positive_studies": 5,
+              "negative_studies": 11,
+              "delete_group_range": [
+                -0.023883560353725887,
+                0.005353757505911281
+              ]
+            },
+            "adjusted_offset": {
+              "estimate": -0.0823935431117488,
+              "ci95": [
+                -0.13546608854119507,
+                -0.0052294458409329475
+              ],
+              "positive_studies": 5,
+              "negative_studies": 11,
+              "delete_group_range": [
+                -0.09877989201762673,
+                -0.05461631701368827
+              ]
+            }
+          }
+        }
+      }
+    },
+    "validation_same_month": {
+      "all_discordant": {
+        "plant_site_pairs": 1269,
+        "plants": 86,
+        "study_year_site_pairs": 731,
+        "studies": 10,
+        "groups": 6,
+        "metrics": {
+          "all_gap": {
+            "estimate": 0.6091346970032887,
+            "ci95": [
+              0.40308264025063234,
+              0.7747637100312399
+            ],
+            "positive_studies": 10,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.5369019130999723,
+              0.6670196651909284
+            ]
+          }
+        }
+      },
+      "excluded_bombus_only_at_recorded_site": 237,
+      "primary": {
+        "plant_site_pairs": 1032,
+        "plants": 75,
+        "study_year_site_pairs": 669,
+        "studies": 10,
+        "groups": 6,
+        "metrics": {
+          "all_gap": {
+            "estimate": 0.47444937294752326,
+            "ci95": [
+              0.2737616714147489,
+              0.6437418140188168
+            ],
+            "positive_studies": 10,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.369300396438139,
+              0.5378102546809085
+            ]
+          },
+          "mechanical": {
+            "estimate": 0.41941516705091575,
+            "ci95": [
+              0.3026259420542095,
+              0.5048872406335198
+            ],
+            "positive_studies": 10,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.36189309811738635,
+              0.44862283298052447
+            ]
+          },
+          "offset": {
+            "estimate": -0.055034205896607666,
+            "ci95": [
+              -0.14292623089852852,
+              0.05976078673705249
+            ],
+            "positive_studies": 5,
+            "negative_studies": 5,
+            "delete_group_range": [
+              -0.10478752812486783,
+              -0.0074072983207526255
+            ]
+          },
+          "distance_p": {
+            "estimate": 0.9814506395958071,
+            "ci95": [
+              0.7831739554134183,
+              1.143045594521583
+            ],
+            "positive_studies": 10,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.8918134096735291,
+              1.031838619489044
+            ]
+          },
+          "distance_n": {
+            "estimate": 1.0405419528932869,
+            "ci95": [
+              0.7381537408574029,
+              1.291838203940184
+            ],
+            "positive_studies": 10,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.9065531314859918,
+              1.1468233355925281
+            ]
+          },
+          "distance_gain": {
+            "estimate": -0.05909131329747984,
+            "ci95": [
+              -0.15003932929101624,
+              0.06541175884118988
+            ],
+            "positive_studies": 5,
+            "negative_studies": 5,
+            "delete_group_range": [
+              -0.11498471610348421,
+              -0.014739721812462636
+            ]
+          },
+          "close_p": {
+            "estimate": 0.05644855091159271,
+            "ci95": [
+              0.02064160825148773,
+              0.1221638655462185
+            ],
+            "positive_studies": 8,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.040498389901769676,
+              0.07270427908005307
+            ]
+          },
+          "close_n": {
+            "estimate": 0.025577460296984288,
+            "ci95": [
+              0.005655832958464537,
+              0.0646943082788671
+            ],
+            "positive_studies": 6,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.01360458551516773,
+              0.03653922899569184
+            ]
+          },
+          "close_gain": {
+            "estimate": -0.03087109061460842,
+            "ci95": [
+              -0.07664772236054916,
+              -0.0017373186847838569
+            ],
+            "positive_studies": 3,
+            "negative_studies": 5,
+            "delete_group_range": [
+              -0.04290858183551198,
+              -0.015782693275490835
+            ]
+          }
+        },
+        "offset_over_mechanical": {
+          "estimate": -0.13121653726443966,
+          "ci95": [
+            -0.2875844866156717,
+            0.1852635147404008
+          ],
+          "positive_denominator_draws": 9999
+        }
+      },
+      "minimum_richness_one": 496,
+      "two_other_bees_each": {
+        "plant_site_pairs": 536,
+        "plants": 37,
+        "study_year_site_pairs": 442,
+        "studies": 6,
+        "groups": 5,
+        "metrics": {
+          "all_gap": {
+            "estimate": 0.4132597935506572,
+            "ci95": [
+              0.32755613619400964,
+              0.4961716992325422
+            ],
+            "positive_studies": 6,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.3794471125555337,
+              0.4468933377709467
+            ]
+          },
+          "mechanical": {
+            "estimate": 0.28084286942902487,
+            "ci95": [
+              0.2400336722677244,
+              0.31809695507345764
+            ],
+            "positive_studies": 6,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.2665835614520316,
+              0.2978088745743249
+            ]
+          },
+          "offset": {
+            "estimate": -0.13241692412163233,
+            "ci95": [
+              -0.18020136787682856,
+              -0.08649843322285464
+            ],
+            "positive_studies": 0,
+            "negative_studies": 6,
+            "delete_group_range": [
+              -0.14908446319662183,
+              -0.11286355110350214
+            ]
+          },
+          "distance_p": {
+            "estimate": 0.777796642104522,
+            "ci95": [
+              0.5878871699411348,
+              1.017735637789073
+            ],
+            "positive_studies": 6,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.6967032361769782,
+              0.8457392909920358
+            ]
+          },
+          "distance_n": {
+            "estimate": 0.9149851065726319,
+            "ci95": [
+              0.6501611463857658,
+              1.2007547361635926
+            ],
+            "positive_studies": 6,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.8241582952286628,
+              0.9968919942375608
+            ]
+          },
+          "distance_gain": {
+            "estimate": -0.13718846446810984,
+            "ci95": [
+              -0.21576462738812183,
+              -0.04598628942674575
+            ],
+            "positive_studies": 1,
+            "negative_studies": 5,
+            "delete_group_range": [
+              -0.1725336843998126,
+              -0.10633394296547874
+            ]
+          },
+          "close_p": {
+            "estimate": 0.08414707977207976,
+            "ci95": [
+              0.004444444444444444,
+              0.2
+            ],
+            "positive_studies": 4,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.03430982905982906,
+              0.10097649572649572
+            ]
+          },
+          "close_n": {
+            "estimate": 0.05173890075973409,
+            "ci95": [
+              0.006296296296296297,
+              0.13333333333333333
+            ],
+            "positive_studies": 4,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.01764223646723647,
+              0.06342592592592593
+            ]
+          },
+          "close_gain": {
+            "estimate": -0.03240817901234568,
+            "ci95": [
+              -0.06944521604938272,
+              0.0037037037037037043
+            ],
+            "positive_studies": 1,
+            "negative_studies": 3,
+            "delete_group_range": [
+              -0.04074166666666667,
+              -0.016667592592592595
+            ]
+          }
+        },
+        "offset_over_mechanical": {
+          "estimate": -0.47149825947458135,
+          "ci95": [
+            -0.5918267703010963,
+            -0.3698137495948004
+          ],
+          "positive_denominator_draws": 9999
+        }
+      },
+      "equal_non_bombus_richness": {
+        "plant_site_pairs": 231,
+        "plants": 48,
+        "study_year_site_pairs": 180,
+        "studies": 8,
+        "groups": 4,
+        "metrics": {
+          "all_gap": {
+            "estimate": 0.4260448996267374,
+            "ci95": [
+              0.32465882437171917,
+              0.5773087395079879
+            ],
+            "positive_studies": 8,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.38805981755392416,
+              0.48024479414311644
+            ]
+          },
+          "mechanical": {
+            "estimate": 0.5094796933517287,
+            "ci95": [
+              0.3635143385922793,
+              0.6398237025991771
+            ],
+            "positive_studies": 8,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.4048181861425192,
+              0.5661366924772783
+            ]
+          },
+          "offset": {
+            "estimate": 0.08343479372499121,
+            "ci95": [
+              -0.12895089325384243,
+              0.252221992945854
+            ],
+            "positive_studies": 5,
+            "negative_studies": 2,
+            "delete_group_range": [
+              -0.046945143993313766,
+              0.1449897916200836
+            ]
+          }
+        },
+        "offset_over_mechanical": {
+          "estimate": 0.16376470900360393,
+          "ci95": [
+            -0.28760708512447536,
+            0.3860937915004241
+          ],
+          "positive_denominator_draws": 9999
+        }
+      },
+      "strict_bilateral": {
+        "plant_site_pairs": 669,
+        "plants": 25,
+        "study_year_site_pairs": 525,
+        "studies": 9,
+        "groups": 6,
+        "metrics": {
+          "all_gap": {
+            "estimate": 0.40988147329744434,
+            "ci95": [
+              0.24793377162897945,
+              0.6055500437604597
+            ],
+            "positive_studies": 9,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.31025511806895295,
+              0.4691211662779274
+            ]
+          },
+          "mechanical": {
+            "estimate": 0.38670903991142164,
+            "ci95": [
+              0.2770094242808245,
+              0.5209831795762253
+            ],
+            "positive_studies": 9,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.33848919447225057,
+              0.42362166150210173
+            ]
+          },
+          "offset": {
+            "estimate": -0.02317243338602273,
+            "ci95": [
+              -0.1924112245333329,
+              0.1386556026068937
+            ],
+            "positive_studies": 3,
+            "negative_studies": 6,
+            "delete_group_range": [
+              -0.07556077963341214,
+              0.06261181136699485
+            ]
+          }
+        },
+        "offset_over_mechanical": {
+          "estimate": -0.05992214040646822,
+          "ci95": [
+            -0.5133364604580093,
+            0.32105318410275496
+          ],
+          "positive_denominator_draws": 9999
+        }
+      },
+      "strict_radial": {
+        "plant_site_pairs": 178,
+        "plants": 22,
+        "study_year_site_pairs": 158,
+        "studies": 8,
+        "groups": 5,
+        "metrics": {
+          "all_gap": {
+            "estimate": 0.46708399764252523,
+            "ci95": [
+              0.22674033302984314,
+              0.6865104647656641
+            ],
+            "positive_studies": 8,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.37300680026125527,
+              0.5840752526344614
+            ]
+          },
+          "mechanical": {
+            "estimate": 0.3876411194133452,
+            "ci95": [
+              0.2599292154908249,
+              0.4944774337695975
+            ],
+            "positive_studies": 8,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.34340408852073573,
+              0.44812456899440223
+            ]
+          },
+          "offset": {
+            "estimate": -0.07944287822917999,
+            "ci95": [
+              -0.3961241630078792,
+              0.2247551916421937
+            ],
+            "positive_studies": 4,
+            "negative_studies": 4,
+            "delete_group_range": [
+              -0.24067116411372566,
+              0.07511776873314696
+            ]
+          }
+        },
+        "offset_over_mechanical": {
+          "estimate": -0.20493924470502142,
+          "ci95": [
+            -1.41456578246536,
+            0.4840361524070643
+          ],
+          "positive_denominator_draws": 9999
+        }
+      },
+      "background": {
+        "all": {
+          "plant_site_pairs": 995,
+          "plants": 70,
+          "study_year_site_pairs": 653,
+          "studies": 9,
+          "groups": 6,
+          "metrics": {
+            "offset": {
+              "estimate": -0.10435431080883148,
+              "ci95": [
+                -0.2130095066550686,
+                -0.0036576629099000836
+              ],
+              "positive_studies": 3,
+              "negative_studies": 5,
+              "delete_group_range": [
+                -0.14424669157396888,
+                -0.05413344101572833
+              ]
+            },
+            "background_difference": {
+              "estimate": -0.007409101911206619,
+              "ci95": [
+                -0.0926013391308609,
+                0.06870442042215447
+              ],
+              "positive_studies": 3,
+              "negative_studies": 6,
+              "delete_group_range": [
+                -0.04728319398310649,
+                0.021350065137457554
+              ]
+            },
+            "adjusted_offset": {
+              "estimate": -0.09694520889762487,
+              "ci95": [
+                -0.27440474238484386,
+                0.0667521718942498
+              ],
+              "positive_studies": 3,
+              "negative_studies": 6,
+              "delete_group_range": [
+                -0.16559675671142643,
+                -0.0068502470326218335
+              ]
+            }
+          }
+        },
+        "bombus_on_other_flowers_at_both": {
+          "plant_site_pairs": 691,
+          "plants": 68,
+          "study_year_site_pairs": 433,
+          "studies": 9,
+          "groups": 6,
+          "metrics": {
+            "offset": {
+              "estimate": -0.10911778942722508,
+              "ci95": [
+                -0.21931571291140176,
+                -0.009858882749827482
+              ],
+              "positive_studies": 3,
+              "negative_studies": 5,
+              "delete_group_range": [
+                -0.15037116408333207,
+                -0.06245206716450707
+              ]
+            },
+            "background_difference": {
+              "estimate": -0.0018625533327683574,
+              "ci95": [
+                -0.08557309564393661,
+                0.07757269624145038
+              ],
+              "positive_studies": 4,
+              "negative_studies": 5,
+              "delete_group_range": [
+                -0.041259078694351796,
+                0.028481341881163892
+              ]
+            },
+            "adjusted_offset": {
+              "estimate": -0.1072552360944567,
+              "ci95": [
+                -0.282226292525592,
+                0.059253099935519436
+              ],
+              "positive_studies": 3,
+              "negative_studies": 6,
+              "delete_group_range": [
+                -0.17885250596449592,
+                -0.02119298847015525
+              ]
+            }
+          }
+        },
+        "bombus_on_other_flowers_at_recorded_site_only": {
+          "plant_site_pairs": 146,
+          "plants": 19,
+          "study_year_site_pairs": 129,
+          "studies": 4,
+          "groups": 3,
+          "metrics": {
+            "offset": {
+              "estimate": -0.0908618406786449,
+              "ci95": [
+                -0.13112836343400205,
+                0.0
+              ],
+              "positive_studies": 0,
+              "negative_studies": 3,
+              "delete_group_range": [
+                -0.12114912090485987,
+                -0.050595317923287746
+              ]
+            },
+            "background_difference": {
+              "estimate": 0.023849294704697818,
+              "ci95": [
+                -0.1202099355752085,
+                0.1637137667656846
+              ],
+              "positive_studies": 2,
+              "negative_studies": 2,
+              "delete_group_range": [
+                -0.02277219598229777,
+                0.07186903813133326
+              ]
+            },
+            "adjusted_offset": {
+              "estimate": -0.11471113538334271,
+              "ci95": [
+                -0.1637137667656846,
+                0.019019299728633015
+              ],
+              "positive_studies": 1,
+              "negative_studies": 3,
+              "delete_group_range": [
+                -0.15928794708733462,
+                -0.0723472335185258
+              ]
+            }
+          }
+        },
+        "two_other_bees_each": {
+          "plant_site_pairs": 525,
+          "plants": 35,
+          "study_year_site_pairs": 434,
+          "studies": 6,
+          "groups": 5,
+          "metrics": {
+            "offset": {
+              "estimate": -0.10912052584364934,
+              "ci95": [
+                -0.17904696808331155,
+                -0.05755841656706018
+              ],
+              "positive_studies": 0,
+              "negative_studies": 6,
+              "delete_group_range": [
+                -0.12330309325380207,
+                -0.08490787316992257
+              ]
+            },
+            "background_difference": {
+              "estimate": 0.03837993819791247,
+              "ci95": [
+                -0.013698060847523242,
+                0.11128913686152246
+              ],
+              "positive_studies": 2,
+              "negative_studies": 4,
+              "delete_group_range": [
+                0.0120517258216554,
+                0.06305482895403941
+              ]
+            },
+            "adjusted_offset": {
+              "estimate": -0.1475004640415618,
+              "ci95": [
+                -0.2525705536782372,
+                -0.0729001634562813
+              ],
+              "positive_studies": 0,
+              "negative_studies": 6,
+              "delete_group_range": [
+                -0.18404145163870844,
+                -0.10850385643002629
+              ]
+            }
+          }
+        }
+      },
+      "shared": {
+        "all": {
+          "plant_site_pairs": 417,
+          "plants": 46,
+          "study_year_site_pairs": 248,
+          "studies": 7,
+          "groups": 6,
+          "metrics": {
+            "offset": {
+              "estimate": -0.04256138645565648,
+              "ci95": [
+                -0.20328394952936288,
+                0.10741185736818412
+              ],
+              "positive_studies": 4,
+              "negative_studies": 3,
+              "delete_group_range": [
+                -0.0915509722087916,
+                0.01210115969764188
+              ]
+            },
+            "background_difference": {
+              "estimate": -0.042921342359980894,
+              "ci95": [
+                -0.11725249793696292,
+                0.013554122092737611
+              ],
+              "positive_studies": 2,
+              "negative_studies": 5,
+              "delete_group_range": [
+                -0.06454487613394169,
+                -0.01600040266781855
+              ]
+            },
+            "adjusted_offset": {
+              "estimate": 0.00035995590432440016,
+              "ci95": [
+                -0.11729847526657887,
+                0.1492154852426948
+              ],
+              "positive_studies": 4,
+              "negative_studies": 3,
+              "delete_group_range": [
+                -0.05701486938167083,
+                0.03695235228824479
+              ]
+            }
+          }
+        },
+        "bombus_on_other_flowers_at_both": {
+          "plant_site_pairs": 257,
+          "plants": 45,
+          "study_year_site_pairs": 145,
+          "studies": 7,
+          "groups": 6,
+          "metrics": {
+            "offset": {
+              "estimate": 0.11747346585000129,
+              "ci95": [
+                -0.16036306845783,
+                0.5181317001451998
+              ],
+              "positive_studies": 4,
+              "negative_studies": 3,
+              "delete_group_range": [
+                -0.05519336995195149,
+                0.19880848738757592
+              ]
+            },
+            "background_difference": {
+              "estimate": -0.050148244741775705,
+              "ci95": [
+                -0.13300430977316455,
+                0.018616095647333217
+              ],
+              "positive_studies": 2,
+              "negative_studies": 5,
+              "delete_group_range": [
+                -0.07297626224603564,
+                -0.024431788779912502
+              ]
+            },
+            "adjusted_offset": {
+              "estimate": 0.167621710591777,
+              "ci95": [
+                -0.08190099444186467,
+                0.6360126753235154
+              ],
+              "positive_studies": 4,
+              "negative_studies": 3,
+              "delete_group_range": [
+                -0.028579787787038985,
+                0.23196066593473988
+              ]
+            }
+          }
+        },
+        "bombus_on_other_flowers_at_recorded_site_only": {
+          "plant_site_pairs": 40,
+          "plants": 16,
+          "study_year_site_pairs": 23,
+          "studies": 4,
+          "groups": 3,
+          "metrics": {
+            "offset": {
+              "estimate": -0.04354217188770734,
+              "ci95": [
+                -0.560300446486887,
+                0.21772754086954563
+              ],
+              "positive_studies": 2,
+              "negative_studies": 2,
+              "delete_group_range": [
+                -0.30481188464496034,
+                0.12871058631201923
+              ]
+            },
+            "background_difference": {
+              "estimate": -0.1540102979870027,
+              "ci95": [
+                -0.3431504862570887,
+                -0.06052496600853696
+              ],
+              "positive_studies": 0,
+              "negative_studies": 4,
+              "delete_group_range": [
+                -0.20183772613281287,
+                -0.09096356856364067
+              ]
+            },
+            "adjusted_offset": {
+              "estimate": 0.11046812609929538,
+              "ci95": [
+                -0.21714996022979827,
+                0.32391041071073823
+              ],
+              "positive_studies": 3,
+              "negative_studies": 1,
+              "delete_group_range": [
+                -0.10297415851214746,
+                0.21967415487565992
+              ]
+            }
+          }
+        },
+        "two_other_bees_each": {
+          "plant_site_pairs": 215,
+          "plants": 29,
+          "study_year_site_pairs": 167,
+          "studies": 6,
+          "groups": 5,
+          "metrics": {
+            "offset": {
+              "estimate": -0.17223052289339177,
+              "ci95": [
+                -0.438411740629431,
+                -0.033220488861239184
+              ],
+              "positive_studies": 0,
+              "negative_studies": 6,
+              "delete_group_range": [
+                -0.23496427459808217,
+                -0.06708327776181774
+              ]
+            },
+            "background_difference": {
+              "estimate": 0.023671357857801823,
+              "ci95": [
+                -0.02416794133688971,
+                0.08673112275882768
+              ],
+              "positive_studies": 3,
+              "negative_studies": 3,
+              "delete_group_range": [
+                -0.00201144480688058,
+                0.040193807132783234
+              ]
+            },
+            "adjusted_offset": {
+              "estimate": -0.19590188075119355,
+              "ci95": [
+                -0.4221522297017278,
+                -0.06088024305817626
+              ],
+              "positive_studies": 1,
+              "negative_studies": 5,
+              "delete_group_range": [
+                -0.2695154268606489,
+                -0.10727708489460097
+              ]
+            }
+          }
+        }
+      }
+    },
+    "discovery": {
+      "all_discordant": {
+        "plant_site_pairs": 343,
+        "plants": 55,
+        "study_year_site_pairs": 269,
+        "studies": 12,
+        "groups": 9,
+        "metrics": {
+          "all_gap": {
+            "estimate": 0.3616323506685586,
+            "ci95": [
+              0.173561382856541,
+              0.5257335489303949
+            ],
+            "positive_studies": 10,
+            "negative_studies": 2,
+            "delete_group_range": [
+              0.31401058664593395,
+              0.4384758639221601
+            ]
+          }
+        }
+      },
+      "excluded_bombus_only_at_recorded_site": 42,
+      "primary": {
+        "plant_site_pairs": 301,
+        "plants": 44,
+        "study_year_site_pairs": 245,
+        "studies": 12,
+        "groups": 9,
+        "metrics": {
+          "all_gap": {
+            "estimate": 0.259431745935578,
+            "ci95": [
+              0.12210011134152592,
+              0.3986738911249432
+            ],
+            "positive_studies": 10,
+            "negative_studies": 2,
+            "delete_group_range": [
+              0.21924774288288562,
+              0.3158351382425834
+            ]
+          },
+          "mechanical": {
+            "estimate": 0.2770029033704457,
+            "ci95": [
+              0.17872471014126376,
+              0.3717179818627174
+            ],
+            "positive_studies": 12,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.24907325277428125,
+              0.3230999017941504
+            ]
+          },
+          "offset": {
+            "estimate": 0.017571157434867746,
+            "ci95": [
+              -0.06456847140503175,
+              0.09150010374059765
+            ],
+            "positive_studies": 8,
+            "negative_studies": 4,
+            "delete_group_range": [
+              -0.004127850437076863,
+              0.0453997965478964
+            ]
+          },
+          "distance_p": {
+            "estimate": 0.7713148474570355,
+            "ci95": [
+              0.6771340424438821,
+              0.8839733898599412
+            ],
+            "positive_studies": 12,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.7327181183821943,
+              0.8058286207489248
+            ]
+          },
+          "distance_n": {
+            "estimate": 0.7617877941100949,
+            "ci95": [
+              0.6396714242338827,
+              0.9096683126184563
+            ],
+            "positive_studies": 12,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.7116679947685373,
+              0.8004338703015048
+            ]
+          },
+          "distance_gain": {
+            "estimate": 0.009527053346940676,
+            "ci95": [
+              -0.04638950610459709,
+              0.07221616821358139
+            ],
+            "positive_studies": 6,
+            "negative_studies": 6,
+            "delete_group_range": [
+              -0.012903236714815487,
+              0.022296773981793132
+            ]
+          },
+          "close_p": {
+            "estimate": 0.11818786752916655,
+            "ci95": [
+              0.04285563973063973,
+              0.21067042978807685
+            ],
+            "positive_studies": 7,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.08014986171236171,
+              0.1484145846890945
+            ]
+          },
+          "close_n": {
+            "estimate": 0.06552933306405528,
+            "ci95": [
+              0.023799117549117548,
+              0.11389432198459974
+            ],
+            "positive_studies": 5,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.048759272433514855,
+              0.07863519967686634
+            ]
+          },
+          "close_gain": {
+            "estimate": -0.052658534465111255,
+            "ci95": [
+              -0.1647566579888884,
+              0.022572412155745493
+            ],
+            "positive_studies": 2,
+            "negative_studies": 5,
+            "delete_group_range": [
+              -0.08918857407419498,
+              -0.0015146620354953664
+            ]
+          }
+        },
+        "offset_over_mechanical": {
+          "estimate": 0.06343311648026022,
+          "ci95": [
+            -0.21962015456082837,
+            0.3904671471411635
+          ],
+          "positive_denominator_draws": 9999
+        }
+      },
+      "minimum_richness_one": 149,
+      "two_other_bees_each": {
+        "plant_site_pairs": 152,
+        "plants": 28,
+        "study_year_site_pairs": 130,
+        "studies": 8,
+        "groups": 7,
+        "metrics": {
+          "all_gap": {
+            "estimate": 0.25634033928322597,
+            "ci95": [
+              0.08327399883152568,
+              0.42257866131812133
+            ],
+            "positive_studies": 7,
+            "negative_studies": 1,
+            "delete_group_range": [
+              0.2101250998807331,
+              0.3251953165393552
+            ]
+          },
+          "mechanical": {
+            "estimate": 0.25500458808021775,
+            "ci95": [
+              0.17419472731756855,
+              0.3540575536369268
+            ],
+            "positive_studies": 8,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.21833074529342977,
+              0.28205089351597784
+            ]
+          },
+          "offset": {
+            "estimate": -0.0013357512030082591,
+            "ci95": [
+              -0.12662947349915263,
+              0.11407338915284163
+            ],
+            "positive_studies": 5,
+            "negative_studies": 3,
+            "delete_group_range": [
+              -0.0431444230233774,
+              0.048683520179687426
+            ]
+          },
+          "distance_p": {
+            "estimate": 0.6324719492821982,
+            "ci95": [
+              0.5289423451633558,
+              0.7614661471601909
+            ],
+            "positive_studies": 8,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.5943363712135545,
+              0.6609644830306286
+            ]
+          },
+          "distance_n": {
+            "estimate": 0.690328573148366,
+            "ci95": [
+              0.5678210305892628,
+              0.85442842860978
+            ],
+            "positive_studies": 8,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.6429911489334051,
+              0.735030431865911
+            ]
+          },
+          "distance_gain": {
+            "estimate": -0.057856623866167856,
+            "ci95": [
+              -0.12076883681463965,
+              -0.020882364406057334
+            ],
+            "positive_studies": 1,
+            "negative_studies": 7,
+            "delete_group_range": [
+              -0.0742895565927253,
+              -0.033718101650094014
+            ]
+          },
+          "close_p": {
+            "estimate": 0.1587091503267974,
+            "ci95": [
+              0.04611111111111112,
+              0.3034780578898225
+            ],
+            "positive_studies": 4,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.10201680672268908,
+              0.18138188608776845
+            ]
+          },
+          "close_n": {
+            "estimate": 0.14706907675657677,
+            "ci95": [
+              0.02687524116095544,
+              0.2846146321344712
+            ],
+            "positive_studies": 4,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.0847456115313258,
+              0.16807894486465916
+            ]
+          },
+          "close_gain": {
+            "estimate": -0.011640073570220628,
+            "ci95": [
+              -0.12162013154135004,
+              0.061399176954732515
+            ],
+            "positive_studies": 3,
+            "negative_studies": 2,
+            "delete_group_range": [
+              -0.048452196859059604,
+              0.02871386549957979
+            ]
+          }
+        },
+        "offset_over_mechanical": {
+          "estimate": -0.005238145764609015,
+          "ci95": [
+            -0.5035542287317183,
+            0.5500297232114942
+          ],
+          "positive_denominator_draws": 9999
+        }
+      },
+      "equal_non_bombus_richness": {
+        "plant_site_pairs": 61,
+        "plants": 22,
+        "study_year_site_pairs": 56,
+        "studies": 8,
+        "groups": 7,
+        "metrics": {
+          "all_gap": {
+            "estimate": 0.3910803351671979,
+            "ci95": [
+              0.2746801536024872,
+              0.5589894149908161
+            ],
+            "positive_studies": 8,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.32227226231470574,
+              0.43219504180103696
+            ]
+          },
+          "mechanical": {
+            "estimate": 0.3919343237659205,
+            "ci95": [
+              0.2859021273279984,
+              0.5873170858112081
+            ],
+            "positive_studies": 8,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.3166630472004667,
+              0.437150809350307
+            ]
+          },
+          "offset": {
+            "estimate": 0.0008539885987226114,
+            "ci95": [
+              -0.05658869924530536,
+              0.05807397544330139
+            ],
+            "positive_studies": 5,
+            "negative_studies": 3,
+            "delete_group_range": [
+              -0.01443741493598232,
+              0.021141745764502454
+            ]
+          }
+        },
+        "offset_over_mechanical": {
+          "estimate": 0.0021789074009058947,
+          "ci95": [
+            -0.164187246887396,
+            0.14194974270359784
+          ],
+          "positive_denominator_draws": 9999
+        }
+      },
+      "strict_bilateral": {
+        "plant_site_pairs": 121,
+        "plants": 18,
+        "study_year_site_pairs": 111,
+        "studies": 9,
+        "groups": 7,
+        "metrics": {
+          "all_gap": {
+            "estimate": 0.2465025328545104,
+            "ci95": [
+              0.06230568209402328,
+              0.4707874268130795
+            ],
+            "positive_studies": 8,
+            "negative_studies": 1,
+            "delete_group_range": [
+              0.16822324381949372,
+              0.3233847466984988
+            ]
+          },
+          "mechanical": {
+            "estimate": 0.2938016993519863,
+            "ci95": [
+              0.13873716202351705,
+              0.5146607439814532
+            ],
+            "positive_studies": 9,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.2156727543054724,
+              0.3644542102377188
+            ]
+          },
+          "offset": {
+            "estimate": 0.04729916649747593,
+            "ci95": [
+              -0.06805048146194191,
+              0.1525408968258259
+            ],
+            "positive_studies": 7,
+            "negative_studies": 2,
+            "delete_group_range": [
+              0.022737980975219382,
+              0.09467123060178759
+            ]
+          }
+        },
+        "offset_over_mechanical": {
+          "estimate": 0.16099010523696672,
+          "ci95": [
+            -0.2861072566075489,
+            0.5821291352855316
+          ],
+          "positive_denominator_draws": 9999
+        }
+      },
+      "strict_radial": {
+        "plant_site_pairs": 100,
+        "plants": 11,
+        "study_year_site_pairs": 97,
+        "studies": 9,
+        "groups": 8,
+        "metrics": {
+          "all_gap": {
+            "estimate": 0.3274644069229493,
+            "ci95": [
+              0.0403604326640478,
+              0.6749068900500597
+            ],
+            "positive_studies": 7,
+            "negative_studies": 2,
+            "delete_group_range": [
+              0.19154904060963818,
+              0.4213990886911967
+            ]
+          },
+          "mechanical": {
+            "estimate": 0.34035111506610594,
+            "ci95": [
+              0.2807250341817427,
+              0.42185219459610623
+            ],
+            "positive_studies": 9,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.3151851454326966,
+              0.3617446662196816
+            ]
+          },
+          "offset": {
+            "estimate": 0.012886708143156567,
+            "ci95": [
+              -0.30483308967838274,
+              0.3334527142104708
+            ],
+            "positive_studies": 4,
+            "negative_studies": 4,
+            "delete_group_range": [
+              -0.10621394325850012,
+              0.12942089739263501
+            ]
+          }
+        },
+        "offset_over_mechanical": {
+          "estimate": 0.03786298199920279,
+          "ci95": [
+            -0.8362535696420422,
+            0.892385228400383
+          ],
+          "positive_denominator_draws": 9999
+        }
+      },
+      "background": {
+        "all": {
+          "plant_site_pairs": 282,
+          "plants": 38,
+          "study_year_site_pairs": 228,
+          "studies": 10,
+          "groups": 7,
+          "metrics": {
+            "offset": {
+              "estimate": -0.01089709119367735,
+              "ci95": [
+                -0.10336026308066902,
+                0.09702701755183236
+              ],
+              "positive_studies": 7,
+              "negative_studies": 3,
+              "delete_group_range": [
+                -0.04069742441337229,
+                0.02494297194807582
+              ]
+            },
+            "background_difference": {
+              "estimate": 0.008146800861125889,
+              "ci95": [
+                -0.039045660125367455,
+                0.05822865435657904
+              ],
+              "positive_studies": 6,
+              "negative_studies": 4,
+              "delete_group_range": [
+                -0.009534370685379798,
+                0.02420360063116072
+              ]
+            },
+            "adjusted_offset": {
+              "estimate": -0.019043892054803238,
+              "ci95": [
+                -0.1561709805278535,
+                0.12961805006413704
+              ],
+              "positive_studies": 5,
+              "negative_studies": 5,
+              "delete_group_range": [
+                -0.058594489579124116,
+                0.029486921893343565
+              ]
+            }
+          }
+        },
+        "bombus_on_other_flowers_at_both": {
+          "plant_site_pairs": 110,
+          "plants": 29,
+          "study_year_site_pairs": 84,
+          "studies": 9,
+          "groups": 7,
+          "metrics": {
+            "offset": {
+              "estimate": 0.017068084836092116,
+              "ci95": [
+                -0.050540225467784944,
+                0.10969511057955302
+              ],
+              "positive_studies": 5,
+              "negative_studies": 4,
+              "delete_group_range": [
+                -0.01296164303234351,
+                0.03766587388579438
+              ]
+            },
+            "background_difference": {
+              "estimate": -0.0263631330719087,
+              "ci95": [
+                -0.07571691245929707,
+                0.046884721279664844
+              ],
+              "positive_studies": 3,
+              "negative_studies": 6,
+              "delete_group_range": [
+                -0.05229479114086551,
+                -0.010955397303176144
+              ]
+            },
+            "adjusted_offset": {
+              "estimate": 0.043431217908000835,
+              "ci95": [
+                -0.09190587618559984,
+                0.17615283840859042
+              ],
+              "positive_studies": 5,
+              "negative_studies": 4,
+              "delete_group_range": [
+                0.0067461844384903505,
+                0.0899606650266599
+              ]
+            }
+          }
+        },
+        "bombus_on_other_flowers_at_recorded_site_only": {
+          "plant_site_pairs": 48,
+          "plants": 13,
+          "study_year_site_pairs": 32,
+          "studies": 4,
+          "groups": 3,
+          "metrics": {
+            "offset": {
+              "estimate": -0.1125476690801143,
+              "ci95": [
+                -0.3860226918404159,
+                0.033316017467002454
+              ],
+              "positive_studies": 2,
+              "negative_studies": 2,
+              "delete_group_range": [
+                -0.17635333718670668,
+                -0.02138932816001379
+              ]
+            },
+            "background_difference": {
+              "estimate": 0.06998135694299881,
+              "ci95": [
+                -0.0560016874246722,
+                0.14135019915504124
+              ],
+              "positive_studies": 2,
+              "negative_studies": 2,
+              "delete_group_range": [
+                0.042674255865184516,
+                0.11197570506555582
+              ]
+            },
+            "adjusted_offset": {
+              "estimate": -0.1825290260231131,
+              "ci95": [
+                -0.527372890995457,
+                0.08931770489167468
+              ],
+              "positive_studies": 2,
+              "negative_studies": 2,
+              "delete_group_range": [
+                -0.27314460299470905,
+                -0.0675810710323318
+              ]
+            }
+          }
+        },
+        "two_other_bees_each": {
+          "plant_site_pairs": 146,
+          "plants": 27,
+          "study_year_site_pairs": 125,
+          "studies": 8,
+          "groups": 7,
+          "metrics": {
+            "offset": {
+              "estimate": 0.008450721855481062,
+              "ci95": [
+                -0.11942250766026755,
+                0.12056213596881049
+              ],
+              "positive_studies": 6,
+              "negative_studies": 2,
+              "delete_group_range": [
+                -0.03195988238510389,
+                0.059868060817960936
+              ]
+            },
+            "background_difference": {
+              "estimate": 0.03512379193914912,
+              "ci95": [
+                -0.012859609565614256,
+                0.0919116690078459
+              ],
+              "positive_studies": 4,
+              "negative_studies": 4,
+              "delete_group_range": [
+                0.010157673727495407,
+                0.045466897752160736
+              ]
+            },
+            "adjusted_offset": {
+              "estimate": -0.026673070083668034,
+              "ci95": [
+                -0.20467402937080437,
+                0.11588731544644723
+              ],
+              "positive_studies": 5,
+              "negative_studies": 3,
+              "delete_group_range": [
+                -0.06858542596663018,
+                0.04971038709046554
+              ]
+            }
+          }
+        }
+      },
+      "shared": {
+        "all": {
+          "plant_site_pairs": 129,
+          "plants": 32,
+          "study_year_site_pairs": 96,
+          "studies": 9,
+          "groups": 7,
+          "metrics": {
+            "offset": {
+              "estimate": 0.06586062425647705,
+              "ci95": [
+                -0.017858483550200175,
+                0.1426203993374169
+              ],
+              "positive_studies": 7,
+              "negative_studies": 2,
+              "delete_group_range": [
+                0.035784718658553843,
+                0.09216217825393078
+              ]
+            },
+            "background_difference": {
+              "estimate": 0.035192450033976946,
+              "ci95": [
+                0.00585853947305869,
+                0.06643092427540828
+              ],
+              "positive_studies": 6,
+              "negative_studies": 3,
+              "delete_group_range": [
+                0.026496967738728974,
+                0.0502206170359263
+              ]
+            },
+            "adjusted_offset": {
+              "estimate": 0.030668174222500115,
+              "ci95": [
+                -0.06725168580339316,
+                0.11825642015898363
+              ],
+              "positive_studies": 3,
+              "negative_studies": 6,
+              "delete_group_range": [
+                -0.004068419979917196,
+                0.05941270118631435
+              ]
+            }
+          }
+        },
+        "bombus_on_other_flowers_at_both": {
+          "plant_site_pairs": 35,
+          "plants": 19,
+          "study_year_site_pairs": 22,
+          "studies": 7,
+          "groups": 6,
+          "metrics": {
+            "offset": {
+              "estimate": 0.04353278389789583,
+              "ci95": [
+                -0.1796354707570698,
+                0.21090897488912005
+              ],
+              "positive_studies": 3,
+              "negative_studies": 4,
+              "delete_group_range": [
+                -0.053443559387387665,
+                0.11659705008186554
+              ]
+            },
+            "background_difference": {
+              "estimate": 0.009900258613802037,
+              "ci95": [
+                -0.06615244186658516,
+                0.10461434039541408
+              ],
+              "positive_studies": 4,
+              "negative_studies": 3,
+              "delete_group_range": [
+                -0.020013031822746614,
+                0.060666453814908074
+              ]
+            },
+            "adjusted_offset": {
+              "estimate": 0.03363252528409382,
+              "ci95": [
+                -0.2788880057466565,
+                0.2680772685485072
+              ],
+              "positive_studies": 3,
+              "negative_studies": 4,
+              "delete_group_range": [
+                -0.11411001320229572,
+                0.13661008190461219
+              ]
+            }
+          }
+        },
+        "bombus_on_other_flowers_at_recorded_site_only": {
+          "plant_site_pairs": 27,
+          "plants": 10,
+          "study_year_site_pairs": 14,
+          "studies": 4,
+          "groups": 4,
+          "metrics": {
+            "offset": {
+              "estimate": 0.021381372066588886,
+              "ci95": [
+                -0.0876968805061254,
+                0.1920499770152113
+              ],
+              "positive_studies": 1,
+              "negative_studies": 3,
+              "delete_group_range": [
+                -0.06419056990415728,
+                0.0649425211343231
+              ]
+            },
+            "background_difference": {
+              "estimate": 0.018331180303493396,
+              "ci95": [
+                -0.11072018597968883,
+                0.19217750522449245
+              ],
+              "positive_studies": 2,
+              "negative_studies": 2,
+              "delete_group_range": [
+                -0.07297564332339966,
+                0.0622400535062678
+              ]
+            },
+            "adjusted_offset": {
+              "estimate": 0.003050191763095485,
+              "ci95": [
+                -0.07203569948704616,
+                0.06908536869175981
+              ],
+              "positive_studies": 2,
+              "negative_studies": 2,
+              "delete_group_range": [
+                -0.02622207230064828,
+                0.041338761392724806
+              ]
+            }
+          }
+        },
+        "two_other_bees_each": {
+          "plant_site_pairs": 60,
+          "plants": 21,
+          "study_year_site_pairs": 49,
+          "studies": 8,
+          "groups": 7,
+          "metrics": {
+            "offset": {
+              "estimate": 0.04156217850418781,
+              "ci95": [
+                -0.08057438824616796,
+                0.14436889455586255
+              ],
+              "positive_studies": 6,
+              "negative_studies": 2,
+              "delete_group_range": [
+                0.005881782356275256,
+                0.09217243436251552
+              ]
+            },
+            "background_difference": {
+              "estimate": 0.11161308941695708,
+              "ci95": [
+                0.05853979213312925,
+                0.15616095063518864
+              ],
+              "positive_studies": 8,
+              "negative_studies": 0,
+              "delete_group_range": [
+                0.08550405195979127,
+                0.1229937118723906
+              ]
+            },
+            "adjusted_offset": {
+              "estimate": -0.07005091091276927,
+              "ci95": [
+                -0.20215639160194948,
+                0.055879931179512815
+              ],
+              "positive_studies": 2,
+              "negative_studies": 6,
+              "delete_group_range": [
+                -0.11711192951611535,
+                -0.018611443872999213
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

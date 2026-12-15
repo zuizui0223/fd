@@ -1,0 +1,26 @@
+name: External EuPPollNet non-focal Bombus context
+on:
+  pull_request:
+    paths:
+      - scripts/external_euppollnet_background_bombus.py
+      - .github/workflows/external-euppollnet-background-bombus.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install numpy pandas
+      - run: python scripts/external_euppollnet_background_bombus.py --self-test
+      - run: python -u scripts/external_euppollnet_background_bombus.py --out /tmp/background_bombus.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: external-euppollnet-background-bombus
+          path: /tmp/background_bombus.json
+          if-no-files-found: error

@@ -1,0 +1,29 @@
+name: External EuPPollNet symmetry moderation of Bombus gradient
+on:
+  pull_request:
+    paths:
+      - scripts/external_euppollnet_symmetry_gradient.py
+      - .github/workflows/external-euppollnet-symmetry-gradient.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: r-lib/actions/setup-r@v2
+      - run: pip install numpy pandas
+      - run: python scripts/external_euppollnet_symmetry_gradient.py --self-test
+      - run: python -u scripts/external_euppollnet_symmetry_gradient.py --out /tmp/symmetry_gradient.json
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: external-euppollnet-symmetry-gradient
+          path: /tmp/symmetry_gradient.json
+          if-no-files-found: error

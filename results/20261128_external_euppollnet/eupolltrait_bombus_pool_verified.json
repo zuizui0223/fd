@@ -1,0 +1,3287 @@
+{
+  "receipt": {
+    "head_sha": "6171a22f56454a7246de47671f08adad48dfeb67",
+    "run_id": 46241050235,
+    "job_id": 141277688825,
+    "artifact_id": 15301413346,
+    "artifact_zip_sha256": "e42a8998bdc9e63d3a6015f6ed4b4ee04dc0ec722b793ee1b7abb63182ffa027",
+    "artifact_member": "bombus_pool.json",
+    "artifact_member_sha256": "fe722d4b770b8ea1e0d7ce5f342a99ca19151a6a6fbb97fc0cf14ee2dac8cdd3",
+    "artifact_matches_complete_job_result": true,
+    "numerical_tolerance": 1e-12,
+    "local_and_independent_max_absolute_difference": 2.220446049250313e-16,
+    "reproduction": "The complete archived panel matches the local analysis. Independent scripts reproduced the four-list rarefaction, shared-flora, background-only visitor and background Bombus subsets, observed local census minima, factor-1.20 size-window breakdown and union-based uniform richness baselines, including linked-group percentile intervals in all three cohorts."
+  },
+  "result": {
+    "source_pins": {
+      "bee_traits": {
+        "archive_sha256": "b6e6b2c0b9f4c348e11185382d3f604610d1aad4181b0088b18a146f6180f782",
+        "dwc_taxon_core_bees_hoverflies.csv": {
+          "sha256": "17e487ecfe775858b786ca0e4e0e60529d5b7adfc670d18bde00d8f2ee193a2c",
+          "encoding": "utf-8-sig"
+        },
+        "dwc_mof_bees_hoverflies.csv": {
+          "sha256": "4c8f13913775483d458ed5e4f7946e6518873ed3b455a209b775bfa9c1cc310d",
+          "encoding": "cp1252"
+        },
+        "trait_metadata.csv": {
+          "sha256": "fae52c364472e36958e49864d509fb3e8c7828aee8b795ae6a4c7ce470292378",
+          "encoding": "utf-8-sig"
+        }
+      },
+      "network": {
+        "Interaction_data.csv.gz": {
+          "sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+          "expected_sha256": "cde17692dc66946002e19026433d9db429357d28873a369d884941f71131db61",
+          "bytes": 2374060,
+          "git_blob": "6e639d4af81feee76eefa6804622f8b901c39feb"
+        },
+        "Metadata.csv": {
+          "sha256": "adb396f31e7e7e3257425872b92d56c1051ca05849c6228a39675a71364d4833",
+          "expected_sha256": null,
+          "bytes": 28483,
+          "git_blob": "f9708e2f2b142ab2437a8be9d16e33aaefdef0ed"
+        }
+      }
+    },
+    "bootstrap": {
+      "seed": 20261129,
+      "draws": 9999
+    },
+    "size_match_factor": 1.2,
+    "validation": {
+      "all_other_plants": {
+        "plant_site_pairs": 1982,
+        "plants": 114,
+        "study_year_site_pairs": 1654,
+        "studies": 16,
+        "groups": 10,
+        "metrics": {
+          "focal_p": {
+            "estimate": 0.7935885929512334,
+            "ci95": [
+              0.6401052211235878,
+              0.93816348686249
+            ],
+            "positive_studies": 16,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.7049640903309582,
+              0.8321366623500295
+            ]
+          },
+          "focal_n": {
+            "estimate": 0.85586401037444,
+            "ci95": [
+              0.7025048558745477,
+              0.991036332468955
+            ],
+            "positive_studies": 16,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.7865126378403261,
+              0.8903848093723574
+            ]
+          },
+          "background_p": {
+            "estimate": 0.8300993815227798,
+            "ci95": [
+              0.7327327461588852,
+              0.8955783879408936
+            ],
+            "positive_studies": 16,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.7913156338133165,
+              0.8475167249566075
+            ]
+          },
+          "background_n": {
+            "estimate": 0.8403837118441315,
+            "ci95": [
+              0.7408405143903748,
+              0.9053528300962651
+            ],
+            "positive_studies": 16,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.8054342254161605,
+              0.8578266217056539
+            ]
+          },
+          "raw_focal_p": {
+            "estimate": 0.6952496409766988,
+            "ci95": [
+              0.5468440398841224,
+              0.8418446502791269
+            ],
+            "positive_studies": 16,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.6015611629453766,
+              0.7290565974755254
+            ]
+          },
+          "raw_focal_n": {
+            "estimate": 0.8136680937091991,
+            "ci95": [
+              0.6556286972256098,
+              0.9563440136945469
+            ],
+            "positive_studies": 16,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.7396702152313469,
+              0.8517217363310399
+            ]
+          },
+          "raw_pool_p": {
+            "estimate": 0.34264613879745864,
+            "ci95": [
+              0.2575073708509589,
+              0.40727136962483423
+            ],
+            "positive_studies": 16,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.301056590332518,
+              0.3594411913785109
+            ]
+          },
+          "raw_pool_n": {
+            "estimate": 0.3681637320118605,
+            "ci95": [
+              0.2784048910962324,
+              0.43213333925036346
+            ],
+            "positive_studies": 16,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.3344453927714428,
+              0.38476905477822704
+            ]
+          },
+          "closer_elsewhere_p": {
+            "estimate": 0.7186554498693416,
+            "ci95": [
+              0.6036870705352847,
+              0.8350788273642789
+            ],
+            "positive_studies": 16,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.6897728950887715,
+              0.769048452714419
+            ]
+          },
+          "closer_elsewhere_n": {
+            "estimate": 0.7754278034300356,
+            "ci95": [
+              0.7038995617582544,
+              0.8391714376309963
+            ],
+            "positive_studies": 16,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.7604563236587046,
+              0.7912499744523553
+            ]
+          },
+          "close_focal_p": {
+            "estimate": 0.11821962568171207,
+            "ci95": [
+              0.06976084073723612,
+              0.17998625158712447
+            ],
+            "positive_studies": 14,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.10387871183827067,
+              0.13381846109655984
+            ]
+          },
+          "close_focal_n": {
+            "estimate": 0.08394252144088016,
+            "ci95": [
+              0.05637172120310112,
+              0.12730124788248454
+            ],
+            "positive_studies": 13,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.07501322657397586,
+              0.09361956649852576
+            ]
+          },
+          "close_pool_p": {
+            "estimate": 0.39428782158381026,
+            "ci95": [
+              0.27974601014029105,
+              0.5762126362539964
+            ],
+            "positive_studies": 16,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.35390700968939764,
+              0.4569363887179451
+            ]
+          },
+          "close_pool_n": {
+            "estimate": 0.3492470220204474,
+            "ci95": [
+              0.24535779647784992,
+              0.5270569219751392
+            ],
+            "positive_studies": 16,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.30586349015514386,
+              0.3926562712351242
+            ]
+          },
+          "close_only_elsewhere_p": {
+            "estimate": 0.2760681959020982,
+            "ci95": [
+              0.18152214401711866,
+              0.4241567235868705
+            ],
+            "positive_studies": 16,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.23891718674001586,
+              0.3278651153222232
+            ]
+          },
+          "close_only_elsewhere_n": {
+            "estimate": 0.2653045005795672,
+            "ci95": [
+              0.16665854360967963,
+              0.43267393655467845
+            ],
+            "positive_studies": 16,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.21632480061820497,
+              0.3046085706896119
+            ]
+          },
+          "uniform_nearest_p": {
+            "estimate": 0.7050133352848953,
+            "ci95": [
+              0.5975178488608782,
+              0.7733351405031063
+            ],
+            "positive_studies": 16,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.6614831979917662,
+              0.7230686987427541
+            ]
+          },
+          "uniform_nearest_n": {
+            "estimate": 0.789710627444849,
+            "ci95": [
+              0.6826120379551632,
+              0.861672349917537
+            ],
+            "positive_studies": 16,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.7487785416735767,
+              0.8073818362638522
+            ]
+          },
+          "adjusted_nearest_p": {
+            "estimate": -0.009763694308196479,
+            "ci95": [
+              -0.12715767550481608,
+              0.10473867335383333
+            ],
+            "positive_studies": 9,
+            "negative_studies": 7,
+            "delete_group_range": [
+              -0.05992203504638958,
+              0.03754138242467307
+            ]
+          },
+          "adjusted_nearest_n": {
+            "estimate": 0.02395746626435008,
+            "ci95": [
+              -0.09179278113423492,
+              0.1609141327658253
+            ],
+            "positive_studies": 9,
+            "negative_studies": 7,
+            "delete_group_range": [
+              -0.020104755555984784,
+              0.06509030038682134
+            ]
+          },
+          "uniform_miss_p": {
+            "estimate": 0.7463732294161234,
+            "ci95": [
+              0.7160656811805274,
+              0.7775226970726483
+            ],
+            "positive_studies": 16,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.7374746379291938,
+              0.7542358777922609
+            ]
+          },
+          "uniform_miss_n": {
+            "estimate": 0.7952608047842095,
+            "ci95": [
+              0.7740249422702697,
+              0.8264095923176848
+            ],
+            "positive_studies": 16,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.7868265139114397,
+              0.8073158657775256
+            ]
+          },
+          "adjusted_miss_p": {
+            "estimate": -0.02771777954678169,
+            "ci95": [
+              -0.1504730458846662,
+              0.08962775252500792
+            ],
+            "positive_studies": 9,
+            "negative_studies": 7,
+            "delete_group_range": [
+              -0.05612071683020924,
+              0.030482159094170853
+            ]
+          },
+          "adjusted_miss_n": {
+            "estimate": -0.01983300135417386,
+            "ci95": [
+              -0.093691504470565,
+              0.036136896930882866
+            ],
+            "positive_studies": 7,
+            "negative_studies": 9,
+            "delete_group_range": [
+              -0.04056655908774267,
+              -0.0020574365379449336
+            ]
+          },
+          "focal_change": {
+            "estimate": 0.06227541742320655,
+            "ci95": [
+              0.023839203489783845,
+              0.12300997097022161
+            ],
+            "positive_studies": 11,
+            "negative_studies": 5,
+            "delete_group_range": [
+              0.04348585827244066,
+              0.08154854750936784
+            ]
+          },
+          "background_change": {
+            "estimate": 0.010284330321351728,
+            "ci95": [
+              -0.03375423188953009,
+              0.048137851216823464
+            ],
+            "positive_studies": 11,
+            "negative_studies": 5,
+            "delete_group_range": [
+              0.00031133263652537754,
+              0.026508881725669654
+            ]
+          },
+          "closer_elsewhere_change": {
+            "estimate": 0.056772353560693906,
+            "ci95": [
+              -0.026902463763283088,
+              0.1344247127075383
+            ],
+            "positive_studies": 9,
+            "negative_studies": 6,
+            "delete_group_range": [
+              0.01670961086604267,
+              0.07151534284487467
+            ]
+          },
+          "raw_focal_change": {
+            "estimate": 0.11841845273250028,
+            "ci95": [
+              0.07615317564637393,
+              0.18903297111007944
+            ],
+            "positive_studies": 14,
+            "negative_studies": 2,
+            "delete_group_range": [
+              0.09607605916078961,
+              0.1381090522859703
+            ]
+          },
+          "raw_pool_change": {
+            "estimate": 0.025517593214401824,
+            "ci95": [
+              0.002570756235577237,
+              0.05207410857972605
+            ],
+            "positive_studies": 9,
+            "negative_studies": 7,
+            "delete_group_range": [
+              0.01818516634772585,
+              0.0333888024389249
+            ]
+          },
+          "close_focal_change": {
+            "estimate": -0.03427710424083191,
+            "ci95": [
+              -0.08272222951842612,
+              0.013663517674030071
+            ],
+            "positive_studies": 5,
+            "negative_studies": 9,
+            "delete_group_range": [
+              -0.046316690560950766,
+              -0.017663360133665564
+            ]
+          },
+          "close_pool_change": {
+            "estimate": -0.04504079956336293,
+            "ci95": [
+              -0.10073694626391741,
+              -0.0005452741383488725
+            ],
+            "positive_studies": 5,
+            "negative_studies": 10,
+            "delete_group_range": [
+              -0.06428011748282102,
+              -0.020782869607409042
+            ]
+          },
+          "close_only_elsewhere_change": {
+            "estimate": -0.010763695322531009,
+            "ci95": [
+              -0.049105572670757824,
+              0.026498806748806742
+            ],
+            "positive_studies": 7,
+            "negative_studies": 9,
+            "delete_group_range": [
+              -0.02325654463261126,
+              -0.0031195094737434706
+            ]
+          },
+          "uniform_nearest_change": {
+            "estimate": 0.0846972921599537,
+            "ci95": [
+              0.0571156711239699,
+              0.1171883024562333
+            ],
+            "positive_studies": 14,
+            "negative_studies": 2,
+            "delete_group_range": [
+              0.07833697797717128,
+              0.09511622089336627
+            ]
+          },
+          "adjusted_nearest_change": {
+            "estimate": 0.033721160572546566,
+            "ci95": [
+              -0.007349906848427693,
+              0.09827343414740027
+            ],
+            "positive_studies": 8,
+            "negative_studies": 8,
+            "delete_group_range": [
+              0.012982121578453092,
+              0.0508137086041597
+            ]
+          },
+          "uniform_miss_change": {
+            "estimate": 0.048887575368086085,
+            "ci95": [
+              0.030381338888355224,
+              0.0764121663602457
+            ],
+            "positive_studies": 14,
+            "negative_studies": 2,
+            "delete_group_range": [
+              0.04384908483635507,
+              0.057785388869572865
+            ]
+          },
+          "adjusted_miss_change": {
+            "estimate": 0.007884778192607824,
+            "ci95": [
+              -0.09306602741620351,
+              0.0973713649391207
+            ],
+            "positive_studies": 8,
+            "negative_studies": 8,
+            "delete_group_range": [
+              -0.04107577800353019,
+              0.026643968887333423
+            ]
+          },
+          "focal_minus_background_change": {
+            "estimate": 0.051991087101854835,
+            "ci95": [
+              0.007764510509484203,
+              0.11126479240513855
+            ],
+            "positive_studies": 11,
+            "negative_studies": 5,
+            "delete_group_range": [
+              0.036496744066895535,
+              0.0674299559065238
+            ]
+          }
+        }
+      },
+      "shared_other_plants": {
+        "plant_site_pairs": 1066,
+        "plants": 93,
+        "study_year_site_pairs": 800,
+        "studies": 16,
+        "groups": 10,
+        "metrics": {
+          "focal_p": {
+            "estimate": 0.7933113518296437,
+            "ci95": [
+              0.6466517259685927,
+              0.9296934087022316
+            ],
+            "positive_studies": 16,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.7276977449885988,
+              0.8357903629987901
+            ]
+          },
+          "focal_n": {
+            "estimate": 0.8783535051347422,
+            "ci95": [
+              0.7226835036717284,
+              1.0132364821680537
+            ],
+            "positive_studies": 16,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.8124619751393981,
+              0.9206601517971286
+            ]
+          },
+          "background_p": {
+            "estimate": 0.8193168470779275,
+            "ci95": [
+              0.7159134108361257,
+              0.887951839875107
+            ],
+            "positive_studies": 16,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.789284716372663,
+              0.8368856015590274
+            ]
+          },
+          "background_n": {
+            "estimate": 0.8308398842601188,
+            "ci95": [
+              0.737190704473867,
+              0.9055387595726743
+            ],
+            "positive_studies": 16,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.8000849860969378,
+              0.8455773330995197
+            ]
+          },
+          "raw_focal_p": {
+            "estimate": 0.6891330249573688,
+            "ci95": [
+              0.5512110350267008,
+              0.8184506078524751
+            ],
+            "positive_studies": 16,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.6207243999838903,
+              0.7284465514125802
+            ]
+          },
+          "raw_focal_n": {
+            "estimate": 0.8417216956547495,
+            "ci95": [
+              0.6847344574099229,
+              0.9782844300997882
+            ],
+            "positive_studies": 16,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.7756899474240756,
+              0.8872634981783976
+            ]
+          },
+          "raw_pool_p": {
+            "estimate": 0.3879597040034699,
+            "ci95": [
+              0.29865207077584144,
+              0.45511427162403595
+            ],
+            "positive_studies": 16,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.3525114131123008,
+              0.4053418719599291
+            ]
+          },
+          "raw_pool_n": {
+            "estimate": 0.42988760683689264,
+            "ci95": [
+              0.33603725739782125,
+              0.511673931678564
+            ],
+            "positive_studies": 16,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.3936963837457503,
+              0.44446905439185597
+            ]
+          },
+          "closer_elsewhere_p": {
+            "estimate": 0.65409915191126,
+            "ci95": [
+              0.525860279473753,
+              0.7864454530911272
+            ],
+            "positive_studies": 16,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.6215639967421203,
+              0.7159263025902995
+            ]
+          },
+          "closer_elsewhere_n": {
+            "estimate": 0.7250899211905226,
+            "ci95": [
+              0.6255657875223842,
+              0.8069105423097899
+            ],
+            "positive_studies": 16,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.6964492600000621,
+              0.7481436346783217
+            ]
+          },
+          "close_focal_p": {
+            "estimate": 0.11921143816569996,
+            "ci95": [
+              0.06925942922449421,
+              0.17890170282074305
+            ],
+            "positive_studies": 13,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.10493664515452439,
+              0.13492715949095868
+            ]
+          },
+          "close_focal_n": {
+            "estimate": 0.07367088481452114,
+            "ci95": [
+              0.04327962648734707,
+              0.12740034070157422
+            ],
+            "positive_studies": 11,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.06405681417252625,
+              0.08636442049343558
+            ]
+          },
+          "close_pool_p": {
+            "estimate": 0.31297669368792785,
+            "ci95": [
+              0.2125694882555017,
+              0.4749355357395129
+            ],
+            "positive_studies": 14,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.2767816214152712,
+              0.3546962224787738
+            ]
+          },
+          "close_pool_n": {
+            "estimate": 0.26512399095246403,
+            "ci95": [
+              0.16017308097031574,
+              0.40966388447045543
+            ],
+            "positive_studies": 14,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.23835447923818387,
+              0.3289648525558964
+            ]
+          },
+          "close_only_elsewhere_p": {
+            "estimate": 0.19376525552222784,
+            "ci95": [
+              0.12373486999604646,
+              0.3157215255564823
+            ],
+            "positive_studies": 14,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.1622384947792653,
+              0.224104119739322
+            ]
+          },
+          "close_only_elsewhere_n": {
+            "estimate": 0.19145310613794292,
+            "ci95": [
+              0.09758143184370947,
+              0.3170137235253064
+            ],
+            "positive_studies": 13,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.15977220210269466,
+              0.24260043206246082
+            ]
+          },
+          "uniform_nearest_p": {
+            "estimate": 0.6982778130628162,
+            "ci95": [
+              0.5979585552724068,
+              0.7605011505272418
+            ],
+            "positive_studies": 16,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.6660728836418861,
+              0.7166884396007732
+            ]
+          },
+          "uniform_nearest_n": {
+            "estimate": 0.7936231989880679,
+            "ci95": [
+              0.6954928066219458,
+              0.8674503573290655
+            ],
+            "positive_studies": 16,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.7568535212486244,
+              0.8110280942416064
+            ]
+          },
+          "adjusted_nearest_p": {
+            "estimate": -0.009144788105447277,
+            "ci95": [
+              -0.11861982471276715,
+              0.09724133792152546
+            ],
+            "positive_studies": 7,
+            "negative_studies": 9,
+            "delete_group_range": [
+              -0.04534848365799581,
+              0.04060914968237451
+            ]
+          },
+          "adjusted_nearest_n": {
+            "estimate": 0.048098496666681555,
+            "ci95": [
+              -0.06092297896907957,
+              0.1677542604881483
+            ],
+            "positive_studies": 8,
+            "negative_studies": 8,
+            "delete_group_range": [
+              0.011379766610924243,
+              0.0925050483402631
+            ]
+          },
+          "uniform_miss_p": {
+            "estimate": 0.6770628866813966,
+            "ci95": [
+              0.6423517489410574,
+              0.7086768816617891
+            ],
+            "positive_studies": 16,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.6679462421884799,
+              0.6861016015304571
+            ]
+          },
+          "uniform_miss_n": {
+            "estimate": 0.716582979107901,
+            "ci95": [
+              0.6853471679451241,
+              0.7546644809463178
+            ],
+            "positive_studies": 16,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.7064237781096513,
+              0.7345147003834135
+            ]
+          },
+          "adjusted_miss_p": {
+            "estimate": -0.022963734770136593,
+            "ci95": [
+              -0.1681328160371123,
+              0.11753008897888911
+            ],
+            "positive_studies": 10,
+            "negative_studies": 6,
+            "delete_group_range": [
+              -0.053357078033057184,
+              0.04798006040181952
+            ]
+          },
+          "adjusted_miss_n": {
+            "estimate": 0.008506942082621757,
+            "ci95": [
+              -0.10020028069465467,
+              0.09692781143292539
+            ],
+            "positive_studies": 8,
+            "negative_studies": 8,
+            "delete_group_range": [
+              -0.03806544038335142,
+              0.03751637345628161
+            ]
+          },
+          "focal_change": {
+            "estimate": 0.08504215330509857,
+            "ci95": [
+              0.03187589666929077,
+              0.1391763310615976
+            ],
+            "positive_studies": 11,
+            "negative_studies": 5,
+            "delete_group_range": [
+              0.0677703765464588,
+              0.0957129172550102
+            ]
+          },
+          "background_change": {
+            "estimate": 0.011523037182191359,
+            "ci95": [
+              -0.01498860347482273,
+              0.03983603025526285
+            ],
+            "positive_studies": 10,
+            "negative_studies": 6,
+            "delete_group_range": [
+              0.006312681410066524,
+              0.025679531747290305
+            ]
+          },
+          "closer_elsewhere_change": {
+            "estimate": 0.07099076927926272,
+            "ci95": [
+              -0.03667818505225761,
+              0.14657514953423267
+            ],
+            "positive_studies": 9,
+            "negative_studies": 4,
+            "delete_group_range": [
+              0.032217332088022355,
+              0.08921555072327705
+            ]
+          },
+          "raw_focal_change": {
+            "estimate": 0.1525886706973807,
+            "ci95": [
+              0.09964471989296766,
+              0.21712004236200494
+            ],
+            "positive_studies": 14,
+            "negative_studies": 2,
+            "delete_group_range": [
+              0.132524291656662,
+              0.15953497472825484
+            ]
+          },
+          "raw_pool_change": {
+            "estimate": 0.04192790283342275,
+            "ci95": [
+              0.014027297175094492,
+              0.07659575714719953
+            ],
+            "positive_studies": 11,
+            "negative_studies": 4,
+            "delete_group_range": [
+              0.031438783391921694,
+              0.048852795870403344
+            ]
+          },
+          "close_focal_change": {
+            "estimate": -0.045540553351178834,
+            "ci95": [
+              -0.09146151910948148,
+              0.008572907065356093
+            ],
+            "positive_studies": 4,
+            "negative_studies": 8,
+            "delete_group_range": [
+              -0.059189203829918664,
+              -0.025511953043582596
+            ]
+          },
+          "close_pool_change": {
+            "estimate": -0.047852702735463805,
+            "ci95": [
+              -0.09858422981109813,
+              0.008025792651683615
+            ],
+            "positive_studies": 4,
+            "negative_studies": 9,
+            "delete_group_range": [
+              -0.06354240315198231,
+              -0.02573136992287743
+            ]
+          },
+          "close_only_elsewhere_change": {
+            "estimate": -0.0023121493842849722,
+            "ci95": [
+              -0.06016997807510077,
+              0.06994553206494737
+            ],
+            "positive_studies": 4,
+            "negative_studies": 9,
+            "delete_group_range": [
+              -0.03803045010839971,
+              0.018496312323138784
+            ]
+          },
+          "uniform_nearest_change": {
+            "estimate": 0.09534538592525181,
+            "ci95": [
+              0.06514340268357878,
+              0.12963700591109653
+            ],
+            "positive_studies": 14,
+            "negative_studies": 2,
+            "delete_group_range": [
+              0.08764611203642513,
+              0.10692104810792874
+            ]
+          },
+          "adjusted_nearest_change": {
+            "estimate": 0.057243284772128845,
+            "ci95": [
+              -0.005262980447398883,
+              0.12043417203551131
+            ],
+            "positive_studies": 8,
+            "negative_studies": 8,
+            "delete_group_range": [
+              0.03608028285944875,
+              0.07130137670365035
+            ]
+          },
+          "uniform_miss_change": {
+            "estimate": 0.03952009242650439,
+            "ci95": [
+              0.017773342750964743,
+              0.07067689102350831
+            ],
+            "positive_studies": 12,
+            "negative_studies": 4,
+            "delete_group_range": [
+              0.034490824257663685,
+              0.0533821402883976
+            ]
+          },
+          "adjusted_miss_change": {
+            "estimate": 0.031470676852758346,
+            "ci95": [
+              -0.10246062874479715,
+              0.1187485916383811
+            ],
+            "positive_studies": 8,
+            "negative_studies": 8,
+            "delete_group_range": [
+              -0.010463686945537919,
+              0.05129693941495022
+            ]
+          },
+          "focal_minus_background_change": {
+            "estimate": 0.07351911612290721,
+            "ci95": [
+              0.007585789262098068,
+              0.12553306215541912
+            ],
+            "positive_studies": 10,
+            "negative_studies": 6,
+            "delete_group_range": [
+              0.05891217672643367,
+              0.08940023584494369
+            ]
+          }
+        }
+      },
+      "background_only_species": {
+        "plant_site_pairs": 1789,
+        "plants": 113,
+        "study_year_site_pairs": 1468,
+        "studies": 16,
+        "groups": 10,
+        "metrics": {
+          "focal_change": {
+            "estimate": 0.06716036617516813,
+            "ci95": [
+              0.03177994027894244,
+              0.12628400963831635
+            ],
+            "positive_studies": 12,
+            "negative_studies": 4,
+            "delete_group_range": [
+              0.04869647027453303,
+              0.08425809807459601
+            ]
+          },
+          "background_change": {
+            "estimate": 0.009000716923855318,
+            "ci95": [
+              -0.008756569466406827,
+              0.03895816255593803
+            ],
+            "positive_studies": 9,
+            "negative_studies": 7,
+            "delete_group_range": [
+              0.0036477160234162113,
+              0.017235371793285815
+            ]
+          },
+          "focal_minus_background_change": {
+            "estimate": 0.058159649251312825,
+            "ci95": [
+              0.013952981564619946,
+              0.11001022762795508
+            ],
+            "positive_studies": 8,
+            "negative_studies": 8,
+            "delete_group_range": [
+              0.041927999737594694,
+              0.07008895716898113
+            ]
+          }
+        }
+      },
+      "bombus_elsewhere_both": {
+        "plant_site_pairs": 1517,
+        "plants": 109,
+        "study_year_site_pairs": 1243,
+        "studies": 16,
+        "groups": 10,
+        "metrics": {
+          "focal_change": {
+            "estimate": 0.06547292698242034,
+            "ci95": [
+              0.02422795902864865,
+              0.12677632637464054
+            ],
+            "positive_studies": 11,
+            "negative_studies": 5,
+            "delete_group_range": [
+              0.04689653513560202,
+              0.08581189358831955
+            ]
+          },
+          "background_change": {
+            "estimate": 0.023654880650171902,
+            "ci95": [
+              -0.0005943123597872856,
+              0.05162907759763226
+            ],
+            "positive_studies": 12,
+            "negative_studies": 4,
+            "delete_group_range": [
+              0.015591961583748436,
+              0.031945992041270944
+            ]
+          },
+          "focal_minus_background_change": {
+            "estimate": 0.04181804633224844,
+            "ci95": [
+              0.01096050715826787,
+              0.09175266137036818
+            ],
+            "positive_studies": 12,
+            "negative_studies": 4,
+            "delete_group_range": [
+              0.025645500579315382,
+              0.0538659015470486
+            ]
+          }
+        }
+      }
+    },
+    "validation_same_month": {
+      "all_other_plants": {
+        "plant_site_pairs": 525,
+        "plants": 35,
+        "study_year_site_pairs": 434,
+        "studies": 6,
+        "groups": 5,
+        "metrics": {
+          "focal_p": {
+            "estimate": 0.7899131321943288,
+            "ci95": [
+              0.6057813113830454,
+              1.0264190740226007
+            ],
+            "positive_studies": 6,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.7112430242847463,
+              0.860279079099804
+            ]
+          },
+          "focal_n": {
+            "estimate": 0.9095603762555413,
+            "ci95": [
+              0.6424529546078757,
+              1.197592933007083
+            ],
+            "positive_studies": 6,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.8176486188481542,
+              0.9903823178570521
+            ]
+          },
+          "background_p": {
+            "estimate": 0.9779580242388919,
+            "ci95": [
+              0.8361435767611701,
+              1.09218800712186
+            ],
+            "positive_studies": 6,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.9365636439947942,
+              1.0352699158837342
+            ]
+          },
+          "background_n": {
+            "estimate": 0.9414897302829429,
+            "ci95": [
+              0.7963265272658351,
+              1.0552538800587419
+            ],
+            "positive_studies": 6,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.9111128043636777,
+              0.9913001210376613
+            ]
+          },
+          "raw_focal_p": {
+            "estimate": 0.6735165972158663,
+            "ci95": [
+              0.4915508276230081,
+              0.9120095469444444
+            ],
+            "positive_studies": 6,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.5854247946659037,
+              0.7313215368613537
+            ]
+          },
+          "raw_focal_n": {
+            "estimate": 0.8630944492929838,
+            "ci95": [
+              0.5647695876725469,
+              1.1787667298371847
+            ],
+            "positive_studies": 6,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.7618895064930852,
+              0.9540819455602835
+            ]
+          },
+          "raw_pool_p": {
+            "estimate": 0.40525914118068634,
+            "ci95": [
+              0.26576582586162045,
+              0.4949796111474683
+            ],
+            "positive_studies": 6,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.3752696289941142,
+              0.46024060079734985
+            ]
+          },
+          "raw_pool_n": {
+            "estimate": 0.4570297508602201,
+            "ci95": [
+              0.2754917605865085,
+              0.6147941814214889
+            ],
+            "positive_studies": 6,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.40914209433003323,
+              0.5231815625626378
+            ]
+          },
+          "closer_elsewhere_p": {
+            "estimate": 0.5765162721893492,
+            "ci95": [
+              0.39039077909270214,
+              0.8
+            ],
+            "positive_studies": 6,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.5140417488494412,
+              0.654319526627219
+            ]
+          },
+          "closer_elsewhere_n": {
+            "estimate": 0.8166402315912119,
+            "ci95": [
+              0.7115724655246715,
+              0.9375
+            ],
+            "positive_studies": 6,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.7799682779094543,
+              0.8940972222222222
+            ]
+          },
+          "close_focal_p": {
+            "estimate": 0.08664529914529913,
+            "ci95": [
+              0.008333333333333333,
+              0.2
+            ],
+            "positive_studies": 4,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.037307692307692306,
+              0.10397435897435896
+            ]
+          },
+          "close_focal_n": {
+            "estimate": 0.07072649572649574,
+            "ci95": [
+              0.008226495726495727,
+              0.2
+            ],
+            "positive_studies": 4,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.018205128205128204,
+              0.09375
+            ]
+          },
+          "close_pool_p": {
+            "estimate": 0.2753184582511506,
+            "ci95": [
+              0.11361111111111111,
+              0.5444444444444445
+            ],
+            "positive_studies": 6,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.16371548323471402,
+              0.3157988165680473
+            ]
+          },
+          "close_pool_n": {
+            "estimate": 0.2567154002462261,
+            "ci95": [
+              0.07958333333333334,
+              0.5395833333333333
+            ],
+            "positive_studies": 5,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.14139181362880457,
+              0.3080584802954713
+            ]
+          },
+          "close_only_elsewhere_p": {
+            "estimate": 0.1886731591058514,
+            "ci95": [
+              0.09573334429103658,
+              0.34444444444444444
+            ],
+            "positive_studies": 6,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.12640779092702167,
+              0.22015779092702167
+            ]
+          },
+          "close_only_elsewhere_n": {
+            "estimate": 0.18598890451973027,
+            "ci95": [
+              0.06291666666666666,
+              0.33999999999999997
+            ],
+            "positive_studies": 5,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.12318668542367639,
+              0.2231866854236763
+            ]
+          },
+          "uniform_nearest_p": {
+            "estimate": 0.8210762829525304,
+            "ci95": [
+              0.690953977364202,
+              0.9083595480740227
+            ],
+            "positive_studies": 6,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.7977692754150605,
+              0.869416746163313
+            ]
+          },
+          "uniform_nearest_n": {
+            "estimate": 0.8995469862708029,
+            "ci95": [
+              0.7022444976278884,
+              1.0510750087069303
+            ],
+            "positive_studies": 6,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.855155658805352,
+              0.971569649825725
+            ]
+          },
+          "adjusted_nearest_p": {
+            "estimate": -0.14755968573666414,
+            "ci95": [
+              -0.3039857868262958,
+              0.056203795390618115
+            ],
+            "positive_studies": 2,
+            "negative_studies": 4,
+            "delete_group_range": [
+              -0.21304278153318373,
+              -0.08931327262842186
+            ]
+          },
+          "adjusted_nearest_n": {
+            "estimate": -0.03645253697781898,
+            "ci95": [
+              -0.18324937616212866,
+              0.1610746040878388
+            ],
+            "positive_studies": 2,
+            "negative_studies": 4,
+            "delete_group_range": [
+              -0.09326615231226676,
+              0.01845154128482556
+            ]
+          },
+          "uniform_miss_p": {
+            "estimate": 0.7329242910260287,
+            "ci95": [
+              0.6543069332299503,
+              0.827905056864236
+            ],
+            "positive_studies": 6,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.6950025597101801,
+              0.7644418091638945
+            ]
+          },
+          "uniform_miss_n": {
+            "estimate": 0.7996979788637243,
+            "ci95": [
+              0.7592633194934922,
+              0.8524717631262149
+            ],
+            "positive_studies": 6,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.7776221455140003,
+              0.8146479963135574
+            ]
+          },
+          "adjusted_miss_p": {
+            "estimate": -0.15640801883667957,
+            "ci95": [
+              -0.3578719841147822,
+              0.1143097792953145
+            ],
+            "positive_studies": 2,
+            "negative_studies": 4,
+            "delete_group_range": [
+              -0.2504000603144532,
+              -0.0798476381995311
+            ]
+          },
+          "adjusted_miss_n": {
+            "estimate": 0.01694225272748783,
+            "ci95": [
+              -0.08313658004119064,
+              0.15705261860363767
+            ],
+            "positive_studies": 3,
+            "negative_studies": 3,
+            "delete_group_range": [
+              -0.01823339929111717,
+              0.08793944266108376
+            ]
+          },
+          "focal_change": {
+            "estimate": 0.11964724406121248,
+            "ci95": [
+              0.016127209252360386,
+              0.20295214351910507
+            ],
+            "positive_studies": 5,
+            "negative_studies": 1,
+            "delete_group_range": [
+              0.08600844648205297,
+              0.16188152329187105
+            ]
+          },
+          "background_change": {
+            "estimate": -0.036468293955948784,
+            "ci95": [
+              -0.1411923077469346,
+              0.04023187045232544
+            ],
+            "positive_studies": 3,
+            "negative_studies": 3,
+            "delete_group_range": [
+              -0.06356612482489979,
+              0.003799836155752673
+            ]
+          },
+          "closer_elsewhere_change": {
+            "estimate": 0.2401239594018629,
+            "ci95": [
+              0.1011733169873253,
+              0.43456840384630735
+            ],
+            "positive_studies": 5,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.15481541794890213,
+              0.2881487512822355
+            ]
+          },
+          "raw_focal_change": {
+            "estimate": 0.18957785207711755,
+            "ci95": [
+              0.060494738252581934,
+              0.3310343513493983
+            ],
+            "positive_studies": 5,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.1341582089311948,
+              0.22749342249254106
+            ]
+          },
+          "raw_pool_change": {
+            "estimate": 0.051770609679533695,
+            "ci95": [
+              -0.05590358331576138,
+              0.18606304268612778
+            ],
+            "positive_studies": 3,
+            "negative_studies": 3,
+            "delete_group_range": [
+              -0.0006554955063008211,
+              0.08983865271122424
+            ]
+          },
+          "close_focal_change": {
+            "estimate": -0.01591880341880342,
+            "ci95": [
+              -0.03581730769230769,
+              0.0
+            ],
+            "positive_studies": 1,
+            "negative_studies": 1,
+            "delete_group_range": [
+              -0.019102564102564105,
+              0.0
+            ]
+          },
+          "close_pool_change": {
+            "estimate": -0.018603058004924525,
+            "ci95": [
+              -0.06145833333333332,
+              0.010416666666666666
+            ],
+            "positive_studies": 2,
+            "negative_studies": 2,
+            "delete_group_range": [
+              -0.02753200293924276,
+              -0.00010144738368720873
+            ]
+          },
+          "close_only_elsewhere_change": {
+            "estimate": -0.0026842545861211022,
+            "ci95": [
+              -0.06145833333333332,
+              0.027144452455538426
+            ],
+            "positive_studies": 2,
+            "negative_studies": 2,
+            "delete_group_range": [
+              -0.021267361111111112,
+              0.019001116718876897
+            ]
+          },
+          "uniform_nearest_change": {
+            "estimate": 0.07847070331827237,
+            "ci95": [
+              -0.0636869829504339,
+              0.2041433015941169
+            ],
+            "positive_studies": 4,
+            "negative_studies": 2,
+            "delete_group_range": [
+              0.027529766469970435,
+              0.1274035362993413
+            ]
+          },
+          "adjusted_nearest_change": {
+            "estimate": 0.1111071487588452,
+            "ci95": [
+              0.07924618157697708,
+              0.13916198676135416
+            ],
+            "positive_studies": 6,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.10008988619319976,
+              0.12060750503651792
+            ]
+          },
+          "uniform_miss_change": {
+            "estimate": 0.06677368783769543,
+            "ci95": [
+              0.025136830634369077,
+              0.11392176580824671
+            ],
+            "positive_studies": 5,
+            "negative_studies": 1,
+            "delete_group_range": [
+              0.05020618714966293,
+              0.08261958580382019
+            ]
+          },
+          "adjusted_miss_change": {
+            "estimate": 0.17335027156416746,
+            "ci95": [
+              0.00621068988554208,
+              0.3724722523869016
+            ],
+            "positive_studies": 5,
+            "negative_studies": 1,
+            "delete_group_range": [
+              0.0858303269068162,
+              0.23794256413257253
+            ]
+          },
+          "focal_minus_background_change": {
+            "estimate": 0.15611553801716124,
+            "ci95": [
+              0.10681786884993287,
+              0.2174763206091211
+            ],
+            "positive_studies": 6,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.13185643419452414,
+              0.1740730336033212
+            ]
+          }
+        }
+      },
+      "shared_other_plants": {
+        "plant_site_pairs": 215,
+        "plants": 29,
+        "study_year_site_pairs": 167,
+        "studies": 6,
+        "groups": 5,
+        "metrics": {
+          "focal_p": {
+            "estimate": 0.7721487024949782,
+            "ci95": [
+              0.5997519540056836,
+              0.9624376093265452
+            ],
+            "positive_studies": 6,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.7131669728253577,
+              0.838961763460583
+            ]
+          },
+          "focal_n": {
+            "estimate": 0.9747612711836752,
+            "ci95": [
+              0.6113292582059113,
+              1.4475255741037012
+            ],
+            "positive_studies": 6,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.7788100793792119,
+              1.0813723409125593
+            ]
+          },
+          "background_p": {
+            "estimate": 1.087092945012733,
+            "ci95": [
+              0.833669456650099,
+              1.4779448550602214
+            ],
+            "positive_studies": 6,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.9201536724350197,
+              1.168119057933506
+            ]
+          },
+          "background_n": {
+            "estimate": 1.0502448608196986,
+            "ci95": [
+              0.8107480683897663,
+              1.3846802878119273
+            ],
+            "positive_studies": 6,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.9088220871741808,
+              1.1221964468094638
+            ]
+          },
+          "raw_focal_p": {
+            "estimate": 0.6488986500929042,
+            "ci95": [
+              0.49247734423526407,
+              0.8264619730865637
+            ],
+            "positive_studies": 6,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.5956268201597321,
+              0.7017800003137992
+            ]
+          },
+          "raw_focal_n": {
+            "estimate": 0.9326270954936788,
+            "ci95": [
+              0.5410503809802623,
+              1.4335360999493574
+            ],
+            "positive_studies": 6,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.7282490685512162,
+              1.0391552886090805
+            ]
+          },
+          "raw_pool_p": {
+            "estimate": 0.499477839267294,
+            "ci95": [
+              0.3057442687330487,
+              0.6981972470637464
+            ],
+            "positive_studies": 6,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.4163218471689999,
+              0.573303038501279
+            ]
+          },
+          "raw_pool_n": {
+            "estimate": 0.6228013372630309,
+            "ci95": [
+              0.31883392798913124,
+              1.030555915769728
+            ],
+            "positive_studies": 6,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.44488670456272705,
+              0.7192626144114179
+            ]
+          },
+          "closer_elsewhere_p": {
+            "estimate": 0.3433582621082621,
+            "ci95": [
+              0.16999999999999998,
+              0.5333333333333333
+            ],
+            "positive_studies": 5,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.27869658119658125,
+              0.41202991452991455
+            ]
+          },
+          "closer_elsewhere_n": {
+            "estimate": 0.684767823639775,
+            "ci95": [
+              0.45976782363977486,
+              0.9666666666666668
+            ],
+            "positive_studies": 6,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.6217213883677297,
+              0.7733880550343966
+            ]
+          },
+          "close_focal_p": {
+            "estimate": 0.0923441734417344,
+            "ci95": [
+              0.01,
+              0.20345528455284556
+            ],
+            "positive_studies": 4,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.04414634146341464,
+              0.11081300813008128
+            ]
+          },
+          "close_focal_n": {
+            "estimate": 0.07186262247237855,
+            "ci95": [
+              0.007973733583489682,
+              0.2
+            ],
+            "positive_studies": 4,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.019568480300187617,
+              0.09583333333333333
+            ]
+          },
+          "close_pool_p": {
+            "estimate": 0.18943284865540963,
+            "ci95": [
+              0.018333333333333333,
+              0.5
+            ],
+            "positive_studies": 4,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.06065275171982489,
+              0.23125
+            ]
+          },
+          "close_pool_n": {
+            "estimate": 0.17862010110485724,
+            "ci95": [
+              0.019592323327079424,
+              0.5
+            ],
+            "positive_studies": 4,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.047677454659161976,
+              0.23854166666666668
+            ]
+          },
+          "close_only_elsewhere_p": {
+            "estimate": 0.0970886752136752,
+            "ci95": [
+              0.006810897435897436,
+              0.3
+            ],
+            "positive_studies": 3,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.016506410256410257,
+              0.13541666666666666
+            ]
+          },
+          "close_only_elsewhere_n": {
+            "estimate": 0.10675747863247863,
+            "ci95": [
+              0.011618589743589744,
+              0.3
+            ],
+            "positive_studies": 4,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.02810897435897436,
+              0.14270833333333333
+            ]
+          },
+          "uniform_nearest_p": {
+            "estimate": 0.8486493997589588,
+            "ci95": [
+              0.7092271831463016,
+              0.9800040331061414
+            ],
+            "positive_studies": 6,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.7955652156049788,
+              0.9038759555889149
+            ]
+          },
+          "uniform_nearest_n": {
+            "estimate": 1.0138175401857759,
+            "ci95": [
+              0.7184807395971377,
+              1.3959713919338483
+            ],
+            "positive_studies": 6,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.852890864379767,
+              1.1081849816878888
+            ]
+          },
+          "adjusted_nearest_p": {
+            "estimate": -0.19975074966605458,
+            "ci95": [
+              -0.2894884884028174,
+              -0.08905600962334106
+            ],
+            "positive_studies": 1,
+            "negative_studies": 5,
+            "delete_group_range": [
+              -0.24683873554556351,
+              -0.16899388629104917
+            ]
+          },
+          "adjusted_nearest_n": {
+            "estimate": -0.0811904446920969,
+            "ci95": [
+              -0.23351149647696576,
+              0.1320590278067195
+            ],
+            "positive_studies": 2,
+            "negative_studies": 4,
+            "delete_group_range": [
+              -0.14962712180771387,
+              -0.010834760597282209
+            ]
+          },
+          "uniform_miss_p": {
+            "estimate": 0.6462592299277633,
+            "ci95": [
+              0.5379671717171718,
+              0.7728283011537729
+            ],
+            "positive_studies": 6,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.5945725176162672,
+              0.675511075913316
+            ]
+          },
+          "uniform_miss_n": {
+            "estimate": 0.7370159613415703,
+            "ci95": [
+              0.693351370851371,
+              0.80977481637859
+            ],
+            "positive_studies": 6,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.707423507746314,
+              0.751085820276551
+            ]
+          },
+          "adjusted_miss_p": {
+            "estimate": -0.3029009678195013,
+            "ci95": [
+              -0.4183880532465438,
+              -0.1616656984592319
+            ],
+            "positive_studies": 0,
+            "negative_studies": 6,
+            "delete_group_range": [
+              -0.3555266159288561,
+              -0.26348116138340155
+            ]
+          },
+          "adjusted_miss_n": {
+            "estimate": -0.05224813770179537,
+            "ci95": [
+              -0.2553505669368911,
+              0.21997405110612656
+            ],
+            "positive_studies": 2,
+            "negative_studies": 4,
+            "delete_group_range": [
+              -0.1293644319088211,
+              0.029583980789591603
+            ]
+          },
+          "focal_change": {
+            "estimate": 0.2026125686886969,
+            "ci95": [
+              -0.005554125624635827,
+              0.5594228358501596
+            ],
+            "positive_studies": 4,
+            "negative_studies": 2,
+            "delete_group_range": [
+              0.06564310655385416,
+              0.2839597595281615
+            ]
+          },
+          "background_change": {
+            "estimate": -0.03684808419303457,
+            "ci95": [
+              -0.12209068857796894,
+              0.03201027007630158
+            ],
+            "positive_studies": 3,
+            "negative_studies": 3,
+            "delete_group_range": [
+              -0.06324501672725932,
+              -0.01133158526083899
+            ]
+          },
+          "closer_elsewhere_change": {
+            "estimate": 0.34140956153151275,
+            "ci95": [
+              0.12890956153151276,
+              0.6666666666666667
+            ],
+            "positive_studies": 6,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.20969147383781533,
+              0.43125
+            ]
+          },
+          "raw_focal_change": {
+            "estimate": 0.2837284454007746,
+            "ci95": [
+              0.04857303674499825,
+              0.6330216858555587
+            ],
+            "positive_studies": 4,
+            "negative_studies": 1,
+            "delete_group_range": [
+              0.13262224839148407,
+              0.36456564746769254
+            ]
+          },
+          "raw_pool_change": {
+            "estimate": 0.12332349799573677,
+            "ci95": [
+              0.0017790360722908666,
+              0.3623272639729616
+            ],
+            "positive_studies": 4,
+            "negative_studies": 2,
+            "delete_group_range": [
+              0.028564857393727123,
+              0.18032659593267006
+            ]
+          },
+          "close_focal_change": {
+            "estimate": -0.02048155096935585,
+            "ci95": [
+              -0.04608348968105066,
+              0.0
+            ],
+            "positive_studies": 0,
+            "negative_studies": 1,
+            "delete_group_range": [
+              -0.024577861163227018,
+              0.0
+            ]
+          },
+          "close_pool_change": {
+            "estimate": -0.01081274755055243,
+            "ci95": [
+              -0.03526618198874297,
+              0.0175
+            ],
+            "positive_studies": 2,
+            "negative_studies": 1,
+            "delete_group_range": [
+              -0.018808630393996252,
+              0.007291666666666668
+            ]
+          },
+          "close_only_elsewhere_change": {
+            "estimate": 0.009668803418803421,
+            "ci95": [
+              0.0,
+              0.01939102564102564
+            ],
+            "positive_studies": 2,
+            "negative_studies": 1,
+            "delete_group_range": [
+              0.0057692307692307696,
+              0.011602564102564104
+            ]
+          },
+          "uniform_nearest_change": {
+            "estimate": 0.16516814042681682,
+            "ci95": [
+              0.003008295888804008,
+              0.4128777441438844
+            ],
+            "positive_studies": 4,
+            "negative_studies": 2,
+            "delete_group_range": [
+              0.05732564877478806,
+              0.20759379591108346
+            ]
+          },
+          "adjusted_nearest_change": {
+            "estimate": 0.11856030497395771,
+            "ci95": [
+              0.035451016707991355,
+              0.2349133085463106
+            ],
+            "positive_studies": 5,
+            "negative_studies": 1,
+            "delete_group_range": [
+              0.07529659961669596,
+              0.16533602170282624
+            ]
+          },
+          "uniform_miss_change": {
+            "estimate": 0.09075673141380682,
+            "ci95": [
+              0.03747104522717723,
+              0.1602236652236652
+            ],
+            "positive_studies": 5,
+            "negative_studies": 1,
+            "delete_group_range": [
+              0.07140807769656818,
+              0.11285099013004667
+            ]
+          },
+          "adjusted_miss_change": {
+            "estimate": 0.2506528301177059,
+            "ci95": [
+              0.0692165166059207,
+              0.5556096681096682
+            ],
+            "positive_studies": 5,
+            "negative_studies": 1,
+            "delete_group_range": [
+              0.13411672947458042,
+              0.32444072567893323
+            ]
+          },
+          "focal_minus_background_change": {
+            "estimate": 0.23946065288173146,
+            "ci95": [
+              0.04160827281675128,
+              0.6546713629777656
+            ],
+            "positive_studies": 5,
+            "negative_studies": 1,
+            "delete_group_range": [
+              0.07697469181469316,
+              0.33541672646211934
+            ]
+          }
+        }
+      },
+      "background_only_species": {
+        "plant_site_pairs": 469,
+        "plants": 35,
+        "study_year_site_pairs": 385,
+        "studies": 6,
+        "groups": 5,
+        "metrics": {
+          "focal_change": {
+            "estimate": 0.12114288233430981,
+            "ci95": [
+              0.014218711425450082,
+              0.20080374808617715
+            ],
+            "positive_studies": 5,
+            "negative_studies": 1,
+            "delete_group_range": [
+              0.09242513527976697,
+              0.1643205299881672
+            ]
+          },
+          "background_change": {
+            "estimate": -0.059782171832894394,
+            "ci95": [
+              -0.18115963168975427,
+              0.01917529960613561
+            ],
+            "positive_studies": 3,
+            "negative_studies": 3,
+            "delete_group_range": [
+              -0.08606828541396151,
+              -0.0069649836452203686
+            ]
+          },
+          "focal_minus_background_change": {
+            "estimate": 0.1809250541672042,
+            "ci95": [
+              0.12391613628318673,
+              0.23068017132815904
+            ],
+            "positive_studies": 6,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.1669028528572813,
+              0.20541263838967624
+            ]
+          }
+        }
+      },
+      "bombus_elsewhere_both": {
+        "plant_site_pairs": 315,
+        "plants": 34,
+        "study_year_site_pairs": 252,
+        "studies": 6,
+        "groups": 5,
+        "metrics": {
+          "focal_change": {
+            "estimate": 0.12921915251987945,
+            "ci95": [
+              0.01942770536484616,
+              0.22347121700159478
+            ],
+            "positive_studies": 5,
+            "negative_studies": 1,
+            "delete_group_range": [
+              0.08907861038901055,
+              0.17336781344227142
+            ]
+          },
+          "background_change": {
+            "estimate": -0.03073873586015118,
+            "ci95": [
+              -0.14226968251080505,
+              0.041260711338949686
+            ],
+            "positive_studies": 4,
+            "negative_studies": 2,
+            "delete_group_range": [
+              -0.06225854859852005,
+              0.010675305870709806
+            ]
+          },
+          "focal_minus_background_change": {
+            "estimate": 0.15995788838003058,
+            "ci95": [
+              0.10244660542006863,
+              0.24047368452397738
+            ],
+            "positive_studies": 6,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.1364672546299674,
+              0.18516366690187322
+            ]
+          }
+        }
+      }
+    },
+    "discovery": {
+      "all_other_plants": {
+        "plant_site_pairs": 146,
+        "plants": 27,
+        "study_year_site_pairs": 125,
+        "studies": 8,
+        "groups": 7,
+        "metrics": {
+          "focal_p": {
+            "estimate": 0.6724065190683371,
+            "ci95": [
+              0.5331258511911536,
+              0.8618871628492892
+            ],
+            "positive_studies": 8,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.6098484183840586,
+              0.7133457069047835
+            ]
+          },
+          "focal_n": {
+            "estimate": 0.7028520852083437,
+            "ci95": [
+              0.567745892271894,
+              0.8846720178042093
+            ],
+            "positive_studies": 8,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.6429978073073078,
+              0.7518223988628029
+            ]
+          },
+          "background_p": {
+            "estimate": 0.736508993847365,
+            "ci95": [
+              0.5978799878165434,
+              0.8550134309860855
+            ],
+            "positive_studies": 8,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.6991606614270006,
+              0.7851967818327633
+            ]
+          },
+          "background_n": {
+            "estimate": 0.7111722679727176,
+            "ci95": [
+              0.5584036532160835,
+              0.8562007370894111
+            ],
+            "positive_studies": 8,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.6683569157052672,
+              0.7619352601522322
+            ]
+          },
+          "raw_focal_p": {
+            "estimate": 0.5716065413173492,
+            "ci95": [
+              0.37318829101716283,
+              0.7952978980527994
+            ],
+            "positive_studies": 8,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.4946484438115009,
+              0.6442828361092233
+            ]
+          },
+          "raw_focal_n": {
+            "estimate": 0.6454831681101334,
+            "ci95": [
+              0.531918772019795,
+              0.7984678063501687
+            ],
+            "positive_studies": 8,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.6055731550461918,
+              0.6875595097789873
+            ]
+          },
+          "raw_pool_p": {
+            "estimate": 0.2949489302902567,
+            "ci95": [
+              0.15289587956625791,
+              0.41793904000866405
+            ],
+            "positive_studies": 7,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.25492408374611186,
+              0.33708449176029337
+            ]
+          },
+          "raw_pool_n": {
+            "estimate": 0.2750654438017657,
+            "ci95": [
+              0.1442185330605979,
+              0.40082060162555083
+            ],
+            "positive_studies": 7,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.22953426542939198,
+              0.31436050720201797
+            ]
+          },
+          "closer_elsewhere_p": {
+            "estimate": 0.7520833333333333,
+            "ci95": [
+              0.60625,
+              0.9240476190476157
+            ],
+            "positive_studies": 8,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.7166666666666667,
+              0.8277777777777778
+            ]
+          },
+          "closer_elsewhere_n": {
+            "estimate": 0.8406274281274281,
+            "ci95": [
+              0.7545401242276242,
+              0.9523809523809524
+            ],
+            "positive_studies": 8,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.8178599178599179,
+              0.8783762533762532
+            ]
+          },
+          "close_focal_p": {
+            "estimate": 0.2967261904761905,
+            "ci95": [
+              0.08839285714285713,
+              0.5748299319727891
+            ],
+            "positive_studies": 4,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.19625850340136056,
+              0.3391156462585034
+            ]
+          },
+          "close_focal_n": {
+            "estimate": 0.17768284955784955,
+            "ci95": [
+              0.02846293917722489,
+              0.3518518518518518
+            ],
+            "positive_studies": 4,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.09989151060579629,
+              0.2030661137803995
+            ]
+          },
+          "close_pool_p": {
+            "estimate": 0.5274801587301587,
+            "ci95": [
+              0.2528344671201814,
+              0.8571428571428571
+            ],
+            "positive_studies": 6,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.45997732426303856,
+              0.6283068783068783
+            ]
+          },
+          "close_pool_n": {
+            "estimate": 0.48708351833351826,
+            "ci95": [
+              0.24634277759277756,
+              0.7522001807716093
+            ],
+            "positive_studies": 7,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.4138097352383066,
+              0.5566668780954495
+            ]
+          },
+          "close_only_elsewhere_p": {
+            "estimate": 0.23075396825396824,
+            "ci95": [
+              0.05416666666666667,
+              0.5154761904761905
+            ],
+            "positive_studies": 5,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.12086167800453515,
+              0.291005291005291
+            ]
+          },
+          "close_only_elsewhere_n": {
+            "estimate": 0.30940066877566874,
+            "ci95": [
+              0.12174135388421102,
+              0.5594006687756687
+            ],
+            "positive_studies": 6,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.21074362145790718,
+              0.3549945424945425
+            ]
+          },
+          "uniform_nearest_p": {
+            "estimate": 0.630296165054856,
+            "ci95": [
+              0.4557321879887532,
+              0.7674649344118405
+            ],
+            "positive_studies": 8,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.5963627697225206,
+              0.6972523941045176
+            ]
+          },
+          "uniform_nearest_n": {
+            "estimate": 0.6534979398882071,
+            "ci95": [
+              0.5089806640859887,
+              0.7899839163982352
+            ],
+            "positive_studies": 8,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.6125367499821258,
+              0.7063860790114082
+            ]
+          },
+          "adjusted_nearest_p": {
+            "estimate": -0.05868962373750673,
+            "ci95": [
+              -0.15494199664187888,
+              0.07699749313665048
+            ],
+            "positive_studies": 2,
+            "negative_studies": 6,
+            "delete_group_range": [
+              -0.10690698766843425,
+              -0.008196227733070015
+            ]
+          },
+          "adjusted_nearest_n": {
+            "estimate": -0.00801477177807372,
+            "ci95": [
+              -0.09649726333581371,
+              0.10171966550695641
+            ],
+            "positive_studies": 4,
+            "negative_studies": 4,
+            "delete_group_range": [
+              -0.03388772701730077,
+              0.03210686938700489
+            ]
+          },
+          "uniform_miss_p": {
+            "estimate": 0.7180818666770679,
+            "ci95": [
+              0.6879247997186851,
+              0.7574435834940036
+            ],
+            "positive_studies": 8,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.705056524879612,
+              0.7267805986201239
+            ]
+          },
+          "uniform_miss_n": {
+            "estimate": 0.7716006745439489,
+            "ci95": [
+              0.7243706128783252,
+              0.8292366504403178
+            ],
+            "positive_studies": 8,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.7559790021998871,
+              0.7885564776345053
+            ]
+          },
+          "adjusted_miss_p": {
+            "estimate": 0.034001466656265425,
+            "ci95": [
+              -0.10212573663319512,
+              0.2041333429662706
+            ],
+            "positive_studies": 4,
+            "negative_studies": 4,
+            "delete_group_range": [
+              -0.007844477667564792,
+              0.10099717915765384
+            ]
+          },
+          "adjusted_miss_n": {
+            "estimate": 0.06902675358347929,
+            "ci95": [
+              -0.014785929234609058,
+              0.1854565011707869
+            ],
+            "positive_studies": 4,
+            "negative_studies": 4,
+            "delete_group_range": [
+              0.029303440225412456,
+              0.09505166031404821
+            ]
+          },
+          "focal_change": {
+            "estimate": 0.030445566140006635,
+            "ci95": [
+              0.014470169670554582,
+              0.05105890019460329
+            ],
+            "positive_studies": 7,
+            "negative_studies": 1,
+            "delete_group_range": [
+              0.024538348514341873,
+              0.03847669195801934
+            ]
+          },
+          "background_change": {
+            "estimate": -0.025336725874647498,
+            "ci95": [
+              -0.07593306513771653,
+              0.025612027073051904
+            ],
+            "positive_studies": 4,
+            "negative_studies": 4,
+            "delete_group_range": [
+              -0.03590873182650682,
+              -0.0036336451810373704
+            ]
+          },
+          "closer_elsewhere_change": {
+            "estimate": 0.08854409479409482,
+            "ci95": [
+              -0.019047619047619042,
+              0.16992451992451996
+            ],
+            "positive_studies": 4,
+            "negative_studies": 2,
+            "delete_group_range": [
+              0.05059847559847561,
+              0.12500277500277504
+            ]
+          },
+          "raw_focal_change": {
+            "estimate": 0.07387662679278426,
+            "ci95": [
+              -0.030098275423176123,
+              0.19753336722134296
+            ],
+            "positive_studies": 6,
+            "negative_studies": 2,
+            "delete_group_range": [
+              0.025902973697615905,
+              0.11092471123469091
+            ]
+          },
+          "raw_pool_change": {
+            "estimate": -0.019883486488491045,
+            "ci95": [
+              -0.07304157665340602,
+              0.051108842272983436
+            ],
+            "positive_studies": 3,
+            "negative_studies": 4,
+            "delete_group_range": [
+              -0.04243448782711117,
+              0.007652320584036283
+            ]
+          },
+          "close_focal_change": {
+            "estimate": -0.11904334091834093,
+            "ci95": [
+              -0.43009715152572287,
+              0.05390946502057612
+            ],
+            "positive_studies": 3,
+            "negative_studies": 2,
+            "delete_group_range": [
+              -0.18372445455778788,
+              0.006807610379038935
+            ]
+          },
+          "close_pool_change": {
+            "estimate": -0.04039664039664039,
+            "ci95": [
+              -0.2857142857142857,
+              0.11339697339697338
+            ],
+            "positive_studies": 3,
+            "negative_studies": 2,
+            "delete_group_range": [
+              -0.1197352030685364,
+              0.049070506213363355
+            ]
+          },
+          "close_only_elsewhere_change": {
+            "estimate": 0.07864670052170052,
+            "ci95": [
+              -0.22225760350760346,
+              0.40476190476190477
+            ],
+            "positive_studies": 4,
+            "negative_studies": 3,
+            "delete_group_range": [
+              -0.05297519940377083,
+              0.18512003869146726
+            ]
+          },
+          "uniform_nearest_change": {
+            "estimate": 0.023201774833351237,
+            "ci95": [
+              -0.0634410083332199,
+              0.12836179905768463
+            ],
+            "positive_studies": 5,
+            "negative_studies": 3,
+            "delete_group_range": [
+              -0.012156851994099025,
+              0.05281090784076818
+            ]
+          },
+          "adjusted_nearest_change": {
+            "estimate": 0.05067485195943301,
+            "ci95": [
+              -0.019969577352248635,
+              0.11267812040516112
+            ],
+            "positive_studies": 5,
+            "negative_studies": 3,
+            "delete_group_range": [
+              0.029392317380982667,
+              0.07409431685730973
+            ]
+          },
+          "uniform_miss_change": {
+            "estimate": 0.05351880786688093,
+            "ci95": [
+              0.004734546688466417,
+              0.11410868087846952
+            ],
+            "positive_studies": 6,
+            "negative_studies": 2,
+            "delete_group_range": [
+              0.03146785786565566,
+              0.0679492880445648
+            ]
+          },
+          "adjusted_miss_change": {
+            "estimate": 0.03502528692721386,
+            "ci95": [
+              -0.09043854149404447,
+              0.12928104400940582
+            ],
+            "positive_studies": 5,
+            "negative_studies": 3,
+            "delete_group_range": [
+              -0.005945518843605645,
+              0.0734680527845407
+            ]
+          },
+          "focal_minus_background_change": {
+            "estimate": 0.05578229201465414,
+            "ci95": [
+              0.002323485002871136,
+              0.11780411562597908
+            ],
+            "positive_studies": 6,
+            "negative_studies": 2,
+            "delete_group_range": [
+              0.028960739805079985,
+              0.06905812074975616
+            ]
+          }
+        }
+      },
+      "shared_other_plants": {
+        "plant_site_pairs": 60,
+        "plants": 21,
+        "study_year_site_pairs": 49,
+        "studies": 8,
+        "groups": 7,
+        "metrics": {
+          "focal_p": {
+            "estimate": 0.639031540982864,
+            "ci95": [
+              0.49775931994533307,
+              0.8304867461370744
+            ],
+            "positive_studies": 8,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.5826651940844726,
+              0.6997243038770028
+            ]
+          },
+          "focal_n": {
+            "estimate": 0.6416746769464838,
+            "ci95": [
+              0.48981254755299103,
+              0.8529081235690568
+            ],
+            "positive_studies": 8,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.5761958572380833,
+              0.7158862710460113
+            ]
+          },
+          "background_p": {
+            "estimate": 0.7498141417506368,
+            "ci95": [
+              0.58801988878602,
+              0.9144108224399219
+            ],
+            "positive_studies": 8,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.6917714601617296,
+              0.8008466315049293
+            ]
+          },
+          "background_n": {
+            "estimate": 0.6318441262221123,
+            "ci95": [
+              0.4798964166838124,
+              0.7961439591211146
+            ],
+            "positive_studies": 8,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.5846124399505784,
+              0.681148127928526
+            ]
+          },
+          "raw_focal_p": {
+            "estimate": 0.5305646598739457,
+            "ci95": [
+              0.3417554791506169,
+              0.7500701218063934
+            ],
+            "positive_studies": 8,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.458703044245709,
+              0.5973778287453337
+            ]
+          },
+          "raw_focal_n": {
+            "estimate": 0.5882241655429652,
+            "ci95": [
+              0.4500824532408971,
+              0.7703772558773702
+            ],
+            "positive_studies": 8,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.5432493829137578,
+              0.6545240819015913
+            ]
+          },
+          "raw_pool_p": {
+            "estimate": 0.3243473591337384,
+            "ci95": [
+              0.17806099096033973,
+              0.4719540678706609
+            ],
+            "positive_studies": 7,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.2792792053306047,
+              0.3706826961528439
+            ]
+          },
+          "raw_pool_n": {
+            "estimate": 0.27036028382465416,
+            "ci95": [
+              0.1376402035725355,
+              0.4064321812540677
+            ],
+            "positive_studies": 7,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.2192954734841759,
+              0.30898318151389054
+            ]
+          },
+          "closer_elsewhere_p": {
+            "estimate": 0.597108843537415,
+            "ci95": [
+              0.3871720116618076,
+              0.825
+            ],
+            "positive_studies": 7,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.53955296404276,
+              0.6824101068999029
+            ]
+          },
+          "closer_elsewhere_n": {
+            "estimate": 0.8565901360544218,
+            "ci95": [
+              0.7388775510204082,
+              0.967274052478131
+            ],
+            "positive_studies": 8,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.836103012633625,
+              0.9337868480725624
+            ]
+          },
+          "close_focal_p": {
+            "estimate": 0.31164965986394555,
+            "ci95": [
+              0.09523809523809523,
+              0.5704567541302235
+            ],
+            "positive_studies": 4,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.21331389698736633,
+              0.3561710398445092
+            ]
+          },
+          "close_focal_n": {
+            "estimate": 0.17697704081632654,
+            "ci95": [
+              0.0058309037900874635,
+              0.38531037414965985
+            ],
+            "positive_studies": 3,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.08321185617103985,
+              0.2022594752186589
+            ]
+          },
+          "close_pool_p": {
+            "estimate": 0.4409013605442177,
+            "ci95": [
+              0.19047619047619047,
+              0.7292000728862968
+            ],
+            "positive_studies": 5,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.3610301263362488,
+              0.5045351473922902
+            ]
+          },
+          "close_pool_n": {
+            "estimate": 0.48354591836734695,
+            "ci95": [
+              0.23354591836734695,
+              0.7481049562682216
+            ],
+            "positive_studies": 6,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.4097667638483965,
+              0.5526239067055394
+            ]
+          },
+          "close_only_elsewhere_p": {
+            "estimate": 0.12925170068027209,
+            "ci95": [
+              0.03333333333333333,
+              0.25850340136054417
+            ],
+            "positive_studies": 3,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.09523809523809523,
+              0.17233560090702946
+            ]
+          },
+          "close_only_elsewhere_n": {
+            "estimate": 0.30656887755102036,
+            "ci95": [
+              0.11904761904761904,
+              0.5586977648202138
+            ],
+            "positive_studies": 6,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.20750728862973758,
+              0.35036443148688046
+            ]
+          },
+          "uniform_nearest_p": {
+            "estimate": 0.6162299515809622,
+            "ci95": [
+              0.43160313013806567,
+              0.767920070340338
+            ],
+            "positive_studies": 8,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.5793026444660204,
+              0.68383704062986
+            ]
+          },
+          "uniform_nearest_n": {
+            "estimate": 0.5970820071404608,
+            "ci95": [
+              0.4398866836934273,
+              0.7730432799906161
+            ],
+            "positive_studies": 8,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.5421415718776236,
+              0.651270602017841
+            ]
+          },
+          "adjusted_nearest_p": {
+            "estimate": -0.08566529170701641,
+            "ci95": [
+              -0.19255862771758914,
+              0.038344094174661024
+            ],
+            "positive_studies": 3,
+            "negative_studies": 5,
+            "delete_group_range": [
+              -0.1205996002203115,
+              -0.02505959604036362
+            ]
+          },
+          "adjusted_nearest_n": {
+            "estimate": -0.00885784159749551,
+            "ci95": [
+              -0.13199869630978997,
+              0.12193079110130822
+            ],
+            "positive_studies": 5,
+            "negative_studies": 3,
+            "delete_group_range": [
+              -0.03749845101911958,
+              0.03871112649209742
+            ]
+          },
+          "uniform_miss_p": {
+            "estimate": 0.6765257362102349,
+            "ci95": [
+              0.6342020527666214,
+              0.7100776470261765
+            ],
+            "positive_studies": 8,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.6646887810328187,
+              0.6892590136287614
+            ]
+          },
+          "uniform_miss_n": {
+            "estimate": 0.7239336495226352,
+            "ci95": [
+              0.6548756964768369,
+              0.7887893956283812
+            ],
+            "positive_studies": 8,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.7061406210994619,
+              0.7467782903085596
+            ]
+          },
+          "adjusted_miss_p": {
+            "estimate": -0.07941689267282004,
+            "ci95": [
+              -0.2863424837689544,
+              0.1491688798674093
+            ],
+            "positive_studies": 2,
+            "negative_studies": 6,
+            "delete_group_range": [
+              -0.14595696824945667,
+              0.004475932183443772
+            ]
+          },
+          "adjusted_miss_n": {
+            "estimate": 0.13265648653178663,
+            "ci95": [
+              0.004511432611672703,
+              0.2756911719542483
+            ],
+            "positive_studies": 6,
+            "negative_studies": 2,
+            "delete_group_range": [
+              0.0893247223250653,
+              0.21133298733338748
+            ]
+          },
+          "focal_change": {
+            "estimate": 0.00264313596361989,
+            "ci95": [
+              -0.049573248132465796,
+              0.05653792797197151
+            ],
+            "positive_studies": 5,
+            "negative_studies": 3,
+            "delete_group_range": [
+              -0.013368604227162484,
+              0.023667571429943707
+            ]
+          },
+          "background_change": {
+            "estimate": -0.11797001552852451,
+            "ci95": [
+              -0.16035496044536457,
+              -0.06444030895053024
+            ],
+            "positive_studies": 0,
+            "negative_studies": 8,
+            "delete_group_range": [
+              -0.13184613517740548,
+              -0.10050913157185572
+            ]
+          },
+          "closer_elsewhere_change": {
+            "estimate": 0.2594812925170068,
+            "ci95": [
+              0.09047619047619047,
+              0.5190476190476191
+            ],
+            "positive_studies": 6,
+            "negative_studies": 0,
+            "delete_group_range": [
+              0.15369290573372202,
+              0.30430839002267573
+            ]
+          },
+          "raw_focal_change": {
+            "estimate": 0.05765950566901944,
+            "ci95": [
+              -0.046204437455987006,
+              0.19156579389501768
+            ],
+            "positive_studies": 3,
+            "negative_studies": 4,
+            "delete_group_range": [
+              0.007369120984741827,
+              0.08454633866804888
+            ]
+          },
+          "raw_pool_change": {
+            "estimate": -0.053987075309084226,
+            "ci95": [
+              -0.11551426714894943,
+              -0.004372847102687925
+            ],
+            "positive_studies": 2,
+            "negative_studies": 5,
+            "delete_group_range": [
+              -0.06473359138208516,
+              -0.027111835466568292
+            ]
+          },
+          "close_focal_change": {
+            "estimate": -0.13467261904761904,
+            "ci95": [
+              -0.4412202380952381,
+              0.046875
+            ],
+            "positive_studies": 2,
+            "negative_studies": 2,
+            "delete_group_range": [
+              -0.1865079365079365,
+              -0.01105442176870748
+            ]
+          },
+          "close_pool_change": {
+            "estimate": 0.042644557823129245,
+            "ci95": [
+              -0.032361516034985424,
+              0.125
+            ],
+            "positive_studies": 2,
+            "negative_studies": 1,
+            "delete_group_range": [
+              -0.012585034013605443,
+              0.05952380952380952
+            ]
+          },
+          "close_only_elsewhere_change": {
+            "estimate": 0.1773171768707483,
+            "ci95": [
+              -0.01758989310009718,
+              0.4481505102040816
+            ],
+            "positive_studies": 4,
+            "negative_studies": 1,
+            "delete_group_range": [
+              0.0597910592808552,
+              0.22645772594752187
+            ]
+          },
+          "uniform_nearest_change": {
+            "estimate": -0.019147944440501455,
+            "ci95": [
+              -0.1098782605522421,
+              0.10012973753602557
+            ],
+            "positive_studies": 5,
+            "negative_studies": 3,
+            "delete_group_range": [
+              -0.05327838951761942,
+              0.02022470207212756
+            ]
+          },
+          "adjusted_nearest_change": {
+            "estimate": 0.07680745010952089,
+            "ci95": [
+              0.0030283195765627357,
+              0.13224053864651464
+            ],
+            "positive_studies": 6,
+            "negative_studies": 2,
+            "delete_group_range": [
+              0.06009781574627162,
+              0.10492046503967505
+            ]
+          },
+          "uniform_miss_change": {
+            "estimate": 0.04740791331240012,
+            "ci95": [
+              -0.04697897703037257,
+              0.14159359611469027
+            ],
+            "positive_studies": 5,
+            "negative_studies": 3,
+            "delete_group_range": [
+              0.02063068880724515,
+              0.07916157590956083
+            ]
+          },
+          "adjusted_miss_change": {
+            "estimate": 0.21207337920460664,
+            "ci95": [
+              0.027037911322339372,
+              0.427904307535535
+            ],
+            "positive_studies": 6,
+            "negative_studies": 2,
+            "delete_group_range": [
+              0.12332195718621716,
+              0.2759193597836197
+            ]
+          },
+          "focal_minus_background_change": {
+            "estimate": 0.1206131514921444,
+            "ci95": [
+              0.07952129192078905,
+              0.15898566982868817
+            ],
+            "positive_studies": 7,
+            "negative_studies": 1,
+            "delete_group_range": [
+              0.10967958533562423,
+              0.131465610828954
+            ]
+          }
+        }
+      },
+      "background_only_species": {
+        "plant_site_pairs": 107,
+        "plants": 22,
+        "study_year_site_pairs": 92,
+        "studies": 8,
+        "groups": 7,
+        "metrics": {
+          "focal_change": {
+            "estimate": 0.026636719973009752,
+            "ci95": [
+              -0.0025064054882853017,
+              0.05647924564247172
+            ],
+            "positive_studies": 7,
+            "negative_studies": 1,
+            "delete_group_range": [
+              0.020951902021484947,
+              0.04561431057429461
+            ]
+          },
+          "background_change": {
+            "estimate": -0.03816050093932506,
+            "ci95": [
+              -0.11441513210252233,
+              0.04523318459350344
+            ],
+            "positive_studies": 6,
+            "negative_studies": 2,
+            "delete_group_range": [
+              -0.05797784967247401,
+              -0.008620810776773253
+            ]
+          },
+          "focal_minus_background_change": {
+            "estimate": 0.06479722091233482,
+            "ci95": [
+              -0.0038101387718385824,
+              0.14352330041360561
+            ],
+            "positive_studies": 4,
+            "negative_studies": 4,
+            "delete_group_range": [
+              0.02959493835281942,
+              0.07892975169395897
+            ]
+          }
+        }
+      },
+      "bombus_elsewhere_both": {
+        "plant_site_pairs": 52,
+        "plants": 19,
+        "study_year_site_pairs": 42,
+        "studies": 7,
+        "groups": 6,
+        "metrics": {
+          "focal_change": {
+            "estimate": 0.02075582595781537,
+            "ci95": [
+              -0.01597941540920161,
+              0.05681074633629194
+            ],
+            "positive_studies": 6,
+            "negative_studies": 1,
+            "delete_group_range": [
+              0.007528677069721265,
+              0.035807363850907194
+            ]
+          },
+          "background_change": {
+            "estimate": -0.037117927912665334,
+            "ci95": [
+              -0.09509608606850586,
+              0.03770168468994823
+            ],
+            "positive_studies": 4,
+            "negative_studies": 3,
+            "delete_group_range": [
+              -0.05277241509774048,
+              -0.0013370696013124711
+            ]
+          },
+          "focal_minus_background_change": {
+            "estimate": 0.05787375387048071,
+            "ci95": [
+              -0.0020659252823739954,
+              0.11424320221830625
+            ],
+            "positive_studies": 6,
+            "negative_studies": 1,
+            "delete_group_range": [
+              0.01809987963578041,
+              0.07371079770407081
+            ]
+          }
+        }
+      }
+    }
+  }
+}

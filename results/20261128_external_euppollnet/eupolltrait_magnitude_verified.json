@@ -1,0 +1,184 @@
+{
+  "receipt": {
+    "head_sha": "603b9545f186bd443145121e41f1f2edbfb091d1",
+    "run_id": 46232972979,
+    "job_id": 141252689766,
+    "artifact_id": 15297824484,
+    "artifact_zip_sha256": "4154c7fb179a7c0882d76877b27999e962e705a456c95c58189c358d35db7ddc",
+    "artifact_zip_verified": true,
+    "artifact_member": "magnitude.json",
+    "artifact_member_sha256": "37a73260bcba946605ca5874790dd3715352d96d0b0d6c1f90c6f85a6552b1d2",
+    "artifact_matches_full_job_log_result": true,
+    "local_rebuild_matches_artifact_member_bytes": true,
+    "independent_check": "An independent reconstruction using coordinate sets and pandas group averages, SciPy ranks and explicit duplication of study rows confirmed all four point estimates and all four reported percentile intervals."
+  },
+  "result": {
+    "parent_artifact_member_sha256": "adaaf3fe078a35cea233074984a51e2e071fb3f9b84d56ce5581dfe8536de797",
+    "checked_estimates": 62,
+    "matched_studies": 29,
+    "matched_provenance_groups": 14,
+    "site_split_seed": 20261129,
+    "coordinate_partitions": 100,
+    "orientations": 200,
+    "valid_orientations_by_study": {
+      "12_Ockinger": 200,
+      "16_Manincor": 200,
+      "19_Jauker": 200,
+      "21_Hopfenmuller": 200,
+      "23_Holzschuh": 200,
+      "25_Holzschuh": 200,
+      "28_Sutter": 200,
+      "29_Magrach": 200,
+      "30_Smith": 200,
+      "31_Roberts": 200,
+      "32_ORourke": 200,
+      "34_Stanley": 199,
+      "35_Mullen": 200,
+      "36_Larkin": 183,
+      "37_White": 200,
+      "38_Maurer": 200,
+      "39_Schweiger": 200,
+      "3_Michez": 200,
+      "41_Knight": 200,
+      "42_Knight": 71,
+      "43_Knight": 200,
+      "44_Knight": 200,
+      "45_Knight": 100,
+      "47_Benadi": 200,
+      "4_Marini": 200,
+      "53_Libran-embid": 55,
+      "5_Marini": 200,
+      "6_Marini": 200,
+      "7_Scheper": 200
+    },
+    "statistics": {
+      "method": {
+        "statistic": "Spearman correlation of study-level point estimates, with average ranks for ties",
+        "resampling": "Percentile bootstrap resampling whole DOI/ORCID groups with replacement; ranks recomputed using study multiplicities",
+        "bootstrap_draws": 4999,
+        "bootstrap_seed": 20261129,
+        "minimum_distinct_studies": 3
+      },
+      "full": {
+        "studies": 29,
+        "groups": 14,
+        "rho": 0.7029556650246306,
+        "bootstrap": {
+          "valid_draws": 4999,
+          "draws": 4999,
+          "ci95": [
+            0.4580250055828271,
+            0.8641133934699481
+          ]
+        },
+        "leave_one_group_out_range": [
+          0.6452569169960475,
+          0.7643478260869565
+        ],
+        "valid_group_deletions": 14,
+        "group_means_rho": 0.6835164835164835
+      },
+      "disjoint": {
+        "orientations": 200,
+        "valid_orientations": 200,
+        "mean_rho": 0.5156762809986948,
+        "split_rho_10th_90th_percentiles": [
+          0.36228790366721403,
+          0.673982905982906
+        ],
+        "study_counts_per_valid_orientation": {
+          "min": 25,
+          "median": 26.5,
+          "max": 29
+        },
+        "group_counts_per_valid_orientation": {
+          "min": 13,
+          "median": 13,
+          "max": 14
+        },
+        "bootstrap": {
+          "valid_draws": 4999,
+          "draws": 4999,
+          "ci95": [
+            0.32509322070291974,
+            0.6344848545148645
+          ]
+        },
+        "valid_orientations_per_bootstrap_draw": {
+          "min": 200,
+          "median": 200,
+          "max": 200
+        },
+        "unrestricted_mean_rho_on_same_ids": 0.7180293019241296,
+        "valid_unrestricted_reference_orientations": 200
+      }
+    },
+    "proportional_scale_sensitivity": {
+      "definition": "Ratio of the hierarchically weighted gain to the corresponding weighted null distance",
+      "full_null_distance_rho": 0.9748768472906404,
+      "paired_split_estimates_with_zero_denominator": 0,
+      "statistics": {
+        "method": {
+          "statistic": "Spearman correlation of study-level point estimates, with average ranks for ties",
+          "resampling": "Percentile bootstrap resampling whole DOI/ORCID groups with replacement; ranks recomputed using study multiplicities",
+          "bootstrap_draws": 4999,
+          "bootstrap_seed": 20261129,
+          "minimum_distinct_studies": 3
+        },
+        "full": {
+          "studies": 29,
+          "groups": 14,
+          "rho": 0.5,
+          "bootstrap": {
+            "valid_draws": 4999,
+            "draws": 4999,
+            "ci95": [
+              0.14863725638144643,
+              0.8039291225571131
+            ]
+          },
+          "leave_one_group_out_range": [
+            0.41798418972332013,
+            0.6191304347826087
+          ],
+          "valid_group_deletions": 14,
+          "group_means_rho": 0.6351648351648351
+        },
+        "disjoint": {
+          "orientations": 200,
+          "valid_orientations": 200,
+          "mean_rho": 0.30230505662919455,
+          "split_rho_10th_90th_percentiles": [
+            0.08056166056166057,
+            0.5227787040545661
+          ],
+          "study_counts_per_valid_orientation": {
+            "min": 25,
+            "median": 26.5,
+            "max": 29
+          },
+          "group_counts_per_valid_orientation": {
+            "min": 13,
+            "median": 13,
+            "max": 14
+          },
+          "bootstrap": {
+            "valid_draws": 4999,
+            "draws": 4999,
+            "ci95": [
+              0.018183922272053767,
+              0.533102970253523
+            ]
+          },
+          "valid_orientations_per_bootstrap_draw": {
+            "min": 200,
+            "median": 200,
+            "max": 200
+          },
+          "unrestricted_mean_rho_on_same_ids": 0.502092568733948,
+          "valid_unrestricted_reference_orientations": 200
+        }
+      }
+    }
+  }
+}
