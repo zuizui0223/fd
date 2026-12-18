@@ -20,7 +20,7 @@ names=sorted(v.name.unique())
 ids={n:i for i,n in enumerate(names)}
 T=np.array([traits[n] for n in names])
 groups,g,E,_=genus_design(names,families,T)
-labels=[names[s[0]].split()[0] for s in groups]
+labels=[names[s[0]].split()[0].capitalize() for s in groups]
 G=len(groups)
 assert G==len(set(labels))==52 and len(names)==501 and len(rows)==23633
 print("Input matched",len(rows),flush=True)
@@ -91,7 +91,7 @@ print(full)
 assert abs(full["gain"]-.136224)<1e-6 and abs(full["expected"]-.127285)<1e-6
 drop={name:evaluate(one-e,True) for name,e in zip(labels,np.eye(G))}
 print("Bombus",drop["Bombus"])
-vb=v[~v.name.str.startswith("Bombus ")]
+vb=v[~v.name.str.lower().str.startswith("bombus ")]
 rb,_=contrast_rows(vb,traits)
 assert len(rb)==drop["Bombus"]["n"] and abs(cells_and_means(rb,["gain"],False)[1].gain.mean()-drop["Bombus"]["gain"])<1e-10
 print("Independent deletion matched")
