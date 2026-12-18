@@ -1,0 +1,23 @@
+name: Visitor genus sensitivity
+on:
+  push:
+    branches: ['analysis/visitor-genus-resampling-20261218']
+    paths: ['scripts/visitor_resample.py', 'scripts/visitor_loader.py']
+permissions:
+  contents: read
+jobs:
+  sensitivity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install numpy pandas scipy
+      - run: OPENBLAS_NUM_THREADS=1 python -u scripts/visitor_resample.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: genus-results
+          path: /tmp/genus-results.json
+          if-no-files-found: error
