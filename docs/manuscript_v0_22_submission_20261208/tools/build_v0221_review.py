@@ -12,7 +12,7 @@ from docx.shared import Mm, Pt
 ROOT = Path(__file__).resolve().parents[3]
 P = Path("docs/manuscript_v0_22_submission_20261208")
 SCIENCE_PIN = "a4b25b15d6d106889c8f6cd89912d1a2efaea1cd"
-PACKAGE_PIN = "d88431351d10b22ce3f30c0fc357ee3454bb3563"
+PACKAGE_PIN = "3f4e02f7a3aad741ea901f9535ea1a17022c49e1"
 TITLE = "Taxonomic structure of morphological continuity across spatial turnover of flower visitors"
 BAD = re.compile(r"zuizui0223|github\.com/zuizui0223/|(?<![a-f0-9])[a-f0-9]{40}(?![a-f0-9])|\bPR\s*#?\s*\d+\b", re.I)
 def require(ok, msg):
@@ -43,7 +43,7 @@ def style_reference(work, main):
             st.paragraph_format.line_spacing=2 if main else 1.15
             st.paragraph_format.space_after=Pt(5)
     for i in range(1,7):
-        st=d.styles[f"Heading {i}"];st.font.name="Liberation Serif";st.font.size=Pt(14 if i==1 else 12)
+        st=next(x for x in d.styles if x.name==f"Heading {i}");st.font.name="Liberation Serif";st.font.size=Pt(14 if i==1 else 12)
         st.paragraph_format.keep_with_next=True
     d.save(p)
     return p
@@ -128,9 +128,9 @@ def build(out,qa):
     si=pinned(P/"SUPPORTING_INFORMATION_REVIEW_CANDIDATE.md",PACKAGE_PIN).decode()
     mapping=json.loads(pinned(P/"AUTHOR_ONLY_EVIDENCE_MAP.json",PACKAGE_PIN))
     figmap=json.loads(pinned(P/"FIGURE_MAP.json",PACKAGE_PIN))
-    require(shapes(main)==[[10,3]] and len(shapes(si))==52,"source table counts")
+    require(shapes(main)==[[10,3]] and len(shapes(si))==53,"source table counts")
     require("| Scale of inference | Scale of comparison or factor | Number of supported units (not independent experiments) |" in main,"replication table headings")
-    require(all(x in main for x in ("16.7%","21.4%","19.6%","93.4%","60.7%","0.005251","0.199314","0.025314","0.056387","0.110649","0.092491","0.031788","0.098272","0.069004")),"main audit values")
+    require(all(x in main for x in ("13,530","11.9%","0.0754","16.7%","21.4%","19.6%","93.4%","60.7%","0.005251","0.199314","0.025314","0.056387","0.110649","0.092491","0.031788","0.098272","0.069004")),"main audit values")
     require(not BAD.search(main+si),"identity in reviewer sources")
     require(len(figmap)==15,"figure inventory")
     # Keep the original sources and internal evidence map out of the reviewer candidate archive.
@@ -185,7 +185,7 @@ def build(out,qa):
             target=author/"SOURCE"/path;target.parent.mkdir(parents=True,exist_ok=True);target.write_bytes(raw)
     flags={k:[p for p in v if p["outside_text_spans"] or not p["text_chars"]] for k,v in pages.items()}
     # Review candidate contains no author-only source map or unapproved access credentials.
-    report={"source_pin":SCIENCE_PIN,"package_pin":PACKAGE_PIN,"main_source_words":len(main.split()),"si_source_words":len(si.split()),"si_tables":52,"main_figures":4,"supplementary_figures":11,"tables":checks,"figures":figures,"pages":{k:len(v) for k,v in pages.items()},"page_flags":flags,"visual_proof":False,"anonymous_repository_access":False,"ready_to_submit":False,"empirical_analysis_run":False}
+    report={"source_pin":SCIENCE_PIN,"package_pin":PACKAGE_PIN,"main_source_words":len(main.split()),"si_source_words":len(si.split()),"si_tables":53,"main_figures":4,"supplementary_figures":11,"tables":checks,"figures":figures,"pages":{k:len(v) for k,v in pages.items()},"page_flags":flags,"visual_proof":False,"anonymous_repository_access":False,"ready_to_submit":False,"empirical_analysis_run":False}
     (qa/"PAGE_AUDIT.json").write_text(json.dumps({"report":report,"pages":pages},indent=2)+"\n")
     (author/"RENDER_REPORT.json").write_text(json.dumps(report,indent=2)+"\n")
     (review/"REVIEW_CANDIDATE_NOT_FOR_SUBMISSION.txt").write_text("Editorial render candidate. Human visual inspection and genuinely anonymous code/evidence access are pending. The separate author-only provenance map must not be sent to reviewers.\n")
@@ -198,3 +198,4 @@ if __name__=="__main__":
     p=argparse.ArgumentParser()
     p.add_argument("--out",type=Path,required=True);p.add_argument("--qa",type=Path,required=True)
     a=p.parse_args();build(a.out.resolve(),a.qa.resolve())
+
