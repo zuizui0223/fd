@@ -1,0 +1,36 @@
+name: FD dual taxonomy manuscript
+on:
+  push:
+    branches: ['docs/fd-dual-taxonomy-20261218']
+    paths: ['docs/dual_taxonomy_20261218/**', '.github/workflows/fd-dual-taxonomy.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          sudo apt-get update -qq
+          sudo env DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends libreoffice-writer pandoc inkscape fonts-liberation
+          python -m pip install python-docx pymupdf pandas numpy matplotlib
+      - name: Restore evidence and render
+        working-directory: docs/dual_taxonomy_20261218
+        run: |
+          python prepare.py
+          python plots.py
+          python render.py
+          python pack.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: FD-DualTaxonomy-author-review
+          path: docs/dual_taxonomy_20261218/FD_DualTaxonomy.zip
+          retention-days: 30
+          if-no-files-found: error
