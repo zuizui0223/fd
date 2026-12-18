@@ -6,8 +6,24 @@ for name,files in [('FD_Reading',[Path('FD_Main.pdf'),*sorted(Path('figures').gl
  for f in files:
   d=fitz.open(f)
   toc.append([1,f.stem.replace('_',' '),len(out)+1]);out.insert_pdf(d)
- out.set_toc(toc);out.save(name+'.pdf',garbage=4,deflate=True)
- print(name,len(out))
+ out.set_toc(toc);out.save(name+'.pdf',garbage=1,deflate=True)
+ # Avoid stream deduplication across independently exported vector panels.
+ import numpy as np
+ merged=fitz.open(name+'.pdf')
+ fitz.TOOLS.mupdf_warnings()
+ index=0
+ for f in files:
+  with fitz.open(f) as original:
+   for page in original:
+    target=merged[index]
+    assert page.rect==target.rect and page.get_text()==target.get_text(),(name,index+1)
+    a,b=[np.frombuffer(obj.get_pixmap().samples,dtype=np.uint8).astype(np.int16) for obj in [page,target]]
+    assert np.max(np.abs(a-b))<=1,(name,index+1)
+    warning=fitz.TOOLS.mupdf_warnings()
+    assert 'syntax error' not in warning.lower(),(name,index+1,warning)
+    index+=1
+ assert index==len(merged)
+ print(name,index,'verified text, geometry and rendered pixels')
 assert len(fitz.open('FD_Supporting.pdf'))==len(fitz.open("FD_SI.pdf"))+15
 assert len(fitz.open('FD_Reading.pdf'))==len(fitz.open("FD_Main.pdf"))+4
 m=Path('FD_Main.md').read_text()
