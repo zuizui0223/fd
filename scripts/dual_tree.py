@@ -38,6 +38,7 @@ z=zipfile.ZipFile(io.BytesIO(fetch(url)))
 member=next(k for k in z.namelist() if '/data/gbotb.extended.tpl.' in k.lower())
 buf=z.read(member)
 sha=hashlib.sha256(buf).hexdigest()
+assert sha=='9ac19e04d6016c9e7ee8758524996f40a089271b2fd34371a5dbd607b5dbf2a3'
 print('PLANT',member,sha)
 Path('/tmp/tree.rda').write_bytes(buf)
 subprocess.run(['Rscript','-e','''x=get(load("/tmp/tree.rda")[1]); stopifnot(inherits(x,"phylo"),all(is.finite(x$edge.length)),all(x$edge.length>=0)); writeLines(x$tip.label,"/tmp/tips");write.table(cbind(x$edge,x$edge.length),"/tmp/edge",quote=FALSE,col.names=FALSE,row.names=FALSE)'''],check=True)
@@ -73,7 +74,32 @@ for i in eligible:
     for j in eligible:
         if i<j:H[i,j]=H[j,i]=dist(i,j)
 out=dict(plant_sha=sha,bee_sha=bee.SHA,bee=states,plants=[len(plants & pt.keys()),len(plants)])
+def brownian(d,influence,observed):
+    # Linear functional of the pairwise size distance matrix, fixed recorded links.
+    W=np.zeros_like(D)
+    for ix,weight in zip(d.qid,influence):
+        i,j,w=operators[ix]
+        W[np.ix_(i,j)]+=weight*w
+    assert abs((W*D).sum()-observed)<1e-7
+    order=sorted(eligible)
+    C=-.5*H[np.ix_(order,order)]
+    C=C-C.mean(0)[None,:]-C.mean(1)[:,None]+C.mean()
+    eig,U=np.linalg.eigh(C)
+    assert eig.min()>-1e-6
+    rng=np.random.default_rng(20261220)
+    size=(U*np.sqrt(np.maximum(eig,0)))@rng.normal(size=(len(order),999))
+    size*=T[order].std()/size.std(0)
+    WW=W[np.ix_(order,order)]
+    a,b=np.nonzero(WW)
+    vals=np.zeros(999)
+    for start in range(0,len(a),512):
+        i=a[start:start+512];j=b[start:start+512]
+        vals+=WW[i,j]@np.abs(size[i]-size[j])
+    return dict(q=np.quantile(vals,[.025,.5,.975]).tolist(),upper=(1+int((vals>=observed).sum()))/1000,lower=(1+int((vals<=observed).sum()))/1000)
+
+operators=[]
 def frame(mode):
+    operators.clear()
     data=[]
     for r in rows.itertuples():
         a,b=r.plant_a,r.plant_b
@@ -89,11 +115,13 @@ def frame(mode):
         i,j,w=coefficients(*sets)
         y,z,h=[np.sum(w*K[np.ix_(i,j)]) for K in [D,B,H]]
         if mode=='complete':assert abs(y-r.gain)<1e-9
+        operators.append((i,j,w))
         data.append((r.study,r.year,r.site_a,r.site_b,a,b,int(a.split()[0]!=b.split()[0]),pdist(a,b),h,z,y))
     return pd.DataFrame(data,columns='s yr l r a b P L H B G'.split())
 def fit(d,paired):
     if d.empty:return {}
     q=len(d)
+    d=d.assign(qid=np.arange(q))
     if paired:
         d=pd.concat([d,d.rename(columns={'a':'b','b':'a'})],ignore_index=True)
         ctx=['s','yr','l','r','a']
@@ -112,13 +140,17 @@ def fit(d,paired):
     m=len(labels)
     res=dict(q=q,nstudy=d.s.nunique(),groups=m,contexts=d.groupby(ctx).ngroups if paired else None,counts=d.P.value_counts().to_dict(),bee_sd=d.groupby('P').B.std().tolist(),plant_range=d.groupby('P').L.agg(['min','max']).values.tolist())
     if m<3:return res
-    for spec in ['raw','linear','log']:
+    lo=d.groupby('P').L.min().max();hi=d.groupby('P').L.max().min()
+    overlap=d[d.L.between(lo,hi)]
+    res['overlap']=[float(lo),float(hi),len(overlap),int((overlap.groupby(ctx).P.nunique()==2).sum()) if paired else None]
+    for spec in ['raw','additive','linear','log']:
         P,L,H,Z=d.P,d.L,d.H,d.B
         if spec=='log':L=np.log1p(L)
         L=(L-L.mean())/L.std()
         H=H/H.std()
         X=pd.DataFrame(dict(one=1,P=P,B=Z,PB=P*Z,G=d.G))
-        if spec!='raw':X=X.assign(L=L,H=H,LB=L*Z,PH=P*H,LH=L*H)
+        if spec=='additive':X=X.assign(L=L,H=H)
+        elif spec!='raw':X=X.assign(L=L,H=H,LB=L*Z,PH=P*H,LH=L*H)
         if paired:
             X=X.drop(columns='one')
             by=[d[a] for a in ctx]
@@ -131,10 +163,17 @@ def fit(d,paired):
         k=X.columns.get_loc('PB')
         V=np.linalg.inv(M.sum(0))
         beta=V@v0.sum(0)
-        jack=[]
+        jack=[];cv=[]
         for i in range(m):
             a=M.sum(0)-M[i]
             if np.linalg.matrix_rank(a)==len(beta):jack.append(np.linalg.solve(a,v0.sum(0)-v0[i])[k])
+            # leave one source group out, compare within-context squared error
+            mask=code==i
+            errs=[]
+            for keep in [np.arange(len(beta)),np.delete(np.arange(len(beta)),k)]:
+                coef=np.linalg.lstsq(a[np.ix_(keep,keep)],(v0.sum(0)-v0[i])[keep],rcond=None)[0]
+                errs.append(float(wt[mask]@((y[mask]-A[mask][:,keep]@coef)**2)))
+            cv.append(errs)
         if len(jack)!=m:continue
         from scipy.stats import t
         se=np.std(jack)*np.sqrt(m-1)
@@ -142,7 +181,8 @@ def fit(d,paired):
         r=y-A@beta
         e=A@V[:,k]/V[k,k]
         vif=V[k,k]*np.sum(wt*A[:,k]**2)
-        res[spec]=dict(interaction=beta[k],se=se,ci=ci.tolist(),loo=[min(jack),max(jack)],partial_r2=(beta[k]**2/V[k,k])/(np.sum(wt*r*r)+beta[k]**2/V[k,k]),vif=vif)
+        res[spec]=dict(interaction=beta[k],se=se,ci=ci.tolist(),loo=[min(jack),max(jack)],partial_r2=(beta[k]**2/V[k,k])/(np.sum(wt*r*r)+beta[k]**2/V[k,k]),vif=vif,cv_gain=1-np.sum(cv,0)[0]/np.sum(cv,0)[1])
+        if spec=='linear' and paired:res['brownian']=brownian(d,wt*(A@V[:,k]),beta[k])
     return res
 for mode in ['complete','available','no_bombus']:
     data=frame(mode)
