@@ -1,0 +1,27 @@
+name: Two tree matching
+on:
+  push:
+    branches: ['analysis/dual-tree-matching-20261220']
+    paths: ['scripts/dual_tree.py','.github/workflows/dual-tree.yml']
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 22
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: |
+          pip install numpy pandas scipy pyshp pyproj "shapely>=2,<3" biopython
+          if ! which Rscript; then sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends r-base-core; fi
+      - run: OPENBLAS_NUM_THREADS=1 python -u scripts/dual_tree.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dual-tree-summary
+          path: /tmp/dual.json
+          if-no-files-found: error
