@@ -81,6 +81,7 @@ sy={k:int(v=='bilateral') for k,v in wang['unannotated'].items()}
 bomb=np.array([s.split()[0]=='bombus' for s in names])
 cut=np.quantile(T[sorted(eligible)],.75)
 out['log2_cut']=float(cut)
+print('CUTOFF',cut, len(eligible),int(bomb[sorted(eligible)].sum()),int(((T<cut)&bomb)[sorted(eligible)].sum()))
 def summary(a):
     G=len(a)
     if G<4:return {'groups':G}
@@ -162,12 +163,25 @@ def analyze(mode,table):
         hi=.5*((q-high)+(low-zero))
         pooled=w.mean(0)
         reset=energy(w*(u<cut)+(w@large)[:,None]*pooled)
+        # Equalize mean Bombus shares by thinning only the higher-share class.
+        # Compare to identical total mass shifted proportionally across all plants.
+        equal=placebo=bilateral=q
+        if np.ptp(F) and b.any() and not b.all():
+            gap=diff(p)
+            top=(F==int(gap>0))
+            if abs(gap)>1e-12:
+                fraction=top*abs(gap)/p[top].mean()
+                assert abs(diff(p*(1-fraction)))<1e-8
+                change=p[:,None]*O-w*b
+                equal=energy(w+fraction[:,None]*change)
+                placebo=energy(w+((fraction@p)/p.sum())*change)
+                if gap>0:bilateral=equal
         c=np.c_[1/k[l]+1/k[r],abs(np.log(k[l]/k[r]))]
         if mode=='overlap':
             shared=(w>0).astype(float)@(w>0).astype(float).T
             c=np.c_[c,shared[l,r]/(k[l]+k[r]-shared[l,r])]
         if mode=='plantFE':c=c[:,1:]
-        A=np.column_stack([c,x,abs(F[l]-F[r]),q,flat,zero,q-zero,mix,within,hi,q-zero-hi,q-reset])
+        A=np.column_stack([c,x,abs(F[l]-F[r]),q,flat,zero,q-zero,mix,within,hi,q-zero-hi,q-reset,q-equal,q-placebo,placebo-equal,q-bilateral,equal])
         A-=A.mean(0)
         if mode=='plantFE':
             tmp=np.zeros((n,A.shape[1]))
@@ -184,7 +198,7 @@ def analyze(mode,table):
         half=t.ppf(.975,G-1)*np.sqrt(G-1)*loo.std(0)
         return np.c_[est,est-half,est+half].round(7).tolist(),mat
     def paths(Q):
-        m=len(Q)-9
+        m=len(Q)-14
         a=np.linalg.solve(Q[:m-1,:m-1],Q[:m-1,m-1])[-1]
         b=np.linalg.solve(Q[:m,:m],Q[:m,m:])[-1]
         assert np.allclose([b[0]-b[2],b[4]+b[5],b[6]+b[7]],b[3])
@@ -197,7 +211,7 @@ def analyze(mode,table):
         try:samples.append(paths(np.tensordot(v,mat,axes=1)))
         except np.linalg.LinAlgError:pass
     a=np.array(samples)
-    ratios=a[:,[5,6,7,8]]/a[:,2,None]
+    ratios=a[:,[5,6,7,8,11,12,13,14]]/a[:,2,None]
     return dict(n=[len(taxa),len(bees),len(blocks),sum(x[-1] for x in blocks),M],bias=direct(bias),did=direct(did),strict=direct(both),regression=fit,path=path,bootstrap=np.quantile(a,[.025,.975],axis=0).T.round(7).tolist(),ratio_interval=np.quantile(ratios,[.025,.975],axis=0).T.round(5).tolist(),positive_denominator=float(np.mean(a[:,2]>0)))
 for mode in ['main','matched','rich','overlap','plantFE','omit4']:
     panel=analyze(mode,sy if mode!='omit4' else {k:sy[k] for k in wang['unannotated_without_four_families']})
