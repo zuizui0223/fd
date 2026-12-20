@@ -1,3 +1,13 @@
+import io,zipfile,hashlib,urllib.request,pandas as pd
+b=urllib.request.urlopen('https://zenodo.org/records/6963646/files/Data.zip?download=1',timeout=60).read()
+assert hashlib.md5(b).hexdigest()=='7104cd572505ab1d12a5b33a16d6f0b2'
+z=zipfile.ZipFile(io.BytesIO(b))
+print('DRY',z.namelist())
+for n in z.namelist():
+    if n.lower().endswith(('.txt','.csv')):print('DRY',n,z.read(n)[:1300])
+    if n.lower().endswith('.xlsx'):print('DRY',n,pd.read_excel(io.BytesIO(z.read(n)),nrows=2).to_string(index=False)[:1300])
+open('/tmp/dual.json','w').write('{}')
+
 """Exploratory within-web path decomposition. Joint distance weights one doubling and one symmetry mismatch equally."""
 import hashlib,subprocess,urllib.request,zipfile,io,collections,functools
 import external_bee_host_phylogeny as bee
@@ -177,22 +187,3 @@ run('length',ll)
 run('both',{k:[ll[k],sy[k]] for k in ll.keys()&sy.keys()},['main','noBombus'])
 run('shape',{k:np.eye( len(set(nhm['flower shape'].values())) )[sorted(set(nhm['flower shape'].values())).index(v)] for k,v in nhm['flower shape'].items()},['main'])
 Path('/tmp/dual.json').write_text(json.dumps(out,allow_nan=False))
-import io,json,urllib.request,pandas as pd
-from pathlib import Path
-for u in ['https://zenodo.org/api/records/6963646','https://zenodo.org/records/6963646/files-archive']:
-    try:
-        data=urllib.request.urlopen(u,timeout=40).read()
-        if 'api/' in u:
-            files=json.loads(data)['files']
-            for f in files:
-                print('FILE',f['key'],f['checksum'],f['size'])
-                if f['size']<10000000 and f['key'].lower().endswith(('.csv','.xlsx')):
-                    b=urllib.request.urlopen(f['links']['self']).read()
-                    if f['key'].endswith('csv'):print('HEADER',b[:1000])
-                    else:
-                        x=pd.ExcelFile(io.BytesIO(b))
-                        for sh in x.sheet_names[:6]:print('HEADER',sh,x.parse(sh,nrows=2).to_string(index=False)[:1400])
-            break
-        import zipfile
-        print(zipfile.ZipFile(io.BytesIO(data)).namelist())
-    except Exception as e:print(str(e)[:180])
