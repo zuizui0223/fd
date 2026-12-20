@@ -78,7 +78,8 @@ out=dict(plant_sha=sha,bee_sha=bee.SHA,bee=states,plants=[len(plants & pt.keys()
 from scipy.stats import t
 from collections import Counter
 def build(mode):
-    blocks=[]; pp=set();bb=set();seen=set();tot=0
+    global plant_pairs
+    plant_pairs=[];blocks=[]; pp=set();bb=set();seen=set();tot=0
     for key,plants0 in sites.items():
         bees=set().union(*plants0.values())
         if len(bees)<5 or len(plants0)<5:continue
@@ -107,6 +108,7 @@ def build(mode):
         if mode=='between':
             L,Y,controls=L[~same],Y[~same],controls[~same]
         if len(L)<3 or np.ptp(L)<1e-8:continue
+        plant_pairs.append([(ps[a],ps[b]) for a,b in zip(l,r)])
         pp.update(ps);bb.update(bs)
         blocks.append((key[0],mp[key[0]],L,controls,Y,l,r,n))
     return blocks,dict(plants=len(pp),bees=len(bb),initial_sites=tot,initial_plants=len(seen),plant_tips=len(seen&pt.keys()))
@@ -116,17 +118,18 @@ def fit(mode):
     counts=Counter(s for s,*_ in data)
     groups=list(dict.fromkeys(a[1] for a in data))
     m=len(groups)
-    mats=[];N=0;cuts=[]
+    mats=[];N=0;cuts=[];raw=[]
     for study,group,x,c,y,i,j,n in data:
         N+=len(x)
         z=x[:,None]
-        A=np.column_stack([c,x,z/(K+z),np.maximum(z-K,0),y])
+        A=np.column_stack([c,x,z/(K+z),np.maximum(z-K,0),(z>=K).astype(float),y])
         A-=A.mean(0)
         if mode=='plantFE':
             # remove the additive effect of each local plant from all pair variables
             tmp=np.zeros((n,A.shape[1]))
             np.add.at(tmp,i,A);np.add.at(tmp,j,A)
             A-=(tmp[i]+tmp[j])/(n-2)
+        if mode=='main':raw.append((A,1/len(x)/counts[study]))
         mats.append((groups.index(group),A.T@A/len(x)/counts[study]))
         cuts.append([np.mean(x<k)/counts[study] for k in K])
     S=np.stack([sum(a for h,a in mats if h==g0) for g0 in range(m)])
@@ -146,18 +149,19 @@ def fit(mode):
                 return v,b,None
             candidates=[]
             for h,k0 in enumerate(K):
-                if kind=='hinge':
+                if kind in ['hinge','step']:
                     mask=[i for i,(g1,_) in enumerate(mats) if g1!=exclude]
                     w0=sum(cuts[i][h] for i in mask)/sum(1/counts[data[i][0]] for i in mask)
                     if not .10<=w0<=.90:continue
                 if kind=='sat':cols=base+[p+1+h]
+                elif kind=='step':cols=base+[p+1+2*len(K)+h]
                 else:cols=base+[p,p+1+len(K)+h]
                 v,b=pred(M,cols)
                 if kind=='sat' and b[-1]<0:v,b=pred(M,base);b=np.r_[b,0.]
                 candidates.append((v@M@v,v,b,k0))
             return min(candidates,key=lambda a:a[0])[1:]
         result={}
-        for kind in ['null','linear','sat','hinge']:
+        for kind in ['null','linear','sat','hinge','step']:
             v,b,k0=choose(total,kind)
             cv=[];sl=[];kn=[]
             for ix,G0 in enumerate(S):
@@ -168,13 +172,32 @@ def fit(mode):
             if kind=='linear':
                 se=np.std(sl)*np.sqrt(m-1)
                 R.update(slope=b[-1],ci=(b[-1]+t.ppf(.975,m-1)*se*np.array([-1,1])).tolist(),loo=[min(sl),max(sl)])
-            if kind in ['sat','hinge']:
+            if kind in ['sat','hinge','step']:
                 R.update(distance=k0*100,fold_locations=[k*100 for k in kn],coef=b[p:].tolist())
             result[kind]=R
         for kind,r0 in result.items():
             r0['cv_vs_null']=1-r0['loss']/result['null']['loss']
             r0['cv_vs_linear']=1-r0['loss']/result['linear']['loss']
             r0['wins_linear']=int(sum(a<b0 for a,b0 in zip(r0['folds'],result['linear']['folds'])))
+        if mode=='main':
+            # Coherent plant-label randomisation, same assignment across all surveys.
+            taxa=sorted(set(itertools.chain.from_iterable(itertools.chain.from_iterable(plant_pairs))))
+            lookup={a:i for i,a in enumerate(taxa)}
+            M=np.zeros((len(taxa),len(taxa)))
+            coef=pred(total,base)[1]
+            for (A,wt),pairs in zip(raw,plant_pairs):
+                resid=(A[:,idx]-A[:,base]@coef)*wt
+                for (a,b),v0 in zip(pairs,resid):M[lookup[a],lookup[b]]+=v0
+            Lmat=np.array([[pdist(a,b)/100 for b in taxa] for a in taxa])
+            obs=float((M*Lmat).sum())
+            assert np.isclose(obs,total[p,idx]-total[p,base]@coef)
+            rng=np.random.default_rng(20261220)
+            i,j=np.nonzero(M)
+            sim=[]
+            for t0 in range(999):
+                perm=rng.permutation(len(taxa))
+                sim.append(M[i,j]@Lmat[perm[i],perm[j]])
+            result['tip_null']=dict(score=obs,quantiles=np.quantile(sim,[.025,.5,.975]).tolist(),p_upper=(1+int((np.array(sim)>=obs).sum()))/1000)
         info[name]=result
     print('PANEL',mode,json.dumps(info,allow_nan=False))
     return info
