@@ -1,13 +1,3 @@
-import io,zipfile,hashlib,urllib.request,pandas as pd
-b=urllib.request.urlopen('https://zenodo.org/records/6963646/files/Data.zip?download=1',timeout=60).read()
-assert hashlib.md5(b).hexdigest()=='7104cd572505ab1d12a5b33a16d6f0b2'
-z=zipfile.ZipFile(io.BytesIO(b))
-print('DRY',z.namelist())
-for n in z.namelist():
-    if n.lower().endswith(('.txt','.csv')):print('DRY',n,z.read(n)[:1300])
-    if n.lower().endswith('.xlsx'):print('DRY',n,pd.read_excel(io.BytesIO(z.read(n)),nrows=2).to_string(index=False)[:1300])
-open('/tmp/dual.json','w').write('{}')
-
 """Exploratory within-web path decomposition. Joint distance weights one doubling and one symmetry mismatch equally."""
 import hashlib,subprocess,urllib.request,zipfile,io,collections,functools
 import external_bee_host_phylogeny as bee
@@ -78,15 +68,12 @@ def dist(i,j):return bee.patristic(matched[names[i]],matched[names[j]],*tree[2:]
 def pdist(a,b):return bee.patristic(pt[a],pt[b],par,depths)
 eligible={i for i,s in enumerate(names) if s in matched}
 D=np.abs(T[:,None]-T[None,:])
-B=(g[:,None]!=g[None,:]).astype(float)
-H=np.zeros_like(D)
-for i in eligible:
-    for j in eligible:
-        if i<j:H[i,j]=H[j,i]=dist(i,j)
+
 out=dict(plant_sha=sha,bee_sha=bee.SHA,bee=states,plants=[len(plants & pt.keys()),len(plants)])
 
 from scipy.stats import t
 from collections import Counter
+parallel=False
 def build(mode):
     global plant_pairs
     plant_pairs=[];blocks=[]; pp=set();bb=set();seen=set();tot=0
@@ -98,6 +85,7 @@ def build(mode):
         for a,ss in plants0.items():
             if a not in table or a not in pt or (mode=='complete' and ss-eligible):continue
             ix=[i for i in ss&eligible if mode!='noBombus' or names[i].split()[0]!='bombus']
+            if mode=="matched" and not any(names[i].split()[0]!="bombus" for i in ix):continue
             if len(ix)>=(2 if mode=='rich' else 1):selected[a]=ix
         if len(selected)<4:continue
         ps=sorted(selected);bs=sorted(set().union(*map(set,selected.values())))
@@ -112,12 +100,13 @@ def build(mode):
             return C[l,r]-(C.diagonal()[l]+C.diagonal()[r])/2
         F=np.array([table[p] for p in ps],float)
         delta=np.abs(F[l]-F[r])
-        if delta.ndim==2:delta=delta.sum(1)/2
+        if delta.ndim==2 and not parallel:delta=delta.sum(1)/2
         Y=np.column_stack([delta,energy(D)])
         assert Y.min()>-1e-7
         shared=(w>0).astype(float)@(w>0).astype(float).T
         controls=np.column_stack([1/k[l]+1/k[r],abs(np.log(k[l]/k[r]))])
         if mode=='overlap':controls=np.c_[controls,shared[l,r]/(k[l]+k[r]-shared[l,r])]
+        if mode=='plantFE':controls=controls[:,1:]
         if mode=='between':
             L,Y,controls=L[~same],Y[~same],controls[~same]
         if len(L)<3 or np.ptp(L)<1e-8:continue
@@ -145,6 +134,11 @@ def model(mode):
     total=mats.sum(0)
     def solve(q):
         if np.linalg.matrix_rank(q[:-1,:-1])<len(q)-1:raise ValueError
+        if parallel:
+            a1,a2,c=np.linalg.solve(q[:-3,:-3],q[:-3,-3:])[-1]
+            d,b1,b2=np.linalg.solve(q[:-1,:-1],q[:-1,-1])[-3:]
+            assert abs(c-d-a1*b1-a2*b2)<1e-7
+            return np.array([a1,b1,a1*b1,c,d,a2,b2,a2*b2])
         a,c=np.linalg.solve(q[:-2,:-2],q[:-2,-2:])[-1]
         d,b=np.linalg.solve(q[:-1,:-1],q[:-1,-1])[-2:]
         assert abs(c-d-a*b)<1e-7
@@ -154,13 +148,16 @@ def model(mode):
         loo=np.stack([solve(total-h) for h in mats])
     except (ValueError,np.linalg.LinAlgError):return dict(info,singular=True)
     half=t.ppf(.975,G-1)*loo.std(0)*np.sqrt(G-1)
+    if mode in ('matched','noBombus'):
+        paired[mode]=(list(grams),est[2],loo[:,2])
     info['paths']=np.c_[est,est-half,est+half].round(7).tolist()
     info['range_ab']=[float(loo[:,2].min()),float(loo[:,2].max())]
     def risk(q,h,k):
         w=np.linalg.solve(q[:k,:k],q[:k,-1])
         return h[-1,-1]-2*w@h[:k,-1]+w@h[:k,:k]@w
-    risks=np.array([[risk(total-h,h,k) for k in (-2,-1)] for h in mats])
+    risks=np.array([[risk(total-h,h,k) for k in (-3 if parallel else -2,-1)] for h in mats])
     info['gain']=1-risks[:,1].sum()/risks[:,0].sum()
+    if parallel:return info
     rng=np.random.default_rng(20261220)
     boot=[]
     for q in rng.multinomial(G,[1/G]*G,size=3999)@mats.reshape(G,-1):
@@ -168,13 +165,21 @@ def model(mode):
         except (ValueError,np.linalg.LinAlgError):pass
     info['bootstrap']=[len(boot),*np.quantile(boot,[.025,.975]).tolist()]
     return info
-def run(tag,tab,modes=('main','between','overlap','rich','noBombus','plantFE')):
+paired={}
+def run(tag,tab,modes=('main','matched','between','overlap','rich','noBombus','plantFE')):
     global table
     table=tab
     for mode in modes:
         result=model(mode)
         out[tag+'_'+mode]=result
         print('MED',tag,mode,json.dumps(result,allow_nan=False))
+    if 'matched' in modes and 'noBombus' in modes and len(paired)==2:
+        (g1,e1,r1),(g2,e2,r2)=paired['matched'],paired['noBombus']
+        assert g1==g2
+        half=t.ppf(.975,len(g1)-1)*(r1-r2).std()*np.sqrt(len(g1)-1)
+        out[tag+'_contrast']={'delta':[e1-e2,e1-e2-half,e1-e2+half]}
+        print('MED',tag,'contrast',json.dumps(out[tag+'_contrast']))
+    paired.clear()
 
 from external_gift_floral_replication_coverage import source_tables
 _,source,nhm,wang=source_tables(True)
@@ -186,4 +191,20 @@ run('omit4',{k:sy[k] for k in wang['unannotated_without_four_families']},['main'
 run('length',ll)
 run('both',{k:[ll[k],sy[k]] for k in ll.keys()&sy.keys()},['main','noBombus'])
 run('shape',{k:np.eye( len(set(nhm['flower shape'].values())) )[sorted(set(nhm['flower shape'].values())).index(v)] for k,v in nhm['flower shape'].items()},['main'])
+
+parallel=True
+run('joint',{k:[sy[k],ll[k]] for k in ll.keys()&sy.keys()},['main','noBombus'])
+parallel=False
+import io,zipfile,hashlib,urllib.request,pandas as pd
+b=urllib.request.urlopen('https://zenodo.org/records/6963646/files/Data.zip?download=1',timeout=60).read()
+assert hashlib.md5(b).hexdigest()=='7104cd572505ab1d12a5b33a16d6f0b2'
+z=zipfile.ZipFile(io.BytesIO(b))
+
+out['flores_md5']=hashlib.md5(b).hexdigest()
+flo=pd.read_csv(io.BytesIO(z.read('Data/0_Raw_data.csv')),encoding_errors='replace')
+flo=flo.loc[flo.corolla_unit=='mm'].copy()
+flo['mm']=pd.to_numeric(flo.corolla,errors='coerce')
+depth_mm=flo[flo.mm>=0].groupby(flo.species.str.strip().str.lower()).mm.median().to_dict()
+run('flores',{k:np.log2(1+v) for k,v in depth_mm.items()},['main','noBombus'])
+run('flores_mm',depth_mm,['main'])
 Path('/tmp/dual.json').write_text(json.dumps(out,allow_nan=False))
