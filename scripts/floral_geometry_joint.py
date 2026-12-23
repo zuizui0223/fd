@@ -256,18 +256,18 @@ try:
     for f in meta['files']:
         try:
             if f['size']>20000000:continue
-            b=get(f['downloadUrl'],maxbytes=20000000)
+            b=get(f.get('downloadUrl') or f.get('download_url') or 'https://figshare.com/ndownloader/files/'+str(f['id']),maxbytes=20000000)
             if f.get('computed_md5'):assert hashlib.md5(b).hexdigest()==f['computed_md5']
             register('Kuppler2020/'+f['name'],b,f['name'])
         except Exception as e:inventory['Kuppler2020/'+f['name']]={'error':str(e)[:300]}
 except Exception as e:inventory['Kuppler2020_error']=str(e)[:300]
 # Hanusch 2025 author supplementary sheet: use Europe PMC OA supplement bundle, then publisher route.
-for u in ['https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12630430/supplementaryFiles','https://pmc.ncbi.nlm.nih.gov/articles/instance/12630430/bin/NPH-250-294-s003.xlsx','https://nph.onlinelibrary.wiley.com/action/downloadSupplement?doi=10.1111%2Fnph.70600&file=nph70600-sup-0003-DatasetS3.xlsx']:
+for u in ['https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12630430/supplementaryFiles','https://pmc.ncbi.nlm.nih.gov/articles/instance/12630430/bin/NPH-248-3270-s004.xlsx','https://nph.onlinelibrary.wiley.com/action/downloadSupplement?doi=10.1111%2Fnph.70600&file=nph70600-sup-0003-DatasetS3.xlsx']:
     try:
         b=get(u,maxbytes=12000000)
         if 'supplementaryFiles' in u:
             z=zipfile.ZipFile(io.BytesIO(b));inventory['Hanusch_bundle']=z.namelist()
-            member=next(n for n in z.namelist() if 'datasets3' in n.lower() and n.lower().endswith('.xlsx'))
+            member=next(n for n in z.namelist() if ('datasets3' in n.lower() or 'nph-248-3270-s004.xlsx' in n.lower()) and n.lower().endswith('.xlsx'))
             register('Hanusch2025/'+member,z.read(member),member)
         else:register('Hanusch2025/DatasetS3.xlsx',b,'DatasetS3.xlsx')
         break
