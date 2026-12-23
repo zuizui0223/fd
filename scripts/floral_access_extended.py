@@ -168,14 +168,16 @@ try:
         if fr is None:continue
         flores_audit['schemas'][n]=list(fr.columns)
         # Only raw species-level depth in explicit mm, not aggregated/imputed metrics.
-        if 'raw' not in n.lower():continue
+        if n!='Data/0_Raw_data.csv':continue
         import re
         norm={re.sub(r'[^a-z0-9]+','_',str(c).lower().strip()).strip('_'):c for c in fr.columns}
         sp=next((norm[k] for k in ['species','species_name','plant_species','taxon','taxon_name','scientific_name','plant_name','plant_species_name'] if k in norm),None)
-        depcol=next((norm[k] for k in ['corolla_depth','corolla_depth_mm','depth_corolla','corolla_tube_depth'] if k in norm),None)
-        unit=norm.get('corolla_depth_unit') or norm.get('corolla_depth_units')
+        depcol=next((norm[k] for k in ['corolla','corolla_depth','corolla_depth_mm','depth_corolla','corolla_tube_depth'] if k in norm),None)
+        unit=norm.get('corolla_unit') or norm.get('corolla_depth_unit') or norm.get('corolla_depth_units')
         if sp is None or depcol is None or unit is None:continue
         tmp={}
+        flores_audit['unit_counts']=dict(Counter(str(v) for v in fr[unit].dropna()))
+        flores_audit['raw_species_examples']=list(fr[sp].dropna().head(10))
         for p,v,u in zip(fr[sp],fr[depcol],fr[unit]):
             p=str(p).lower().strip()
             u=str(u).lower().strip()
