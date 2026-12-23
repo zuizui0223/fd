@@ -255,33 +255,43 @@ try:
     inventory['figshare_metadata']={'doi':meta.get('doi'),'version':meta.get('version'),'license':meta.get('license'),'files':[{k:v for k,v in f.items() if k in ('name','id','computed_md5','size')} for f in meta['files']]}
     for f in meta['files']:
         try:
-            if f['size']>20000000:continue
+            if f['name']!='Data_Floral_traits.csv':continue
             b=get(f.get('downloadUrl') or f.get('download_url') or 'https://figshare.com/ndownloader/files/'+str(f['id']),maxbytes=20000000)
             if f.get('computed_md5'):assert hashlib.md5(b).hexdigest()==f['computed_md5']
-            register('Kuppler2020/'+f['name'],b,f['name'])
-        except Exception as e:inventory['Kuppler2020/'+f['name']]={'error':str(e)[:300]}
-except Exception as e:inventory['Kuppler2020_error']=str(e)[:300]
-# Hanusch 2025 author supplementary sheet: use Europe PMC OA supplement bundle, then publisher route.
-for u in ['https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12630430/supplementaryFiles','https://pmc.ncbi.nlm.nih.gov/articles/instance/12630430/bin/NPH-248-3270-s004.xlsx','https://nph.onlinelibrary.wiley.com/action/downloadSupplement?doi=10.1111%2Fnph.70600&file=nph70600-sup-0003-DatasetS3.xlsx']:
+            register('Peuker2020/'+f['name'],b,f['name'])
+        except Exception as e:inventory['Peuker2020/'+f['name']]={'error':str(e)[:300]}
+except Exception as e:inventory['Peuker2020_error']=str(e)[:300]
+# Hanusch 2025: OA package route and exact author supplement member.
+import tarfile,xml.etree.ElementTree as ET
+for attempt in ('ncbi_oa','europepmc','publisher'):
     try:
-        b=get(u,maxbytes=12000000)
-        if 'supplementaryFiles' in u:
-            z=zipfile.ZipFile(io.BytesIO(b));inventory['Hanusch_bundle']=z.namelist()
-            member=next(n for n in z.namelist() if ('datasets3' in n.lower() or 'nph-248-3270-s004.xlsx' in n.lower()) and n.lower().endswith('.xlsx'))
+        if attempt=='ncbi_oa':
+            meta=ET.fromstring(get('https://www.ncbi.nlm.nih.gov/pmc/utils/oa/oa.fcgi?id=PMC12630430',maxbytes=200000))
+            u=next(e.attrib['href'] for e in meta.iter('link') if e.attrib.get('format')=='tgz').replace('ftp://','https://')
+            inventory['Hanusch_oa_url']=u
+            z=tarfile.open(fileobj=io.BytesIO(get(u,maxbytes=50000000)),mode='r:gz')
+            member=next(n for n in z.getnames() if n.lower().endswith('nph-248-3270-s004.xlsx'))
+            register('Hanusch2025/'+member,z.extractfile(member).read(),member)
+        elif attempt=='europepmc':
+            b=get('https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12630430/supplementaryFiles',maxbytes=50000000)
+            z=zipfile.ZipFile(io.BytesIO(b))
+            member=next(n for n in z.namelist() if n.lower().endswith('nph-248-3270-s004.xlsx'))
             register('Hanusch2025/'+member,z.read(member),member)
-        else:register('Hanusch2025/DatasetS3.xlsx',b,'DatasetS3.xlsx')
+        else:
+            u='https://pmc.ncbi.nlm.nih.gov/articles/instance/12630430/bin/NPH-248-3270-s004.xlsx'
+            register('Hanusch2025/DatasetS3.xlsx',get(u,maxbytes=15000000),'DatasetS3.xlsx')
         break
-    except Exception as e:inventory[u]={'error':str(e)[:250]}
+    except Exception as e:inventory['Hanusch_'+attempt]={'error':str(e)[:250]}
 print('SCHEMA',json.dumps(inventory,default=str),flush=True)
 # Schema-based acceptance requires an explicit name, width and depth column together.
 # If ambiguous, leave unparsed for a subsequent source-specific check.
 traits={};audit={}
 for label,name,d in tables:
-    if not label.startswith(('Kuppler2020','Hanusch2025')):continue
+    if not label.startswith(('Peuker2020','Hanusch2025')):continue
     cols={norm(k):k for k in d.columns}
-    sp=next((cols[k] for k in ('species','plant_species','species_name','plant','scientific_name','plant_name','taxon','spec','art','plant_id') if k in cols),None)
-    wi=next((cols[k] for k in ('nectar_tube_width','nectar_tube_width_mm','tube_width','tube_width_mm','nectarwidth','tube_w','ntw','nectar_width','nectar_width_mm','width_nectar_tube') if k in cols),None)
-    de=next((cols[k] for k in ('nectar_tube_depth','nectar_tube_depth_mm','tube_depth','tube_depth_mm','nectardepth','tube_d','ntd','nectar_depth','nectar_depth_mm','depth_nectar_tube') if k in cols),None)
+    sp=next((cols[k] for k in ('plant_species','scientific_name','species','species_name','plant','scientific_name','plant_name','taxon','spec','art','plant_id') if k in cols),None)
+    wi=next((cols[k] for k in ('nectartube_width','nectartube_width_mm','nectar_tube_width','nectar_tube_width_mm','tube_width','tube_width_mm','nectarwidth','tube_w','ntw','nectar_width','nectar_width_mm','width_nectar_tube') if k in cols),None)
+    de=next((cols[k] for k in ('nectartube_depth','nectartube_depth_mm','nectar_tube_depth','nectar_tube_depth_mm','tube_depth','tube_depth_mm','nectardepth','tube_d','ntd','nectar_depth','nectar_depth_mm','depth_nectar_tube') if k in cols),None)
     if not all(x is not None for x in (sp,wi,de)):continue
     data={}
     for p,w,dv in zip(d[sp],d[wi],d[de]):
@@ -298,7 +308,7 @@ for label,name,d in tables:
 # Partial effects: within site and symmetry weighted least-squares on same species roster,
 # simultaneous plant traits; joint phylogenetic rank null uses shared sign matrix to preserve
 # dependence approximately, with the full design refitted on each null draw.
-def multi(data,mode,placement,family=False,positive=False):
+def multi(data,mode,placement,family=False,positive=False,fixed=False):
     use=set(data)&set(sy)&(set(pt) if placement=='exact' else set(pt)|set(graft))
     if positive:use={p for p in use if min(data[p])>0}
     rows=[]
@@ -308,6 +318,7 @@ def multi(data,mode,placement,family=False,positive=False):
             q=[]
             for p,vis in pl.items():
                 if p not in use or sy[p]!=zz:continue
+                if fixed and not any(names[i].split()[0] not in removed for i in vis&eligible):continue
                 ii=[idx[i] for i in vis&eligible if mode=='all' or names[i].split()[0] not in (removed if mode=='no4' else {'bombus'})]
                 if not ii:continue
                 a=np.zeros(len(bs));a[ii]=1/len(ii);q.append((p,a))
@@ -315,7 +326,7 @@ def multi(data,mode,placement,family=False,positive=False):
             for q1 in qq:
                 if len(q1)>=2 and len({tuple(data[p]) for p,a in q1})>=2:rows.append((key,q1))
     P=sorted({p for k,q in rows for p,a in q});cts=Counter(k[0] for k,q in rows)
-    result={'plants':P,'webs':len(set(k for k,q in rows)),'groups':len({mp[k[0]] for k,q in rows}),'n_species':len(P)}
+    result={'plants':P,'webs':len(set(k for k,q in rows)),'groups':len({mp[k[0]] for k,q in rows}),'n_species':len(P),'strata':len(rows),'support_sha':hashlib.sha256(repr(sorted((tuple(map(str,k)),tuple(sorted(p for p,a in q))) for k,q in rows)).encode()).hexdigest()}
     if len(P)<4 or result['groups']<3:return result
     ix={p:i for i,p in enumerate(P)}
     X=np.log2(1+np.array([data[p] for p in P]))
@@ -335,10 +346,10 @@ def multi(data,mode,placement,family=False,positive=False):
     result['condition']=float(np.linalg.cond(X.T@K@X))
     result['trait_correlation']=float(np.corrcoef(X.T)[0,1])
     obs=B@y;comp=B@R@y;tv=np.abs(B@M).sum(1)/2
-    result.update(size=obs.tolist(),composition=comp.tolist(),genus_tv=tv.tolist())
+    result.update(size=obs.tolist(),composition=comp.tolist(),within_genus=(obs-comp).tolist(),genus_tv=tv.tolist())
     loo=[fit(X,A-W[h],K-V[h]) for h in W]
     if all(b is not None for b in loo):
-        for key,v in [('size',y),('composition',R@y)]:
+        for key,v in [('size',y),('composition',R@y),('within_genus',y-R@y)]:
             a=np.array([b@v for b in loo]);est=B@v;half=t.ppf(.975,len(W)-1)*np.sqrt(len(W)-1)*a.std(0)
             result[key+'_ci']=np.stack([est-half,est+half],axis=1).tolist()
     XX=np.empty((len(P),2,999))
@@ -347,15 +358,18 @@ def multi(data,mode,placement,family=False,positive=False):
         if not ids:continue
         pp=[P[i] for i in ids];DD=np.array([[extended_distance(a,b,0 if placement=='exact' else placement) for b in pp] for a in pp])
         for j in range(2):XX[ids,j,:]=spectral_rank(DD,X[ids,j],777+zz)
-    null=[];null_comp=[];null_gen=[]
+    null=[];null_comp=[];null_gen=[];null_res=[];null_plant=[];null_bee=[]
     for j in range(999):
         b=fit(XX[:,:,j],A,K)
         if b is not None:
-            null.append(b@YY[:,j]);null_comp.append(b@R@YY[:,j]);null_gen.append(np.abs(b@M).sum(1)/2)
+            null.append(b@YY[:,j]);null_comp.append(b@R@YY[:,j]);null_gen.append(np.abs(b@M).sum(1)/2);null_res.append(b@(YY[:,j]-R@YY[:,j]));null_plant.append(b@y);null_bee.append(B@YY[:,j])
     result['valid_null']=len(null)
     if len(null)>=900:
         result['p_size_joint']=((1+(np.abs(null)>=np.abs(obs)-1e-12).sum(0))/(1+len(null))).tolist()
         result['p_composition_joint']=((1+(np.abs(null_comp)>=np.abs(comp)-1e-12).sum(0))/(1+len(null))).tolist()
+        result['p_within_genus_joint']=((1+(np.abs(null_res)>=np.abs(obs-comp)-1e-12).sum(0))/(1+len(null))).tolist()
+        result['p_size_plant']=((1+(np.abs(null_plant)>=np.abs(obs)-1e-12).sum(0))/(1+len(null))).tolist()
+        result['p_size_bee']=((1+(np.abs(null_bee)>=np.abs(obs)-1e-12).sum(0))/(1+len(null))).tolist()
         result['p_genus_plant']=((1+(np.array(null_gen)>=tv-1e-12).sum(0))/(1+len(null))).tolist()
     return result
 out={'inventory':inventory,'traits':traits,'match_audit':audit,'tests':{}}
@@ -364,9 +378,10 @@ for key,d in traits.items():
         for pos in ('exact',0,1):
             for fam in (False,True):
                 for positive in (False,True):
-                    k=f'{key}/{mode}/{pos}/family={fam}/tube_only={positive}'
-                    z=multi(d,mode,pos,fam,positive)
-                    out['tests'][k]=z
-                    print('GEOMETRY',k,json.dumps(z,allow_nan=False))
+                    for fixed in (False,True):
+                        k=f'{key}/{mode}/{pos}/family={fam}/tube_only={positive}/fixed={fixed}'
+                        z=multi(d,mode,pos,fam,positive,fixed)
+                        out['tests'][k]=z
+                        print('GEOMETRY',k,json.dumps(z,allow_nan=False))
 Path('/tmp/geometry.json').write_text(json.dumps(out,default=str,allow_nan=False))
 print('MATCH_AUDIT',json.dumps(audit),flush=True)
