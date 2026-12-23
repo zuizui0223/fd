@@ -225,3 +225,21 @@ Zenodo direct file route also returned 403; no FloRes depth value used. The adde
 | nhm_tube_5cm_cap | no4 | within_family | 122 | 10 | 41 | 0.232 | 0.122, 0.343 | 0.041 | 0.219 | 0.027 | 0.105 |
 
 The pooled tube-length result survives dropping long tubes and within-family restrictions with all visitors; the non-Bombus joint test is not supported. Four-genus exclusions give mixed results, with a large difference for capped within-family alternatives but no consistent genus-profile significance. Independently morphology-coded subset is directionally reversed and uncertain. Do not generalize as independent mechanical filtering.
+
+## Final source recovery and completed FloRes depth analysis
+
+Run 3: https://github.com/zuizui0223/fd/actions/runs/51277499224 recovered the exact checksum-matching data via Zenodo public API and discovered the raw schema. Run 4: https://github.com/zuizui0223/fd/actions/runs/51277819916 succeeded with corrected schema, using Data/0_Raw_data.csv, species, corolla, corolla_unit; 176 rows with mm unit, 38 exactly matched observed network plants with an accepted numeric depth. Only 12 plants provide contrasts at fixed within-network/symmetry support. The source is FloRes DOI 10.5061/dryad.djh9w0w29, mirror 6963646, MD5 7104cd572505ab1d12a5b33a16d6f0b2. No range imputation or genus aggregate. Depth slope refers to log2(1+depth in mm).
+
+| Visitors | Sensitivity | Webs | Groups | Plants | Size slope | CI | Joint p | Composition slope | Joint p | Genus profile p |
+|---|---|---:|---:|---:|---:|---|---:|---:|---:|---:|
+| all | all | 294 | 13 | 12 | 0.065 | 0.017, 0.113 | 0.359 | 0.073 | 0.272 | 0.581 |
+| all | verified | 10 | 2 | 4 | -0.126 | NA | NA | -0.167 | NA | NA |
+| all | within_family | 237 | 13 | 11 | 0.061 | 0.013, 0.109 | 0.388 | 0.067 | 0.327 | 0.675 |
+| noBombus | all | 127 | 10 | 11 | 0.025 | -0.012, 0.062 | 0.748 | -0.004 | 0.959 | 0.770 |
+| noBombus | verified | 7 | 2 | 4 | 0.697 | NA | NA | 0.420 | NA | NA |
+| noBombus | within_family | 100 | 10 | 10 | 0.057 | -0.019, 0.132 | 0.462 | 0.027 | 0.695 | 0.832 |
+| no4 | all | 68 | 8 | 10 | 0.110 | 0.037, 0.183 | 0.355 | 0.096 | 0.341 | 0.265 |
+| no4 | verified | 1 | 1 | 2 | 0.000 | NA | NA | 0.000 | NA | NA |
+| no4 | within_family | 51 | 8 | 7 | 0.131 | 0.024, 0.239 | 0.225 | 0.103 | 0.253 | 0.201 |
+
+The independent depth source reproduces positive raw size and genus-mean slope overall, but does not reject the joint phylogenetic null or the genus-profile null. No independent confirmation of phylogeny-exceeding depth effects. Mechanical architecture remains unsupported; manuscript remains unchanged.
