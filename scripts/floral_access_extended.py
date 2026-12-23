@@ -146,11 +146,17 @@ def extended_distance(a,b,placement):
 # unavailable data but retain the independent NHM and direct-source results.
 flores={};flores_audit={}
 try:
-    req=urllib.request.Request('https://zenodo.org/records/6963646/files/Data.zip?download=1',headers={'User-Agent':'Mozilla/5.0'})
-    data=urllib.request.urlopen(req,timeout=45).read()
-    assert hashlib.md5(data).hexdigest()=='7104cd572505ab1d12a5b33a16d6f0b2'
+    from tropical_pollinator_source_preflight import get
+    attempts=[];data=None
+    for u in ['https://zenodo.org/api/records/6963646/files/Data.zip/content','https://zenodo.org/records/6963646/files/Data.zip','https://datadryad.org/api/v2/files/1750256/download']:
+        try:
+            bb=get(u,maxbytes=1000000)
+            assert hashlib.md5(bb).hexdigest()=='7104cd572505ab1d12a5b33a16d6f0b2'
+            data=bb;break
+        except Exception as e:attempts.append({'url':u,'error':str(e)[:160]})
+    if data is None:raise RuntimeError(json.dumps(attempts))
     zz=zipfile.ZipFile(io.BytesIO(data))
-    flores_audit={'sha256':hashlib.sha256(data).hexdigest(),'members':zz.namelist(),'schemas':{}}
+    flores_audit={'url':u,'attempts':attempts,'sha256':hashlib.sha256(data).hexdigest(),'members':zz.namelist(),'schemas':{}}
     for n in zz.namelist():
         if not n.lower().endswith('.csv'):continue
         fr=None
@@ -180,7 +186,7 @@ try:
             if np.isfinite(x) and 0<=x<=200:tmp.setdefault(p,[]).append(x)
         flores={p:float(np.median(x)) for p,x in tmp.items()}
         if flores:break
-except Exception as e:flores_audit={'error':str(e)[:300]}
+except Exception as e:flores_audit={'error':str(e)[:800]}
 flores_audit['matched_species']=len(flores)
 print('FLORES',json.dumps(flores_audit),flush=True)
 from scipy.linalg import eigh
