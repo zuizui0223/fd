@@ -25,15 +25,15 @@ Run succeeded, artifact floral-geometry-joint-summary, script commit a69cf985fd5
 Each pair is width, depth respectively; slopes use mean log2 size on log2(1+mm) predictors. P values are unadjusted phylogenetic spectral-rank null tests. Genus-shift P uses plant null. 
 | Cohort (exact tips) | Species | Webs | Source groups | Size slopes | Size P | Composition slopes | Composition P | Within-genus P | Genus structure P |
 |---|---:|---:|---:|---|---|---|---|---|---|
-| data / all / exact / family=False | 24 | 99 | 9 | 0.001, 0.037 | 0.995, 0.740 | 0.027, 0.027 | 0.821, 0.805 | 0.299, 0.705 | 0.688, 0.817 |
-| data / all / exact / family=False | 20 | 92 | 9 | 0.065, 0.090 | 0.611, 0.431 | 0.085, 0.068 | 0.503, 0.548 | 0.421, 0.400 | 0.681, 0.718 |
-| data / all / exact / family=True | 13 | 66 | 9 | 0.114, 0.042 | 0.379, 0.549 | 0.130, 0.016 | 0.300, 0.805 | 0.679, 0.329 | 0.866, 0.518 |
-| data / noBombus / exact / family=False | 24 | 99 | 9 | 0.064, -0.051 | 0.801, 0.783 | 0.105, -0.081 | 0.643, 0.659 | 0.219, 0.400 | 0.625, 0.779 |
-| data / noBombus / exact / family=False | 20 | 92 | 9 | 0.064, -0.051 | 0.816, 0.785 | 0.095, -0.097 | 0.699, 0.588 | 0.357, 0.194 | 0.558, 0.933 |
-| data / noBombus / exact / family=True | 13 | 66 | 9 | 0.113, -0.008 | 0.706, 0.962 | 0.130, -0.070 | 0.657, 0.579 | 0.706, 0.061 | 0.963, 0.381 |
-| data / no4 / exact / family=False | 24 | 99 | 9 | 0.026, 0.008 | 0.893, 0.951 | 0.067, -0.030 | 0.756, 0.832 | 0.342, 0.379 | 0.585, 0.817 |
-| data / no4 / exact / family=False | 20 | 92 | 9 | 0.048, 0.023 | 0.834, 0.888 | 0.065, -0.042 | 0.766, 0.780 | 0.680, 0.173 | 0.454, 0.952 |
-| data / no4 / exact / family=True | 13 | 66 | 9 | 0.090, 0.075 | 0.758, 0.531 | 0.107, -0.006 | 0.717, 0.964 | 0.811, 0.046 | 0.944, 0.474 |
+| all / exact / family=False / tube_only=False | 24 | 99 | 9 | 0.001, 0.037 | 0.995, 0.740 | 0.027, 0.027 | 0.821, 0.805 | 0.299, 0.705 | 0.688, 0.817 |
+| all / exact / family=False / tube_only=True | 20 | 92 | 9 | 0.065, 0.090 | 0.611, 0.431 | 0.085, 0.068 | 0.503, 0.548 | 0.421, 0.400 | 0.681, 0.718 |
+| all / exact / family=True / tube_only=True | 13 | 66 | 9 | 0.114, 0.042 | 0.379, 0.549 | 0.130, 0.016 | 0.300, 0.805 | 0.679, 0.329 | 0.866, 0.518 |
+| noBombus / exact / family=False / tube_only=False | 24 | 99 | 9 | 0.064, -0.051 | 0.801, 0.783 | 0.105, -0.081 | 0.643, 0.659 | 0.219, 0.400 | 0.625, 0.779 |
+| noBombus / exact / family=False / tube_only=True | 20 | 92 | 9 | 0.064, -0.051 | 0.816, 0.785 | 0.095, -0.097 | 0.699, 0.588 | 0.357, 0.194 | 0.558, 0.933 |
+| noBombus / exact / family=True / tube_only=True | 13 | 66 | 9 | 0.113, -0.008 | 0.706, 0.962 | 0.130, -0.070 | 0.657, 0.579 | 0.706, 0.061 | 0.963, 0.381 |
+| no4 / exact / family=False / tube_only=False | 24 | 99 | 9 | 0.026, 0.008 | 0.893, 0.951 | 0.067, -0.030 | 0.756, 0.832 | 0.342, 0.379 | 0.585, 0.817 |
+| no4 / exact / family=False / tube_only=True | 20 | 92 | 9 | 0.048, 0.023 | 0.834, 0.888 | 0.065, -0.042 | 0.766, 0.780 | 0.680, 0.173 | 0.454, 0.952 |
+| no4 / exact / family=True / tube_only=True | 13 | 66 | 9 | 0.090, 0.075 | 0.758, 0.531 | 0.107, -0.006 | 0.717, 0.964 | 0.811, 0.046 | 0.944, 0.474 |
  
 All 72 sensitivity cells were estimable with a usable joint null. Across cells, minimum joint size P = .109; minimum genus-composition size P = .086; minimum genus-shift P = .184. **No robust independent width/depth effect** in this source. A within-family, four-genus-deleted positive depth association in residual within-genus size (exact, fixed: slope .0814, jackknife CI [-.0090, .1718], P=.046) is exploratory, repeated across duplicate sensitivity definitions with identical roster, and not independent replication or multiplicity-adjusted support. Tube-only fixed all-bee depth slope .0902 (jackknife CI [.0209,.1595]) has joint P=.431 and reverses sign after Bombus removal; lack of phylogenetic-null support prevents strong inference. This does not prove geometry is irrelevant. Limited support, heterogeneous measurement protocols, and exclusion-induced selection constrain inference. No manuscript promotion.
  
