@@ -1,5 +1,5 @@
 """Independent supplementary-file preflight; no guessed trait values."""
-import io, hashlib, json, re, tarfile, zipfile, urllib.request
+import io, hashlib, json, re, tarfile, zipfile, urllib.request, urllib.parse, html
 from pathlib import Path
 import xml.etree.ElementTree as ET
 import pandas as pd
@@ -33,6 +33,32 @@ for pmcid,doi in [('PMC6856639','10.3389/fpls.2019.01371'),('PMC12630430','10.11
         root=ET.fromstring(get(f'https://www.ebi.ac.uk/europepmc/webservices/rest/{pmcid}/fullTextXML',5_000_000))
         rec['xml_supplements']=[{'text':' '.join(e.itertext())[:700],'hrefs':[v for b in e.iter() for k,v in b.attrib.items() if k.endswith('href')]} for e in root.iter('supplementary-material')]
     except Exception as e:rec['attempts']['xml']=str(e)[:300]
+    # Direct article-hosted table plus DataCite metadata for Frontiers supplements.
+    if pmcid=='PMC6856639':
+        try:
+            query=urllib.parse.quote('relatedIdentifiers.relatedIdentifier:"'+doi+'"')
+            j=json.loads(get('https://api.datacite.org/dois?query='+query+'&page[size]=50',3_000_000))
+            rec['datacite']=[{'doi':v['id'],'url':v['attributes'].get('url'),'titles':v['attributes'].get('titles')} for v in j['data']]
+        except Exception as e:rec['attempts']['datacite']=str(e)[:300]
+        try:
+            u='https://www.frontiersin.org/journals/plant-science/articles/'+doi+'/full'
+            h=html.unescape(get(u,10_000_000).decode('utf8','replace')).replace('\\/','/')
+            rec['frontiers_table_links']=sorted(set(re.findall(r'https?://[^"\s<>]+?(?:Table_3|table_3)[^"\s<>]*',h)))[:20]
+            for u in rec['frontiers_table_links']:
+                if 'frontiersin.org/' not in u or len(u)>500:continue
+                try:
+                    rec['supplements']['Table_3.xlsx']=inspect(get(u,5_000_000),'Table_3.xlsx')
+                    break
+                except Exception as e:rec['attempts']['frontiers_table']=str(e)[:300]
+        except Exception as e:rec['attempts']['frontiers']=str(e)[:300]
+        if not rec['supplements']:
+            try:
+                u='https://pmc.ncbi.nlm.nih.gov/articles/instance/6856639/bin/Table_3.xlsx'
+                rec['supplements']['Table_3.xlsx']=inspect(get(u,5_000_000),'Table_3.xlsx')
+            except Exception as e:rec['attempts']['pmc_table']=str(e)[:300]
+    if rec['supplements']:
+        print('SOURCE_PREFLIGHT',pmcid,json.dumps(rec,default=str),flush=True)
+        continue
     for route in ('ncbi','europepmc'):
         try:
             if route=='ncbi':
