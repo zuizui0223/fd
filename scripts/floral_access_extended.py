@@ -146,8 +146,9 @@ def extended_distance(a,b,placement):
 # unavailable data but retain the independent NHM and direct-source results.
 flores={};flores_audit={}
 try:
-    req=urllib.request.Request('https://datadryad.org/downloads/file_stream/1750256',headers={'User-Agent':'Mozilla/5.0'})
+    req=urllib.request.Request('https://zenodo.org/records/6963646/files/Data.zip?download=1',headers={'User-Agent':'Mozilla/5.0'})
     data=urllib.request.urlopen(req,timeout=45).read()
+    assert hashlib.md5(data).hexdigest()=='7104cd572505ab1d12a5b33a16d6f0b2'
     zz=zipfile.ZipFile(io.BytesIO(data))
     flores_audit={'sha256':hashlib.sha256(data).hexdigest(),'members':zz.namelist(),'schemas':{}}
     for n in zz.namelist():
@@ -162,17 +163,20 @@ try:
         flores_audit['schemas'][n]=list(fr.columns)
         # Only raw species-level depth in explicit mm, not aggregated/imputed metrics.
         if 'raw' not in n.lower():continue
-        norm={str(c).lower().strip().replace(' ','_'):c for c in fr.columns}
-        sp=next((norm[k] for k in ['species','species_name','plant_species','taxon'] if k in norm),None)
-        depcol=next((norm[k] for k in ['corolla_depth','corolla_depth_mm'] if k in norm),None)
-        unit=norm.get('corolla_depth_unit')
+        import re
+        norm={re.sub(r'[^a-z0-9]+','_',str(c).lower().strip()).strip('_'):c for c in fr.columns}
+        sp=next((norm[k] for k in ['species','species_name','plant_species','taxon','taxon_name','scientific_name','plant_name','plant_species_name'] if k in norm),None)
+        depcol=next((norm[k] for k in ['corolla_depth','corolla_depth_mm','depth_corolla','corolla_tube_depth'] if k in norm),None)
+        unit=norm.get('corolla_depth_unit') or norm.get('corolla_depth_units')
         if sp is None or depcol is None or unit is None:continue
         tmp={}
         for p,v,u in zip(fr[sp],fr[depcol],fr[unit]):
             p=str(p).lower().strip()
-            if p not in observed or str(u).lower().strip() not in {'mm','millimeter','millimetre'}:continue
+            u=str(u).lower().strip()
+            if p not in observed or u not in {'mm','millimeter','millimetre','cm','centimeter','centimetre'}:continue
             try:x=float(str(v).replace(',','.'))
             except ValueError:continue
+            if u in {'cm','centimeter','centimetre'}:x*=10
             if np.isfinite(x) and 0<=x<=200:tmp.setdefault(p,[]).append(x)
         flores={p:float(np.median(x)) for p,x in tmp.items()}
         if flores:break
@@ -214,7 +218,12 @@ def analyse(features,mode,placement,scope,within_genus=False):
                 ii=[idx[i] for i in vis&eligible if mode=='all' or names[i].split()[0] not in (removed if mode=='no4' else {'bombus'})]
                 if not ii:continue
                 a=np.zeros(len(bs));a[ii]=1/len(ii);q.append((p,a))
-            if len(q)>=2 and len({features[p] for p,a in q})>=2:rr.append((key,q))
+            if within_genus:
+                fs={plant_family.get(p) for p,a in q if p in plant_family}
+                qq=[[ (p,a) for p,a in q if plant_family.get(p)==f] for f in fs]
+            else:qq=[q]
+            for q1 in qq:
+                if len(q1)>=2 and len({features[p] for p,a in q1})>=2:rr.append((key,q1))
     P=sorted({p for k,q in rr for p,a in q})
     counts=Counter(k[0] for k,q in rr);groupset={mp[k[0]] for k,q in rr}
     res={'webs':len(set(k for k,q in rr)),'strata':len(rr),'surveys':len(counts),'groups':len(groupset),'plants':P,'n_species':len(P),'grafted':[p for p in P if p in graft],'value_counts':dict(Counter(str(features[p]) for p in P))}
@@ -261,6 +270,7 @@ features['lever_vs_no_lever']={p:float(r['lever']=='yes') for p,r in direct.item
 features['salvia_force_log2_mN']={p:float(np.log2(float(r['lever_force_mN']))) for p,r in direct.items() if r['lever_force_mN']!='' and r['lever']=='yes'}
 features['nhm_tube_log2_cm']={p:float(np.log2(np.mean(v))) for p,v in nhm['corolla_tube_range_cm'].items()}
 # Closed geometry proxy only: tubular/urceolate vs rotate/calyciform; not actuation.
+features['nhm_tube_5cm_cap']={p:float(np.log2(np.mean(v))) for p,v in nhm['corolla_tube_range_cm'].items() if max(v)<=5}
 features['nhm_cup_vs_tube']={p:float(v in ('tubular','urceolate')) for p,v in nhm['flower shape'].items() if v in ('tubular','urceolate','rotate','calyciform')}
 features['flores_depth_log2_1mm']={p:float(np.log2(1+v)) for p,v in flores.items()}
 out={'graft_audit':{p:{'crown_node':v[0],'stem_parent':v[1],'height':v[2],'genus_tips':v[3]} for p,v in graft.items() if p in direct or p.startswith('salvia ')},'flores':flores_audit,'source_pins':source['source_pins'],'direct_coverage':{p:{'networks':sum(p in a for a in sites.values()),'tree':'exact' if p in pt else 'grafted' if p in graft else 'absent','wang':wang['unannotated'].get(p)} for p in direct},'tests':{}}
@@ -272,8 +282,9 @@ for k,feat in features.items():
             out['tests'][key]=analyse(feat,mode,pos,scope)
             if scope=='all' and pos==0:
                 out['tests'][key+'/verified']=analyse(feat,mode,pos,'verified')
+                out['tests'][key+'/within_family']=analyse(feat,mode,pos,'all',True)
 # Output full data separately; compact log for connector.
 Path('/tmp/access_extended.json').write_text(json.dumps(out,allow_nan=False))
 for k,z in out['tests'].items():
-    print('TEST',k,json.dumps({a:v for a,v in z.items() if a not in ('plants','genus_slopes','grafted')},allow_nan=False))
+    print('TEST',k,json.dumps({a:v for a,v in z.items() if a not in ('plants','genus_slopes','grafted','value_counts')},allow_nan=False))
 print('AUDIT',json.dumps({k:v for k,v in out.items() if k!='tests'},allow_nan=False))
