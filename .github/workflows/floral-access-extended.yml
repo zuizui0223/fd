@@ -1,0 +1,27 @@
+name: Floral access extended
+on:
+  push:
+    branches: ['analysis/convergent-flower-access-20261223']
+    paths: ['scripts/floral_access_extended.py','.github/workflows/floral-access-extended.yml','data/floral_access_traits_20261223.csv']
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 22
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: |
+          pip install lxml openpyxl numpy pandas scipy pyshp pyproj "shapely>=2,<3" biopython
+          if ! which Rscript; then sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends r-base-core; fi
+      - run: OPENBLAS_NUM_THREADS=1 python -u scripts/floral_access_extended.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: floral-access-extended-summary
+          path: /tmp/access_extended.json
+          if-no-files-found: error
