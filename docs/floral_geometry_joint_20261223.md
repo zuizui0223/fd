@@ -18,3 +18,23 @@ No mediation or causal selection inference is licensed by this observational ana
 ### Further coverage candidates (not yet acquired)
 - E-Vojtkó et al. 2022, DOI 10.1111/nph.18386, Supporting Information Table S4 (`nph18386-sup-0002-SupInfo.xlsx`): author-provided Alpine species trait means. Potential overlap with Junker et al. 2019 due to project provenance (P29142-B29); do not count as an independent replication until field collection provenance is checked.
 - TRY trait explorer: 3579 (nectar tube depth, catalog lists 139 species), 3580 (nectar tube width, 138 species), 3574 (floral depth from constricting part to bottom, 130 species). These counts are catalog-level, not acquired or matched species. Request/access terms and original source duplication must be checked; do not substitute trait 3574 for 3579 without measurement-definition audit.
+
+## Completed quantitative results (run 51287572299)
+Run succeeded, artifact floral-geometry-joint-summary, script commit a69cf985fd5047220aded8fd79393fa6c9800910. Peuker file 255 rows; 43 species match the observed annual bee network roster. Exact-tip both-trait all-bee unrestricted support: 27 species, 342 networks, 14 independent source components. Genus grafts: 31 species, 358 networks; Salvia pratensis placement is a genus-crown/stem sensitivity, not a molecular tip. Fixed support: 24 exact-tip species, 99 networks, 9 independent components (27 plants and 108 webs including genus grafts). Each of three deletion modes has identical support hash within a fixed analysis cell. Tube-only fixed subset 20 species, 92 webs; within-family fixed subset 13 species, 66 webs.
+ 
+Each pair is width, depth respectively; slopes use mean log2 size on log2(1+mm) predictors. P values are unadjusted phylogenetic spectral-rank null tests. Genus-shift P uses plant null. 
+| Cohort (exact tips) | Species | Webs | Source groups | Size slopes | Size P | Composition slopes | Composition P | Within-genus P | Genus structure P |
+|---|---:|---:|---:|---|---|---|---|---|---|
+| data / all / exact / family=False | 24 | 99 | 9 | 0.001, 0.037 | 0.995, 0.740 | 0.027, 0.027 | 0.821, 0.805 | 0.299, 0.705 | 0.688, 0.817 |
+| data / all / exact / family=False | 20 | 92 | 9 | 0.065, 0.090 | 0.611, 0.431 | 0.085, 0.068 | 0.503, 0.548 | 0.421, 0.400 | 0.681, 0.718 |
+| data / all / exact / family=True | 13 | 66 | 9 | 0.114, 0.042 | 0.379, 0.549 | 0.130, 0.016 | 0.300, 0.805 | 0.679, 0.329 | 0.866, 0.518 |
+| data / noBombus / exact / family=False | 24 | 99 | 9 | 0.064, -0.051 | 0.801, 0.783 | 0.105, -0.081 | 0.643, 0.659 | 0.219, 0.400 | 0.625, 0.779 |
+| data / noBombus / exact / family=False | 20 | 92 | 9 | 0.064, -0.051 | 0.816, 0.785 | 0.095, -0.097 | 0.699, 0.588 | 0.357, 0.194 | 0.558, 0.933 |
+| data / noBombus / exact / family=True | 13 | 66 | 9 | 0.113, -0.008 | 0.706, 0.962 | 0.130, -0.070 | 0.657, 0.579 | 0.706, 0.061 | 0.963, 0.381 |
+| data / no4 / exact / family=False | 24 | 99 | 9 | 0.026, 0.008 | 0.893, 0.951 | 0.067, -0.030 | 0.756, 0.832 | 0.342, 0.379 | 0.585, 0.817 |
+| data / no4 / exact / family=False | 20 | 92 | 9 | 0.048, 0.023 | 0.834, 0.888 | 0.065, -0.042 | 0.766, 0.780 | 0.680, 0.173 | 0.454, 0.952 |
+| data / no4 / exact / family=True | 13 | 66 | 9 | 0.090, 0.075 | 0.758, 0.531 | 0.107, -0.006 | 0.717, 0.964 | 0.811, 0.046 | 0.944, 0.474 |
+ 
+All 72 sensitivity cells were estimable with a usable joint null. Across cells, minimum joint size P = .109; minimum genus-composition size P = .086; minimum genus-shift P = .184. **No robust independent width/depth effect** in this source. A within-family, four-genus-deleted positive depth association in residual within-genus size (exact, fixed: slope .0814, jackknife CI [-.0090, .1718], P=.046) is exploratory, repeated across duplicate sensitivity definitions with identical roster, and not independent replication or multiplicity-adjusted support. Tube-only fixed all-bee depth slope .0902 (jackknife CI [.0209,.1595]) has joint P=.431 and reverses sign after Bombus removal; lack of phylogenetic-null support prevents strong inference. This does not prove geometry is irrelevant. Limited support, heterogeneous measurement protocols, and exclusion-induced selection constrain inference. No manuscript promotion.
+ 
+Preflight run 51287862240: Europe PMC XML identified `Table_3.xlsx` as part of the Junker 2019 supplementary series (paper identifies supporting information 3 as plant traits); direct bulk retrieval failed for both alpine papers. Follow-up direct table discovery run 51288554880 pending. No data values assumed for either.
