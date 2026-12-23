@@ -110,15 +110,22 @@ broad={'antirrhinum':'personate','linaria':'personate','polygala':'keel','coryda
 # exclude likely specialized forms from the ambiguous comparison class.
 uncertain=set('antirrhinum linaria misopates chaenorhinum cymbalaria polygala corydalis fumaria pseudofumaria salvia pedicularis rhinanthus melampyrum euphrasia odontites lathraea pinguicula utricularia calceolaria impatiens'.split())
 removed={'bombus','lasioglossum','apis','megachile'}
+direct_family={'antirrhinum':'plantaginaceae','linaria':'plantaginaceae','polygala':'polygalaceae','corydalis':'papaveraceae','salvia':'lamiaceae'}
+# conservative comparator roster: genera with clearly bilateral corollas, not a force-coded open class.
+verified_reference=set('ajuga clinopodium lamium lavandula prunella stachys teucrium galeopsis ballota glechoma scrophularia digitalis nepeta phlomis'.split())
+source_audit={}
+for p in strict:
+    ws=[(k,z[p]) for k,z in sites.items() if p in z]
+    source_audit[p]={'webs':len(ws),'plant_tree':p in pt,'wang_bilateral':sy.get(p),'wang_family':plant_family.get(p),'webs_bee_tree':sum(bool(a&eligible) for k,a in ws),'webs_bee_tree_noBombus':sum(any(names[i].split()[0]!='bombus' for i in a&eligible) for k,a in ws)}
+    plant_family[p]=direct_family[p.split()[0]]
 def groups_for(p,scheme):
-    if p not in sy or p not in plant_family or not sy[p]:return None
     gen=p.split()[0]
+    if p in strict:return strict[p]
+    if p not in sy or p not in plant_family or not sy[p]:return None
     if plant_family[p]=='fabaceae':
         return 'fabaceae' if gen in keel_genera else None
-    if p in strict:
-        return strict[p]
     if scheme=='broad' and gen in broad:return broad[gen]
-    if gen not in uncertain:return 'reference'
+    if gen not in uncertain and (scheme!='curated' or gen in verified_reference):return 'reference'
     return None
 def spectral(D,value,seed):
     C=-.5*(D-D.mean(0)-D.mean(1)[:,None]+D.mean())
@@ -197,6 +204,7 @@ def pull(scheme,mode):
     ps=sorted({p for key,r in records for p,c,a in r})
     results['coverage']={k:[p for p in ps if groups_for(p,scheme)==k] for k in mechanical+['fabaceae']}
     return results
-out={s+'_'+m:pull(s,m) for s in ['strict','broad'] for m in ['all','noBombus','no4']}
+out={s+'_'+m:pull(s,m) for s in ['strict','broad','curated'] for m in ['all','noBombus','no4']}
+out['source_audit']=source_audit
 print('RESULT main',json.dumps(out,allow_nan=False))
 Path('/tmp/dual.json').write_text(json.dumps(out,allow_nan=False))
