@@ -196,3 +196,32 @@ The pollen-mechanism contrast was near zero overall. Within-Salvia lever contras
   }
 }
 ```
+
+## Second completed run (Zenodo mirror + within-family and range sensitivity)
+
+https://github.com/zuizui0223/fd/actions/runs/51277109623
+
+Zenodo direct file route also returned 403; no FloRes depth value used. The added 5 cm maximum tube filter is a sensitivity threshold, not a verified biological range. Same plant-family comparisons condition the observed statistic on site, symmetry and family; null ranks retain symmetry strata, not family strata.
+
+| Feature | Visitors | Sensitivity | Webs | Groups | Plants | Size slope | CI | Joint p | Composition slope | Joint p | Genus profile p |
+|---|---|---|---:|---:|---:|---:|---|---:|---:|---:|---:|
+| nhm_tube_log2_cm | all | all | 493 | 14 | 139 | 0.061 | 0.030, 0.092 | 0.006 | 0.066 | 0.001 | 0.008 |
+| nhm_tube_log2_cm | all | verified | 40 | 7 | 11 | -0.147 | -0.346, 0.052 | 0.590 | -0.147 | 0.528 | 0.982 |
+| nhm_tube_log2_cm | all | within_family | 389 | 14 | 80 | 0.093 | 0.055, 0.130 | 0.019 | 0.103 | 0.003 | 0.040 |
+| nhm_tube_log2_cm | noBombus | all | 309 | 12 | 112 | 0.018 | -0.006, 0.043 | 0.583 | 0.021 | 0.474 | 0.337 |
+| nhm_tube_log2_cm | noBombus | verified | 12 | 4 | 6 | -0.516 | -1.724, 0.692 | 0.200 | -0.728 | 0.015 | 0.093 |
+| nhm_tube_log2_cm | noBombus | within_family | 206 | 11 | 65 | 0.035 | -0.011, 0.080 | 0.160 | 0.030 | 0.190 | 0.305 |
+| nhm_tube_log2_cm | no4 | all | 182 | 11 | 72 | 0.110 | 0.061, 0.159 | 0.100 | 0.101 | 0.093 | 0.113 |
+| nhm_tube_log2_cm | no4 | verified | 3 | 2 | 4 | 0.340 | NA | NA | 0.387 | NA | NA |
+| nhm_tube_log2_cm | no4 | within_family | 125 | 10 | 44 | 0.087 | -0.127, 0.300 | 0.028 | 0.081 | 0.027 | 0.117 |
+| nhm_tube_5cm_cap | all | all | 485 | 14 | 132 | 0.066 | 0.027, 0.104 | 0.020 | 0.070 | 0.007 | 0.023 |
+| nhm_tube_5cm_cap | all | verified | 40 | 7 | 11 | -0.147 | -0.346, 0.052 | 0.590 | -0.147 | 0.528 | 0.982 |
+| nhm_tube_5cm_cap | all | within_family | 379 | 14 | 74 | 0.139 | 0.064, 0.214 | 0.043 | 0.143 | 0.025 | 0.182 |
+| nhm_tube_5cm_cap | noBombus | all | 306 | 12 | 108 | 0.032 | 0.009, 0.056 | 0.409 | 0.032 | 0.391 | 0.322 |
+| nhm_tube_5cm_cap | noBombus | verified | 12 | 4 | 6 | -0.516 | -1.724, 0.692 | 0.200 | -0.728 | 0.015 | 0.093 |
+| nhm_tube_5cm_cap | noBombus | within_family | 199 | 11 | 62 | 0.098 | -0.025, 0.221 | 0.117 | 0.079 | 0.166 | 0.453 |
+| nhm_tube_5cm_cap | no4 | all | 178 | 11 | 70 | 0.168 | 0.068, 0.268 | 0.051 | 0.149 | 0.049 | 0.073 |
+| nhm_tube_5cm_cap | no4 | verified | 3 | 2 | 4 | 0.340 | NA | NA | 0.387 | NA | NA |
+| nhm_tube_5cm_cap | no4 | within_family | 122 | 10 | 41 | 0.232 | 0.122, 0.343 | 0.041 | 0.219 | 0.027 | 0.105 |
+
+The pooled tube-length result survives dropping long tubes and within-family restrictions with all visitors; the non-Bombus joint test is not supported. Four-genus exclusions give mixed results, with a large difference for capped within-family alternatives but no consistent genus-profile significance. Independently morphology-coded subset is directionally reversed and uncertain. Do not generalize as independent mechanical filtering.
