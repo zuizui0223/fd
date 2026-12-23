@@ -218,7 +218,50 @@ def run(mode):
         result['mse']=np.c_[risks[:,:2],risks[:,2:].sum(1)].tolist()
         result['coefficients']=np.linalg.solve(Q[:p,:p],Q[:p,p:])[:,:2].tolist()
         return result
-    return dict(contrasts={f'{hi}-{lo}'+('_common' if common else ''):contrast(lo,hi,common) for lo,hi in [(0,1),(0,2),(1,2)] for common in (False,True)},predict=predict(),tube=predict(tube),fusion=predict({k:float(v=='fused') for k,v in fuse.items()}),coverage=dict(plants=len(ps),bees=len(bs),category_counts=dict(Counter(category(p) for p in ps)),keel_species=[p for p in ps if category(p)==2],shape_matches={p:shape[p] for p in ps if p in shape},force_mechanism={p:mechanism[p] for p in ps if p in mechanism},tube_species=len(set(ps)&tube.keys()),fusion_species=len(set(ps)&fuse.keys())))
+
+    def trait_partial(tab):
+        rows=[]
+        for key,items in records:
+            z=[(p,c,roster(a)) for p,c,a in items if p in tab]
+            if len(z)>=3:rows.append((key,z))
+        pp=sorted({p for key,z in rows for p,c,v in z})
+        if len(pp)<3:return {'plants':len(pp)}
+        pi={p:i for i,p in enumerate(pp)}
+        ct=Counter(key[0] for key,z in rows)
+        X=[];C=[];Y=[];H=[]
+        for key,z in rows:
+            i=[pi[p] for p,c,v in z]
+            a=np.zeros((len(z),len(pp)));a[np.arange(len(z)),i]=1
+            b=np.array([[c>0,c==2] for p,c,v in z],float)
+            e=np.stack([v for p,c,v in z])
+            scale=np.sqrt(1/len(z)/ct[key[0]])
+            X.append((a-a.mean(0))*scale);C.append((b-b.mean(0))*scale);Y.append((e-e.mean(0))*scale);H.extend([mp[key[0]]]*len(z))
+        X,C,Y,H=np.vstack(X),np.vstack(C),np.vstack(Y),np.array(H)
+        x=np.array([tab[p] for p in pp])
+        Z=X@x
+        if np.linalg.matrix_rank(np.c_[C,Z])<3 or len(set(H))<5:return dict(plants=len(pp),webs=len(rows),groups=len(set(H)),singular=True)
+        def fit(mask):
+            A=np.c_[C[mask],Z[mask]]
+            return np.linalg.lstsq(A,Y[mask],rcond=None)[0][-1]
+        v=fit(np.ones(len(H),bool))
+        loo=np.stack([fit(H!=h) for h in set(H)])
+        res=dict(plants=len(pp),webs=len(rows),groups=len(set(H)),surveys=len(ct))
+        Xr=X-C@np.linalg.lstsq(C,X,rcond=None)[0]
+        W=Xr.T@Y
+        denom=np.sum((Xr@x)**2)
+        W/=denom
+        assert np.allclose(x@W,v)
+        PP=np.array([[pdist(p,q) for q in pp] for p in pp])
+        XX=spectral(PP,x,20261225)
+        for name,y0,Y0 in [('total',y,YY),('composition',R@y,R@YY)]:
+            est=v@y0;ls=loo@y0
+            half=t.ppf(.975,len(ls)-1)*np.sqrt(len(ls)-1)*ls.std()
+            A=W@Y0
+            ns=[x@A,XX.T@W@y0,(XX*A).sum(0)]
+            res[name]=dict(est=[est,est-half,est+half],p=[(1+int((q>=est-1e-12).sum()))/10000 for q in ns])
+        return res
+
+    return dict(tube_partial=trait_partial(tube),contrasts={f'{hi}-{lo}'+('_common' if common else ''):contrast(lo,hi,common) for lo,hi in [(0,1),(0,2),(1,2)] for common in (False,True)},predict=predict(),tube=predict(tube),fusion=predict({k:float(v=='fused') for k,v in fuse.items()}),coverage=dict(plants=len(ps),bees=len(bs),category_counts=dict(Counter(category(p) for p in ps)),keel_species=[p for p in ps if category(p)==2],shape_matches={p:shape[p] for p in ps if p in shape},force_mechanism={p:mechanism[p] for p in ps if p in mechanism},tube_species=len(set(ps)&tube.keys()),fusion_species=len(set(ps)&fuse.keys())))
 result={m:run(m) for m in ('all','noBombus','no4')}
 result['source_info']=source_info
 print('RESULT main',json.dumps(result,allow_nan=False))
