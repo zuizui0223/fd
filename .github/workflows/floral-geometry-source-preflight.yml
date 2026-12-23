@@ -1,0 +1,25 @@
+name: Floral geometry source preflight
+on:
+  push:
+    branches: ['analysis/convergent-flower-access-20261223']
+    paths: ['scripts/floral_geometry_source_preflight.py','.github/workflows/floral-geometry-source-preflight.yml']
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas openpyxl xlrd
+      - run: python -u scripts/floral_geometry_source_preflight.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: floral-geometry-source-preflight
+          path: /tmp/floral_source_preflight.json
+          if-no-files-found: error
