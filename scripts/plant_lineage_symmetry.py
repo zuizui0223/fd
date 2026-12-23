@@ -160,9 +160,10 @@ YY=spectral(B,y,20261224)
 ranks=np.argsort(XX,axis=0)
 XB=np.zeros_like(XX)
 np.put_along_axis(XB,ranks[-int(x.sum()):],1.,axis=0)
-def compute(mode,omit=None,simulate=True):
+def compute(mode,omit=None,simulate=True,keep_keys=None):
     rows=[];nroster=0;used=set();taxa=set()
     for key,rosters in records:
+        if keep_keys is not None and key not in keep_keys:continue
         strata={}
         for side in rosters:
             for p,_,a in side:
@@ -210,6 +211,41 @@ assert result['all']['webs']==125 and abs(result['all']['total']['est'][0]-.2679
 assert abs(result['all']['composition']['est'][0]-.2254394697)<1e-7
 families_present=sorted({plant_family[p] for p in pn if p in plant_family})
 result['family_deletion']={f:compute('all',f,False) for f in families_present}
+common=set()
+for key,r in records:
+    if all(any(plant_family[p]!='fabaceae' for p,_,_ in side) for side in r):
+        common.add(key)
+assert len(common)==68
+result['fabaceae_matched_before']=compute('all',keep_keys=common)
+result['fabaceae_matched_after']=compute('all','fabaceae',keep_keys=common)
+def paired_score(r,omit):
+    w=[]
+    for side in r:
+        z=[]
+        for p,_,a in side:
+            if omit and plant_family[p]=='fabaceae':continue
+            v=np.zeros(len(bi))
+            v[[idx[i] for i in a]]=1/len(a)
+            z.append(v)
+        w.append(np.mean(z,axis=0))
+    return w[1]-w[0]
+pair=[]
+for key,r in records:
+    if key not in common:continue
+    a=paired_score(r,False);b=paired_score(r,True)
+    pair.append((key[0],mp[key[0]],a-b))
+ct=Counter(s for s,h,v in pair);by={}
+for s,h,v in pair:by[h]=by.get(h,0)+v/ct[s]
+sumv=sum(by.values())
+n=len(ct)
+res={}
+for name,v in [('total',y),('composition',R@y)]:
+    est=sumv@v/n
+    loo=np.array([(sumv-z)@v/(n-len({s for s,k,_ in pair if k==h})) for h,z in by.items()])
+    half=t.ppf(.975,len(by)-1)*loo.std()*np.sqrt(len(by)-1)
+    res[name]=[est,est-half,est+half]
+result['fabaceae_paired_loss']=res
+
 result['coverage']=dict(plant_species=len(pn),mapped_family=sum(p in plant_family for p in pn),families=len(families_present),visitor_species=len(bi))
 print('RESULT main',json.dumps(result,allow_nan=False))
 Path('/tmp/dual.json').write_text(json.dumps(result,allow_nan=False))
