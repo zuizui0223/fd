@@ -190,7 +190,7 @@ def pair_fit(df,preds):
 @functools.lru_cache(maxsize=30000)
 def loss_stats(ii):
     a=np.array(ii);n=len(a)
-    if n<2:return np.zeros(6)
+    if n<2:return np.zeros(5)
     dd=np.abs(y[a,None]-y[a][None,:]);np.fill_diagonal(dd,np.inf)
     # Expected nearest surviving morphological analogue conditional on focal loss
     # and at least one other visitor surviving, at p=0.5.
@@ -203,14 +203,12 @@ def loss_stats(ii):
     gg=np.unique(lineages)
     # Genus-correlated extinction: focal genus disappears together; compare
     # nearest surviving visitor among remaining genera, conditional on survival.
-    gaps=[]; probabilities=[]
+    probabilities=[]
     for j in range(n):
         d0=np.sort([dd[j,lineages==h].min() for h in gg if h!=lineages[j]])
         probabilities.append(1-p**np.sum(d0<=.25))
-        if len(d0):gaps.append(float((d0*((1-p)*p**np.arange(len(d0))/(1-p**len(d0)))).sum()))
-    # Unconditional joint risk of losing the focal genus and retaining no
-    # close analogue; no survivor case counts as no analogue, not zero gap.
-    return np.array([near,np.mean(1-p**r),p**n,p**len(gg),np.mean(probabilities),np.mean(gaps) if gaps else 0.])
+    # No-survivor cases count as no analogue; focal loss is conditioned on.
+    return np.array([near,np.mean(1-p**r),p**n,p**len(gg),np.mean(probabilities)])
 def trades(sets,nsteps,stratified):
     for _ in range(nsteps):
         i,j=rng.choice(len(sets),2,replace=False)
@@ -226,7 +224,7 @@ def trades(sets,nsteps,stratified):
         sets[j]=(b-onlyb)|set(pool[len(onlya):])
     return sets
 def null_loss(q,targets,stratified):
-    sets=[set(z) for z in q];n=len(sets);acc=np.zeros((len(targets),6))
+    sets=[set(z) for z in q];n=len(sets);acc=np.zeros((len(targets),5))
     if n<2:return np.array([loss_stats(tuple(sorted(q[i]))) for i in targets])
     def margin(s):
         return (tuple(map(len,s)),Counter(x for r in s for x in r),
@@ -238,7 +236,7 @@ def null_loss(q,targets,stratified):
     assert before==margin(sets)
     return acc/49
 size_cols=['size','genus_size','within_genus_size']
-loss_cols=['nearest_gap','analogue_retained','complete_species_loss','complete_genus_loss','genus_analogue_retained','conditional_genus_nearest_gap_zero_when_single_genus']
+loss_cols=['nearest_gap','analogue_retained','complete_species_loss','complete_genus_loss','genus_analogue_retained']
 for mode in ('all','noBombus','no4'):
     rec=[];pairs=[];contr=[];buffers=[];vec=[];diffrows=[]
     for wi,(key,pl) in enumerate(sorted(fixed.items())):
