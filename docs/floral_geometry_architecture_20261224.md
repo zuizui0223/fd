@@ -1,0 +1,12 @@
+# Geometry versus floral architecture (2026-12-24 exploratory follow-up)
+ 
+Prior run 51287572299 did not find a robust independent width/depth association. Supplement recovery run 51288554880 completed as a preflight; no numeric data retrieved from either Alpine source. Junker 2019 Table_3.xlsx identified but publisher/PMC routes did not return a valid workbook; OA package 404 and Europe PMC timeout. No missing values reconstructed.
+ 
+## New test
+- Peuker et al. 2020 measured width and depth (mm), optional flower display size; exact checksum. NHM corolla-tube range midpoint (mm, maximum <=50 mm) is a separate depth-only panel; never substitute for width or pool with Peuker.
+- Three morphology panels: NHM shape classes; directly documented pollen/entry architecture (including personate, keel, inner petals and staminal lever); explicit genus-level typical-architecture proxy (prior convergent_access whitelist). They are not equivalent to measured opening force or experimentally measured handling difficulty. No genus-only assumption in direct panel.
+- Within annual network and symmetry strata; separate within-family sensitivity. Same plant-by-network support across four models; fixed-support deletion requires >=1 retained bee per plant. Exact plant tips, genus crown and stem placements separate. Minimum species/class and independent study support checked; unsupported cells explicitly recorded.
+- Leave-one-independent-source-component-out predictive contrast. Plant phylogenetic coordinates (first three positive principal coordinates of tree distance) baseline, not complete adjustment. Models: baseline; baseline + dimensions; baseline + architecture; baseline + both. Fixed ridge penalty 0.1 on training-scaled features. Response is centered within held-out network × symmetry stratum (and optionally family); not a prediction of absolute community composition in a new landscape. Study-group MSE gives equal weight to independent groups. A positive reduction in MSE means incremental predictive utility.
+- Outcomes: visitor-species mean log size, genus-mean composition component, residual within-genus size component (additive identity, not causal mediation), genus composition vector and mean bee phylogenetic coordinate vector. For size, 999 spectral-rank bee trait nulls on the unchanged tree, approximate, one-sided for improvement; not a joint conditional plant-and-bee randomization. Multiple panels are exploratory; do not cherry-pick.
+ 
+Run 51487877644. No change to main or manuscript.
