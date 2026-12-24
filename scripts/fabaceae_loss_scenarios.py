@@ -303,7 +303,12 @@ for mode in ('all','noBombus','no4'):
                     w=(1/rr.groupby('web').web.transform('size')/rr.groupby('source').web.transform('nunique')).to_numpy()
                     zz=x[:,-1];base=x[:,:-1];res=zz-base@np.linalg.lstsq(base*np.sqrt(w[:,None]),zz*np.sqrt(w),rcond=None)[0]
                     influence=w*res/(w*res@zz);a0=np.asarray(diffrows)[rr.index]
-                    null=influence@np.abs(a0@YY);est=float(influence@rr.size_gap.to_numpy())
+                    null_y=np.abs(a0@YY)
+                    # Match pair_fit's unweighted within-stratum centering before source-balanced WLS.
+                    for _,jj in rr.groupby(center).indices.items():null_y[jj]-=null_y[jj].mean(0)
+                    obs_center=(rr.size_gap-rr.groupby(center).size_gap.transform('mean')).to_numpy()
+                    null=influence@null_y;est=float(influence@obs_center)
+                    assert abs(est-z['coefficients'][-1][1])<1e-8
                     z['phylo_size_null']={'estimate':est,'null_q025_q975':np.quantile(null,[.025,.975]).tolist(),'two_sided_p':float(min(1.,2*min((1+(null>=est).sum())/(1+len(null)),(1+(null<=est).sum())/(1+len(null)))))}
                 mech[tag+'/'+center+'/'+var]=z
     res={'support':{'webs':df.web.nunique(),'fab_records':len(df[(df.family=='fab')&(df.fraction==.5)&(df.scenario=='random')]),'groups':df.source.nunique()},
@@ -335,6 +340,8 @@ for mode in ('all','noBombus','no4'):
     compact={}
     for f,z in res['loss'].items():
         compact[f]={sc:{'web_removed':z[sc]['mean_web_removed'],'fab':z[sc]['fab']['mean'],'other':z[sc]['other']['mean'],'fab_gap':z[sc]['fab']['conditional_gap']} for sc in ('random','large','small','phylo','genus','genus_random')}
-    print('EXTLOSS',mode,json.dumps({'support':res['support'],'loss':compact,'mechanism':mech,'mechanism_species':res['mechanism_species_fixed']},allow_nan=False),flush=True)
+    paired={f:{sc:z[sc]['paired_web_fab_minus_other'] for sc in ('random','large','small','phylo','genus','genus_random')} for f,z in res['loss'].items()}
+    loo={pg:{sc:[a.get('mean',{}).get('uncovered_025'),b.get('mean',{}).get('uncovered_025')] for sc,(a,b) in z.items()} for pg,z in res['genus_loo_50'].items()}
+    print('EXTLOSS',mode,json.dumps({'support':res['support'],'loss':compact,'mechanism':mech,'mechanism_species':res['mechanism_species_fixed'],'paired':paired,'loo_uncovered_50':loo,'paired_shocks_50':{k:v for k,v in res['loss']['0.5'].items() if '_minus_' in k}},allow_nan=False),flush=True)
 out['modes']=modes
 Path('/tmp/fabaceae_loss_scenarios.json').write_text(json.dumps(out,allow_nan=False))
