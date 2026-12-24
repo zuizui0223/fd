@@ -166,7 +166,7 @@ from tropical_pollinator_source_preflight import get
 meta=json.loads(get('https://api.figshare.com/v2/articles/13013282',maxbytes=2_000_000))
 f=next(f for f in meta['files'] if f['name']=='Data_Floral_traits.csv')
 b=get(f.get('downloadUrl') or f.get('download_url') or 'https://figshare.com/ndownloader/files/'+str(f['id']),maxbytes=2_000_000)
-assert hashlib.md5(b).hexdigest()==f['computed_md5']
+assert hashlib.md5(b).hexdigest()==f['computed_md5']=='0dfe50dd6a9076c7064b3d55bb1445b5'
 fr=pd.read_csv(io.BytesIO(b),sep=None,engine='python')
 cols=['nectartube_width','nectartube_depth','size_display']
 geo={}
@@ -183,12 +183,12 @@ exact_mech={p:('specialized' if r['architecture'] in ('keel','innerpetals','pers
 keel=set('trifolium medicago melilotus lotus vicia lathyrus astragalus anthyllis coronilla cytisus genista hedysarum onobrychis ononis hippocrepis colutea lupinus ulex spartium robinia dorycnium securigera phaseolus pisum'.split())
 ref=set('ajuga clinopodium lamium lavandula prunella stachys teucrium galeopsis ballota glechoma scrophularia digitalis nepeta phlomis'.split())
 proxy=dict(exact_mech)
-for p in geo:
+for p in observed:
     genus=p.split()[0]
     if p in proxy or sy.get(p)!=1:continue
     if genus in keel or genus in {'antirrhinum','linaria','polygala','corydalis'}:proxy[p]='specialized'
     elif genus in ref:proxy[p]='reference_lips'
-nhm_form={p:str(x) for p,x in nhm['flower shape'].items() if p in geo and x in ('tubular','urceolate','rotate','calyciform','campanulate','infundibuliform','bilabiate','papilionaceous','salverform')}
+nhm_form={p:str(x) for p,x in nhm['flower shape'].items() if p in observed and x in ('tubular','urceolate','rotate','calyciform','campanulate','infundibuliform','bilabiate','papilionaceous','salverform')}
 # Unsupervised plant/bee phylogenetic coordinate representations.
 def pcoa(D,n=None):
     C=-.5*(D-D.mean(0)-D.mean(1)[:,None]+D.mean())
@@ -198,9 +198,10 @@ def pcoa(D,n=None):
     return U[:,ii]*np.sqrt(v[ii])
 bee_coord=pcoa(np.array([[dist(a,b) for b in bs] for a in bs]))
 Y=np.column_stack([y,R@y,y-R@y,M,bee_coord])
-def compare(classes,placement,mode,fixed,family=False,tube_only=False,display=False):
-    use=set(geo)&set(classes)&set(sy)&(set(pt) if placement=='exact' else set(pt)|set(graft))
-    if tube_only:use={p for p in use if min(geo[p][:2])>0}
+def compare(classes,placement,mode,fixed,family=False,tube_only=False,display=False,measure=None):
+    data=geo if measure is None else measure
+    use=set(data)&set(classes)&set(sy)&(set(pt) if placement=='exact' else set(pt)|set(graft))
+    if tube_only:use={p for p in use if min(data[p][:2])>0}
     ct=Counter(classes[p] for p in use)
     use={p for p in use if ct[classes[p]]>=2}
     rr=[]
@@ -224,7 +225,7 @@ def compare(classes,placement,mode,fixed,family=False,tube_only=False,display=Fa
         res['status']='insufficient_support';return res
     ix={p:i for i,p in enumerate(P)}
     D=np.array([[extended_distance(a,b,0 if placement=='exact' else placement) for b in P] for a in P])
-    phy=pcoa(D,3);GEO=np.log2(1+np.array([geo[p][:3 if display else 2] for p in P]))
+    phy=pcoa(D,3);GEO=np.log2(1+np.array([data[p][:3 if display else 2] for p in P]))
     S=np.array([[float(classes[p]==l) for l in lev] for p in P])
     X=np.column_stack([phy,GEO,S]);n0=phy.shape[1];n1=n0+GEO.shape[1]
     cols={'base':np.arange(n0),'geometry':np.arange(n1),'structure':np.r_[np.arange(n0),np.arange(n1,X.shape[1])],'both':np.arange(X.shape[1])}
@@ -258,7 +259,8 @@ def compare(classes,placement,mode,fixed,family=False,tube_only=False,display=Fa
         nd=(null_loss[low]-null_loss[high]).mean(0)
         res['comparisons'][low+'_to_'+high]={'delta_mse':est.tolist(),'pct_reduction':[float(100*v/d) if d>1e-12 else None for v,d in zip(est,den)],'positive_groups':(diff>0).sum(0).tolist(),'bee_size_null_upper_p':float((1+(nd>=est[0]-1e-12).sum())/(1+len(nd)))}
     return res
-out={'source_sha256':hashlib.sha256(b).hexdigest(),'geometry_species':len(geo),'overlap':{k:{p:v for p,v in data.items() if p in geo} for k,data in [('nhm_form',nhm_form),('exact_architecture',exact_mech),('genus_proxy',proxy)]},'tests':{}}
+nhm_depth={p:np.array([10*np.mean(v)]) for p,v in nhm['corolla_tube_range_cm'].items() if p in observed and 0<min(v)<=max(v)<=5}
+out={'nhm_depth_species':len(nhm_depth),'source_sha256':hashlib.sha256(b).hexdigest(),'geometry_species':len(geo),'overlap':{k:{p:v for p,v in data.items() if p in geo} for k,data in [('nhm_form',nhm_form),('exact_architecture',exact_mech),('genus_proxy',proxy)]},'tests':{}}
 for tag,classes in [('nhm_form',nhm_form),('exact_architecture',exact_mech),('genus_proxy',proxy)]:
     for pos in ('exact',0,1):
         for mode in ('all','noBombus','no4'):
@@ -267,6 +269,16 @@ for tag,classes in [('nhm_form',nhm_form),('exact_architecture',exact_mech),('ge
                     k=f'{tag}/{pos}/{mode}/fixed={fixed}/family={family}/tube={tube_only}/display={display}'
                     # On unconstrained supports each removal has different roster; fixed is the key comparison.
                     out['tests'][k]=compare(classes,pos,mode,fixed,family,tube_only,display)
+                    print('NESTED',k,json.dumps(out['tests'][k],allow_nan=False),flush=True)
+# Larger depth-only check; this is tube length range midpoint, not measured nectar depth.
+# Keep it separate from the Peuker width+depth tests and never impute width.
+for tag,classes in [('nhm_form',nhm_form),('exact_architecture',exact_mech),('genus_proxy',proxy)]:
+    for pos in ('exact',0,1):
+        for mode in ('all','noBombus','no4'):
+            for fixed in (False,True):
+                for family in (False,True):
+                    k=f'NHM_depth/{tag}/{pos}/{mode}/fixed={fixed}/family={family}'
+                    out['tests'][k]=compare(classes,pos,mode,fixed,family,False,False,nhm_depth)
                     print('NESTED',k,json.dumps(out['tests'][k],allow_nan=False),flush=True)
 Path('/tmp/geometry_architecture.json').write_text(json.dumps(out,allow_nan=False))
 print('OVERLAP',json.dumps(out['overlap']),flush=True)
