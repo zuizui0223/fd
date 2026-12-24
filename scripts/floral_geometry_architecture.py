@@ -219,10 +219,13 @@ def compare(classes,placement,mode,fixed,family=False,tube_only=False,display=Fa
             # Include all informative geometry or shape contrasts, not solely shape-changing strata.
             for q1 in qq:
                 if len(q1)>=2:rr.append((key,q1))
+    mixed=[(k,q) for k,q in rr if len({classes[p] for p,a in q})>1]
     P=sorted({p for k,q in rr for p,a in q});groups=sorted({mp[k[0]] for k,q in rr});lev=sorted({classes[p] for p in P})
-    res={'plants':P,'class_counts':dict(Counter(classes[p] for p in P)),'webs':len({k for k,q in rr}),'groups':len(groups),'strata':len(rr),'support_sha':hashlib.sha256(repr(sorted((tuple(map(str,k)),tuple(sorted(p for p,a in q))) for k,q in rr)).encode()).hexdigest()}
+    res={'plants':P,'class_counts':dict(Counter(classes[p] for p in P)),'webs':len({k for k,q in rr}),'groups':len(groups),'strata':len(rr),'mixed_structure_strata':len(mixed),'mixed_structure_groups':len({mp[k[0]] for k,q in mixed}),'support_sha':hashlib.sha256(repr(sorted((tuple(map(str,k)),tuple(sorted(p for p,a in q))) for k,q in rr)).encode()).hexdigest()}
     if len(P)<5 or len(groups)<4 or len(lev)<2 or min(res['class_counts'].values())<2:
         res['status']='insufficient_support';return res
+    if res['mixed_structure_groups']<4:
+        res['status']='insufficient_within_stratum_structure_variation';return res
     ix={p:i for i,p in enumerate(P)}
     D=np.array([[extended_distance(a,b,0 if placement=='exact' else placement) for b in P] for a in P])
     phy=pcoa(D,3);GEO=np.log2(1+np.array([data[p][:3 if display else 2] for p in P]))
