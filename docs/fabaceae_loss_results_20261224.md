@@ -1,6 +1,6 @@
-# Executed loss results (first run, successful; exact same simulation in centering-audit rerun)
+# Executed loss results (centering-audit rerun verified successful)
 
-First run https://github.com/zuizui0223/fd/actions/runs/51517543839, artifact 17740002345. Rerun for mechanism-null centering audit https://github.com/zuizui0223/fd/actions/runs/51517879072. Simulation itself unchanged; do not use first-run source-centered phylogenetic null results.
+First run https://github.com/zuizui0223/fd/actions/runs/51517543839, artifact 17740002345. Rerun for mechanism-null centering audit https://github.com/zuizui0223/fd/actions/runs/51517879072. Both runs successful. Simulation results verified identical; first-run source-centered null superseded by the corrected rerun (code commit 8e278c8e089740769099b9d6bf60e2c9b2199539).
 
 Fixed support 297 annual networks, 528 Fabaceae plant-network records, 14 source groups (same rows in all/noBombus/no4). Paired other bilateral comparison 134 networks, 10 groups.
 
@@ -22,3 +22,5 @@ At nominal 50% all-mode, Fabaceae minus other bilateral complete visitor loss +.
 17 annotated plant species occur in the exact-tip Fabaceae pairs (244 pair-network observations; previous 24). After within-web centering: 174 observations, 38 networks, seven source groups; mechanism contrast varies in five sources, same-genus indicator only three, so conservative predeclared primary joint model is still unsupported. In weaker within-source comparison 240 pairs, 104 networks, eight groups, different mechanism slope +.1211 (SE .0732) for mean size gap; leave-source MSE reduction +0.24%. Bombus and no4 modes do not improve size prediction. Explosive mismatch slope +.2046 (.1027), all-mode size MSE reduction +4.26%; gains reverse after removing Bombus or top four genera. Omit secondary clover annotations: independent same-genus variation only one source, so insufficient. Source-specific force audit four species, no force model. No independent effect established.
  
 All outcomes are hypothetical observed-visitor roster deletion with no rewiring; not pollination service, visitation rates or reproductive success. Conditional morphology metric and complete roster loss should both be reported. Manuscript unchanged.
+
+Corrected source-centered spectral-rank size-null two-sided p values (all/noBombus/no4): mechanism mismatch .230/.518/.200; explosive mismatch .124/.854/.872. Verified partial-slope equality with fitted coefficients; no robust mechanism effect.
