@@ -190,7 +190,7 @@ def pair_fit(df,preds):
 @functools.lru_cache(maxsize=30000)
 def loss_stats(ii):
     a=np.array(ii);n=len(a)
-    if n<2:return np.array([0.,0.,0.,0.])
+    if n<2:return np.zeros(6)
     dd=np.abs(y[a,None]-y[a][None,:]);np.fill_diagonal(dd,np.inf)
     # Expected nearest surviving morphological analogue conditional on focal loss
     # and at least one other visitor surviving, at p=0.5.
@@ -199,7 +199,18 @@ def loss_stats(ii):
     near=(ds*((1-p)*p**np.arange(n-1)/(1-p**(n-1)))).sum(1).mean()
     # Retention probability for a randomly lost focal visitor within 0.25 log2 ITD.
     r=(dd<=.25).sum(1)
-    return np.array([near,np.mean(1-p**r),p**n,p**len(set(g[np.array(bs)[a]]))])
+    lineages=g[np.array(bs)[a]]
+    gg=np.unique(lineages)
+    # Genus-correlated extinction: focal genus disappears together; compare
+    # nearest surviving visitor among remaining genera, conditional on survival.
+    gaps=[]; probabilities=[]
+    for j in range(n):
+        d0=np.sort([dd[j,lineages==h].min() for h in gg if h!=lineages[j]])
+        probabilities.append(1-p**np.sum(d0<=.25))
+        if len(d0):gaps.append(float((d0*((1-p)*p**np.arange(len(d0))/(1-p**len(d0)))).sum()))
+    # Unconditional joint risk of losing the focal genus and retaining no
+    # close analogue; no survivor case counts as no analogue, not zero gap.
+    return np.array([near,np.mean(1-p**r),p**n,p**len(gg),np.mean(probabilities),np.mean(gaps) if gaps else 0.])
 def trades(sets,nsteps,stratified):
     for _ in range(nsteps):
         i,j=rng.choice(len(sets),2,replace=False)
@@ -215,7 +226,7 @@ def trades(sets,nsteps,stratified):
         sets[j]=(b-onlyb)|set(pool[len(onlya):])
     return sets
 def null_loss(q,targets,stratified):
-    sets=[set(z) for z in q];n=len(sets);acc=np.zeros((len(targets),4))
+    sets=[set(z) for z in q];n=len(sets);acc=np.zeros((len(targets),6))
     if n<2:return np.array([loss_stats(tuple(sorted(q[i]))) for i in targets])
     def margin(s):
         return (tuple(map(len,s)),Counter(x for r in s for x in r),
@@ -227,9 +238,9 @@ def null_loss(q,targets,stratified):
     assert before==margin(sets)
     return acc/49
 size_cols=['size','genus_size','within_genus_size']
-loss_cols=['nearest_gap','analogue_retained','complete_species_loss','complete_genus_loss']
+loss_cols=['nearest_gap','analogue_retained','complete_species_loss','complete_genus_loss','genus_analogue_retained','conditional_genus_nearest_gap_zero_when_single_genus']
 for mode in ('all','noBombus','no4'):
-    rec=[];pairs=[];contr=[];buffers=[];vec=[]
+    rec=[];pairs=[];contr=[];buffers=[];vec=[];diffrows=[]
     for wi,(key,pl) in enumerate(sorted(fixed.items())):
         exclude=set() if mode=='all' else {'bombus'} if mode=='noBombus' else removed
         q={p:[i for i in a if gen(names[bs[i]]) not in exclude] for p,a in pl.items()}
@@ -247,7 +258,7 @@ for mode in ('all','noBombus','no4'):
         for i,j in itertools.combinations(F,2):
             a,b=P[i],P[j]
             if not (a in pt and b in pt):continue
-            dd=A[i]-A[j]
+            dd=A[i]-A[j];diffrows.append(dd)
             pairs.append(dict(web=wi,source=source,p=a,q=b,g1=gen(a),g2=gen(b),distance=pdist(a,b)/100,
                 same_genus=float(gen(a)==gen(b)),richness=1/len(q[a])+1/len(q[b]),
                 richness_ratio=abs(np.log(len(q[a])/len(q[b]))),
@@ -287,12 +298,38 @@ for mode in ('all','noBombus','no4'):
     preds=['richness','richness_ratio','same_genus','distance']; pm=p.dropna(subset=['mech'])
     res['pairs']=pair_fit(p,preds);res['mechanism_same_support_base']=pair_fit(pm,preds);res['mechanism_increment']=pair_fit(pm,preds+['mech'])
     res['mechanism_pairs_raw']={'pairs':len(pm),'mixed_pairs':int(pm.mech.sum()),'groups':int(pm.source.nunique()),'mixed_groups':int(pm.loc[pm.mech==1,'source'].nunique())}
+
+    # Phylogenetically structured body-size randomization (preserves marginal
+    # size distribution; approximates phylogenetic signal). Does not shuffle
+    # observed links or plant distances. Compare partial slope to this null.
+    def size_null(data,predictors):
+        test=pair_fit(data,predictors)
+        if test.get('status')!='ok':return {'status':test.get('status')}
+        data=data[data.groupby('web').web.transform('size')>=2]
+        x=(data[predictors]-data.groupby('web')[predictors].transform('mean')).to_numpy()
+        w=(1/data.groupby('web').web.transform('size')/data.groupby('source').web.transform('nunique')).to_numpy()
+        # Weighted partial slope for last predictor, with zero-sum within-web weights.
+        z=x[:,-1];base=x[:,:-1]
+        residual=z-base@np.linalg.lstsq(base*np.sqrt(w[:,None]),z*np.sqrt(w),rcond=None)[0]
+        influence=w*residual/(w*residual@z)
+        null=np.zeros(YY.shape[1]);D0=np.asarray(diffrows)
+        for start in range(0,len(data),512):
+            sel=data.index.to_numpy()[start:start+512]
+            null+=influence[start:start+512]@np.abs(D0[sel]@YY)
+        est=float(influence@data.size_gap.to_numpy())
+        return {'slope':est,'null_median':float(np.median(null)),'null_q025_q975':np.quantile(null,[.025,.975]).tolist(),'upper_p':float((1+(null>=est).sum())/(1+len(null)))}
+    res['phylo_size_null_distance']=size_null(p,preds)
+    res['phylo_size_null_mechanism']=size_null(pm,preds+['mech'])
     for k in sorted(df.genus.unique()):
         z=c[c.genus!=k];basec=c[c.web.isin(z.web)]
         zb=b[b.genus!=k];baseb=b[b.web.isin(zb.web)]
         pp=p[(p.g1!=k)&(p.g2!=k)];basep=p[p.web.isin(pp.web)]
         ppm=pp.dropna(subset=['mech']); bpm=pm[pm.web.isin(ppm.web)]
-        res['leave_one_plant_genus_out'][k]=dict(contrast_before=mean_by_web(basec,size_cols),contrast_after=mean_by_web(z,size_cols),
+        def comp(x):
+            if not len(x):return {}
+            ww=1/x.groupby('web').web.transform('size')/x.groupby('source').web.transform('nunique')/x.source.nunique()
+            return dict(zip([labels[h] for h in gs],(mat[x.index]*ww.to_numpy()[:,None]).sum(0).tolist()))
+        res['leave_one_plant_genus_out'][k]=dict(contrast_before=mean_by_web(basec,size_cols),contrast_after=mean_by_web(z,size_cols),composition_before=comp(basec),composition_after=comp(z),
           buffering_before=mean_by_web(baseb,lc),buffering_after=mean_by_web(zb,lc),
           pair_before=pair_fit(basep,preds),pair_after=pair_fit(pp,preds),
           mechanism_before=pair_fit(bpm,preds+['mech']),mechanism_after=pair_fit(ppm,preds+['mech']))
