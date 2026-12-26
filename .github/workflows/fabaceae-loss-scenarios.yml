@@ -1,0 +1,28 @@
+name: Fabaceae loss scenarios
+on:
+  push:
+    branches: ['analysis/convergent-flower-access-20261223']
+    paths: ['scripts/fabaceae_loss_scenarios.py','data/fabaceae_pollen_mechanisms_extension_20261224.csv','.github/workflows/fabaceae-loss-scenarios.yml']
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          python -m py_compile scripts/fabaceae_loss_scenarios.py
+          pip install lxml openpyxl numpy pandas scipy pyshp pyproj "shapely>=2,<3" biopython
+          if ! which Rscript; then sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends r-base-core; fi
+      - run: OPENBLAS_NUM_THREADS=1 python -u scripts/fabaceae_loss_scenarios.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fabaceae-loss-scenarios
+          path: /tmp/fabaceae_loss_scenarios.json
+          if-no-files-found: error

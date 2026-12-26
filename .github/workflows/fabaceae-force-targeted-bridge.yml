@@ -1,0 +1,29 @@
+name: Fabaceae measured-force targeted bridge
+on:
+  push:
+    branches: ['analysis/convergent-flower-access-20261223']
+    paths: ['scripts/fabaceae_force_targeted_bridge.py','.github/workflows/fabaceae-force-targeted-bridge.yml']
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          python -m py_compile scripts/fabaceae_force_targeted_bridge.py
+          pip install requests lxml openpyxl numpy pandas scipy pyshp pyproj "shapely>=2,<3" biopython
+          if ! which Rscript; then sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends r-base-core; fi
+      - run: OPENBLAS_NUM_THREADS=1 python -u scripts/fabaceae_force_targeted_bridge.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fabaceae-force-targeted-bridge
+          path: /tmp/fabaceae_force_targeted_bridge
+          if-no-files-found: error
