@@ -97,6 +97,7 @@ try:
     method=o.measurementMethod.astype(str).str.lower()
     unit=o.measurementUnit.astype(str).str.lower().str.strip()
     q=o[typ.str.contains('tongue|proboscis|glossa|prementum',regex=True)].copy()
+    q['acceptedNameUsage']=q['verbatimAcceptedNameUsage']
     def ostkey(v):
         t=str(v).strip()
         a=key(t)
@@ -111,6 +112,7 @@ try:
     q[q.species.isin(target)][auditcols].to_csv(dest/'ostwald_target_audit.csv',index=False)
     sources['ostwald']['measurement_types']=q.measurementType.value_counts().to_dict()
     sources['ostwald']['measurement_units']=q.measurementUnit.value_counts().to_dict()
+    q.groupby(['measurementType','measurementMethod','associatedReferences'],dropna=False).size().rename('n').reset_index().to_csv(dest/'ostwald_definition_audit.csv',index=False)
     # Strict total proboscis measurement: explicit proboscis or explicit prementum AND glossa.
     direct=(typ.str.contains('proboscis')|((typ.str.contains('tongue'))&method.str.contains('prementum')&method.str.contains('glossa')))
     direct &= ~method.str.contains('estimate|predict|allometr|imput|categor',regex=True)
