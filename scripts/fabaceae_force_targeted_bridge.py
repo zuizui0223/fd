@@ -90,18 +90,27 @@ ost=pd.DataFrame(columns=['species','proboscis_mm','n'])
 try:
     url='https://zenodo.org/records/13366989/files/Sup%20Table%204%20Morphological%20Dataset%20Revised.csv?download=1'
     b=get(url);assert hashlib.md5(b).hexdigest()=='269dd1691695068817b218e395807c9d'
-    o=pd.read_csv(io.BytesIO(b),encoding='utf-8-sig',low_memory=False)
+    try:o=pd.read_csv(io.BytesIO(b),encoding='utf-8-sig',low_memory=False)
+    except UnicodeDecodeError:o=pd.read_csv(io.BytesIO(b),encoding='latin-1',low_memory=False)
     sources['ostwald']={'sha256':hashlib.sha256(b).hexdigest(),'rows':len(o),'url':url,'columns':list(o.columns)}
     typ=o.measurementType.astype(str).str.lower().str.strip()
     method=o.measurementMethod.astype(str).str.lower()
     unit=o.measurementUnit.astype(str).str.lower().str.strip()
     q=o[typ.str.contains('tongue|proboscis|glossa|prementum',regex=True)].copy()
-    q['species']=q.acceptedNameUsage.map(key)
+    def ostkey(v):
+        t=str(v).strip()
+        a=key(t)
+        if a and a.split()[1] not in ('sp','spp','cf','aff'):return a
+        # Author-year suffix only, not a third species/subspecies epithet.
+        m=re.fullmatch(r'([A-Z][a-z-]+ [a-z-]+) (?:\(?[A-Z][^0-9]*[12][0-9]{3}\)?)',t)
+        return key(m.group(1)) if m else None
+    q['species']=q.acceptedNameUsage.map(ostkey)
     q['value']=pd.to_numeric(q.measurementValue,errors='coerce')
     # Preserve an audit of method/definition, including target records excluded from strict intake.
     auditcols=['acceptedNameUsage','measurementType','measurementMethod','measurementUnit','measurementValue','associatedReferences','associatedReferencesID','recordLevel','valueSummary']
     q[q.species.isin(target)][auditcols].to_csv(dest/'ostwald_target_audit.csv',index=False)
     sources['ostwald']['measurement_types']=q.measurementType.value_counts().to_dict()
+    sources['ostwald']['measurement_units']=q.measurementUnit.value_counts().to_dict()
     # Strict total proboscis measurement: explicit proboscis or explicit prementum AND glossa.
     direct=(typ.str.contains('proboscis')|((typ.str.contains('tongue'))&method.str.contains('prementum')&method.str.contains('glossa')))
     direct &= ~method.str.contains('estimate|predict|allometr|imput|categor',regex=True)
