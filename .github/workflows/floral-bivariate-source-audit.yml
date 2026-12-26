@@ -1,0 +1,23 @@
+name: Floral bivariate source audit
+on:
+  push:
+    branches: ['analysis/convergent-flower-access-20261223']
+    paths: ['scripts/floral_bivariate_source_audit.py','.github/workflows/floral-bivariate-source-audit.yml']
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas requests openpyxl
+      - run: python -u scripts/floral_bivariate_source_audit.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: floral-source-audit
+          path: /tmp/floral-source-audit
+          if-no-files-found: warn
