@@ -181,7 +181,11 @@ def norm(x):
 def csvpin(uid,sha):
     u='https://data.mendeley.com/public-files/datasets/3jv3h7c3bh/files/'+uid+'/file_downloaded'
     local=Path('/tmp/keasar-source')/('Appendix S2.csv' if uid.startswith('4734') else 'Appendix S3.csv')
-    if local.exists():b=local.read_bytes()
+    archive=Path('data/keasar_2026_v1_appendix_s2_s3.zip.b64')
+    if archive.exists():
+        import base64
+        with zipfile.ZipFile(io.BytesIO(base64.b64decode(archive.read_text()))) as z:b=z.read(local.name)
+    elif local.exists():b=local.read_bytes()
     else:
         sess=requests.Session();sess.headers['User-Agent']='fd-research-source-audit/1.0'
         meta=sess.get('https://data.mendeley.com/public-api/datasets/3jv3h7c3bh',timeout=60).json()
