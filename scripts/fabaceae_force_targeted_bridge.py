@@ -23,7 +23,7 @@ def norm(x):return re.sub('[^a-z0-9]','',str(x).lower())
 car=pd.DataFrame([['megachile sculpturalis',7.23,1]],columns=['species','proboscis_mm','n'])
 try:
     url='https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0151482.s003'
-    b=get(url);sources['cariveau_xlsx']={'sha256':hashlib.sha256(b).hexdigest(),'url':url}
+    b=get(url);assert hashlib.sha256(b).hexdigest()=='ca24345d29e7a903aab31d2c2fdc6978ce01dca56c72e08036b5248422ed913e';sources['cariveau_xlsx']={'sha256':hashlib.sha256(b).hexdigest(),'url':url}
     a=pd.read_excel(io.BytesIO(b),header=None)
     a.to_csv(dest/'cariveau_source_audit.csv',index=False)
     # Explicit header identification, no inference from ITD or glossa alone.
@@ -50,7 +50,7 @@ car.to_csv(dest/'cariveau_measured.csv',index=False)
 zur=pd.DataFrame(columns=['species','proboscis_mm','n'])
 try:
     url='https://www.envidat.ch/dataset/d8e61f31-c2e5-4052-8784-b1624dfbfc40/resource/cef4a88c-0ef6-4327-a4a0-fc7d33b468e5/download/rejichacko_etal_2025_envidat.zip'
-    b=get(url);sources['zurich']={'sha256':hashlib.sha256(b).hexdigest(),'url':url}
+    b=get(url);assert hashlib.sha256(b).hexdigest()=='b1ea0dc54d0c6e33bfacb44d7285377ec3e113807cc945fc2dfbfcc3e534bcc9';sources['zurich']={'sha256':hashlib.sha256(b).hexdigest(),'url':url}
     z=zipfile.ZipFile(io.BytesIO(b))
     sources['zurich']['members']=[s for s in z.namelist() if s.endswith(('.csv','.xlsx'))]
     def member(suffix):return next(k for k in z.namelist() if k.lower().endswith('/'+suffix.lower()))
@@ -67,10 +67,12 @@ try:
     sources['zurich']['selected']=[sp,grp,pre,glo,total]
     for c in v.columns:
         if v[c].dtype=='object':sources['zurich'].setdefault('categorical_examples',{})[c]=[str(x) for x in v[c].dropna().unique()[:10]]
-    if sp and grp and (total or (pre and glo)):
-        mask=v[grp].astype(str).str.lower().isin(['bee','bees','hymenoptera: bees'])
+    if sp and (total or (pre and glo)):
+        # The actual archive has no group column in the trait table. Exact match to pinned bee-only network roster.
+        mask=(v[sp].map(key).isin(set(names)))
+        if grp:mask &= v[grp].astype(str).str.lower().isin(['bee','bees','hymenoptera: bees'])
         if mask.sum()>0:
-            if pre and glo:
+            if not total and pre and glo:
                 p=pd.to_numeric(v[pre],errors='coerce');g=pd.to_numeric(v[glo],errors='coerce')
                 length=(p+g).where((p>0)&(g>0))
             else:length=pd.to_numeric(v[total],errors='coerce')
@@ -79,6 +81,7 @@ try:
             zur=q.groupby('species').proboscis_mm.agg(proboscis_mm='median',n='size').reset_index()
     # Keep metadata schema in artifact for review if a parser requires another iteration.
     sources['zurich']['parsed_species']=len(zur)
+    sources['zurich']['bee_filter']='exact binomial in pinned bee-only European network roster; reported combined proboscis length in mm' 
 except Exception as e:sources.setdefault('zurich',{})['error']=str(e)
 zur['source']='10.16904/envidat.676; individual measured, Zurich'
 zur.to_csv(dest/'zurich_measured.csv',index=False)
