@@ -324,6 +324,7 @@ def fit(d,center,features,targets):
         a=np.array(loo);se=np.sqrt((len(a)-1)/len(a)*((a-a.mean(0))**2).sum(0));loss=np.mean(gains,axis=0)
         result['jackknife_se']=se.tolist();result['held_source_mse_gain']=[float(100*(a-b)/a) if a>1e-12 else None for a,b in zip(*loss)]
     return result
+genus_size_y=R@y;within_y=y-genus_size_y
 out['modes']={}
 targets=['extra_uncovered','extra_lost','extra_empty','extra_local','extra_exposure','extra_local05']
 for mode in ('all','noBombus','no4'):
@@ -344,7 +345,7 @@ for mode in ('all','noBombus','no4'):
                     rec=dict(web=wi,source=mp[key[0]],plant=p,family=plant_family[p],genus=gen(p),sym=sy[p],fraction=f,shock=shock,
                          conservative=plant_family[p] not in ambiguous or p in direct,form=forms.get(p,'unknown'),formclass=formclass.get(forms.get(p),'unknown'),
                          logk=float(np.log(len(a))),logg=float(np.log(len(set(bg[a])))),mean_size=float(y[a].mean()),
-                         mean_genus_size=float((R@y)[a].mean()),within_genus_size=float((y-R@y)[a].mean()),**dict(zip(metrics,z)))
+                         mean_genus_size=float(genus_size_y[a].mean()),within_genus_size=float(within_y[a].mean()),**dict(zip(metrics,z)))
                     if p in pc:rec.update({f'pc{j}':float(v) for j,v in enumerate(pc[p])})
                     records.append(rec)
     df=pd.DataFrame(records)
