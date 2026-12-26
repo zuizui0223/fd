@@ -23,7 +23,14 @@ def inspect(name,b):
         for n in x.sheet_names[:8]:
             d=pd.read_excel(x,sheet_name=n,nrows=3);print('SCHEMA',n,list(d.columns),d.fillna('').to_dict('records'),flush=True)
 def mendeley():
-    files=get('https://data.mendeley.com/public-api/datasets/3jv3h7c3bh/files?version=1').json()
+    files=[]
+    for url in ['https://data.mendeley.com/public-api/datasets/3jv3h7c3bh','https://data.mendeley.com/public-api/datasets/3jv3h7c3bh/files?folder_id=root&version=1','https://api.data.mendeley.com/datasets/publics/3jv3h7c3bh?version=1','https://api.data.mendeley.com/datasets/publics/3jv3h7c3bh/files?version=1']:
+        try:
+            j=get(url).json(); print('API',url,str(j)[:12000],flush=True)
+            a=j.get('files',[]) if isinstance(j,dict) else j
+            if isinstance(a,list) and a and isinstance(a[0],dict) and 'filename' in a[0]:files=a;break
+        except Exception as e:print('API_FAIL',url,repr(e),flush=True)
+    if not files:raise RuntimeError('Mendeley files not discovered')
     print('MENDELEY',json.dumps(files)[:15000],flush=True)
     for f in files:
         if 'S2' not in f['filename'] and 'S3' not in f['filename']:continue
@@ -39,6 +46,20 @@ def eu():
     u='https://zenodo.org/records/18032357/files/pollinator_traits_bees_hoverflies_repository.zip?download=1'
     b=get(u).content
     print('EU_FILES',zipfile.ZipFile(io.BytesIO(b)).namelist(),flush=True)
-for fn in (mendeley,zenodo,eu):
+def dryad():
+    j=get('https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.djh9w0w29').json()
+    print('DRYAD_META',str(j)[:10000])
+    u=j['_links']['stash:version']['href']
+    version=get('https://datadryad.org'+u).json();print('DRYAD_VERSION',str(version)[:8000])
+    fs=get('https://datadryad.org'+version['_links']['stash:files']['href']).json()
+    print('DRYAD_FILES',str(fs)[:12000])
+    for x in fs['_embedded']['stash:files']:
+        if x['path']=='Data.zip':
+            for url in ['https://datadryad.org'+x['_links']['stash:download']['href'],'https://datadryad.org/stash/downloads/file_stream/'+str(x['id'])]:
+                try:
+                    b=get(url).content;assert zipfile.is_zipfile(io.BytesIO(b))
+                    (D/'FloRes_Data.zip').write_bytes(b);inspect('FloRes_Data.zip',b);break
+                except Exception as e:print('DRYAD_FAIL',repr(e))
+for fn in (mendeley,dryad,eu):
     try:fn()
     except Exception as e:print('ERROR',fn.__name__,repr(e),flush=True)
