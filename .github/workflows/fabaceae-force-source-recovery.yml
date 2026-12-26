@@ -1,0 +1,43 @@
+name: Recover open mechanical force source figures
+on:
+  push:
+    branches: ['analysis/convergent-flower-access-20261223']
+    paths: ['.github/workflows/fabaceae-force-source-recovery.yml']
+permissions:
+  contents: read
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: |
+          mkdir -p /tmp/mechanics_source
+          python - <<'PY'
+          import requests, pathlib, concurrent.futures, json
+          urls={
+            'mdpi_figure':'https://mdpi-res.com/plants/plants-14-01568/article_deploy/html/images/plants-14-01568-g005.png',
+            'mdpi_figure_jpg':'https://mdpi-res.com/plants/plants-14-01568/article_deploy/html/images/plants-14-01568-g005-550.jpg',
+            'mdpi_pdf':'https://mdpi-res.com/d_attachment/plants/plants-14-01568/article_deploy/plants-14-01568-v2.pdf',
+            'mdpi_pdf2':'https://mdpi-res.com/d_attachment/plants/plants-14-01568/article_deploy/plants-14-01568.pdf',
+            'epmc_pdf':'https://europepmc.org/articles/PMC12157013?pdf=render',
+            'epmc_xml':'https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12157013/fullTextXML',
+            'epmc_supp':'https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12157013/supplementaryFiles'}
+          dest=pathlib.Path('/tmp/mechanics_source')
+          def fetch(it):
+            k,u=it
+            try:
+              r=requests.get(u,timeout=35,headers={'User-Agent':'research data retrieval (open access source)'})
+              b=r.content
+              ext=next((x for h,x in [(b'%PDF','.pdf'),(b'\x89PNG','.png'),(b'\xff\xd8','.jpg'),(b'PK\x03\x04','.zip'),(b'<?xml','.xml')] if b.startswith(h)),None)
+              if r.ok and ext and len(b)>1000:
+                (dest/(k+ext)).write_bytes(b)
+              return k,dict(http=r.status_code,bytes=len(b),type=ext,url=r.url)
+            except Exception as e:return k,dict(error=str(e))
+          with concurrent.futures.ThreadPoolExecutor(max_workers=7) as ex: res=dict(ex.map(fetch,urls.items()))
+          (dest/'audit.json').write_text(json.dumps(res,indent=2))
+          print(res)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fabaceae-force-open-source
+          path: /tmp/mechanics_source/
