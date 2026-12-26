@@ -308,14 +308,20 @@ def regression(d,A,features,focal):
     def residual(x,base,z):
         return x-base@np.linalg.lstsq(base*z,x*z,rcond=None)[0] if base.shape[1] else x
     xr=residual(xf,x0,z)
-    if np.linalg.matrix_rank(xr*z,tol=1e-8)<k:return {**result,'status':'rank_deficient_focal'}
+    def estimable(xr,xf,z):
+        # Guard near aliasing with family/phylogenetic coordinates as well as exact rank.
+        den=np.linalg.norm(xf*z,axis=0)
+        if np.any(den<1e-10):return False
+        relative=np.linalg.svd((xr*z)/den,compute_uv=False)
+        return len(relative)==k and relative[-1]>=.02
+    if not estimable(xr,xf,z):return {**result,'status':'rank_or_near_alias_focal'}
     coef=np.linalg.lstsq(xr*z,Yc*z,rcond=None)[0].reshape(k,B+1,len(cols))
     obs=coef[:,0,:]
     p=(1+(np.abs(coef[:,1:,:])>=np.abs(obs[:,None,:])).sum(1))/(B+1)
     gains=[];folds=0
     for g0 in groups:
         tr=src!=g0;te=~tr
-        if np.linalg.matrix_rank(residual(xf[tr],x0[tr],z[tr])*z[tr],tol=1e-8)<k:continue
+        if not estimable(residual(xf[tr],x0[tr],z[tr]),xf[tr],z[tr]):continue
         yy=Yc[:,:len(cols)]
         a=np.linalg.lstsq(X[tr]*z[tr],yy[tr]*z[tr],rcond=None)[0]
         b=np.linalg.lstsq(x0[tr]*z[tr],yy[tr]*z[tr],rcond=None)[0]
@@ -339,7 +345,7 @@ def regression(d,A,features,focal):
         L=np.linalg.cholesky(V);xx=np.linalg.solve(L,xp);yy=np.linalg.solve(L,yp)
         x0p=xx[:,:-k];xfp=xx[:,-k:]
         xr0=residual(xfp,x0p,np.ones((len(spp),1)))
-        if np.linalg.matrix_rank(xr0,tol=1e-8)<k:continue
+        if not estimable(xr0,xfp,np.ones((len(spp),1))):continue
         cc=np.linalg.lstsq(xr0,yy,rcond=None)[0].reshape(k,B+1,len(cols));oo=cc[:,0,:]
         pp=(1+(np.abs(cc[:,1:,:])>=np.abs(oo[:,None,:])).sum(1))/(B+1)
         result['plant_gls'][str(lam)]={'coef':{f:dict(zip(cols,c.tolist())) for f,c in zip(focal,oo)},'null_p':{f:dict(zip(cols,c.tolist())) for f,c in zip(focal,pp)}}
