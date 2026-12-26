@@ -82,9 +82,39 @@ try:
 except Exception as e:sources.setdefault('zurich',{})['error']=str(e)
 zur['source']='10.16904/envidat.676; individual measured, Zurich'
 zur.to_csv(dest/'zurich_measured.csv',index=False)
+# Original harmonized primary records from Ostwald et al. 2024, not a secondary subset.
+ost=pd.DataFrame(columns=['species','proboscis_mm','n'])
+try:
+    url='https://zenodo.org/records/13366989/files/Sup%20Table%204%20Morphological%20Dataset%20Revised.csv?download=1'
+    b=get(url);assert hashlib.md5(b).hexdigest()=='269dd1691695068817b218e395807c9d'
+    o=pd.read_csv(io.BytesIO(b),encoding='utf-8-sig',low_memory=False)
+    sources['ostwald']={'sha256':hashlib.sha256(b).hexdigest(),'rows':len(o),'url':url,'columns':list(o.columns)}
+    typ=o.measurementType.astype(str).str.lower().str.strip()
+    method=o.measurementMethod.astype(str).str.lower()
+    unit=o.measurementUnit.astype(str).str.lower().str.strip()
+    q=o[typ.str.contains('tongue|proboscis|glossa|prementum',regex=True)].copy()
+    q['species']=q.acceptedNameUsage.map(key)
+    q['value']=pd.to_numeric(q.measurementValue,errors='coerce')
+    # Preserve an audit of method/definition, including target records excluded from strict intake.
+    auditcols=['acceptedNameUsage','measurementType','measurementMethod','measurementUnit','measurementValue','associatedReferences','associatedReferencesID','recordLevel','valueSummary']
+    q[q.species.isin(target)][auditcols].to_csv(dest/'ostwald_target_audit.csv',index=False)
+    sources['ostwald']['measurement_types']=q.measurementType.value_counts().to_dict()
+    # Strict total proboscis measurement: explicit proboscis or explicit prementum AND glossa.
+    direct=(typ.str.contains('proboscis')|((typ.str.contains('tongue'))&method.str.contains('prementum')&method.str.contains('glossa')))
+    direct &= ~method.str.contains('estimate|predict|allometr|imput|categor',regex=True)
+    mm=unit.isin(['mm','millimeter','millimetre','millimeters','millimetres'])
+    x=q[direct.loc[q.index]&mm.loc[q.index]&q.value.between(.05,50)&q.species.notna()].copy()
+    x[auditcols+['species','value']].to_csv(dest/'ostwald_strict_records.csv',index=False)
+    # Equal weight per primary study before species median.
+    per=x.groupby(['species','associatedReferences'],dropna=False).value.median().reset_index()
+    ost=per.groupby('species').value.agg(proboscis_mm='median',n='size').reset_index()
+    sources['ostwald']['strict_species']=len(ost)
+except Exception as e:sources.setdefault('ostwald',{})['error']=str(e)
+ost['source']='10.5281/zenodo.13366989, primary-source medians, explicit total only; n=studies'
+ost.to_csv(dest/'ostwald_measured.csv',index=False)
 # Primary previous protocol; add strictly source-labelled new measurements only if missing.
 newmouth=mouth.copy()
-for d in [car,zur]:
+for d in [car,zur,ost]:
     for row in d.itertuples():
         if row.species not in newmouth:newmouth[row.species]=float(row.proboscis_mm)
 # Whole keel/wing estimates from PROTA: separately tagged approximate descriptive source.
@@ -126,7 +156,7 @@ vicia=audit(g2,plant_force,newmouth)
 # L. sylvestris quoted mean only; D. canadense range not a mean and not used.
 sec=audit(g2,{**plant_force,'lathyrus sylvestris':25.},newmouth)
 out={'source_audit':sources,'new_measured_species':sorted(set(newmouth)-set(mouth)),'new_tree_network_species':sorted((set(newmouth)-set(mouth))&{names[i] for i in bs}),
-     'target_tongues':{p:{'old':mouth.get(p),'new':newmouth.get(p),'cariveau':car.loc[car.species==p,'proboscis_mm'].tolist(),'zurich':zur.loc[zur.species==p,'proboscis_mm'].tolist()} for p in sorted(target)},
+     'target_tongues':{p:{'old':mouth.get(p),'new':newmouth.get(p),'cariveau':car.loc[car.species==p,'proboscis_mm'].tolist(),'zurich':zur.loc[zur.species==p,'proboscis_mm'].tolist(),'ostwald':ost.loc[ost.species==p,'proboscis_mm'].tolist()} for p in sorted(target)},
      'panels':{'old':old,'new_measured_tongue':new,'approximate_vicia_geometry':vicia,'secondary_force_sensitivity':sec}}
 # Explicitly report if gate unavailable rather than substituting sizes as forces.
 out['gate']='insufficient_independent_joint_support' if len(vicia['modes']['noBombus']['same_web_eligible_plants'])<8 or len(vicia['modes']['noBombus']['bee_force_tongue'])<8 else 'requires_full_model'
