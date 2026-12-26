@@ -5,6 +5,7 @@ on:
     paths: ['scripts/floral_bivariate_access.py','data/stang_2006_nectar_holder_dimensions.csv','data/floral_actuation_force_literature_20261226.csv','.github/workflows/floral-bivariate-access.yml']
 permissions:
   contents: read
+  actions: read
 jobs:
   test:
     runs-on: ubuntu-latest
@@ -20,6 +21,13 @@ jobs:
           python -m py_compile scripts/floral_bivariate_access.py
           pip install requests lxml openpyxl numpy pandas scipy pyshp pyproj "shapely>=2,<3" biopython
           if ! which Rscript; then sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends r-base-core; fi
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: floral-source-audit
+          path: /tmp/keasar-source
+          run-id: 51883790692
+          github-token: ${{ github.token }}
       - run: OPENBLAS_NUM_THREADS=1 python -u scripts/floral_bivariate_access.py
       - uses: actions/upload-artifact@v4
         with:
