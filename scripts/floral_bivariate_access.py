@@ -180,7 +180,14 @@ def norm(x):
     return z if re.fullmatch(r'[a-z-]+ [a-z-]+',z) else None
 def csvpin(uid,sha):
     u='https://data.mendeley.com/public-files/datasets/3jv3h7c3bh/files/'+uid+'/file_downloaded'
-    r=requests.get(u,timeout=120);r.raise_for_status();b=r.content
+    local=Path('/tmp/keasar-source')/('Appendix S2.csv' if uid.startswith('4734') else 'Appendix S3.csv')
+    if local.exists():b=local.read_bytes()
+    else:
+        sess=requests.Session();sess.headers['User-Agent']='fd-research-source-audit/1.0'
+        meta=sess.get('https://data.mendeley.com/public-api/datasets/3jv3h7c3bh',timeout=60).json()
+        assert meta['version']==1
+        actual=next(f for f in meta['files'] if f['id']==uid)['content_details']['download_url']
+        r=sess.get(actual,timeout=120);r.raise_for_status();b=r.content
     assert hashlib.sha256(b).hexdigest()==sha
     return pd.read_csv(io.BytesIO(b),encoding='utf-8-sig',encoding_errors='replace')
 pf=csvpin('4734a6a3-10c4-4eea-89a6-6fa48b141653','c785c94dff5a4b1aaa8e0fba767f9985cb1ea1608f565c1af17e698f21c7261e')
