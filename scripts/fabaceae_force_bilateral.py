@@ -5,7 +5,7 @@ from pathlib import Path
 import json, collections
 import pandas as pd
 import numpy as np
-# Published Table 4: Córdoba & Cocucci (2011), doi:10.1093/aob/mcr155.
+# Published Table 4: Córdoba & Cocucci (2011), doi:10.1093/aob/mcr196.
 # Escape-door maximum; morphospecies stay local, never assigned to an exact species.
 bee_records=[
 ('apis mellifera',26.26,3.89,10,True),
@@ -34,12 +34,12 @@ links={
 'anthidium sp. A':['P','N','','','N',''],
 'megachile sp.':['P','P','','P','P','']}
 order=['collaea argentina','desmodium uncinatum','galactia latisiliqua','lathyrus odoratus','spartium junceum','tipuana tipu']
-source='10.1093/aob/mcr155'
+source='10.1093/aob/mcr196'
 bd=pd.DataFrame(bee_records,columns=['species','force_mn','sd_mn','n','exact_species'])
 bd['source']=source;bd['protocol']='escape_door_max';bd['locator']='Table 4'
 # Separate behavioral assay, not pooled with escape door (Reith et al. 2006).
 alt=pd.DataFrame([('apis mellifera',14,7.4,'worker'),('bombus terrestris',24.6,14.8,'worker'),('bombus terrestris',46.8,25.5,'queen')],columns=['species','force_mn','sd_mn','caste'])
-alt['source']='Reith et al. 2006, New Phytologist 171:589–600';alt['protocol']='foraging_push';alt['use']='separate assay; no pooled estimate'
+alt['source']='Reith et al. 2006; reported in Training experiments with Bombus terrestris and Apis mellifera on artificial Salvia flowers (2015)';alt['protocol']='foraging_push';alt['use']='separate assay; no pooled estimate'
 pd0=pd.DataFrame(plant_records,columns=['species','force_mn','sd_mn'])
 pd0['source']=source;pd0['protocol']='flower_operative_strength';pd0['locator']='Fig 3; approximate digitization +/-1 mN'
 ld=pd.DataFrame([(b,p,{'P':P,'R':R,'N':N}[s]) for b,st in links.items() for p,s in zip(order,st) if s],columns=['bee','plant','status'])
@@ -82,6 +82,69 @@ result={'local':local_panel(),'local_design':'Descriptive same-study threshold a
                          'Escape-door force, foraging pushes, and floral force are not interchangeable protocols. No pooling.',
                          'No exact European species assigned to Argentine morphospecies. No extrapolation from body size.']}
 print('LOCAL',json.dumps(result['local']),flush=True)
+# Zhao et al. 2025 doi:10.3390/plants14111568, Fig.5A–E.
+# Direct source figure obtained with separate Actions recovery run 51887718383.
+# Digitized orange mean lines in panel A at x=842..2025 pixels, y=45 (40mN) and 741 (5mN).
+# All panels share the same insect measurements; one record/species, not five replicates.
+zhoa_names=['anthophora aeneiventris','anthophora agama','anthophora finitima','bombus kashmirensis','bombus impetuosus','bombus bicoloratus','bombus waltoni','bombus lantschouensis','apis mellifera','megachile sculpturalis','megachile rotundata','megachile manchuriana','megachile lagopoda','anthophora fulvitarsis','apis cerana','eristalis tenax','ichneumon sp.']
+zhao_y=[491,515,543.5,247.5,282,292.5,304,378,388,401,415,453,470,508.5,625,654,662]
+zc=pd.DataFrame({'species':zhoa_names,'mean_pixel_y':zhao_y,'force_mn':[round(40-(v-45)*35/(741-45),1) for v in zhao_y]})
+zc['source']='10.3390/plants14111568';zc['protocol']='escape_baffle_max';zc['locator']='Fig5A orange mean; digitized +/-0.3mN'
+zc['figure_sha256']='f51963bd47e7fe6b78e16383300de7b8ccce09c45407672ce3b26a22ed20ba79'
+zc['exact_bee']=~zc.species.str.startswith(('eristalis ','ichneumon '))
+zp={'sophora flavescens':12.59,'astragalus galactites':15.92,'vicia bungei':20.25,'oxytropis ochrantha var. longisepala':13.23,'thermopsis lanceolata':18.62}
+zvisit={
+'sophora flavescens':zhoa_names[:3],
+'astragalus galactites':['apis mellifera','megachile sculpturalis','megachile manchuriana'],
+'vicia bungei':['bombus kashmirensis','bombus impetuosus','bombus lantschouensis'],
+'oxytropis ochrantha var. longisepala':['megachile lagopoda','bombus bicoloratus','anthophora fulvitarsis'],
+'thermopsis lanceolata':['bombus bicoloratus','bombus waltoni','megachile sculpturalis']}
+zd=pd.DataFrame([(p,b,b in vv,f) for p,vv in zvisit.items() for b,f in zip(zc.species,zc.force_mn)],columns=['plant','bee','pollinator','force_mn'])
+zd['opening_mn']=zd.plant.map(zp);zd['margin']=zd.force_mn-zd.opening_mn
+zc.to_csv(dest/'zhao2025_bee_force_digitized.csv',index=False)
+zd.to_csv(dest/'zhao2025_local_links.csv',index=False)
+from itertools import combinations
+def loss_curve(q,plant_roster,bee_to_force,plantcol='plant',beecol='bee'):
+    # Exact same number of removed observed pollinators for random baseline.
+    pp={p:set(q.loc[q[plantcol].eq(p),beecol]) for p in plant_roster}
+    bees=sorted(set().union(*pp.values()),key=lambda b:-bee_to_force[b])
+    ans=[]
+    for k in range(len(bees)+1):
+        rm=set(bees[:k]);lost=[p for p in pp if not pp[p]-rm]
+        ref=[sum(v<=set(x) for v in pp.values())/len(pp) for x in combinations(bees,k)]
+        ans.append(dict(k=k,removed=sorted(rm),lost=sorted(lost),fraction=len(lost)/len(pp),random_mean=float(np.mean(ref))))
+    return ans
+zresult={}
+for mode in ['all','noBombus']:
+    q=zd.copy()
+    if mode=='noBombus': q=q[~q.bee.str.startswith('bombus ')]
+    # Non-bee negative controls retained in raw artifact but bee-specific panel only.
+    q=q[~q.bee.str.startswith(('eristalis ','ichneumon '))]
+    pos=q[q.pollinator]
+    zresult[mode]={'pairs':len(q),'plants':len(zp),'bee_taxa':int(q.bee.nunique()),
+      'positive_pairs':int(q.pollinator.sum()),'positive_above_margin':int((q.pollinator & q.margin.ge(.3)).sum()),
+      'nonvisitor_above_margin':int((~q.pollinator & q.margin.ge(.3)).sum()),
+      'nonvisitor_below_margin':int((~q.pollinator & q.margin.le(-.3)).sum()),
+      'near_threshold_pairs':int(q.margin.abs().lt(.3).sum()),
+      'loss_curve_fixed_all_plants':loss_curve(pos,sorted(zp),dict(zip(zc.species,zc.force_mn)))}
+result['zhao2025']={'source': '10.3390/plants14111568','modes':zresult,
+ 'note':'Fig5 blue box=pollinator, green=nonpollinator, digitized means +/-0.3mN; no inference of actual force distribution or equivalence to 2011 assay. Fixed five plant roster even when Bombus exclusion eliminates all recorded pollinators.'}
+# Source-local additional geometry from Table 2 (lamina, not whole keel) and body mass Table 4.
+locg=pd.DataFrame([('collaea argentina',19.98,8.71,23.99),('desmodium uncinatum',11.45,4.73,11.12),('galactia latisiliqua',8.57,3.12,8.08),('lathyrus odoratus',15.18,7.69,20.47),('spartium junceum',22.70,5.37,18.64),('tipuana tipu',14.62,4.67,23.19)],columns=['species','keel_lamina_length_mm','keel_lamina_width_mm','wing_lamina_length_mm'])
+locg['source']=source;locg['locator']='Table 2; lamina only, distinct from whole keel'
+locg.to_csv(dest/'cordoba2011_lamina.csv',index=False)
+mass=dict(zip(bd.species,[104.97,436.07,254.37,239.54,643.43,812.4,68.71,83.27]))
+bd['body_mass_mg']=bd.species.map(mass);bd.to_csv(dest/'bee_escape_force.csv',index=False)
+# Include explicitly recorded Anthidium B link for all-pollinator baseline; no force recorded,
+# so report conditional fixed roster of five measured-force hosts only for ranked removal.
+for mode in ['all','noBombus']:
+    q=ld[ld.status.eq(P)]
+    if mode=='noBombus':q=q[~q.bee.str.startswith('bombus ')]
+    plants0=sorted(q.plant.unique())
+    result['local'][mode]['loss_random_comparison']=loss_curve(q,plants0,dict(zip(bd.species,bd.force_mn)))
+    result['local'][mode]['loss_mass_comparison']=loss_curve(q,plants0,mass)
+print('ZHAO',json.dumps(zresult),flush=True)
+
 # Load existing pinned European data, trees and continuous measured traits unchanged.
 # Execute only intake and helper definitions, not the preceding independent analysis.
 base=Path('scripts/fabaceae_continuous_mechanics.py').read_text()
@@ -99,6 +162,9 @@ plant_fields={**{k:base_pred[k] for k in ['keel_length','keel_aspect','wing_keel
 joint_plants=set.intersection(*(set(v) for v in plant_fields.values()))
 plant_detail={p:{k:v.get(p) for k,v in plant_fields.items()} for p in sorted(set(plant_force)&obs)}
 bf=bd[bd.exact_species & bd.n.ge(2)].set_index('species').force_mn.to_dict()
+force_zhao=zc[zc.exact_bee].set_index('species').force_mn.to_dict()
+# Separate source-specific measurements; coverage union only, no numerical pooling.
+force_species_union=set(bf)|set(force_zhao)
 gen=lambda x:x.split()[0].lower()
 result['europe']={'source_pins':ns['out']['source'],'plant_tree_sha':ns['out']['plant_sha'],'bee_tree_sha':ns['out']['bee_sha'],
     'plant_force_observed':plant_detail,'plant_force_tree':sorted(set(plant_force)&obs&set(pt)),
@@ -107,7 +173,7 @@ result['europe']={'source_pins':ns['out']['source'],'plant_tree_sha':ns['out']['
     'modes':{}}
 for mode in ['all','noBombus']:
     ix=[i for i in bs if mode=='all' or gen(names[i])!='bombus']
-    forceix={i for i in ix if names[i] in bf}
+    forceix={i for i in ix if names[i] in force_species_union}
     tongueix={i for i in ix if names[i] in mouth}
     jointix=forceix&tongueix
     counts={}
@@ -130,7 +196,7 @@ for mode in ['all','noBombus']:
                        'rows_ge2_joint':sum(r['joint_n']>=2 for r in rows),'same_web_eligible_rows':len(common),
                        'same_web_eligible_plants':sorted({r['plant'] for r in common}),
                        'same_web_eligible_webs':len({tuple(r['web']) for r in common}), 'records':rows}
-    result['europe']['modes'][mode]={'force_exact_tree_network':sorted(names[i] for i in forceix),'force_and_tongue_exact_tree_network':sorted(names[i] for i in jointix),
+    result['europe']['modes'][mode]={'force_exact_tree_network':sorted(names[i] for i in forceix),'force_source_2011':sorted(b for b in bf if b in {names[i] for i in ix}),'force_source_2025':sorted(b for b in force_zhao if b in {names[i] for i in ix}),'force_and_tongue_exact_tree_network':sorted(names[i] for i in jointix),
          'foraging_force_separate_exact_tree_network':sorted(set(alt.species)&{names[i] for i in ix}),
          'coverage':counts}
 # A pre-specified fail-closed gate for two-sided phylogenetic and multivariate fit.
