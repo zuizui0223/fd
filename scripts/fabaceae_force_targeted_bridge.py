@@ -175,3 +175,17 @@ out['gate']='insufficient_independent_joint_support' if len(vicia['modes']['noBo
 (dest/'results.json').write_text(json.dumps(out,indent=2,allow_nan=False))
 print('RESULT',json.dumps({k:v for k,v in out.items() if k!='panels'}),flush=True)
 for k,p in out['panels'].items():print(k,json.dumps({**{a:b for a,b in p.items() if a!='modes'},'modes':{m:{a:b for a,b in c.items() if a!='records'} for m,c in p['modes'].items()}}),flush=True)
+# Parallel partial estimand, not the force model: test whether geometry/depth explains
+# redundancy and simulated size-selective loss using the expanded actual mouthpart roster.
+# Same fixed-support networks and excluded-genus rule in the existing continuous panel;
+# run size-only and joint morphology on the same newly measured bee roster.
+ns=n['ns']
+cb=Path('scripts/fabaceae_continuous_mechanics.py').read_text()
+mk="out['continuous_panels']={}"
+tail=mk+cb.split(mk)[1]
+tail=tail.replace("for panel in ('size_all','size_measured','joint_measured'):","for panel in ('size_measured','joint_measured'):")
+tail=tail.replace("Path('/tmp/fabaceae_continuous_mechanics.json')","Path('/tmp/fabaceae_force_targeted_bridge/partial_morphology_results.json')")
+ns['mouth']=newmouth
+ns['pred']={k:dict(v) for k,v in pred.items() if k in ('keel_length','keel_aspect','wing_keel_ratio','nectar_depth')}
+ns['predictors']=set().union(*(set(v) for v in ns['pred'].values()))
+exec(compile(tail,'scripts/fabaceae_continuous_mechanics.py::partial_morphology','exec'),ns)
