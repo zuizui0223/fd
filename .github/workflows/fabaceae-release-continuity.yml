@@ -1,0 +1,28 @@
+name: Fabaceae release continuity and redundancy
+on:
+  push:
+    branches: ['analysis/convergent-flower-access-20261223']
+    paths: ['scripts/fabaceae_release_continuity.py','data/fabaceae_release_opening_20261226.csv','.github/workflows/fabaceae-release-continuity.yml']
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          python -m py_compile scripts/fabaceae_release_continuity.py
+          pip install requests lxml openpyxl numpy pandas scipy pyshp pyproj "shapely>=2,<3" biopython
+          if ! which Rscript; then sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends r-base-core; fi
+      - run: OPENBLAS_NUM_THREADS=1 python -u scripts/fabaceae_release_continuity.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fabaceae-release-continuity
+          path: /tmp/fabaceae_release_continuity.json
+          if-no-files-found: error
