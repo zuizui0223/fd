@@ -104,3 +104,15 @@ partner phenotypes, not measured visitation abundance, actual local
 availability, pollination effectiveness, ecological replacement over
 time, or causal proof of a matching mechanism. A null or weak result,
 including an asymmetric failure of coverage, is a valid outcome.
+
+## Source replay correction (2026-12-30)
+
+Run 52546625926 passed the boundary and synthetic exchange test; NHM yielded
+4,012 complete tube/hue species (zero strict three-axis carriers), EuPollTrait
+368 complete bee species, and all 611,932,610 GloBI source bytes matched the
+pinned SHA256. The replay aborted on an incorrectly assumed header:
+`scientificName` must be `bee_species` in this publisher CSV. The correction
+uses exactly the verified source header and a synthetic full-header regression
+test covering row count, direct labels, family agreement, coordinate validation,
+complete trait carriers, and duplicate removal. No change to source pins,
+biological filters, support gates or estimands.

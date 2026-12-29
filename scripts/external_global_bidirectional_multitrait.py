@@ -177,12 +177,12 @@ def load_bees():
     emit("FD_BEE_SOURCE",receipt)
     return rank_table(rows,[False,False,False]),families,tax,receipt
 
-def read_globi(path,plants,bees,families):
+def read_globi(path,plants,bees,families,*,expected_rows=GLOBI_ROWS):
     # Header is decoded independently of the body; the source's known mixed
     # byte sequences are reversibly represented as Latin-1, never replaced.
     with path.open("rb") as f: header=f.readline(1_000_000)
     h=next(csv.reader([header.decode("utf-8-sig")]))
-    cols={"scientificName":"bee","plant_species":"plant","bee_family":"family","x":"lon","y":"lat",
+    cols={"bee_species":"bee","plant_species":"plant","bee_family":"family","x":"lon","y":"lat",
           "interactionTypeName":"interaction","database":"source","referenceDoi":"reference_doi"}
     if any(h.count(c)!=1 for c in cols):raise ValueError("GloBI mandatory header drift: "+str(h)[:1200])
     pieces=[];flow=Counter();source_counts=Counter();direct_types=Counter();geo=LL_TO_GRID
@@ -209,7 +209,7 @@ def read_globi(path,plants,bees,families):
             d["x"+str(m)]=np.floor(x/m).astype(int)
             d["y"+str(m)]=np.floor(y/m).astype(int)
         pieces.append(d[["plant","bee","source","reference_doi","x500000","y500000","x1000000","y1000000"]])
-    if flow["original_rows"]!=GLOBI_ROWS:raise ValueError("pinned original source row count changed")
+    if flow["original_rows"]!=expected_rows:raise ValueError("pinned original source row count changed")
     fields=["plant","bee","source","reference_doi","x500000","y500000","x1000000","y1000000"]
     d=pd.concat(pieces,ignore_index=True).drop_duplicates() if pieces else pd.DataFrame(columns=fields)
     f=dict(flow)
@@ -641,6 +641,23 @@ def self_test():
     assert key("Plant species") is None and key("Aaa bbb")=="aaa bbb" and key("Aaa bbb L.") is None
     assert hue(["Red","red"])=="red" and hue(["red","white"]) is None and num("1.3 cm")==1.3
     assert haversine((0,0),(0,0),500000)<1e-9
+    # Exact publisher header as seen in the checksum-verified run 52546625926.
+    header = ["id","bee_species","bee_genus","bee_tribe","bee_family","interactionTypeName","plant_species","plant_genus","plant_family","x","y","coordinated","plant_level","database","sourceCitation","referenceCitation","referenceDoi","referenceUrl","sourceArchiveURI","sourceDOI","sourceCatalogNumber","sourceInstitutionCode","sourceCollectionCode","taxonomy_status","bee_endemic","plant_endemic"]
+    with tempfile.TemporaryDirectory() as temp:
+        f=Path(temp)/"original_schema_fixture.csv"
+        valid={"bee_species":"Beeus alpha","bee_family":"Apidae","interactionTypeName":"visitsFlowersOf","plant_species":"Planta beta","x":"20","y":"50","database":"fixture","referenceDoi":"fixture-doi"}
+        rows=[valid,dict(valid,id="duplicate"),dict(valid,bee_family="Halictidae"),dict(valid,interactionTypeName="interactsWith"),dict(valid,x="0",y="0"),dict(valid,plant_species="Planta sp."),dict(valid,bee_species="Beeus gamma"),dict(valid,database="")]
+        with f.open("w",encoding="utf-8",newline="") as out:
+            w=csv.DictWriter(out,fieldnames=header);w.writeheader();w.writerows(rows)
+        q,flow=read_globi(f,{"planta beta":1},{"beeus alpha":1},{"beeus alpha":"apidae"},expected_rows=len(rows))
+        assert len(q)==1 and flow["original_rows"]==8 and flow["direct_label_rows"]==7
+        assert flow["both_complete_name_rows"]==4 and flow["bee_family_agree_rows"]==3 and flow["nonempty_source_rows"]==2
+        assert q.iloc[0].bee=="beeus alpha" and q.iloc[0].plant=="planta beta"
+        try:
+            read_globi(f,{"planta beta":1},{"beeus alpha":1},{"beeus alpha":"apidae"},expected_rows=9)
+        except ValueError as e:
+            assert "row count" in str(e)
+        else:raise AssertionError("row count drift accepted")
     # Same focal IDs in two regions, different partner IDs on both directions.
     A={0:{2},1:{3},2:{0},3:{1},6:{6}};B={0:{4},1:{5},4:{0},5:{1},7:{7}}
     q,c,s=exchange(A,B,8,1,5);S,E,n,_=q
@@ -672,7 +689,7 @@ def self_test():
     # Output must contain no raw names or rows and must be finite JSON.
     v=json.dumps(out,allow_nan=False)
     assert pnames[0] not in v and bnames[0] not in v
-    emit("FD_BIDIRECTIONAL_SELF_TEST_PASS",{"checks":"rank/hue/strict names, exchanged rosters, cross-site exclusivity, both directions common pair, conditional null and finite aggregate"})
+    emit("FD_BIDIRECTIONAL_SELF_TEST_PASS",{"checks":"verified GloBI schema/row count and direct/family/carrier filters; rank/hue/strict names, exchanged rosters, cross-site exclusivity, both directions common pair, conditional null and finite aggregate"})
 
 if __name__=="__main__":
     parser=argparse.ArgumentParser()
