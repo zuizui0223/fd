@@ -1,0 +1,5682 @@
+{
+  "receipt": {
+    "scope": "Aggregate numeric markers reconstructed from successful completed Actions job logs; original artifact ZIP bytes not independently verified; fixture markers excluded.",
+    "nhm_runs": [
+      {
+        "run_id": 52548139385,
+        "job_id": 162583119275,
+        "head_sha": "2358e93938e623b20d52be886f25329be17a0089"
+      },
+      {
+        "run_id": 52549221384,
+        "job_id": 162586854185,
+        "head_sha": "7c35f9b1165838e0517fdc9f3983049d65bc7953"
+      }
+    ],
+    "nhm_ecological_panels_identical": true,
+    "architecture_run": {
+      "run_id": 52549221880,
+      "job_id": 162586855440,
+      "head_sha": "7c35f9b1165838e0517fdc9f3983049d65bc7953"
+    }
+  },
+  "nhm_latest": [
+    {
+      "marker": "FD_PLANT_SOURCE",
+      "data": {
+        "bytes": 17279412,
+        "color_columns": [
+          "flower colour",
+          "petal colour",
+          "corolla colour"
+        ],
+        "complete_tube_hue": 4012,
+        "complete_tube_hue_symmetry": 0,
+        "conflicting_complete_names": 0,
+        "definition": "strict documented min/max positive <150 cm, maximum length; unique lexical hue; symmetry only explicit radial/bilateral labels",
+        "git_blob": "e1cfd2d5c518c2061ec91d1a9e8b64fc7ca69389",
+        "name_column": "taxon",
+        "rows": 59369,
+        "sha256": "7548836b788ad5c9a3a6eaf382c05646ac2b0be73d889092228a3fba9dea5e0b",
+        "url": "https://raw.githubusercontent.com/NaturalHistoryMuseum/plant-traits/4843c22bb2fc91018d9828dcddebf067c83b1097/output/raw/ocr-traits/combined.csv"
+      }
+    },
+    {
+      "marker": "FD_BEE_SOURCE",
+      "data": {
+        "complete_species": 368,
+        "hair_density": {
+          "exact_f_rows": 368,
+          "exclusions": {},
+          "raw_positive_range": [
+            49.999999999999986,
+            1333.3300000000004
+          ],
+          "raw_rows": 393,
+          "retained_species": 368,
+          "schema": {
+            "lifeStage": {
+              "NA": 393
+            },
+            "measurementUnit": {
+              "NA": 393
+            },
+            "originalColumn": {
+              "HairDensity_F": 368,
+              "HairDensity_M": 25
+            },
+            "sex": {
+              "f": 368,
+              "m": 25
+            },
+            "source_nonempty": 393
+          }
+        },
+        "hair_length": {
+          "exact_f_rows": 368,
+          "exclusions": {},
+          "raw_positive_range": [
+            0.030000000000000006,
+            1.4
+          ],
+          "raw_rows": 393,
+          "retained_species": 368,
+          "schema": {
+            "lifeStage": {
+              "NA": 393
+            },
+            "measurementUnit": {
+              "NA": 393
+            },
+            "originalColumn": {
+              "HairLength_F": 368,
+              "HairLength_M": 25
+            },
+            "sex": {
+              "f": 368,
+              "m": 25
+            },
+            "source_nonempty": 393
+          }
+        },
+        "itd": {
+          "definition": "Published female ITD, explicitly workers for social bees; exact F/ITD_F_mm. Species-level measurements, visit sex unknown.",
+          "exact_f_rows": 1754,
+          "excluded": {},
+          "original_subset_species": 1668,
+          "range_mm": [
+            0.63,
+            8.019999999999998
+          ],
+          "raw_rows": 2386,
+          "restored_source_f_species": 86,
+          "retained_species": 1754
+        },
+        "log_axis_correlation": [
+          [
+            1,
+            0.7897341706918969,
+            -0.5258134726151861
+          ],
+          [
+            0.789734170691897,
+            1,
+            -0.4478904065541306
+          ],
+          [
+            -0.5258134726151861,
+            -0.44789040655413054,
+            1
+          ]
+        ],
+        "pins": {
+          "archive_sha256": "b6e6b2c0b9f4c348e11185382d3f604610d1aad4181b0088b18a146f6180f782",
+          "dwc_mof_bees_hoverflies.csv": {
+            "encoding": "cp1252",
+            "sha256": "4c8f13913775483d458ed5e4f7946e6518873ed3b455a209b775bfa9c1cc310d"
+          },
+          "dwc_taxon_core_bees_hoverflies.csv": {
+            "encoding": "utf-8-sig",
+            "sha256": "17e487ecfe775858b786ca0e4e0e60529d5b7adfc670d18bde00d8f2ee193a2c"
+          },
+          "trait_metadata.csv": {
+            "encoding": "utf-8-sig",
+            "sha256": "fae52c364472e36958e49864d509fb3e8c7828aee8b795ae6a4c7ce470292378"
+          }
+        }
+      }
+    },
+    {
+      "marker": "FD_GLOBI_SOURCE",
+      "data": {
+        "bytes": 611932610,
+        "git_blob": null,
+        "sha256": "d4b2ddbf988a02095ebb7ac8da904896c6d8e99e78336215ad56b6a6d60080a0",
+        "url": "https://zenodo.org/records/18303036/files/GloBI_Curated.csv?download=1"
+      }
+    },
+    {
+      "marker": "FD_GLOBAL_COMMON_CARRIER_FLOW",
+      "data": {
+        "bee_family_agree_rows": 6384,
+        "bees": 116,
+        "both_complete_name_rows": 6384,
+        "coordinate_valid_rows": 217322,
+        "direct_label_counts": {
+          "pollinates": 194082,
+          "visitsflowersof": 230806
+        },
+        "direct_label_rows": 424888,
+        "distinct_nonempty_reference_doi": 44,
+        "nonempty_source_rows": 6384,
+        "original_rows": 981982,
+        "plants": 156,
+        "provenance_deduplicated_rows": 1068,
+        "source_labels": 9,
+        "source_row_counts": {
+          "Balfour et al. 2022": 1149,
+          "Del Risco et al. 2021": 1,
+          "Guzman et al. 2022": 114,
+          "LaManna et al. 2020": 63,
+          "Lanuza et al. 2025": 1622,
+          "Otto et al. 2020": 1635,
+          "Pocock et al. 2012": 1,
+          "Web of Life": 45,
+          "iNaturalist": 1754
+        },
+        "strict_named_bee_flower_rows": 352142
+      }
+    },
+    {
+      "marker": "FD_BIDIRECTIONAL_PANEL",
+      "data": {
+        "bee_species": 116,
+        "block_deletion": {
+          "deletions": 5,
+          "max": [
+            0.040469068129264124,
+            0.23781240777675594,
+            -0.0034763038942003076
+          ],
+          "min": [
+            -0.0035009354361731975,
+            0.031819244714407884,
+            -0.24131334321292913
+          ]
+        },
+        "complete_carrier_edges": 557,
+        "eligible_graphs": 14,
+        "flow": {
+          "both_direction_pairs": 16,
+          "candidate_focal_pairs_side0": 175,
+          "candidate_focal_pairs_side1": 896,
+          "candidate_geographic_pairs": 59,
+          "eligible_geographic_pairs_side0": 24,
+          "eligible_geographic_pairs_side1": 45,
+          "sampled_focal_pairs_side0": 175,
+          "sampled_focal_pairs_side1": 896
+        },
+        "gate": false,
+        "grain": "pooled",
+        "group_deletion": {
+          "deletions": 6,
+          "max": [
+            0.03728893052727621,
+            0.08513779840650973,
+            -0.014539554120750645
+          ],
+          "min": [
+            -0.004038815218244992,
+            0.044950747693331364,
+            -0.07817306968947975
+          ]
+        },
+        "local_pool_genus_jaccard_weighted_mean": [
+          0.18457544512114346,
+          0.3051684426684427
+        ],
+        "local_pool_species_jaccard_weighted_mean": [
+          0.1635499807497711,
+          0.18392380675331793
+        ],
+        "minimum_exclusive_partners": 1,
+        "nulls": {
+          "genus": {
+            "draws": 199,
+            "mobility_gate": true,
+            "movable_partner_species": [
+              {
+                "species": 34,
+                "strata": 15
+              },
+              {
+                "species": 90,
+                "strata": 15
+              }
+            ],
+            "results": [
+              {
+                "centered_two_sided_tail": 0.585,
+                "endpoint": "plant_focal_bee_traits",
+                "expected": 0.010120867785182928,
+                "observed": 0.024814505041503,
+                "range95": [
+                  -0.04023312276149478,
+                  0.053485065516266236
+                ],
+                "residual": 0.014693637256320072
+              },
+              {
+                "centered_two_sided_tail": 0.455,
+                "endpoint": "bee_focal_plant_traits",
+                "expected": 0.05359477415653071,
+                "observed": 0.07045579971292892,
+                "range95": [
+                  0.022890629458846765,
+                  0.084980396453364
+                ],
+                "residual": 0.016861025556398214
+              },
+              {
+                "centered_two_sided_tail": 0.95,
+                "endpoint": "paired_difference",
+                "expected": -0.04347390637134771,
+                "observed": -0.04564129467142593,
+                "range95": [
+                  -0.10409598887684167,
+                  0.011292262525739623
+                ],
+                "residual": -0.0021673883000782185
+              }
+            ],
+            "status": "descriptive_reference"
+          },
+          "genus_frequency": {
+            "draws": 199,
+            "mobility_gate": false,
+            "movable_partner_species": [
+              {
+                "species": 12,
+                "strata": 6
+              },
+              {
+                "species": 78,
+                "strata": 20
+              }
+            ],
+            "results": [
+              {
+                "centered_two_sided_tail": 0.935,
+                "endpoint": "plant_focal_bee_traits",
+                "expected": 0.021324037575635852,
+                "observed": 0.024814505041503,
+                "range95": [
+                  -0.02058867523862512,
+                  0.05929387479621086
+                ],
+                "residual": 0.0034904674658671475
+              },
+              {
+                "centered_two_sided_tail": 0.42,
+                "endpoint": "bee_focal_plant_traits",
+                "expected": 0.05445200829905251,
+                "observed": 0.07045579971292892,
+                "range95": [
+                  0.04041764094247696,
+                  0.07077570284583139
+                ],
+                "residual": 0.016003791413876416
+              },
+              {
+                "centered_two_sided_tail": 0.66,
+                "endpoint": "paired_difference",
+                "expected": -0.03312797072341662,
+                "observed": -0.04564129467142593,
+                "range95": [
+                  -0.0757511616120651,
+                  0.01662498682340744
+                ],
+                "residual": -0.01251332394800931
+              }
+            ],
+            "status": "descriptive_reference"
+          }
+        },
+        "observed": {
+          "bee_focal_plant_traits": {
+            "hue": {
+              "exchange": 0.6183955118222676,
+              "gain": 0.054388042877086096,
+              "relative": 0.08795025487299737,
+              "same": 0.5640074689451815
+            },
+            "joint": {
+              "exchange": 0.5349668266290359,
+              "gain": 0.03769151559003653,
+              "relative": 0.07045579971292892,
+              "same": 0.4972753110389994
+            },
+            "partner_genus": {
+              "exchange": 0.9931212600280107,
+              "gain": 0.007209722108956429,
+              "relative": 0.007259659418380673,
+              "same": 0.9859115379190543
+            },
+            "tube": {
+              "exchange": 0.2653942085317141,
+              "gain": 0.006987193486878374,
+              "relative": 0.026327603475353976,
+              "same": 0.2584070150448357
+            }
+          },
+          "plant_focal_bee_traits": {
+            "ITD": {
+              "exchange": 0.43298047771410475,
+              "gain": 0.04558883909048539,
+              "relative": 0.10529074966882805,
+              "same": 0.38739163862361936
+            },
+            "hair_density": {
+              "exchange": 0.2539841757635074,
+              "gain": -0.012033701105425676,
+              "relative": -0.04737972776946006,
+              "same": 0.2660178768689331
+            },
+            "hair_length": {
+              "exchange": 0.37193813327064096,
+              "gain": 0.0055408723735813625,
+              "relative": 0.014897295754155824,
+              "same": 0.3663972608970596
+            },
+            "joint": {
+              "exchange": 0.39823062357265526,
+              "gain": 0.009881895816324537,
+              "relative": 0.024814505041503,
+              "same": 0.3883487277563307
+            },
+            "partner_genus": {
+              "exchange": 0.8941970769789397,
+              "gain": 0.014296737213404076,
+              "relative": 0.01598835154069822,
+              "same": 0.8799003397655356
+            }
+          }
+        },
+        "paired_relative_gain_difference": [
+          0.02481450504150286,
+          0.07045579971292913,
+          -0.045641294671426275
+        ],
+        "panel": "all_500_pooled",
+        "plant_species": 156,
+        "provenance_rows": 1068,
+        "scale_km": 500,
+        "source_labels": 9,
+        "status": "descriptive_below_support_gate",
+        "support": {
+          "common_geographic_pairs": 16,
+          "focal_genera_by_direction": [
+            13,
+            9
+          ],
+          "focal_species_by_direction": [
+            14,
+            31
+          ],
+          "geographic_blocks": 5,
+          "pairs_shared_reference_doi": 0,
+          "quartets_by_direction": [
+            44,
+            469
+          ],
+          "source_labels_in_common_pairs": 4,
+          "unique_geographic_cell_pairs": 16,
+          "weight_groups": 6
+        },
+        "tree_composition_adjustment": {
+          "status": "tree_not_available"
+        }
+      }
+    },
+    {
+      "marker": "FD_BIDIRECTIONAL_PANEL",
+      "data": {
+        "bee_species": 116,
+        "block_deletion": {
+          "deletions": 4,
+          "max": [
+            0.06776172010659456,
+            0.16656677188126426,
+            -0.04269190386531847
+          ],
+          "min": [
+            0.02624158683271971,
+            0.06893349069803818,
+            -0.12201776604766412
+          ]
+        },
+        "complete_carrier_edges": 557,
+        "eligible_graphs": 17,
+        "flow": {
+          "both_direction_pairs": 4,
+          "candidate_focal_pairs_side0": 39,
+          "candidate_focal_pairs_side1": 137,
+          "candidate_geographic_pairs": 23,
+          "eligible_geographic_pairs_side0": 9,
+          "eligible_geographic_pairs_side1": 16,
+          "sampled_focal_pairs_side0": 39,
+          "sampled_focal_pairs_side1": 137
+        },
+        "gate": false,
+        "grain": "source_cell",
+        "group_deletion": {
+          "deletions": 2,
+          "max": [
+            0.04454900583360013,
+            0.16656677188126426,
+            -0.04269190386531847
+          ],
+          "min": [
+            0.02624158683271971,
+            0.06893349069803818,
+            -0.12201776604766412
+          ]
+        },
+        "local_pool_genus_jaccard_weighted_mean": [
+          0.21368816368816368,
+          0.291755698005698
+        ],
+        "local_pool_species_jaccard_weighted_mean": [
+          0.171011396011396,
+          0.18931692690240245
+        ],
+        "minimum_exclusive_partners": 1,
+        "nulls": {
+          "genus": {
+            "draws": 199,
+            "mobility_gate": true,
+            "movable_partner_species": [
+              {
+                "species": 32,
+                "strata": 14
+              },
+              {
+                "species": 88,
+                "strata": 15
+              }
+            ],
+            "results": [
+              {
+                "centered_two_sided_tail": 0.68,
+                "endpoint": "plant_focal_bee_traits",
+                "expected": -0.0022049156467154984,
+                "observed": 0.034849698218905274,
+                "range95": [
+                  -0.17221035892293698,
+                  0.21626269905800377
+                ],
+                "residual": 0.03705461386562077
+              },
+              {
+                "centered_two_sided_tail": 0.255,
+                "endpoint": "bee_focal_plant_traits",
+                "expected": 0.08836037679858516,
+                "observed": 0.1128582638718882,
+                "range95": [
+                  0.058311977740999915,
+                  0.12153965031399008
+                ],
+                "residual": 0.02449788707330304
+              },
+              {
+                "centered_two_sided_tail": 0.9,
+                "endpoint": "paired_difference",
+                "expected": -0.09056529244530062,
+                "observed": -0.07800856565298292,
+                "range95": [
+                  -0.27363598440246495,
+                  0.13062451470505407
+                ],
+                "residual": 0.012556726792317702
+              }
+            ],
+            "status": "descriptive_reference"
+          },
+          "genus_frequency": {
+            "draws": 199,
+            "mobility_gate": false,
+            "movable_partner_species": [
+              {
+                "species": 14,
+                "strata": 7
+              },
+              {
+                "species": 75,
+                "strata": 18
+              }
+            ],
+            "results": [
+              {
+                "centered_two_sided_tail": 0.53,
+                "endpoint": "plant_focal_bee_traits",
+                "expected": 0.08650935965265995,
+                "observed": 0.034849698218905274,
+                "range95": [
+                  0.00417991772094398,
+                  0.20404710034466025
+                ],
+                "residual": -0.051659661433754674
+              },
+              {
+                "centered_two_sided_tail": 0.105,
+                "endpoint": "bee_focal_plant_traits",
+                "expected": 0.08218923040805542,
+                "observed": 0.1128582638718882,
+                "range95": [
+                  0.05756906479563885,
+                  0.1128582638718882
+                ],
+                "residual": 0.030669033463832776
+              },
+              {
+                "centered_two_sided_tail": 0.28,
+                "endpoint": "paired_difference",
+                "expected": 0.004320129244604505,
+                "observed": -0.07800856565298292,
+                "range95": [
+                  -0.09696668267819775,
+                  0.13331743412604405
+                ],
+                "residual": -0.08232869489758743
+              }
+            ],
+            "status": "descriptive_reference"
+          }
+        },
+        "observed": {
+          "bee_focal_plant_traits": {
+            "hue": {
+              "exchange": 0.5769262192056309,
+              "gain": 0.09174836601307207,
+              "relative": 0.15902963491484282,
+              "same": 0.48517785319255885
+            },
+            "joint": {
+              "exchange": 0.5191633993046886,
+              "gain": 0.058591879911355005,
+              "relative": 0.1128582638718882,
+              "same": 0.4605715193933336
+            },
+            "partner_genus": {
+              "exchange": 0.9999999999999998,
+              "gain": 2.220446049250313e-16,
+              "relative": 2.2204460492503136e-16,
+              "same": 0.9999999999999996
+            },
+            "tube": {
+              "exchange": 0.3086193296175588,
+              "gain": 0.003989211919609159,
+              "relative": 0.012925995026146263,
+              "same": 0.3046301176979496
+            }
+          },
+          "plant_focal_bee_traits": {
+            "ITD": {
+              "exchange": 0.5044395517062412,
+              "gain": 0.15218003925003265,
+              "relative": 0.3016814179920892,
+              "same": 0.35225951245620857
+            },
+            "hair_density": {
+              "exchange": 0.298081424895117,
+              "gain": -0.07581865511872327,
+              "relative": -0.2543555176086562,
+              "same": 0.3739000800138403
+            },
+            "hair_length": {
+              "exchange": 0.45919469854245054,
+              "gain": 0.0018368042039704768,
+              "relative": 0.004000055335570631,
+              "same": 0.45735789433848006
+            },
+            "joint": {
+              "exchange": 0.4561402637783007,
+              "gain": 0.015896350538165627,
+              "relative": 0.034849698218905274,
+              "same": 0.44024391324013507
+            },
+            "partner_genus": {
+              "exchange": 0.9910714285714286,
+              "gain": 0.017113095238095566,
+              "relative": 0.017267267267267596,
+              "same": 0.973958333333333
+            }
+          }
+        },
+        "paired_relative_gain_difference": [
+          0.03484969821890527,
+          0.1128582638718882,
+          -0.07800856565298293
+        ],
+        "panel": "all_500_source_cell",
+        "plant_species": 156,
+        "provenance_rows": 1068,
+        "scale_km": 500,
+        "source_labels": 9,
+        "status": "descriptive_below_support_gate",
+        "support": {
+          "common_geographic_pairs": 4,
+          "focal_genera_by_direction": [
+            6,
+            5
+          ],
+          "focal_species_by_direction": [
+            6,
+            11
+          ],
+          "geographic_blocks": 4,
+          "pairs_shared_reference_doi": 0,
+          "quartets_by_direction": [
+            4,
+            26
+          ],
+          "source_labels_in_common_pairs": 2,
+          "unique_geographic_cell_pairs": 4,
+          "weight_groups": 2
+        },
+        "tree_composition_adjustment": {
+          "status": "tree_not_available"
+        }
+      }
+    },
+    {
+      "marker": "FD_BIDIRECTIONAL_PANEL",
+      "data": {
+        "bee_species": 116,
+        "block_deletion": {
+          "deletions": 6,
+          "max": [
+            0.16238150004714375,
+            0.1768771938831674,
+            0.033840801158430994
+          ],
+          "min": [
+            0.018725751046791802,
+            0.1280045579772007,
+            -0.15815144283637558
+          ]
+        },
+        "complete_carrier_edges": 557,
+        "eligible_graphs": 13,
+        "flow": {
+          "both_direction_pairs": 13,
+          "candidate_focal_pairs_side0": 148,
+          "candidate_focal_pairs_side1": 324,
+          "candidate_geographic_pairs": 45,
+          "eligible_geographic_pairs_side0": 17,
+          "eligible_geographic_pairs_side1": 37,
+          "sampled_focal_pairs_side0": 148,
+          "sampled_focal_pairs_side1": 324
+        },
+        "gate": false,
+        "grain": "pooled",
+        "group_deletion": {
+          "deletions": 9,
+          "max": [
+            0.12861768100373636,
+            0.17609466519577593,
+            -0.00978630123134891
+          ],
+          "min": [
+            0.062122540567860395,
+            0.13750917703494395,
+            -0.08941498676462092
+          ]
+        },
+        "local_pool_genus_jaccard_weighted_mean": [
+          0.12795614581224324,
+          0.3816303695119447
+        ],
+        "local_pool_species_jaccard_weighted_mean": [
+          0.12234482506221635,
+          0.16728159661380804
+        ],
+        "minimum_exclusive_partners": 1,
+        "nulls": {
+          "genus": {
+            "draws": 199,
+            "mobility_gate": true,
+            "movable_partner_species": [
+              {
+                "species": 38,
+                "strata": 16
+              },
+              {
+                "species": 98,
+                "strata": 17
+              }
+            ],
+            "results": [
+              {
+                "centered_two_sided_tail": 0.43,
+                "endpoint": "plant_focal_bee_traits",
+                "expected": 0.08587618961585515,
+                "observed": 0.11178231450957721,
+                "range95": [
+                  0.025528011276324286,
+                  0.1478215410128345
+                ],
+                "residual": 0.025906124893722057
+              },
+              {
+                "centered_two_sided_tail": 0.255,
+                "endpoint": "bee_focal_plant_traits",
+                "expected": 0.13188221218147952,
+                "observed": 0.15008225279406756,
+                "range95": [
+                  0.10601865304288749,
+                  0.16034856130463393
+                ],
+                "residual": 0.018200040612588037
+              },
+              {
+                "centered_two_sided_tail": 0.84,
+                "endpoint": "paired_difference",
+                "expected": -0.04600602256562437,
+                "observed": -0.038299938284490354,
+                "range95": [
+                  -0.11423301365188092,
+                  0.019980644831354494
+                ],
+                "residual": 0.007706084281134014
+              }
+            ],
+            "status": "descriptive_reference"
+          },
+          "genus_frequency": {
+            "draws": 199,
+            "mobility_gate": true,
+            "movable_partner_species": [
+              {
+                "species": 22,
+                "strata": 11
+              },
+              {
+                "species": 85,
+                "strata": 22
+              }
+            ],
+            "results": [
+              {
+                "centered_two_sided_tail": 0.875,
+                "endpoint": "plant_focal_bee_traits",
+                "expected": 0.1085478945615414,
+                "observed": 0.11178231450957721,
+                "range95": [
+                  0.07949960880317479,
+                  0.13532734354480927
+                ],
+                "residual": 0.003234419948035805
+              },
+              {
+                "centered_two_sided_tail": 0.125,
+                "endpoint": "bee_focal_plant_traits",
+                "expected": 0.13844317125000075,
+                "observed": 0.15008225279406756,
+                "range95": [
+                  0.12943836571155276,
+                  0.15102117913794827
+                ],
+                "residual": 0.011639081544066815
+              },
+              {
+                "centered_two_sided_tail": 0.645,
+                "endpoint": "paired_difference",
+                "expected": -0.029895276688459402,
+                "observed": -0.038299938284490354,
+                "range95": [
+                  -0.06156945639417264,
+                  -0.00015629711889236949
+                ],
+                "residual": -0.008404661596030951
+              }
+            ],
+            "status": "descriptive_reference"
+          }
+        },
+        "observed": {
+          "bee_focal_plant_traits": {
+            "hue": {
+              "exchange": 0.5924472602458969,
+              "gain": 0.10593518506157579,
+              "relative": 0.17880947751806142,
+              "same": 0.4865120751843211
+            },
+            "joint": {
+              "exchange": 0.5223249727343462,
+              "gain": 0.07839170859857059,
+              "relative": 0.15008225279406756,
+              "same": 0.4439332641357756
+            },
+            "partner_genus": {
+              "exchange": 0.9955593348450491,
+              "gain": -0.0006887871746775742,
+              "relative": -0.0006918594910114307,
+              "same": 0.9962481220197267
+            },
+            "tube": {
+              "exchange": 0.2680201971248606,
+              "gain": 0.03545805041436478,
+              "relative": 0.1322961881034891,
+              "same": 0.2325621467104958
+            }
+          },
+          "plant_focal_bee_traits": {
+            "ITD": {
+              "exchange": 0.32047554044082754,
+              "gain": 0.08480861490857239,
+              "relative": 0.2646336590677547,
+              "same": 0.23566692553225516
+            },
+            "hair_density": {
+              "exchange": 0.30269629409531384,
+              "gain": 0.02119418363509834,
+              "relative": 0.07001798187996533,
+              "same": 0.2815021104602155
+            },
+            "hair_length": {
+              "exchange": 0.3326336027911634,
+              "gain": 0.032579773642238075,
+              "relative": 0.09794492609543289,
+              "same": 0.3000538291489253
+            },
+            "joint": {
+              "exchange": 0.3606853598367752,
+              "gain": 0.04031824433227443,
+              "relative": 0.11178231450957721,
+              "same": 0.32036711550450075
+            },
+            "partner_genus": {
+              "exchange": 0.923777391615082,
+              "gain": 0.00616327410989681,
+              "relative": 0.006671817437663503,
+              "same": 0.9176141175051852
+            }
+          }
+        },
+        "paired_relative_gain_difference": [
+          0.11178231450957708,
+          0.15008225279406795,
+          -0.03829993828449087
+        ],
+        "panel": "all_1000_pooled",
+        "plant_species": 156,
+        "provenance_rows": 1068,
+        "scale_km": 1000,
+        "source_labels": 9,
+        "status": "descriptive_below_support_gate",
+        "support": {
+          "common_geographic_pairs": 13,
+          "focal_genera_by_direction": [
+            11,
+            10
+          ],
+          "focal_species_by_direction": [
+            12,
+            21
+          ],
+          "geographic_blocks": 6,
+          "pairs_shared_reference_doi": 0,
+          "quartets_by_direction": [
+            39,
+            126
+          ],
+          "source_labels_in_common_pairs": 6,
+          "unique_geographic_cell_pairs": 13,
+          "weight_groups": 9
+        },
+        "tree_composition_adjustment": {
+          "status": "tree_not_available"
+        }
+      }
+    },
+    {
+      "marker": "FD_BIDIRECTIONAL_PANEL",
+      "data": {
+        "bee_species": 116,
+        "block_deletion": {
+          "deletions": 3,
+          "max": [
+            0.15391467856216776,
+            0.30963279253592635,
+            -0.057116214453129505
+          ],
+          "min": [
+            -0.03567323575632107,
+            0.13590871246879596,
+            -0.26508378670232624
+          ]
+        },
+        "complete_carrier_edges": 557,
+        "eligible_graphs": 14,
+        "flow": {
+          "both_direction_pairs": 3,
+          "candidate_focal_pairs_side0": 31,
+          "candidate_focal_pairs_side1": 23,
+          "candidate_geographic_pairs": 12,
+          "eligible_geographic_pairs_side0": 6,
+          "eligible_geographic_pairs_side1": 8,
+          "sampled_focal_pairs_side0": 31,
+          "sampled_focal_pairs_side1": 23
+        },
+        "gate": false,
+        "grain": "source_cell",
+        "group_deletion": {
+          "deletions": 0
+        },
+        "local_pool_genus_jaccard_weighted_mean": [
+          0.09819004524886878,
+          0.4684343434343434
+        ],
+        "local_pool_species_jaccard_weighted_mean": [
+          0.080718954248366,
+          0.16636141636141635
+        ],
+        "minimum_exclusive_partners": 1,
+        "nulls": {
+          "genus": {
+            "draws": 199,
+            "mobility_gate": true,
+            "movable_partner_species": [
+              {
+                "species": 36,
+                "strata": 15
+              },
+              {
+                "species": 91,
+                "strata": 15
+              }
+            ],
+            "results": [
+              {
+                "centered_two_sided_tail": 0.535,
+                "endpoint": "plant_focal_bee_traits",
+                "expected": -0.014491995003354711,
+                "observed": 0.053182918006936065,
+                "range95": [
+                  -0.22376326323364418,
+                  0.20847017399754497
+                ],
+                "residual": 0.06767491301029077
+              },
+              {
+                "centered_two_sided_tail": 0.805,
+                "endpoint": "bee_focal_plant_traits",
+                "expected": 0.22010088465952843,
+                "observed": 0.21151519738271088,
+                "range95": [
+                  0.17852162651608572,
+                  0.2648002698949135
+                ],
+                "residual": -0.00858568727681755
+              },
+              {
+                "centered_two_sided_tail": 0.475,
+                "endpoint": "paired_difference",
+                "expected": -0.23459287966288322,
+                "observed": -0.15833227937577482,
+                "range95": [
+                  -0.4363991611093282,
+                  -0.020489271787438635
+                ],
+                "residual": 0.0762606002871084
+              }
+            ],
+            "status": "descriptive_reference"
+          },
+          "genus_frequency": {
+            "draws": 199,
+            "mobility_gate": true,
+            "movable_partner_species": [
+              {
+                "species": 23,
+                "strata": 11
+              },
+              {
+                "species": 78,
+                "strata": 18
+              }
+            ],
+            "results": [
+              {
+                "centered_two_sided_tail": 0.53,
+                "endpoint": "plant_focal_bee_traits",
+                "expected": 0.07858700239761324,
+                "observed": 0.053182918006936065,
+                "range95": [
+                  0.02319901424692671,
+                  0.13902324178001174
+                ],
+                "residual": -0.02540408439067717
+              },
+              {
+                "centered_two_sided_tail": 0.935,
+                "endpoint": "bee_focal_plant_traits",
+                "expected": 0.21146776089062735,
+                "observed": 0.21151519738271088,
+                "range95": [
+                  0.19302643468115255,
+                  0.22704609137648674
+                ],
+                "residual": 0.00004743649208352463
+              },
+              {
+                "centered_two_sided_tail": 0.54,
+                "endpoint": "paired_difference",
+                "expected": -0.13288075849301414,
+                "observed": -0.15833227937577482,
+                "range95": [
+                  -0.19275804794901893,
+                  -0.07207986710105847
+                ],
+                "residual": -0.025451520882760675
+              }
+            ],
+            "status": "descriptive_reference"
+          }
+        },
+        "observed": {
+          "bee_focal_plant_traits": {
+            "hue": {
+              "exchange": 0.7084138486312399,
+              "gain": 0.15970209339774555,
+              "relative": 0.22543615388986757,
+              "same": 0.5487117552334944
+            },
+            "joint": {
+              "exchange": 0.5855351642214325,
+              "gain": 0.12384958583481431,
+              "relative": 0.21151519738271088,
+              "same": 0.46168557838661817
+            },
+            "partner_genus": {
+              "exchange": 0.9999999999999999,
+              "gain": -1.1102230246251565e-16,
+              "relative": -1.1102230246251568e-16,
+              "same": 1
+            },
+            "tube": {
+              "exchange": 0.29723437479299075,
+              "gain": 0.0809546171538735,
+              "relative": 0.272359538530005,
+              "same": 0.21627975763911725
+            }
+          },
+          "plant_focal_bee_traits": {
+            "ITD": {
+              "exchange": 0.2717983651226158,
+              "gain": 0.08356039963669393,
+              "relative": 0.3074352548036759,
+              "same": 0.18823796548592187
+            },
+            "hair_density": {
+              "exchange": 0.26532697547683926,
+              "gain": 0.020208900999091728,
+              "relative": 0.07616602481814289,
+              "same": 0.24511807447774753
+            },
+            "hair_length": {
+              "exchange": 0.46446412352406896,
+              "gain": -5.551115123125783e-17,
+              "relative": -1.1951655342090419e-16,
+              "same": 0.464464123524069
+            },
+            "joint": {
+              "exchange": 0.3762551747568216,
+              "gain": 0.020010348108777443,
+              "relative": 0.053182918006936065,
+              "same": 0.35624482664804413
+            },
+            "partner_genus": {
+              "exchange": 0.9999999999999999,
+              "gain": 0,
+              "relative": 0,
+              "same": 0.9999999999999999
+            }
+          }
+        },
+        "paired_relative_gain_difference": [
+          0.05318291800693621,
+          0.21151519738271088,
+          -0.15833227937577465
+        ],
+        "panel": "all_1000_source_cell",
+        "plant_species": 156,
+        "provenance_rows": 1068,
+        "scale_km": 1000,
+        "source_labels": 9,
+        "status": "descriptive_below_support_gate",
+        "support": {
+          "common_geographic_pairs": 3,
+          "focal_genera_by_direction": [
+            4,
+            7
+          ],
+          "focal_species_by_direction": [
+            4,
+            7
+          ],
+          "geographic_blocks": 3,
+          "pairs_shared_reference_doi": 0,
+          "quartets_by_direction": [
+            3,
+            17
+          ],
+          "source_labels_in_common_pairs": 1,
+          "unique_geographic_cell_pairs": 3,
+          "weight_groups": 1
+        },
+        "tree_composition_adjustment": {
+          "status": "tree_not_available"
+        }
+      }
+    },
+    {
+      "marker": "FD_BIDIRECTIONAL_PANEL",
+      "data": {
+        "bee_species": 51,
+        "complete_carrier_edges": 211,
+        "eligible_graphs": 4,
+        "flow": {
+          "both_direction_pairs": 0,
+          "candidate_focal_pairs_side0": 1,
+          "candidate_focal_pairs_side1": 15,
+          "candidate_geographic_pairs": 1,
+          "eligible_geographic_pairs_side0": 0,
+          "eligible_geographic_pairs_side1": 1,
+          "sampled_focal_pairs_side0": 1,
+          "sampled_focal_pairs_side1": 15
+        },
+        "grain": "pooled",
+        "minimum_exclusive_partners": 1,
+        "panel": "exclude_opportunistic_500_pooled",
+        "plant_species": 48,
+        "provenance_rows": 380,
+        "reason": "no common geographic pair with both focal directions",
+        "scale_km": 500,
+        "source_labels": 7,
+        "status": "support_failure"
+      }
+    },
+    {
+      "marker": "FD_BIDIRECTIONAL_PANEL",
+      "data": {
+        "bee_species": 51,
+        "complete_carrier_edges": 211,
+        "eligible_graphs": 4,
+        "flow": {
+          "both_direction_pairs": 0,
+          "candidate_focal_pairs_side0": 1,
+          "candidate_focal_pairs_side1": 15,
+          "candidate_geographic_pairs": 1,
+          "eligible_geographic_pairs_side0": 0,
+          "eligible_geographic_pairs_side1": 1,
+          "sampled_focal_pairs_side0": 1,
+          "sampled_focal_pairs_side1": 15
+        },
+        "grain": "source_cell",
+        "minimum_exclusive_partners": 1,
+        "panel": "exclude_opportunistic_500_source_cell",
+        "plant_species": 48,
+        "provenance_rows": 380,
+        "reason": "no common geographic pair with both focal directions",
+        "scale_km": 500,
+        "source_labels": 7,
+        "status": "support_failure"
+      }
+    },
+    {
+      "marker": "FD_BIDIRECTIONAL_PANEL",
+      "data": {
+        "bee_species": 116,
+        "block_deletion": {
+          "deletions": 0
+        },
+        "complete_carrier_edges": 557,
+        "eligible_graphs": 14,
+        "flow": {
+          "both_direction_pairs": 1,
+          "candidate_focal_pairs_side0": 175,
+          "candidate_focal_pairs_side1": 896,
+          "candidate_geographic_pairs": 59,
+          "eligible_geographic_pairs_side0": 3,
+          "eligible_geographic_pairs_side1": 16,
+          "sampled_focal_pairs_side0": 175,
+          "sampled_focal_pairs_side1": 896
+        },
+        "gate": false,
+        "grain": "pooled",
+        "group_deletion": {
+          "deletions": 0
+        },
+        "local_pool_genus_jaccard_weighted_mean": [
+          0.2857142857142857,
+          0.46153846153846156
+        ],
+        "local_pool_species_jaccard_weighted_mean": [
+          0.18181818181818182,
+          0.2962962962962963
+        ],
+        "minimum_exclusive_partners": 2,
+        "nulls": {
+          "genus": {
+            "draws": 199,
+            "mobility_gate": true,
+            "movable_partner_species": [
+              {
+                "species": 34,
+                "strata": 15
+              },
+              {
+                "species": 90,
+                "strata": 15
+              }
+            ],
+            "results": [
+              {
+                "centered_two_sided_tail": 0.55,
+                "endpoint": "plant_focal_bee_traits",
+                "expected": 0.13731892700291512,
+                "observed": 0.09735196628045129,
+                "range95": [
+                  0.019729638394315623,
+                  0.2644002167570473
+                ],
+                "residual": -0.039966960722463835
+              },
+              {
+                "centered_two_sided_tail": 0.48,
+                "endpoint": "bee_focal_plant_traits",
+                "expected": -0.004106440043231721,
+                "observed": -0.0007038429411494515,
+                "range95": [
+                  -0.013570256439016435,
+                  0.0062495099235442995
+                ],
+                "residual": 0.00340259710208227
+              },
+              {
+                "centered_two_sided_tail": 0.525,
+                "endpoint": "paired_difference",
+                "expected": 0.14142536704614692,
+                "observed": 0.09805580922160073,
+                "range95": [
+                  0.02139490865622,
+                  0.27096633656382735
+                ],
+                "residual": -0.043369557824546184
+              }
+            ],
+            "status": "descriptive_reference"
+          },
+          "genus_frequency": {
+            "draws": 199,
+            "mobility_gate": false,
+            "movable_partner_species": [
+              {
+                "species": 12,
+                "strata": 6
+              },
+              {
+                "species": 78,
+                "strata": 20
+              }
+            ],
+            "results": [
+              {
+                "centered_two_sided_tail": 0.39,
+                "endpoint": "plant_focal_bee_traits",
+                "expected": 0.1514619841769174,
+                "observed": 0.09735196628045129,
+                "range95": [
+                  0.0633572832633803,
+                  0.2683437411057196
+                ],
+                "residual": -0.054110017896466106
+              },
+              {
+                "centered_two_sided_tail": 0.24,
+                "endpoint": "bee_focal_plant_traits",
+                "expected": -0.0043256623307992475,
+                "observed": -0.0007038429411494515,
+                "range95": [
+                  -0.007567079900704779,
+                  -0.0006837491868451812
+                ],
+                "residual": 0.003621819389649796
+              },
+              {
+                "centered_two_sided_tail": 0.355,
+                "endpoint": "paired_difference",
+                "expected": 0.1557876465077166,
+                "observed": 0.09805580922160073,
+                "range95": [
+                  0.0703486559018159,
+                  0.27537991095688075
+                ],
+                "residual": -0.05773183728611586
+              }
+            ],
+            "status": "descriptive_reference"
+          }
+        },
+        "observed": {
+          "bee_focal_plant_traits": {
+            "hue": {
+              "exchange": 0.7817829161579162,
+              "gain": -0.014492683242683158,
+              "relative": -0.018537989182352138,
+              "same": 0.7962755994005993
+            },
+            "joint": {
+              "exchange": 0.6243689054882149,
+              "gain": -0.0004394576468010891,
+              "relative": -0.0007038429411494515,
+              "same": 0.624808363135016
+            },
+            "partner_genus": {
+              "exchange": 0.9840754153254153,
+              "gain": -0.00030045186295168946,
+              "relative": -0.0003053138593573498,
+              "same": 0.984375867188367
+            },
+            "tube": {
+              "exchange": 0.24407736123278798,
+              "gain": -0.0011332889528528067,
+              "relative": -0.004643154724095596,
+              "same": 0.24521065018564078
+            }
+          },
+          "plant_focal_bee_traits": {
+            "ITD": {
+              "exchange": 0.48325386012715715,
+              "gain": 0.11551998183469575,
+              "relative": 0.23904616468929876,
+              "same": 0.3677338782924614
+            },
+            "hair_density": {
+              "exchange": 0.31369209809264303,
+              "gain": -0.024296094459582196,
+              "relative": -0.07745204487875497,
+              "same": 0.33798819255222523
+            },
+            "hair_length": {
+              "exchange": 0.3570049954586739,
+              "gain": 0.05602861035422352,
+              "relative": 0.15694069009381484,
+              "same": 0.3009763851044504
+            },
+            "joint": {
+              "exchange": 0.40938803163261667,
+              "gain": 0.03985472985111882,
+              "relative": 0.09735196628045129,
+              "same": 0.36953330178149785
+            },
+            "partner_genus": {
+              "exchange": 0.7083333333333334,
+              "gain": 0.08333333333333337,
+              "relative": 0.11764705882352945,
+              "same": 0.625
+            }
+          }
+        },
+        "paired_relative_gain_difference": [
+          0.09735196628045129,
+          -0.0007038429411494515,
+          0.09805580922160073
+        ],
+        "panel": "strict_two_exclusive_500_pooled",
+        "plant_species": 156,
+        "provenance_rows": 1068,
+        "scale_km": 500,
+        "source_labels": 9,
+        "status": "descriptive_below_support_gate",
+        "support": {
+          "common_geographic_pairs": 1,
+          "focal_genera_by_direction": [
+            2,
+            3
+          ],
+          "focal_species_by_direction": [
+            2,
+            7
+          ],
+          "geographic_blocks": 2,
+          "pairs_shared_reference_doi": 0,
+          "quartets_by_direction": [
+            1,
+            18
+          ],
+          "source_labels_in_common_pairs": 4,
+          "unique_geographic_cell_pairs": 1,
+          "weight_groups": 1
+        },
+        "tree_composition_adjustment": {
+          "status": "tree_not_available"
+        }
+      }
+    },
+    {
+      "marker": "FD_BIDIRECTIONAL_TREE_COVERAGE",
+      "data": {
+        "bee": {
+          "archive_declared_md5": "md5:4bfd250a66d21c791d0a55db08b5ada6",
+          "branch_length_range": [
+            0.161252,
+            96.089284
+          ],
+          "duplicate_binomials": 0,
+          "match_states": {
+            "exact_family_checked": 107,
+            "missing": 9
+          },
+          "member": "data/BEE_mat7_fulltree_tplo35_sf20lp.nwk",
+          "member_bytes": 262511,
+          "member_crc32": 249145012,
+          "member_sha256": "7bd21fe796209e9108baf989ff3bc9f05d127aa64e67bbf8255ade93b0c74525",
+          "metadata_sha256": "46c0187f7c3e5bb3bd5c9171b014f03d88ac596094ce380712f646327e631e67",
+          "nonroot_edges": 9170,
+          "record_id": 20525240,
+          "root_to_tip_range": [
+            119.999992,
+            120.00000200000001
+          ],
+          "source_copy_doi": "10.5281/zenodo.20525239",
+          "source_tree_doi": "10.5061/dryad.80gb5mkw1",
+          "tip_count": 4586,
+          "tips_with_recognized_family_suffix": 4586,
+          "unique_binomials": 4586,
+          "zero_nonroot_edges": 0
+        },
+        "bee_species": 101,
+        "common_tree_rows": 875,
+        "plant": {
+          "member": "V.PhyloMaker2-master/data/GBOTB.extended.TPL.rda",
+          "sha256": "9ac19e04d6016c9e7ee8758524996f40a089271b2fd34371a5dbd607b5dbf2a3",
+          "tips": 74529,
+          "unique_names": 73463
+        },
+        "plant_species": 115,
+        "status": "pinned_exact_tips"
+      }
+    },
+    {
+      "marker": "FD_BIDIRECTIONAL_PANEL",
+      "data": {
+        "bee_species": 101,
+        "block_deletion": {
+          "deletions": 4,
+          "max": [
+            0.0635100816892322,
+            0.23588783478342765,
+            0.03635408712553863
+          ],
+          "min": [
+            -0.0035009354361731975,
+            0.01782306331631653,
+            -0.23938877021960084
+          ]
+        },
+        "complete_carrier_edges": 445,
+        "eligible_graphs": 11,
+        "flow": {
+          "both_direction_pairs": 11,
+          "candidate_focal_pairs_side0": 138,
+          "candidate_focal_pairs_side1": 485,
+          "candidate_geographic_pairs": 36,
+          "eligible_geographic_pairs_side0": 19,
+          "eligible_geographic_pairs_side1": 22,
+          "sampled_focal_pairs_side0": 138,
+          "sampled_focal_pairs_side1": 485
+        },
+        "gate": false,
+        "grain": "pooled",
+        "group_deletion": {
+          "deletions": 5,
+          "max": [
+            0.058300732930549805,
+            0.09095505008222365,
+            0.01304417657864522
+          ],
+          "min": [
+            -0.0013088898874721625,
+            0.037428322659806036,
+            -0.08453773086903045
+          ]
+        },
+        "local_pool_genus_jaccard_weighted_mean": [
+          0.1813780974064996,
+          0.33870726495726494
+        ],
+        "local_pool_species_jaccard_weighted_mean": [
+          0.16098509073100725,
+          0.1866337542822896
+        ],
+        "minimum_exclusive_partners": 1,
+        "nulls": {
+          "genus": {
+            "draws": 199,
+            "mobility_gate": true,
+            "movable_partner_species": [
+              {
+                "species": 29,
+                "strata": 13
+              },
+              {
+                "species": 80,
+                "strata": 14
+              }
+            ],
+            "results": [
+              {
+                "centered_two_sided_tail": 0.235,
+                "endpoint": "plant_focal_bee_traits",
+                "expected": 0.006800269369360028,
+                "observed": 0.03884479176289869,
+                "range95": [
+                  -0.051311737115363784,
+                  0.060613404185678545
+                ],
+                "residual": 0.032044522393538666
+              },
+              {
+                "centered_two_sided_tail": 0.81,
+                "endpoint": "bee_focal_plant_traits",
+                "expected": 0.06336186964488899,
+                "observed": 0.06925195185726453,
+                "range95": [
+                  0.043322289901517534,
+                  0.08381364964285058
+                ],
+                "residual": 0.005890082212375539
+              },
+              {
+                "centered_two_sided_tail": 0.375,
+                "endpoint": "paired_difference",
+                "expected": -0.056561600275528985,
+                "observed": -0.030407160094365837,
+                "range95": [
+                  -0.11806472210343887,
+                  0.001391013589165969
+                ],
+                "residual": 0.026154440181163148
+              }
+            ],
+            "status": "descriptive_reference"
+          },
+          "genus_frequency": {
+            "draws": 199,
+            "mobility_gate": false,
+            "movable_partner_species": [
+              {
+                "species": 12,
+                "strata": 6
+              },
+              {
+                "species": 68,
+                "strata": 17
+              }
+            ],
+            "results": [
+              {
+                "centered_two_sided_tail": 0.2,
+                "endpoint": "plant_focal_bee_traits",
+                "expected": 0.016440425657551563,
+                "observed": 0.03884479176289869,
+                "range95": [
+                  -0.018188054998520786,
+                  0.04988883709742835
+                ],
+                "residual": 0.02240436610534713
+              },
+              {
+                "centered_two_sided_tail": 0.38,
+                "endpoint": "bee_focal_plant_traits",
+                "expected": 0.05695093005910004,
+                "observed": 0.06925195185726453,
+                "range95": [
+                  0.044693548346963104,
+                  0.06960889906419584
+                ],
+                "residual": 0.012301021798164488
+              },
+              {
+                "centered_two_sided_tail": 0.625,
+                "endpoint": "paired_difference",
+                "expected": -0.0405105044015485,
+                "observed": -0.030407160094365837,
+                "range95": [
+                  -0.07599791861437631,
+                  -0.003933993097677845
+                ],
+                "residual": 0.010103344307182661
+              }
+            ],
+            "status": "descriptive_reference"
+          }
+        },
+        "observed": {
+          "bee_focal_plant_traits": {
+            "hue": {
+              "exchange": 0.6146236969925901,
+              "gain": 0.05926240317040021,
+              "relative": 0.09642062852502525,
+              "same": 0.5553612938221899
+            },
+            "joint": {
+              "exchange": 0.5291162116429494,
+              "gain": 0.036642330415595725,
+              "relative": 0.06925195185726453,
+              "same": 0.4924738812273537
+            },
+            "partner_genus": {
+              "exchange": 0.9859547786746862,
+              "gain": 0.014501685471592918,
+              "relative": 0.01470826632747395,
+              "same": 0.9714530932030933
+            },
+            "partner_patristic": {
+              "exchange": 164.18455288731653,
+              "gain": 17.619518465176014,
+              "relative": 0.10731532385551933,
+              "same": 146.5650344221405
+            },
+            "tube": {
+              "exchange": 0.2576313977650704,
+              "gain": 0.0043634396883043824,
+              "relative": 0.016936754317046897,
+              "same": 0.253267958076766
+            }
+          },
+          "plant_focal_bee_traits": {
+            "ITD": {
+              "exchange": 0.3925813832018753,
+              "gain": 0.05878689827429617,
+              "relative": 0.14974448812328542,
+              "same": 0.3337944849275791
+            },
+            "hair_density": {
+              "exchange": 0.24305022851614855,
+              "gain": -0.00786881916650306,
+              "relative": -0.0323752798528237,
+              "same": 0.2509190476826516
+            },
+            "hair_length": {
+              "exchange": 0.32891115532649634,
+              "gain": 0.008198614604438825,
+              "relative": 0.02492653250480484,
+              "same": 0.3207125407220575
+            },
+            "joint": {
+              "exchange": 0.36608163349714556,
+              "gain": 0.014220364821418419,
+              "relative": 0.03884479176289869,
+              "same": 0.35186126867572715
+            },
+            "partner_genus": {
+              "exchange": 0.898406862745098,
+              "gain": 0.026223544973544954,
+              "relative": 0.029188941069994114,
+              "same": 0.872183317771553
+            },
+            "partner_patristic": {
+              "exchange": 212.91583642207632,
+              "gain": 8.787508732556034,
+              "relative": 0.041272217605908885,
+              "same": 204.1283276895203
+            }
+          }
+        },
+        "paired_relative_gain_difference": [
+          0.03884479176289854,
+          0.06925195185726424,
+          -0.0304071600943657
+        ],
+        "panel": "two_tree_exact_500_pooled",
+        "plant_species": 115,
+        "provenance_rows": 875,
+        "scale_km": 500,
+        "source_labels": 9,
+        "status": "descriptive_below_support_gate",
+        "support": {
+          "common_geographic_pairs": 11,
+          "focal_genera_by_direction": [
+            10,
+            9
+          ],
+          "focal_species_by_direction": [
+            11,
+            29
+          ],
+          "geographic_blocks": 4,
+          "pairs_shared_reference_doi": 0,
+          "quartets_by_direction": [
+            32,
+            390
+          ],
+          "source_labels_in_common_pairs": 4,
+          "unique_geographic_cell_pairs": 11,
+          "weight_groups": 5
+        },
+        "tree_composition_adjustment": {
+          "pairs": 11,
+          "status": "insufficient_matched_pairs_or_groups"
+        }
+      }
+    },
+    {
+      "marker": "FD_BIDIRECTIONAL_PANEL",
+      "data": {
+        "bee_species": 101,
+        "block_deletion": {
+          "deletions": 3,
+          "max": [
+            0.10764487123781726,
+            0.15698582485318,
+            0.02026504518537596
+          ],
+          "min": [
+            0.04454900583360013,
+            0.0873798260524413,
+            -0.11243681901957986
+          ]
+        },
+        "complete_carrier_edges": 445,
+        "eligible_graphs": 15,
+        "flow": {
+          "both_direction_pairs": 2,
+          "candidate_focal_pairs_side0": 24,
+          "candidate_focal_pairs_side1": 18,
+          "candidate_geographic_pairs": 15,
+          "eligible_geographic_pairs_side0": 6,
+          "eligible_geographic_pairs_side1": 9,
+          "sampled_focal_pairs_side0": 24,
+          "sampled_focal_pairs_side1": 18
+        },
+        "gate": false,
+        "grain": "source_cell",
+        "group_deletion": {
+          "deletions": 2,
+          "max": [
+            0.10764487123781726,
+            0.15698582485318,
+            0.02026504518537596
+          ],
+          "min": [
+            0.04454900583360013,
+            0.0873798260524413,
+            -0.11243681901957986
+          ]
+        },
+        "local_pool_genus_jaccard_weighted_mean": [
+          0.20555555555555555,
+          0.375
+        ],
+        "local_pool_species_jaccard_weighted_mean": [
+          0.178030303030303,
+          0.14285714285714285
+        ],
+        "minimum_exclusive_partners": 1,
+        "nulls": {
+          "genus": {
+            "draws": 199,
+            "mobility_gate": true,
+            "movable_partner_species": [
+              {
+                "species": 27,
+                "strata": 12
+              },
+              {
+                "species": 80,
+                "strata": 14
+              }
+            ],
+            "results": [
+              {
+                "centered_two_sided_tail": 0.545,
+                "endpoint": "plant_focal_bee_traits",
+                "expected": 0.01621060165805111,
+                "observed": 0.07646516738577078,
+                "range95": [
+                  -0.1564810014370227,
+                  0.28279822910164815
+                ],
+                "residual": 0.060254565727719665
+              },
+              {
+                "centered_two_sided_tail": 0.61,
+                "endpoint": "bee_focal_plant_traits",
+                "expected": 0.08864326350964025,
+                "observed": 0.1170627968984356,
+                "range95": [
+                  0.0534256061382205,
+                  0.1170627968984356
+                ],
+                "residual": 0.028419533388795354
+              },
+              {
+                "centered_two_sided_tail": 0.735,
+                "endpoint": "paired_difference",
+                "expected": -0.07243266185158907,
+                "observed": -0.04059762951266482,
+                "range95": [
+                  -0.25791838578012616,
+                  0.20761516053612566
+                ],
+                "residual": 0.03183503233892425
+              }
+            ],
+            "status": "descriptive_reference"
+          },
+          "genus_frequency": {
+            "draws": 199,
+            "mobility_gate": false,
+            "movable_partner_species": [
+              {
+                "species": 10,
+                "strata": 5
+              },
+              {
+                "species": 68,
+                "strata": 17
+              }
+            ],
+            "results": [
+              {
+                "centered_two_sided_tail": 0.73,
+                "endpoint": "plant_focal_bee_traits",
+                "expected": 0.13751795509975728,
+                "observed": 0.07646516738577078,
+                "range95": [
+                  0.013709115993389883,
+                  0.2507484357429928
+                ],
+                "residual": -0.061052787713986506
+              },
+              {
+                "centered_two_sided_tail": 0.775,
+                "endpoint": "bee_focal_plant_traits",
+                "expected": 0.08798734429834625,
+                "observed": 0.1170627968984356,
+                "range95": [
+                  0.0538890162076554,
+                  0.1170627968984356
+                ],
+                "residual": 0.029075452600089355
+              },
+              {
+                "centered_two_sided_tail": 0.4,
+                "endpoint": "paired_difference",
+                "expected": 0.0495306108014112,
+                "observed": -0.04059762951266482,
+                "range95": [
+                  -0.09575142109004849,
+                  0.1871953868903531
+                ],
+                "residual": -0.09012824031407601
+              }
+            ],
+            "status": "descriptive_reference"
+          }
+        },
+        "observed": {
+          "bee_focal_plant_traits": {
+            "hue": {
+              "exchange": 0.6416666666666667,
+              "gain": 0.09166666666666679,
+              "relative": 0.14285714285714304,
+              "same": 0.5499999999999999
+            },
+            "joint": {
+              "exchange": 0.5410923028550289,
+              "gain": 0.06334177835242505,
+              "relative": 0.1170627968984356,
+              "same": 0.4777505245026038
+            },
+            "partner_genus": {
+              "exchange": 1.0000000000000002,
+              "gain": 4.440892098500626e-16,
+              "relative": 4.440892098500625e-16,
+              "same": 0.9999999999999998
+            },
+            "partner_patristic": {
+              "exchange": 198.06680742499992,
+              "gain": 15.387380508333308,
+              "relative": 0.07768783022445545,
+              "same": 182.6794269166666
+            },
+            "tube": {
+              "exchange": 0.24275845591290615,
+              "gain": 0.007879373389844596,
+              "relative": 0.03245766809734306,
+              "same": 0.23487908252306156
+            }
+          },
+          "plant_focal_bee_traits": {
+            "ITD": {
+              "exchange": 0.4645898209420009,
+              "gain": 0.2135315297781239,
+              "relative": 0.4596130180923207,
+              "same": 0.251058291163877
+            },
+            "hair_density": {
+              "exchange": 0.2875145971195017,
+              "gain": -0.09021019852082524,
+              "relative": -0.31375867321035716,
+              "same": 0.37772479564032696
+            },
+            "hair_length": {
+              "exchange": 0.4418426430517711,
+              "gain": 0.008843421564811216,
+              "relative": 0.02001486661344053,
+              "same": 0.4329992214869599
+            },
+            "joint": {
+              "exchange": 0.4340183399494107,
+              "gain": 0.03318728501272605,
+              "relative": 0.07646516738577078,
+              "same": 0.40083105493668464
+            },
+            "partner_genus": {
+              "exchange": 0.9732142857142858,
+              "gain": 0.06250000000000033,
+              "relative": 0.06422018348623887,
+              "same": 0.9107142857142855
+            },
+            "partner_patristic": {
+              "exchange": 205.43038206249994,
+              "gain": 14.264185749999967,
+              "relative": 0.06943561904908616,
+              "same": 191.16619631249998
+            }
+          }
+        },
+        "paired_relative_gain_difference": [
+          0.07646516738577078,
+          0.11706279689843542,
+          -0.04059762951266464
+        ],
+        "panel": "two_tree_exact_500_source_cell",
+        "plant_species": 115,
+        "provenance_rows": 875,
+        "scale_km": 500,
+        "source_labels": 9,
+        "status": "descriptive_below_support_gate",
+        "support": {
+          "common_geographic_pairs": 2,
+          "focal_genera_by_direction": [
+            4,
+            4
+          ],
+          "focal_species_by_direction": [
+            4,
+            6
+          ],
+          "geographic_blocks": 3,
+          "pairs_shared_reference_doi": 0,
+          "quartets_by_direction": [
+            2,
+            7
+          ],
+          "source_labels_in_common_pairs": 2,
+          "unique_geographic_cell_pairs": 2,
+          "weight_groups": 2
+        },
+        "tree_composition_adjustment": {
+          "pairs": 2,
+          "status": "insufficient_matched_pairs_or_groups"
+        }
+      }
+    },
+    {
+      "marker": "FD_BIDIRECTIONAL_PANEL",
+      "data": {
+        "bee_species": 101,
+        "block_deletion": {
+          "deletions": 5,
+          "max": [
+            0.1981531385749187,
+            0.19680100985550333,
+            0.0316679631684289
+          ],
+          "min": [
+            0.018725751046791802,
+            0.1664851754064898,
+            -0.17807525880871153
+          ]
+        },
+        "complete_carrier_edges": 445,
+        "eligible_graphs": 11,
+        "flow": {
+          "both_direction_pairs": 12,
+          "candidate_focal_pairs_side0": 128,
+          "candidate_focal_pairs_side1": 129,
+          "candidate_geographic_pairs": 34,
+          "eligible_geographic_pairs_side0": 14,
+          "eligible_geographic_pairs_side1": 31,
+          "sampled_focal_pairs_side0": 128,
+          "sampled_focal_pairs_side1": 129
+        },
+        "gate": false,
+        "grain": "pooled",
+        "group_deletion": {
+          "deletions": 8,
+          "max": [
+            0.1493330392114411,
+            0.19210918447142614,
+            -0.020953322764144855
+          ],
+          "min": [
+            0.07590324477745897,
+            0.17028636197558594,
+            -0.11620593969396717
+          ]
+        },
+        "local_pool_genus_jaccard_weighted_mean": [
+          0.14540595387402452,
+          0.3378319727184817
+        ],
+        "local_pool_species_jaccard_weighted_mean": [
+          0.1389653876320025,
+          0.13052786119239107
+        ],
+        "minimum_exclusive_partners": 1,
+        "nulls": {
+          "genus": {
+            "draws": 199,
+            "mobility_gate": true,
+            "movable_partner_species": [
+              {
+                "species": 31,
+                "strata": 13
+              },
+              {
+                "species": 86,
+                "strata": 15
+              }
+            ],
+            "results": [
+              {
+                "centered_two_sided_tail": 0.26,
+                "endpoint": "plant_focal_bee_traits",
+                "expected": 0.09501888571659903,
+                "observed": 0.12864032290718097,
+                "range95": [
+                  0.037921590011004015,
+                  0.14699245985356144
+                ],
+                "residual": 0.03362143719058194
+              },
+              {
+                "centered_two_sided_tail": 0.66,
+                "endpoint": "bee_focal_plant_traits",
+                "expected": 0.17063040937068666,
+                "observed": 0.18110421656991685,
+                "range95": [
+                  0.13890820695815942,
+                  0.2057438169288091
+                ],
+                "residual": 0.01047380719923019
+              },
+              {
+                "centered_two_sided_tail": 0.465,
+                "endpoint": "paired_difference",
+                "expected": -0.07561152365408762,
+                "observed": -0.05246389366273588,
+                "range95": [
+                  -0.15055085534884252,
+                  -0.005923918655769224
+                ],
+                "residual": 0.02314762999135174
+              }
+            ],
+            "status": "descriptive_reference"
+          },
+          "genus_frequency": {
+            "draws": 199,
+            "mobility_gate": false,
+            "movable_partner_species": [
+              {
+                "species": 16,
+                "strata": 8
+              },
+              {
+                "species": 75,
+                "strata": 20
+              }
+            ],
+            "results": [
+              {
+                "centered_two_sided_tail": 0.385,
+                "endpoint": "plant_focal_bee_traits",
+                "expected": 0.11794180586386067,
+                "observed": 0.12864032290718097,
+                "range95": [
+                  0.0853941681714093,
+                  0.13866593838169908
+                ],
+                "residual": 0.010698517043320296
+              },
+              {
+                "centered_two_sided_tail": 0.94,
+                "endpoint": "bee_focal_plant_traits",
+                "expected": 0.17620575167261776,
+                "observed": 0.18110421656991685,
+                "range95": [
+                  0.16781341847408351,
+                  0.18420039801017707
+                ],
+                "residual": 0.004898464897299087
+              },
+              {
+                "centered_two_sided_tail": 0.71,
+                "endpoint": "paired_difference",
+                "expected": -0.05826394580875714,
+                "observed": -0.05246389366273588,
+                "range95": [
+                  -0.09355096847747917,
+                  -0.032308426817119935
+                ],
+                "residual": 0.0058000521460212645
+              }
+            ],
+            "status": "descriptive_reference"
+          }
+        },
+        "observed": {
+          "bee_focal_plant_traits": {
+            "hue": {
+              "exchange": 0.5969982884913441,
+              "gain": 0.13205675784110815,
+              "relative": 0.22120123354930332,
+              "same": 0.4649415306502359
+            },
+            "joint": {
+              "exchange": 0.5216967915467542,
+              "gain": 0.09448148872011414,
+              "relative": 0.18110421656991685,
+              "same": 0.42721530282664005
+            },
+            "partner_genus": {
+              "exchange": 0.9947916666666666,
+              "gain": -0.002245921516754845,
+              "relative": -0.0022576802681514674,
+              "same": 0.9970375881834215
+            },
+            "partner_patristic": {
+              "exchange": 176.62847510153026,
+              "gain": 26.940897911513645,
+              "relative": 0.15252862199046544,
+              "same": 149.6875771900166
+            },
+            "tube": {
+              "exchange": 0.2726291927524346,
+              "gain": 0.037509721491984116,
+              "relative": 0.13758512473770715,
+              "same": 0.23511947126045046
+            }
+          },
+          "plant_focal_bee_traits": {
+            "ITD": {
+              "exchange": 0.32306194711945496,
+              "gain": 0.09076029087785195,
+              "relative": 0.28093773249095333,
+              "same": 0.232301656241603
+            },
+            "hair_density": {
+              "exchange": 0.2969507922559565,
+              "gain": 0.023548024770509768,
+              "relative": 0.07929941722537169,
+              "same": 0.27340276748544673
+            },
+            "hair_length": {
+              "exchange": 0.3486749398339734,
+              "gain": 0.044937368028821534,
+              "relative": 0.12888040663380945,
+              "same": 0.3037375718051519
+            },
+            "joint": {
+              "exchange": 0.36406120614638554,
+              "gain": 0.04683295111664881,
+              "relative": 0.12864032290718097,
+              "same": 0.3172282550297367
+            },
+            "partner_genus": {
+              "exchange": 0.9975828989003008,
+              "gain": 0.005731760296711519,
+              "relative": 0.005745648109074447,
+              "same": 0.9918511386035893
+            },
+            "partner_patristic": {
+              "exchange": 214.0116368513895,
+              "gain": 4.4200396488420495,
+              "relative": 0.020653267802962238,
+              "same": 209.59159720254746
+            }
+          }
+        },
+        "paired_relative_gain_difference": [
+          0.1286403229071811,
+          0.18110421656991724,
+          -0.05246389366273613
+        ],
+        "panel": "two_tree_exact_1000_pooled",
+        "plant_species": 115,
+        "provenance_rows": 875,
+        "scale_km": 1000,
+        "source_labels": 9,
+        "status": "descriptive_below_support_gate",
+        "support": {
+          "common_geographic_pairs": 12,
+          "focal_genera_by_direction": [
+            10,
+            9
+          ],
+          "focal_species_by_direction": [
+            11,
+            13
+          ],
+          "geographic_blocks": 5,
+          "pairs_shared_reference_doi": 0,
+          "quartets_by_direction": [
+            38,
+            67
+          ],
+          "source_labels_in_common_pairs": 6,
+          "unique_geographic_cell_pairs": 12,
+          "weight_groups": 8
+        },
+        "tree_composition_adjustment": {
+          "pairs": 12,
+          "status": "insufficient_matched_pairs_or_groups"
+        }
+      }
+    },
+    {
+      "marker": "FD_BIDIRECTIONAL_PANEL",
+      "data": {
+        "bee_species": 101,
+        "block_deletion": {
+          "deletions": 3,
+          "max": [
+            0.15391467856216776,
+            0.3086586218707597,
+            -0.12883038020039944
+          ],
+          "min": [
+            -0.03567323575632107,
+            0.09315714444407837,
+            -0.2641096160371596
+          ]
+        },
+        "complete_carrier_edges": 445,
+        "eligible_graphs": 13,
+        "flow": {
+          "both_direction_pairs": 3,
+          "candidate_focal_pairs_side0": 31,
+          "candidate_focal_pairs_side1": 11,
+          "candidate_geographic_pairs": 12,
+          "eligible_geographic_pairs_side0": 6,
+          "eligible_geographic_pairs_side1": 8,
+          "sampled_focal_pairs_side0": 31,
+          "sampled_focal_pairs_side1": 11
+        },
+        "gate": false,
+        "grain": "source_cell",
+        "group_deletion": {
+          "deletions": 0
+        },
+        "local_pool_genus_jaccard_weighted_mean": [
+          0.11046698872785828,
+          0.364057239057239
+        ],
+        "local_pool_species_jaccard_weighted_mean": [
+          0.091005291005291,
+          0.1434389140271493
+        ],
+        "minimum_exclusive_partners": 1,
+        "nulls": {
+          "genus": {
+            "draws": 199,
+            "mobility_gate": true,
+            "movable_partner_species": [
+              {
+                "species": 29,
+                "strata": 12
+              },
+              {
+                "species": 81,
+                "strata": 14
+              }
+            ],
+            "results": [
+              {
+                "centered_two_sided_tail": 0.5,
+                "endpoint": "plant_focal_bee_traits",
+                "expected": -0.008723028073809792,
+                "observed": 0.053182918006936065,
+                "range95": [
+                  -0.17361594729029453,
+                  0.19911891599266004
+                ],
+                "residual": 0.06190594608074586
+              },
+              {
+                "centered_two_sided_tail": 0.91,
+                "endpoint": "bee_focal_plant_traits",
+                "expected": 0.2238919323539549,
+                "observed": 0.22813191625023477,
+                "range95": [
+                  0.13960445657673617,
+                  0.3092309604555024
+                ],
+                "residual": 0.004239983896279859
+              },
+              {
+                "centered_two_sided_tail": 0.61,
+                "endpoint": "paired_difference",
+                "expected": -0.2326149604277645,
+                "observed": -0.1749489982432987,
+                "range95": [
+                  -0.4161079866933218,
+                  0.0035185682764180435
+                ],
+                "residual": 0.05766596218446579
+              }
+            ],
+            "status": "descriptive_reference"
+          },
+          "genus_frequency": {
+            "draws": 199,
+            "mobility_gate": false,
+            "movable_partner_species": [
+              {
+                "species": 19,
+                "strata": 9
+              },
+              {
+                "species": 69,
+                "strata": 16
+              }
+            ],
+            "results": [
+              {
+                "centered_two_sided_tail": 0.635,
+                "endpoint": "plant_focal_bee_traits",
+                "expected": 0.06079662492918729,
+                "observed": 0.053182918006936065,
+                "range95": [
+                  0.032672684457127954,
+                  0.1089391522267879
+                ],
+                "residual": -0.007613706922251225
+              },
+              {
+                "centered_two_sided_tail": 0.715,
+                "endpoint": "bee_focal_plant_traits",
+                "expected": 0.1959510506031144,
+                "observed": 0.22813191625023477,
+                "range95": [
+                  0.13842280375173333,
+                  0.24808574489455984
+                ],
+                "residual": 0.03218086564712036
+              },
+              {
+                "centered_two_sided_tail": 0.49,
+                "endpoint": "paired_difference",
+                "expected": -0.13515442567392724,
+                "observed": -0.1749489982432987,
+                "range95": [
+                  -0.21215708010554152,
+                  -0.03841979359907969
+                ],
+                "residual": -0.03979457256937147
+              }
+            ],
+            "status": "descriptive_reference"
+          }
+        },
+        "observed": {
+          "bee_focal_plant_traits": {
+            "hue": {
+              "exchange": 0.7694444444444442,
+              "gain": 0.1953703703703702,
+              "relative": 0.25391095066185304,
+              "same": 0.574074074074074
+            },
+            "joint": {
+              "exchange": 0.6207373216573332,
+              "gain": 0.14160999467772578,
+              "relative": 0.22813191625023477,
+              "same": 0.4791273269796074
+            },
+            "partner_genus": {
+              "exchange": 0.9999999999999998,
+              "gain": 0,
+              "relative": 0,
+              "same": 0.9999999999999998
+            },
+            "partner_patristic": {
+              "exchange": 174.92355268148142,
+              "gain": 32.82413717592587,
+              "relative": 0.18764847084769307,
+              "same": 142.09941550555556
+            },
+            "tube": {
+              "exchange": 0.2998345983729928,
+              "gain": 0.0800135276138767,
+              "relative": 0.2668588883606429,
+              "same": 0.2198210707591161
+            }
+          },
+          "plant_focal_bee_traits": {
+            "ITD": {
+              "exchange": 0.2717983651226158,
+              "gain": 0.08356039963669393,
+              "relative": 0.3074352548036759,
+              "same": 0.18823796548592187
+            },
+            "hair_density": {
+              "exchange": 0.26532697547683926,
+              "gain": 0.020208900999091728,
+              "relative": 0.07616602481814289,
+              "same": 0.24511807447774753
+            },
+            "hair_length": {
+              "exchange": 0.46446412352406896,
+              "gain": -5.551115123125783e-17,
+              "relative": -1.1951655342090419e-16,
+              "same": 0.464464123524069
+            },
+            "joint": {
+              "exchange": 0.3762551747568216,
+              "gain": 0.020010348108777443,
+              "relative": 0.053182918006936065,
+              "same": 0.35624482664804413
+            },
+            "partner_genus": {
+              "exchange": 0.9999999999999999,
+              "gain": 0,
+              "relative": 0,
+              "same": 0.9999999999999999
+            },
+            "partner_patristic": {
+              "exchange": 215.82276333333328,
+              "gain": 3.195717666666667,
+              "relative": 0.014807139049234369,
+              "same": 212.62704566666662
+            }
+          }
+        },
+        "paired_relative_gain_difference": [
+          0.05318291800693621,
+          0.22813191625023455,
+          -0.17494899824329835
+        ],
+        "panel": "two_tree_exact_1000_source_cell",
+        "plant_species": 115,
+        "provenance_rows": 875,
+        "scale_km": 1000,
+        "source_labels": 9,
+        "status": "descriptive_below_support_gate",
+        "support": {
+          "common_geographic_pairs": 3,
+          "focal_genera_by_direction": [
+            4,
+            4
+          ],
+          "focal_species_by_direction": [
+            4,
+            4
+          ],
+          "geographic_blocks": 3,
+          "pairs_shared_reference_doi": 0,
+          "quartets_by_direction": [
+            3,
+            5
+          ],
+          "source_labels_in_common_pairs": 1,
+          "unique_geographic_cell_pairs": 3,
+          "weight_groups": 1
+        },
+        "tree_composition_adjustment": {
+          "pairs": 3,
+          "status": "insufficient_matched_pairs_or_groups"
+        }
+      }
+    },
+    {
+      "marker": "FD_BIDIRECTIONAL_COMPLETE",
+      "data": {
+        "panels": 11,
+        "status": "completed"
+      }
+    }
+  ],
+  "architecture": [
+    {
+      "marker": "FD_ARCHITECTURE_SOURCE",
+      "data": {
+        "article_doi": "10.1002/ajb2.70125",
+        "bytes": 384391,
+        "complete_tube_shape_symmetry": 1872,
+        "delimiter": ",",
+        "encoding": "cp1252",
+        "member": "AJB2-112-e70125-s001.csv",
+        "sha256": "e42b1d0a8a0b6f332e6843c4a16bd5af9c3afa6f0270cd9b9a867df7ad7c3bd3",
+        "shape_levels": {
+          "bell": 69,
+          "dish": 522,
+          "flag": 200,
+          "funnel": 319,
+          "gullet": 220,
+          "tube": 542
+        },
+        "source_rows": 5332,
+        "symmetry_levels": {
+          "bilateral": 598,
+          "radial": 1274
+        },
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12640470/supplementaryFiles",
+        "valid_taxonomic_rows": 5291,
+        "valid_taxonomic_species": 4637
+      }
+    },
+    {
+      "marker": "FD_PLANT_SOURCE",
+      "data": {
+        "bytes": 17279412,
+        "color_columns": [
+          "flower colour",
+          "petal colour",
+          "corolla colour"
+        ],
+        "complete_tube_hue": 4012,
+        "complete_tube_hue_symmetry": 0,
+        "conflicting_complete_names": 0,
+        "definition": "strict documented min/max positive <150 cm, maximum length; unique lexical hue; symmetry only explicit radial/bilateral labels",
+        "git_blob": "e1cfd2d5c518c2061ec91d1a9e8b64fc7ca69389",
+        "name_column": "taxon",
+        "rows": 59369,
+        "sha256": "7548836b788ad5c9a3a6eaf382c05646ac2b0be73d889092228a3fba9dea5e0b",
+        "url": "https://raw.githubusercontent.com/NaturalHistoryMuseum/plant-traits/4843c22bb2fc91018d9828dcddebf067c83b1097/output/raw/ocr-traits/combined.csv"
+      }
+    },
+    {
+      "marker": "FD_BEE_SOURCE",
+      "data": {
+        "complete_species": 368,
+        "hair_density": {
+          "exact_f_rows": 368,
+          "exclusions": {},
+          "raw_positive_range": [
+            49.999999999999986,
+            1333.3300000000004
+          ],
+          "raw_rows": 393,
+          "retained_species": 368,
+          "schema": {
+            "lifeStage": {
+              "NA": 393
+            },
+            "measurementUnit": {
+              "NA": 393
+            },
+            "originalColumn": {
+              "HairDensity_F": 368,
+              "HairDensity_M": 25
+            },
+            "sex": {
+              "f": 368,
+              "m": 25
+            },
+            "source_nonempty": 393
+          }
+        },
+        "hair_length": {
+          "exact_f_rows": 368,
+          "exclusions": {},
+          "raw_positive_range": [
+            0.030000000000000006,
+            1.4
+          ],
+          "raw_rows": 393,
+          "retained_species": 368,
+          "schema": {
+            "lifeStage": {
+              "NA": 393
+            },
+            "measurementUnit": {
+              "NA": 393
+            },
+            "originalColumn": {
+              "HairLength_F": 368,
+              "HairLength_M": 25
+            },
+            "sex": {
+              "f": 368,
+              "m": 25
+            },
+            "source_nonempty": 393
+          }
+        },
+        "itd": {
+          "definition": "Published female ITD, explicitly workers for social bees; exact F/ITD_F_mm. Species-level measurements, visit sex unknown.",
+          "exact_f_rows": 1754,
+          "excluded": {},
+          "original_subset_species": 1668,
+          "range_mm": [
+            0.63,
+            8.019999999999998
+          ],
+          "raw_rows": 2386,
+          "restored_source_f_species": 86,
+          "retained_species": 1754
+        },
+        "log_axis_correlation": [
+          [
+            1,
+            0.7897341706918969,
+            -0.5258134726151861
+          ],
+          [
+            0.789734170691897,
+            1,
+            -0.4478904065541306
+          ],
+          [
+            -0.5258134726151861,
+            -0.44789040655413054,
+            1
+          ]
+        ],
+        "pins": {
+          "archive_sha256": "b6e6b2c0b9f4c348e11185382d3f604610d1aad4181b0088b18a146f6180f782",
+          "dwc_mof_bees_hoverflies.csv": {
+            "encoding": "cp1252",
+            "sha256": "4c8f13913775483d458ed5e4f7946e6518873ed3b455a209b775bfa9c1cc310d"
+          },
+          "dwc_taxon_core_bees_hoverflies.csv": {
+            "encoding": "utf-8-sig",
+            "sha256": "17e487ecfe775858b786ca0e4e0e60529d5b7adfc670d18bde00d8f2ee193a2c"
+          },
+          "trait_metadata.csv": {
+            "encoding": "utf-8-sig",
+            "sha256": "fae52c364472e36958e49864d509fb3e8c7828aee8b795ae6a4c7ce470292378"
+          }
+        }
+      }
+    },
+    {
+      "marker": "FD_ARCHITECTURE_GLOBI_SOURCE",
+      "data": {
+        "bytes": 611932610,
+        "sha256": "d4b2ddbf988a02095ebb7ac8da904896c6d8e99e78336215ad56b6a6d60080a0",
+        "url": "https://zenodo.org/records/18303036/files/GloBI_Curated.csv?download=1"
+      }
+    },
+    {
+      "marker": "FD_GLOBAL_COMMON_CARRIER_FLOW",
+      "data": {
+        "bee_family_agree_rows": 42926,
+        "bees": 231,
+        "both_complete_name_rows": 42926,
+        "coordinate_valid_rows": 217322,
+        "direct_label_counts": {
+          "pollinates": 194082,
+          "visitsflowersof": 230806
+        },
+        "direct_label_rows": 424888,
+        "distinct_nonempty_reference_doi": 86,
+        "nonempty_source_rows": 42926,
+        "original_rows": 981982,
+        "plants": 459,
+        "provenance_deduplicated_rows": 9408,
+        "source_labels": 17,
+        "source_row_counts": {
+          "Allen Perkins et al. 2022": 54,
+          "Balfour et al. 2022": 16295,
+          "Del Risco et al. 2021": 8,
+          "Ecdysis": 3,
+          "Groom et al. 2020": 8,
+          "Guzman et al. 2022": 1644,
+          "LaManna et al. 2020": 93,
+          "Lanuza et al. 2025": 15107,
+          "Miller, 2015a": 1,
+          "Miller, 2016a": 5,
+          "Muschett & Fontúrbel, 2022": 4,
+          "Otto et al. 2020": 1683,
+          "Pocock et al. 2012": 18,
+          "Seltmann et al. 2020": 6,
+          "UCSB": 3,
+          "Web of Life": 396,
+          "iNaturalist": 7598
+        },
+        "strict_named_bee_flower_rows": 352142
+      }
+    },
+    {
+      "marker": "FD_ARCHITECTURE_PANEL",
+      "data": {
+        "bee_species": 231,
+        "block_deletion": {
+          "deletions": 11,
+          "max": [
+            0.025387132477497482,
+            0.05400553458868476,
+            -0.016860330010267585
+          ],
+          "min": [
+            0.005038256733985646,
+            0.030959403974938557,
+            -0.04739962098198905
+          ]
+        },
+        "complete_carrier_edges": 3667,
+        "eligible_graphs": 43,
+        "flow": {
+          "both_direction_pairs": 393,
+          "candidate_focal_pairs_side0": 48058,
+          "candidate_focal_pairs_side1": 26313,
+          "candidate_geographic_pairs": 708,
+          "eligible_geographic_pairs_side0": 478,
+          "eligible_geographic_pairs_side1": 604,
+          "sampled_focal_pairs_side0": 47913,
+          "sampled_focal_pairs_side1": 26313
+        },
+        "gate": true,
+        "grain": "pooled",
+        "group_deletion": {
+          "deletions": 42,
+          "max": [
+            0.022624421476586953,
+            0.04958837057553101,
+            -0.022713584482342467
+          ],
+          "min": [
+            0.011797181890801499,
+            0.03995682827361995,
+            -0.03356507467889581
+          ]
+        },
+        "local_pool_genus_jaccard_weighted_mean": [
+          0.14652517429963896,
+          0.31640742545941675
+        ],
+        "local_pool_species_jaccard_weighted_mean": [
+          0.10298885019145135,
+          0.18211340474762663
+        ],
+        "minimum_exclusive_partners": 1,
+        "nulls": {
+          "genus": {
+            "draws": 199,
+            "mobility_gate": true,
+            "movable_partner_species": [
+              {
+                "species": 195,
+                "strata": 60
+              },
+              {
+                "species": 219,
+                "strata": 24
+              }
+            ],
+            "results": [
+              {
+                "centered_two_sided_tail": 0.595,
+                "endpoint": "plant_focal_bee_traits",
+                "expected": 0.020389219475928883,
+                "observed": 0.016550795049669734,
+                "range95": [
+                  0.007661616982031012,
+                  0.03265554161096723
+                ],
+                "residual": -0.0038384244262591495
+              },
+              {
+                "centered_two_sided_tail": 0.1,
+                "endpoint": "bee_focal_plant_traits",
+                "expected": 0.048547322798773364,
+                "observed": 0.045408627719396556,
+                "range95": [
+                  0.04500761180099872,
+                  0.05178292221528468
+                ],
+                "residual": -0.0031386950793768076
+              },
+              {
+                "centered_two_sided_tail": 0.915,
+                "endpoint": "paired_difference",
+                "expected": -0.02815810332284454,
+                "observed": -0.028857832669726823,
+                "range95": [
+                  -0.04261966489237925,
+                  -0.014872875391375733
+                ],
+                "residual": -0.0006997293468822829
+              }
+            ],
+            "status": "descriptive_reference"
+          },
+          "genus_frequency": {
+            "draws": 199,
+            "mobility_gate": true,
+            "movable_partner_species": [
+              {
+                "species": 104,
+                "strata": 44
+              },
+              {
+                "species": 192,
+                "strata": 38
+              }
+            ],
+            "results": [
+              {
+                "centered_two_sided_tail": 0.31,
+                "endpoint": "plant_focal_bee_traits",
+                "expected": 0.023317157343032954,
+                "observed": 0.016550795049669734,
+                "range95": [
+                  0.011207480890815146,
+                  0.035265550760986884
+                ],
+                "residual": -0.006766362293363221
+              },
+              {
+                "centered_two_sided_tail": 0.385,
+                "endpoint": "bee_focal_plant_traits",
+                "expected": 0.04661184166867675,
+                "observed": 0.045408627719396556,
+                "range95": [
+                  0.04463110837261308,
+                  0.048588924472639926
+                ],
+                "residual": -0.0012032139492801908
+              },
+              {
+                "centered_two_sided_tail": 0.42,
+                "endpoint": "paired_difference",
+                "expected": -0.023294684325643814,
+                "observed": -0.028857832669726823,
+                "range95": [
+                  -0.03537448768091946,
+                  -0.011689871407775816
+                ],
+                "residual": -0.005563148344083009
+              }
+            ],
+            "status": "descriptive_reference"
+          }
+        },
+        "observed": {
+          "bee_focal_plant_traits": {
+            "joint": {
+              "exchange": 0.6084733758601227,
+              "gain": 0.02762994100159677,
+              "relative": 0.045408627719396556,
+              "same": 0.580843434858526
+            },
+            "partner_genus": {
+              "exchange": 0.9958685328868923,
+              "gain": 0.0023927170921911323,
+              "relative": 0.002402643534940259,
+              "same": 0.9934758157947011
+            },
+            "shape": {
+              "exchange": 0.8011782229238577,
+              "gain": 0.023928637109330242,
+              "relative": 0.029866809187603656,
+              "same": 0.7772495858145274
+            },
+            "symmetry": {
+              "exchange": 0.44863947936309334,
+              "gain": 0.059423091282886475,
+              "relative": 0.13245176587500923,
+              "same": 0.38921638808020687
+            },
+            "tube": {
+              "exchange": 0.21540401868162504,
+              "gain": 0.014941905364122765,
+              "relative": 0.06936688301162776,
+              "same": 0.20046211331750227
+            }
+          },
+          "plant_focal_bee_traits": {
+            "ITD": {
+              "exchange": 0.3185334992911948,
+              "gain": 0.012290227200410397,
+              "relative": 0.038583782326690234,
+              "same": 0.3062432720907844
+            },
+            "hair_density": {
+              "exchange": 0.29329984046406055,
+              "gain": 0.004501200211076917,
+              "relative": 0.01534675301546395,
+              "same": 0.28879864025298363
+            },
+            "hair_length": {
+              "exchange": 0.3111965755829547,
+              "gain": 0.001922077051039639,
+              "relative": 0.0061764081029460965,
+              "same": 0.3092744985319151
+            },
+            "joint": {
+              "exchange": 0.3442573600156676,
+              "gain": 0.005697733009959682,
+              "relative": 0.016550795049669734,
+              "same": 0.3385596270057079
+            },
+            "partner_genus": {
+              "exchange": 0.874125771674821,
+              "gain": 0.016640188433203917,
+              "relative": 0.019036377798724996,
+              "same": 0.857485583241617
+            }
+          }
+        },
+        "paired_relative_gain_difference": [
+          0.01655079504966846,
+          0.045408627719397146,
+          -0.028857832669728686
+        ],
+        "panel": "architecture_all_500_pooled",
+        "plant_axes": [
+          "tube",
+          "shape",
+          "symmetry"
+        ],
+        "plant_species": 459,
+        "provenance_rows": 9408,
+        "scale_km": 500,
+        "source_labels": 17,
+        "status": "descriptive_common_support",
+        "support": {
+          "common_geographic_pairs": 393,
+          "focal_genera_by_direction": [
+            133,
+            28
+          ],
+          "focal_species_by_direction": [
+            191,
+            139
+          ],
+          "geographic_blocks": 11,
+          "pairs_shared_reference_doi": 2,
+          "quartets_by_direction": [
+            13949,
+            18987
+          ],
+          "source_labels_in_common_pairs": 11,
+          "unique_geographic_cell_pairs": 393,
+          "weight_groups": 42
+        },
+        "tree_composition_adjustment": {
+          "status": "tree_not_available"
+        }
+      }
+    },
+    {
+      "marker": "FD_ARCHITECTURE_PANEL",
+      "data": {
+        "bee_species": 85,
+        "block_deletion": {
+          "deletions": 2,
+          "max": [
+            0.12382769207234187,
+            0.016334353872321107,
+            0.10749333820002077
+          ],
+          "min": [
+            0.06496572386234334,
+            0.00099275766498067,
+            0.06397296619736267
+          ]
+        },
+        "complete_carrier_edges": 197,
+        "eligible_graphs": 6,
+        "flow": {
+          "both_direction_pairs": 3,
+          "candidate_focal_pairs_side0": 12,
+          "candidate_focal_pairs_side1": 119,
+          "candidate_geographic_pairs": 11,
+          "eligible_geographic_pairs_side0": 6,
+          "eligible_geographic_pairs_side1": 8,
+          "sampled_focal_pairs_side0": 12,
+          "sampled_focal_pairs_side1": 119
+        },
+        "gate": false,
+        "grain": "pooled",
+        "group_deletion": {
+          "deletions": 3,
+          "max": [
+            0.12382769207234187,
+            0.02180122326416098,
+            0.10749333820002077
+          ],
+          "min": [
+            0.02409385050678237,
+            0.00099275766498067,
+            0.00229262724262139
+          ]
+        },
+        "local_pool_genus_jaccard_weighted_mean": [
+          0.3206349206349206,
+          0.3654040404040404
+        ],
+        "local_pool_species_jaccard_weighted_mean": [
+          0.3106060606060606,
+          0.18607239643825008
+        ],
+        "minimum_exclusive_partners": 1,
+        "nulls": {
+          "genus": {
+            "draws": 199,
+            "mobility_gate": false,
+            "movable_partner_species": [
+              {
+                "species": 2,
+                "strata": 1
+              },
+              {
+                "species": 58,
+                "strata": 11
+              }
+            ],
+            "results": [
+              {
+                "centered_two_sided_tail": 0.42,
+                "endpoint": "plant_focal_bee_traits",
+                "expected": 0.020245363528843,
+                "observed": 0.07182194314083623,
+                "range95": [
+                  -0.09301030732957868,
+                  0.11993016469783868
+                ],
+                "residual": 0.05157657961199323
+              },
+              {
+                "centered_two_sided_tail": 1,
+                "endpoint": "bee_focal_plant_traits",
+                "expected": 0.012435499197214239,
+                "observed": 0.012435499197214265,
+                "range95": [
+                  0.012435499197214265,
+                  0.012435499197214265
+                ],
+                "residual": 2.6020852139652106e-17
+              },
+              {
+                "centered_two_sided_tail": 0.42,
+                "endpoint": "paired_difference",
+                "expected": 0.0078098643316287415,
+                "observed": 0.05938644394362197,
+                "range95": [
+                  -0.10544580652679295,
+                  0.10749466550062442
+                ],
+                "residual": 0.05157657961199323
+              }
+            ],
+            "status": "descriptive_reference"
+          },
+          "genus_frequency": {
+            "draws": 199,
+            "mobility_gate": false,
+            "movable_partner_species": [
+              {
+                "species": 2,
+                "strata": 1
+              },
+              {
+                "species": 50,
+                "strata": 12
+              }
+            ],
+            "results": [
+              {
+                "centered_two_sided_tail": 0.435,
+                "endpoint": "plant_focal_bee_traits",
+                "expected": 0.051629929011954276,
+                "observed": 0.07182194314083623,
+                "range95": [
+                  -0.007126122665107128,
+                  0.08779749995162768
+                ],
+                "residual": 0.020192014128881955
+              },
+              {
+                "centered_two_sided_tail": 1,
+                "endpoint": "bee_focal_plant_traits",
+                "expected": 0.012435499197214239,
+                "observed": 0.012435499197214265,
+                "range95": [
+                  0.012435499197214265,
+                  0.012435499197214265
+                ],
+                "residual": 2.6020852139652106e-17
+              },
+              {
+                "centered_two_sided_tail": 0.435,
+                "endpoint": "paired_difference",
+                "expected": 0.03919442981473999,
+                "observed": 0.05938644394362197,
+                "range95": [
+                  -0.019561621862321393,
+                  0.07536200075441342
+                ],
+                "residual": 0.020192014128881983
+              }
+            ],
+            "status": "descriptive_reference"
+          }
+        },
+        "observed": {
+          "bee_focal_plant_traits": {
+            "joint": {
+              "exchange": 0.529537639892313,
+              "gain": 0.006585064895775594,
+              "relative": 0.012435499197214265,
+              "same": 0.5229525749965374
+            },
+            "partner_genus": {
+              "exchange": 0.9999999999999997,
+              "gain": -1.1102230246251565e-16,
+              "relative": -1.110223024625157e-16,
+              "same": 0.9999999999999998
+            },
+            "shape": {
+              "exchange": 0.6527777777777776,
+              "gain": 0.001322751322751281,
+              "relative": 0.0020263424518743036,
+              "same": 0.6514550264550263
+            },
+            "symmetry": {
+              "exchange": 0.5078042328042327,
+              "gain": 0.021693121693121598,
+              "relative": 0.04271945819223738,
+              "same": 0.4861111111111111
+            },
+            "tube": {
+              "exchange": 0.13037948328568316,
+              "gain": 0.007217018881903972,
+              "relative": 0.055353946035284415,
+              "same": 0.12316246440377919
+            }
+          },
+          "plant_focal_bee_traits": {
+            "ITD": {
+              "exchange": 0.43203642732196307,
+              "gain": 0.048039660914320215,
+              "relative": 0.11119354266514199,
+              "same": 0.38399676640764285
+            },
+            "hair_density": {
+              "exchange": 0.33694894372119616,
+              "gain": 0.019617162007602496,
+              "relative": 0.05821998368938189,
+              "same": 0.31733178171359366
+            },
+            "hair_length": {
+              "exchange": 0.34080013539879556,
+              "gain": 0.04224757795943068,
+              "relative": 0.12396584851703082,
+              "same": 0.2985525574393649
+            },
+            "joint": {
+              "exchange": 0.39921853127730644,
+              "gain": 0.028672650654166854,
+              "relative": 0.07182194314083623,
+              "same": 0.3705458806231396
+            },
+            "partner_genus": {
+              "exchange": 0.9256944444444438,
+              "gain": -0.002160493827161103,
+              "relative": -0.002333916812537127,
+              "same": 0.9278549382716049
+            }
+          }
+        },
+        "paired_relative_gain_difference": [
+          0.07182194314083609,
+          0.012435499197214265,
+          0.05938644394362183
+        ],
+        "panel": "matched_architecture_500_pooled",
+        "plant_axes": [
+          "tube",
+          "shape",
+          "symmetry"
+        ],
+        "plant_species": 25,
+        "provenance_rows": 434,
+        "scale_km": 500,
+        "source_labels": 7,
+        "status": "descriptive_below_support_gate",
+        "support": {
+          "common_geographic_pairs": 3,
+          "focal_genera_by_direction": [
+            3,
+            4
+          ],
+          "focal_species_by_direction": [
+            4,
+            11
+          ],
+          "geographic_blocks": 3,
+          "pairs_shared_reference_doi": 0,
+          "quartets_by_direction": [
+            5,
+            57
+          ],
+          "source_labels_in_common_pairs": 3,
+          "unique_geographic_cell_pairs": 3,
+          "weight_groups": 3
+        },
+        "tree_composition_adjustment": {
+          "status": "tree_not_available"
+        }
+      }
+    },
+    {
+      "marker": "FD_ARCHITECTURE_PANEL",
+      "data": {
+        "bee_species": 85,
+        "block_deletion": {
+          "deletions": 2,
+          "max": [
+            0.12382769207234187,
+            0.062307914283782996,
+            0.15215218216714332
+          ],
+          "min": [
+            0.06496572386234334,
+            -0.028324490094801452,
+            0.0026578095785603426
+          ]
+        },
+        "complete_carrier_edges": 197,
+        "eligible_graphs": 6,
+        "flow": {
+          "both_direction_pairs": 3,
+          "candidate_focal_pairs_side0": 12,
+          "candidate_focal_pairs_side1": 119,
+          "candidate_geographic_pairs": 11,
+          "eligible_geographic_pairs_side0": 6,
+          "eligible_geographic_pairs_side1": 8,
+          "sampled_focal_pairs_side0": 12,
+          "sampled_focal_pairs_side1": 119
+        },
+        "gate": false,
+        "grain": "pooled",
+        "group_deletion": {
+          "deletions": 3,
+          "max": [
+            0.12382769207234187,
+            0.062307914283782996,
+            0.15215218216714332
+          ],
+          "min": [
+            0.02409385050678237,
+            -0.08585516034496134,
+            0.0026578095785603426
+          ]
+        },
+        "local_pool_genus_jaccard_weighted_mean": [
+          0.3206349206349206,
+          0.3654040404040404
+        ],
+        "local_pool_species_jaccard_weighted_mean": [
+          0.3106060606060606,
+          0.18607239643825008
+        ],
+        "minimum_exclusive_partners": 1,
+        "nulls": {
+          "genus": {
+            "draws": 199,
+            "mobility_gate": false,
+            "movable_partner_species": [
+              {
+                "species": 4,
+                "strata": 2
+              },
+              {
+                "species": 58,
+                "strata": 11
+              }
+            ],
+            "results": [
+              {
+                "centered_two_sided_tail": 0.42,
+                "endpoint": "plant_focal_bee_traits",
+                "expected": 0.020245363528843,
+                "observed": 0.07182194314083623,
+                "range95": [
+                  -0.09301030732957868,
+                  0.11993016469783868
+                ],
+                "residual": 0.05157657961199323
+              },
+              {
+                "centered_two_sided_tail": 0.485,
+                "endpoint": "bee_focal_plant_traits",
+                "expected": -0.05953902062247844,
+                "observed": -0.018710307291158593,
+                "range95": [
+                  -0.09759296702836888,
+                  -0.018710307291158593
+                ],
+                "residual": 0.04082871333131985
+              },
+              {
+                "centered_two_sided_tail": 0.885,
+                "endpoint": "paired_difference",
+                "expected": 0.07978438415132143,
+                "observed": 0.09053225043199482,
+                "range95": [
+                  -0.06448943562524437,
+                  0.21397691990887244
+                ],
+                "residual": 0.010747866280673396
+              }
+            ],
+            "status": "descriptive_reference"
+          },
+          "genus_frequency": {
+            "draws": 199,
+            "mobility_gate": false,
+            "movable_partner_species": [
+              {
+                "species": 2,
+                "strata": 1
+              },
+              {
+                "species": 50,
+                "strata": 12
+              }
+            ],
+            "results": [
+              {
+                "centered_two_sided_tail": 0.435,
+                "endpoint": "plant_focal_bee_traits",
+                "expected": 0.051629929011954276,
+                "observed": 0.07182194314083623,
+                "range95": [
+                  -0.007126122665107128,
+                  0.08779749995162768
+                ],
+                "residual": 0.020192014128881955
+              },
+              {
+                "centered_two_sided_tail": 1,
+                "endpoint": "bee_focal_plant_traits",
+                "expected": -0.018710307291158648,
+                "observed": -0.018710307291158593,
+                "range95": [
+                  -0.018710307291158593,
+                  -0.018710307291158593
+                ],
+                "residual": 5.551115123125783e-17
+              },
+              {
+                "centered_two_sided_tail": 0.435,
+                "endpoint": "paired_difference",
+                "expected": 0.07034023630311284,
+                "observed": 0.09053225043199482,
+                "range95": [
+                  0.011584184626051465,
+                  0.10650780724278627
+                ],
+                "residual": 0.020192014128881983
+              }
+            ],
+            "status": "descriptive_reference"
+          }
+        },
+        "observed": {
+          "bee_focal_plant_traits": {
+            "hue": {
+              "exchange": 0.6318783068783067,
+              "gain": -0.04113756613756636,
+              "relative": -0.06510362151978266,
+              "same": 0.6730158730158731
+            },
+            "joint": {
+              "exchange": 0.5941653313140398,
+              "gain": -0.01111701593063874,
+              "relative": -0.018710307291158593,
+              "same": 0.6052823472446786
+            },
+            "partner_genus": {
+              "exchange": 0.9999999999999997,
+              "gain": -1.1102230246251565e-16,
+              "relative": -1.110223024625157e-16,
+              "same": 0.9999999999999998
+            },
+            "tube": {
+              "exchange": 0.3676857062390595,
+              "gain": 0.0012892785580394528,
+              "relative": 0.003506469074436084,
+              "same": 0.36639642768102004
+            }
+          },
+          "plant_focal_bee_traits": {
+            "ITD": {
+              "exchange": 0.43203642732196307,
+              "gain": 0.048039660914320215,
+              "relative": 0.11119354266514199,
+              "same": 0.38399676640764285
+            },
+            "hair_density": {
+              "exchange": 0.33694894372119616,
+              "gain": 0.019617162007602496,
+              "relative": 0.05821998368938189,
+              "same": 0.31733178171359366
+            },
+            "hair_length": {
+              "exchange": 0.34080013539879556,
+              "gain": 0.04224757795943068,
+              "relative": 0.12396584851703082,
+              "same": 0.2985525574393649
+            },
+            "joint": {
+              "exchange": 0.39921853127730644,
+              "gain": 0.028672650654166854,
+              "relative": 0.07182194314083623,
+              "same": 0.3705458806231396
+            },
+            "partner_genus": {
+              "exchange": 0.9256944444444438,
+              "gain": -0.002160493827161103,
+              "relative": -0.002333916812537127,
+              "same": 0.9278549382716049
+            }
+          }
+        },
+        "paired_relative_gain_difference": [
+          0.07182194314083609,
+          -0.018710307291158596,
+          0.09053225043199468
+        ],
+        "panel": "matched_nhm_500_pooled",
+        "plant_axes": [
+          "tube",
+          "hue"
+        ],
+        "plant_species": 25,
+        "provenance_rows": 434,
+        "scale_km": 500,
+        "source_labels": 7,
+        "status": "descriptive_below_support_gate",
+        "support": {
+          "common_geographic_pairs": 3,
+          "focal_genera_by_direction": [
+            3,
+            4
+          ],
+          "focal_species_by_direction": [
+            4,
+            11
+          ],
+          "geographic_blocks": 3,
+          "pairs_shared_reference_doi": 0,
+          "quartets_by_direction": [
+            5,
+            57
+          ],
+          "source_labels_in_common_pairs": 3,
+          "unique_geographic_cell_pairs": 3,
+          "weight_groups": 3
+        },
+        "tree_composition_adjustment": {
+          "status": "tree_not_available"
+        }
+      }
+    },
+    {
+      "marker": "FD_ARCHITECTURE_PANEL",
+      "data": {
+        "bee_species": 231,
+        "block_deletion": {
+          "deletions": 10,
+          "max": [
+            0.07060165101268337,
+            0.08222264883996057,
+            0.03872290580885737
+          ],
+          "min": [
+            0.04482935965633783,
+            0.031878745203826,
+            -0.03425200880152582
+          ]
+        },
+        "complete_carrier_edges": 3667,
+        "eligible_graphs": 66,
+        "flow": {
+          "both_direction_pairs": 235,
+          "candidate_focal_pairs_side0": 14829,
+          "candidate_focal_pairs_side1": 11223,
+          "candidate_geographic_pairs": 581,
+          "eligible_geographic_pairs_side0": 350,
+          "eligible_geographic_pairs_side1": 436,
+          "sampled_focal_pairs_side0": 14829,
+          "sampled_focal_pairs_side1": 11223
+        },
+        "gate": false,
+        "grain": "source_cell",
+        "group_deletion": {
+          "deletions": 3,
+          "max": [
+            0.06167386921343856,
+            0.09710698956895253,
+            0.005465383901796704
+          ],
+          "min": [
+            0.04163327611622717,
+            0.056208485311641854,
+            -0.05547371345272536
+          ]
+        },
+        "local_pool_genus_jaccard_weighted_mean": [
+          0.1866194976281581,
+          0.261993457223407
+        ],
+        "local_pool_species_jaccard_weighted_mean": [
+          0.15324096698759523,
+          0.20403545118697752
+        ],
+        "minimum_exclusive_partners": 1,
+        "nulls": {
+          "genus": {
+            "draws": 199,
+            "mobility_gate": true,
+            "movable_partner_species": [
+              {
+                "species": 194,
+                "strata": 60
+              },
+              {
+                "species": 218,
+                "strata": 24
+              }
+            ],
+            "results": [
+              {
+                "centered_two_sided_tail": 0.08,
+                "endpoint": "plant_focal_bee_traits",
+                "expected": 0.043941963155542475,
+                "observed": 0.05492423922097848,
+                "range95": [
+                  0.033587294921410576,
+                  0.056315148906825256
+                ],
+                "residual": 0.010982276065436003
+              },
+              {
+                "centered_two_sided_tail": 0.84,
+                "endpoint": "bee_focal_plant_traits",
+                "expected": 0.07355588410284739,
+                "observed": 0.07381741325528611,
+                "range95": [
+                  0.0712516633544568,
+                  0.07593574665349956
+                ],
+                "residual": 0.00026152915243872477
+              },
+              {
+                "centered_two_sided_tail": 0.085,
+                "endpoint": "paired_difference",
+                "expected": -0.029613920947304914,
+                "observed": -0.018893174034307632,
+                "range95": [
+                  -0.0406160077503689,
+                  -0.01808119926977495
+                ],
+                "residual": 0.010720746912997282
+              }
+            ],
+            "status": "descriptive_reference"
+          },
+          "genus_frequency": {
+            "draws": 199,
+            "mobility_gate": true,
+            "movable_partner_species": [
+              {
+                "species": 105,
+                "strata": 45
+              },
+              {
+                "species": 191,
+                "strata": 38
+              }
+            ],
+            "results": [
+              {
+                "centered_two_sided_tail": 0.27,
+                "endpoint": "plant_focal_bee_traits",
+                "expected": 0.04955278148277799,
+                "observed": 0.05492423922097848,
+                "range95": [
+                  0.039321543772155076,
+                  0.059548375304963534
+                ],
+                "residual": 0.00537145773820049
+              },
+              {
+                "centered_two_sided_tail": 0.26,
+                "endpoint": "bee_focal_plant_traits",
+                "expected": 0.0745149488729922,
+                "observed": 0.07381741325528611,
+                "range95": [
+                  0.07343078359295571,
+                  0.07554767535485661
+                ],
+                "residual": -0.0006975356177060937
+              },
+              {
+                "centered_two_sided_tail": 0.225,
+                "endpoint": "paired_difference",
+                "expected": -0.024962167390214222,
+                "observed": -0.018893174034307632,
+                "range95": [
+                  -0.035551453673716406,
+                  -0.015240359698878284
+                ],
+                "residual": 0.006068993355906591
+              }
+            ],
+            "status": "descriptive_reference"
+          }
+        },
+        "observed": {
+          "bee_focal_plant_traits": {
+            "joint": {
+              "exchange": 0.6219072452895448,
+              "gain": 0.045907584131994916,
+              "relative": 0.07381741325528611,
+              "same": 0.5759996611575499
+            },
+            "partner_genus": {
+              "exchange": 0.9939677319079285,
+              "gain": 0.0004419384947773608,
+              "relative": 0.0004446205652260527,
+              "same": 0.9935257934131512
+            },
+            "shape": {
+              "exchange": 0.8163303455030099,
+              "gain": 0.04521564038345016,
+              "relative": 0.055388900624034745,
+              "same": 0.7711147051195597
+            },
+            "symmetry": {
+              "exchange": 0.4802763780742058,
+              "gain": 0.08806603745834168,
+              "relative": 0.1833653318771695,
+              "same": 0.39221034061586413
+            },
+            "tube": {
+              "exchange": 0.22087767344469034,
+              "gain": 0.016001852604070305,
+              "relative": 0.07244667310422982,
+              "same": 0.20487582084062003
+            }
+          },
+          "plant_focal_bee_traits": {
+            "ITD": {
+              "exchange": 0.2613724622528753,
+              "gain": 0.021715988023305516,
+              "relative": 0.08308445287665962,
+              "same": 0.2396564742295698
+            },
+            "hair_density": {
+              "exchange": 0.22363332897816154,
+              "gain": 0.005886669664827315,
+              "relative": 0.026322863822333772,
+              "same": 0.21774665931333423
+            },
+            "hair_length": {
+              "exchange": 0.235899209647476,
+              "gain": 0.014806538378504125,
+              "relative": 0.06276637552381281,
+              "same": 0.22109267126897186
+            },
+            "joint": {
+              "exchange": 0.26807290550083696,
+              "gain": 0.014723700390390726,
+              "relative": 0.05492423922097848,
+              "same": 0.25334920511044623
+            },
+            "partner_genus": {
+              "exchange": 0.6389852562944133,
+              "gain": 0.022640449687822417,
+              "relative": 0.035431881197256924,
+              "same": 0.6163448066065909
+            }
+          }
+        },
+        "paired_relative_gain_difference": [
+          0.05492423922097811,
+          0.07381741325528596,
+          -0.018893174034307847
+        ],
+        "panel": "architecture_all_500_source_cell",
+        "plant_axes": [
+          "tube",
+          "shape",
+          "symmetry"
+        ],
+        "plant_species": 459,
+        "provenance_rows": 9408,
+        "scale_km": 500,
+        "source_labels": 17,
+        "status": "descriptive_below_support_gate",
+        "support": {
+          "common_geographic_pairs": 235,
+          "focal_genera_by_direction": [
+            116,
+            25
+          ],
+          "focal_species_by_direction": [
+            154,
+            104
+          ],
+          "geographic_blocks": 10,
+          "pairs_shared_reference_doi": 2,
+          "quartets_by_direction": [
+            4156,
+            6867
+          ],
+          "source_labels_in_common_pairs": 3,
+          "unique_geographic_cell_pairs": 206,
+          "weight_groups": 3
+        },
+        "tree_composition_adjustment": {
+          "status": "tree_not_available"
+        }
+      }
+    },
+    {
+      "marker": "FD_ARCHITECTURE_PANEL",
+      "data": {
+        "bee_species": 85,
+        "complete_carrier_edges": 197,
+        "eligible_graphs": 4,
+        "flow": {
+          "both_direction_pairs": 0
+        },
+        "grain": "source_cell",
+        "minimum_exclusive_partners": 1,
+        "panel": "matched_architecture_500_source_cell",
+        "plant_axes": [
+          "tube",
+          "shape",
+          "symmetry"
+        ],
+        "plant_species": 25,
+        "provenance_rows": 434,
+        "reason": "no common geographic pair with both focal directions",
+        "scale_km": 500,
+        "source_labels": 7,
+        "status": "support_failure"
+      }
+    },
+    {
+      "marker": "FD_ARCHITECTURE_PANEL",
+      "data": {
+        "bee_species": 85,
+        "complete_carrier_edges": 197,
+        "eligible_graphs": 4,
+        "flow": {
+          "both_direction_pairs": 0
+        },
+        "grain": "source_cell",
+        "minimum_exclusive_partners": 1,
+        "panel": "matched_nhm_500_source_cell",
+        "plant_axes": [
+          "tube",
+          "hue"
+        ],
+        "plant_species": 25,
+        "provenance_rows": 434,
+        "reason": "no common geographic pair with both focal directions",
+        "scale_km": 500,
+        "source_labels": 7,
+        "status": "support_failure"
+      }
+    },
+    {
+      "marker": "FD_ARCHITECTURE_PANEL",
+      "data": {
+        "bee_species": 231,
+        "block_deletion": {
+          "deletions": 11,
+          "max": [
+            0.042713667021990816,
+            0.06829130312266639,
+            -0.003326449371932258
+          ],
+          "min": [
+            0.013876408126489539,
+            0.039637444827903885,
+            -0.04333602904686798
+          ]
+        },
+        "complete_carrier_edges": 3667,
+        "eligible_graphs": 22,
+        "flow": {
+          "both_direction_pairs": 101,
+          "candidate_focal_pairs_side0": 26704,
+          "candidate_focal_pairs_side1": 4479,
+          "candidate_geographic_pairs": 174,
+          "eligible_geographic_pairs_side0": 133,
+          "eligible_geographic_pairs_side1": 137,
+          "sampled_focal_pairs_side0": 26704,
+          "sampled_focal_pairs_side1": 4479
+        },
+        "gate": true,
+        "grain": "pooled",
+        "group_deletion": {
+          "deletions": 42,
+          "max": [
+            0.0310552655744557,
+            0.06077051940102329,
+            -0.022876828324693635
+          ],
+          "min": [
+            0.021377041779529943,
+            0.04839080785817466,
+            -0.03538413898991383
+          ]
+        },
+        "local_pool_genus_jaccard_weighted_mean": [
+          0.15716071425912062,
+          0.32313105694230326
+        ],
+        "local_pool_species_jaccard_weighted_mean": [
+          0.09786955945213774,
+          0.15119668209667356
+        ],
+        "minimum_exclusive_partners": 1,
+        "nulls": {
+          "genus": {
+            "draws": 199,
+            "mobility_gate": true,
+            "movable_partner_species": [
+              {
+                "species": 200,
+                "strata": 61
+              },
+              {
+                "species": 220,
+                "strata": 24
+              }
+            ],
+            "results": [
+              {
+                "centered_two_sided_tail": 0.4,
+                "endpoint": "plant_focal_bee_traits",
+                "expected": 0.017767534397840467,
+                "observed": 0.02524371920324711,
+                "range95": [
+                  -0.0003472048709350914,
+                  0.03569800154128887
+                ],
+                "residual": 0.0074761848054066445
+              },
+              {
+                "centered_two_sided_tail": 0.215,
+                "endpoint": "bee_focal_plant_traits",
+                "expected": 0.05703044763387323,
+                "observed": 0.05481571803441928,
+                "range95": [
+                  0.05350401802095429,
+                  0.06069272632720665
+                ],
+                "residual": -0.0022147295994539504
+              },
+              {
+                "centered_two_sided_tail": 0.325,
+                "endpoint": "paired_difference",
+                "expected": -0.03926291323603278,
+                "observed": -0.029571998831172168,
+                "range95": [
+                  -0.05833435151564931,
+                  -0.02290203975704493
+                ],
+                "residual": 0.009690914404860612
+              }
+            ],
+            "status": "descriptive_reference"
+          },
+          "genus_frequency": {
+            "draws": 199,
+            "mobility_gate": true,
+            "movable_partner_species": [
+              {
+                "species": 103,
+                "strata": 43
+              },
+              {
+                "species": 203,
+                "strata": 40
+              }
+            ],
+            "results": [
+              {
+                "centered_two_sided_tail": 0.965,
+                "endpoint": "plant_focal_bee_traits",
+                "expected": 0.02487742956692027,
+                "observed": 0.02524371920324711,
+                "range95": [
+                  0.011956358705529345,
+                  0.039861391850544596
+                ],
+                "residual": 0.0003662896363268407
+              },
+              {
+                "centered_two_sided_tail": 0.18,
+                "endpoint": "bee_focal_plant_traits",
+                "expected": 0.056741312641811835,
+                "observed": 0.05481571803441928,
+                "range95": [
+                  0.05415781945597295,
+                  0.05913647437592621
+                ],
+                "residual": -0.0019255946073925556
+              },
+              {
+                "centered_two_sided_tail": 0.78,
+                "endpoint": "paired_difference",
+                "expected": -0.031863883074891595,
+                "observed": -0.029571998831172168,
+                "range95": [
+                  -0.044854664177415716,
+                  -0.015753817095113445
+                ],
+                "residual": 0.0022918842437194276
+              }
+            ],
+            "status": "descriptive_reference"
+          }
+        },
+        "observed": {
+          "bee_focal_plant_traits": {
+            "joint": {
+              "exchange": 0.6079498371544284,
+              "gain": 0.033325206852528266,
+              "relative": 0.05481571803441928,
+              "same": 0.5746246303019001
+            },
+            "partner_genus": {
+              "exchange": 0.9969722377977664,
+              "gain": 0.003821052650130552,
+              "relative": 0.0038326570242025572,
+              "same": 0.9931511851476359
+            },
+            "shape": {
+              "exchange": 0.8016865601809101,
+              "gain": 0.034706830398250954,
+              "relative": 0.04329226922604134,
+              "same": 0.7669797297826592
+            },
+            "symmetry": {
+              "exchange": 0.45384135225004385,
+              "gain": 0.06419152020911051,
+              "relative": 0.14144043924350067,
+              "same": 0.38964983204093334
+            },
+            "tube": {
+              "exchange": 0.21287294166486015,
+              "gain": 0.014086452465008475,
+              "relative": 0.06617305306554978,
+              "same": 0.19878648919985167
+            }
+          },
+          "plant_focal_bee_traits": {
+            "ITD": {
+              "exchange": 0.33066336923698786,
+              "gain": 0.010863003714884967,
+              "relative": 0.03285215335448725,
+              "same": 0.3198003655221029
+            },
+            "hair_density": {
+              "exchange": 0.26601100814016726,
+              "gain": 0.0033497625480458093,
+              "relative": 0.012592571155103262,
+              "same": 0.26266124559212145
+            },
+            "hair_length": {
+              "exchange": 0.3450835554514193,
+              "gain": 0.004525634692492453,
+              "relative": 0.013114605494812024,
+              "same": 0.3405579207589268
+            },
+            "joint": {
+              "exchange": 0.3529992108147851,
+              "gain": 0.008911012956776265,
+              "relative": 0.02524371920324711,
+              "same": 0.3440881978580088
+            },
+            "partner_genus": {
+              "exchange": 0.9101364059788833,
+              "gain": 0.015912279634578752,
+              "relative": 0.017483400872712638,
+              "same": 0.8942241263443046
+            }
+          }
+        },
+        "paired_relative_gain_difference": [
+          0.025243719203247417,
+          0.0548157180344191,
+          -0.029571998831171682
+        ],
+        "panel": "architecture_all_1000_pooled",
+        "plant_axes": [
+          "tube",
+          "shape",
+          "symmetry"
+        ],
+        "plant_species": 459,
+        "provenance_rows": 9408,
+        "scale_km": 1000,
+        "source_labels": 17,
+        "status": "descriptive_common_support",
+        "support": {
+          "common_geographic_pairs": 101,
+          "focal_genera_by_direction": [
+            109,
+            24
+          ],
+          "focal_species_by_direction": [
+            146,
+            94
+          ],
+          "geographic_blocks": 11,
+          "pairs_shared_reference_doi": 0,
+          "quartets_by_direction": [
+            4207,
+            3283
+          ],
+          "source_labels_in_common_pairs": 12,
+          "unique_geographic_cell_pairs": 101,
+          "weight_groups": 42
+        },
+        "tree_composition_adjustment": {
+          "status": "tree_not_available"
+        }
+      }
+    },
+    {
+      "marker": "FD_ARCHITECTURE_PANEL",
+      "data": {
+        "bee_species": 85,
+        "complete_carrier_edges": 197,
+        "eligible_graphs": 6,
+        "flow": {
+          "both_direction_pairs": 0,
+          "candidate_focal_pairs_side0": 13,
+          "candidate_focal_pairs_side1": 31,
+          "candidate_geographic_pairs": 10,
+          "eligible_geographic_pairs_side0": 2,
+          "eligible_geographic_pairs_side1": 6,
+          "sampled_focal_pairs_side0": 13,
+          "sampled_focal_pairs_side1": 31
+        },
+        "grain": "pooled",
+        "minimum_exclusive_partners": 1,
+        "panel": "matched_architecture_1000_pooled",
+        "plant_axes": [
+          "tube",
+          "shape",
+          "symmetry"
+        ],
+        "plant_species": 25,
+        "provenance_rows": 434,
+        "reason": "no common geographic pair with both focal directions",
+        "scale_km": 1000,
+        "source_labels": 7,
+        "status": "support_failure"
+      }
+    },
+    {
+      "marker": "FD_ARCHITECTURE_PANEL",
+      "data": {
+        "bee_species": 85,
+        "complete_carrier_edges": 197,
+        "eligible_graphs": 6,
+        "flow": {
+          "both_direction_pairs": 0,
+          "candidate_focal_pairs_side0": 13,
+          "candidate_focal_pairs_side1": 31,
+          "candidate_geographic_pairs": 10,
+          "eligible_geographic_pairs_side0": 2,
+          "eligible_geographic_pairs_side1": 6,
+          "sampled_focal_pairs_side0": 13,
+          "sampled_focal_pairs_side1": 31
+        },
+        "grain": "pooled",
+        "minimum_exclusive_partners": 1,
+        "panel": "matched_nhm_1000_pooled",
+        "plant_axes": [
+          "tube",
+          "hue"
+        ],
+        "plant_species": 25,
+        "provenance_rows": 434,
+        "reason": "no common geographic pair with both focal directions",
+        "scale_km": 1000,
+        "source_labels": 7,
+        "status": "support_failure"
+      }
+    },
+    {
+      "marker": "FD_ARCHITECTURE_PANEL",
+      "data": {
+        "bee_species": 231,
+        "block_deletion": {
+          "deletions": 9,
+          "max": [
+            0.17311194981472258,
+            0.12579738242792332,
+            0.0714440052969853
+          ],
+          "min": [
+            0.03678856449217833,
+            0.04112884714568703,
+            -0.010465769030329239
+          ]
+        },
+        "complete_carrier_edges": 3667,
+        "eligible_graphs": 37,
+        "flow": {
+          "both_direction_pairs": 52,
+          "candidate_focal_pairs_side0": 8717,
+          "candidate_focal_pairs_side1": 1921,
+          "candidate_geographic_pairs": 137,
+          "eligible_geographic_pairs_side0": 93,
+          "eligible_geographic_pairs_side1": 90,
+          "sampled_focal_pairs_side0": 8717,
+          "sampled_focal_pairs_side1": 1921
+        },
+        "gate": false,
+        "grain": "source_cell",
+        "group_deletion": {
+          "deletions": 2,
+          "max": [
+            0.1442973172850066,
+            0.11547448669659753,
+            0.1394390488188326
+          ],
+          "min": [
+            0.05490824101534339,
+            0.004858268466174018,
+            -0.06056624568125414
+          ]
+        },
+        "local_pool_genus_jaccard_weighted_mean": [
+          0.16054658072198708,
+          0.3769589949630427
+        ],
+        "local_pool_species_jaccard_weighted_mean": [
+          0.1103280642719869,
+          0.17308175087323288
+        ],
+        "minimum_exclusive_partners": 1,
+        "nulls": {
+          "genus": {
+            "draws": 199,
+            "mobility_gate": true,
+            "movable_partner_species": [
+              {
+                "species": 197,
+                "strata": 60
+              },
+              {
+                "species": 219,
+                "strata": 24
+              }
+            ],
+            "results": [
+              {
+                "centered_two_sided_tail": 0.065,
+                "endpoint": "plant_focal_bee_traits",
+                "expected": 0.06372477016443061,
+                "observed": 0.1067593156089398,
+                "range95": [
+                  0.01854230668006962,
+                  0.10462643671360594
+                ],
+                "residual": 0.04303454544450919
+              },
+              {
+                "centered_two_sided_tail": 0.955,
+                "endpoint": "bee_focal_plant_traits",
+                "expected": 0.0632225510742241,
+                "observed": 0.06311074504225538,
+                "range95": [
+                  0.0592328287091403,
+                  0.06718816494245575
+                ],
+                "residual": -0.0001118060319687253
+              },
+              {
+                "centered_two_sided_tail": 0.065,
+                "endpoint": "paired_difference",
+                "expected": 0.0005022190902064836,
+                "observed": 0.04364857056668442,
+                "range95": [
+                  -0.04531766773099424,
+                  0.04074126948975307
+                ],
+                "residual": 0.04314635147647793
+              }
+            ],
+            "status": "descriptive_reference"
+          },
+          "genus_frequency": {
+            "draws": 199,
+            "mobility_gate": true,
+            "movable_partner_species": [
+              {
+                "species": 111,
+                "strata": 46
+              },
+              {
+                "species": 203,
+                "strata": 40
+              }
+            ],
+            "results": [
+              {
+                "centered_two_sided_tail": 0.085,
+                "endpoint": "plant_focal_bee_traits",
+                "expected": 0.0711018227333097,
+                "observed": 0.1067593156089398,
+                "range95": [
+                  0.03213281807814319,
+                  0.10991176006871377
+                ],
+                "residual": 0.035657492875630095
+              },
+              {
+                "centered_two_sided_tail": 0.985,
+                "endpoint": "bee_focal_plant_traits",
+                "expected": 0.06308229136215444,
+                "observed": 0.06311074504225538,
+                "range95": [
+                  0.059864960053158646,
+                  0.06666084533648124
+                ],
+                "residual": 0.000028453680100931633
+              },
+              {
+                "centered_two_sided_tail": 0.085,
+                "endpoint": "paired_difference",
+                "expected": 0.008019531371155209,
+                "observed": 0.04364857056668442,
+                "range95": [
+                  -0.03168293965421494,
+                  0.048149896696733495
+                ],
+                "residual": 0.03562903919552921
+              }
+            ],
+            "status": "descriptive_reference"
+          }
+        },
+        "observed": {
+          "bee_focal_plant_traits": {
+            "joint": {
+              "exchange": 0.60668613675649,
+              "gain": 0.038288414097509715,
+              "relative": 0.06311074504225538,
+              "same": 0.5683977226589803
+            },
+            "partner_genus": {
+              "exchange": 0.9920317504085339,
+              "gain": -0.0027250369274314235,
+              "relative": -0.0027469251123355795,
+              "same": 0.9947567873359653
+            },
+            "shape": {
+              "exchange": 0.7964001206600778,
+              "gain": 0.03156501716743598,
+              "relative": 0.03963462127714653,
+              "same": 0.7648351034926418
+            },
+            "symmetry": {
+              "exchange": 0.46553537579928933,
+              "gain": 0.09086175640041028,
+              "relative": 0.19517691055036893,
+              "same": 0.37467361939887905
+            },
+            "tube": {
+              "exchange": 0.21185383179408443,
+              "gain": 0.010512706123626758,
+              "relative": 0.04962244975509715,
+              "same": 0.20134112567045767
+            }
+          },
+          "plant_focal_bee_traits": {
+            "ITD": {
+              "exchange": 0.3677598549476586,
+              "gain": 0.05922342074565984,
+              "relative": 0.16103829699978756,
+              "same": 0.3085364342019988
+            },
+            "hair_density": {
+              "exchange": 0.27373041330876136,
+              "gain": 0.0070560531902275625,
+              "relative": 0.02577738112815584,
+              "same": 0.2666743601185338
+            },
+            "hair_length": {
+              "exchange": 0.3653296397461086,
+              "gain": 0.04602844271980555,
+              "relative": 0.1259915367167956,
+              "same": 0.31930119702630305
+            },
+            "joint": {
+              "exchange": 0.37015971440491086,
+              "gain": 0.039517997775868896,
+              "relative": 0.1067593156089398,
+              "same": 0.33064171662904196
+            },
+            "partner_genus": {
+              "exchange": 0.8807563696058867,
+              "gain": 0.06748966896545405,
+              "relative": 0.07662694394779541,
+              "same": 0.8132667006404326
+            }
+          }
+        },
+        "paired_relative_gain_difference": [
+          0.10675931560894057,
+          0.06311074504225521,
+          0.04364857056668536
+        ],
+        "panel": "architecture_all_1000_source_cell",
+        "plant_axes": [
+          "tube",
+          "shape",
+          "symmetry"
+        ],
+        "plant_species": 459,
+        "provenance_rows": 9408,
+        "scale_km": 1000,
+        "source_labels": 17,
+        "status": "descriptive_below_support_gate",
+        "support": {
+          "common_geographic_pairs": 52,
+          "focal_genera_by_direction": [
+            80,
+            20
+          ],
+          "focal_species_by_direction": [
+            97,
+            69
+          ],
+          "geographic_blocks": 9,
+          "pairs_shared_reference_doi": 0,
+          "quartets_by_direction": [
+            1721,
+            1270
+          ],
+          "source_labels_in_common_pairs": 2,
+          "unique_geographic_cell_pairs": 46,
+          "weight_groups": 2
+        },
+        "tree_composition_adjustment": {
+          "status": "tree_not_available"
+        }
+      }
+    },
+    {
+      "marker": "FD_ARCHITECTURE_PANEL",
+      "data": {
+        "bee_species": 85,
+        "complete_carrier_edges": 197,
+        "eligible_graphs": 5,
+        "flow": {
+          "both_direction_pairs": 0
+        },
+        "grain": "source_cell",
+        "minimum_exclusive_partners": 1,
+        "panel": "matched_architecture_1000_source_cell",
+        "plant_axes": [
+          "tube",
+          "shape",
+          "symmetry"
+        ],
+        "plant_species": 25,
+        "provenance_rows": 434,
+        "reason": "no common geographic pair with both focal directions",
+        "scale_km": 1000,
+        "source_labels": 7,
+        "status": "support_failure"
+      }
+    },
+    {
+      "marker": "FD_ARCHITECTURE_PANEL",
+      "data": {
+        "bee_species": 85,
+        "complete_carrier_edges": 197,
+        "eligible_graphs": 5,
+        "flow": {
+          "both_direction_pairs": 0
+        },
+        "grain": "source_cell",
+        "minimum_exclusive_partners": 1,
+        "panel": "matched_nhm_1000_source_cell",
+        "plant_axes": [
+          "tube",
+          "hue"
+        ],
+        "plant_species": 25,
+        "provenance_rows": 434,
+        "reason": "no common geographic pair with both focal directions",
+        "scale_km": 1000,
+        "source_labels": 7,
+        "status": "support_failure"
+      }
+    },
+    {
+      "marker": "FD_BEE_PHYLOGENY_SOURCE_QC",
+      "data": {
+        "tip_count": 4586,
+        "unique_binomials": 4586,
+        "duplicate_binomials": 0,
+        "zero_nonroot_edges": 0,
+        "nonroot_edges": 9170,
+        "branch_length_range": [
+          0.161252,
+          96.089284
+        ],
+        "root_to_tip_range": [
+          119.999992,
+          120.00000200000001
+        ],
+        "tips_with_recognized_family_suffix": 4586,
+        "record_id": 20525240,
+        "metadata_sha256": "46c0187f7c3e5bb3bd5c9171b014f03d88ac596094ce380712f646327e631e67",
+        "member": "data/BEE_mat7_fulltree_tplo35_sf20lp.nwk",
+        "member_sha256": "7bd21fe796209e9108baf989ff3bc9f05d127aa64e67bbf8255ade93b0c74525",
+        "member_bytes": 262511,
+        "member_crc32": 249145012,
+        "archive_declared_md5": "md5:4bfd250a66d21c791d0a55db08b5ada6",
+        "source_tree_doi": "10.5061/dryad.80gb5mkw1",
+        "source_copy_doi": "10.5281/zenodo.20525239"
+      }
+    },
+    {
+      "marker": "FD_ARCHITECTURE_PANEL",
+      "data": {
+        "bee_species": 205,
+        "block_deletion": {
+          "deletions": 10,
+          "max": [
+            0.03164255214229592,
+            0.056841412743307,
+            -0.00412959005060929
+          ],
+          "min": [
+            0.007005338201775665,
+            0.028406533879407735,
+            -0.04625528559827977
+          ]
+        },
+        "complete_carrier_edges": 3100,
+        "eligible_graphs": 39,
+        "flow": {
+          "both_direction_pairs": 350,
+          "candidate_focal_pairs_side0": 39633,
+          "candidate_focal_pairs_side1": 20976,
+          "candidate_geographic_pairs": 591,
+          "eligible_geographic_pairs_side0": 435,
+          "eligible_geographic_pairs_side1": 489,
+          "sampled_focal_pairs_side0": 39633,
+          "sampled_focal_pairs_side1": 20976
+        },
+        "gate": true,
+        "grain": "pooled",
+        "group_deletion": {
+          "deletions": 40,
+          "max": [
+            0.027247387854389425,
+            0.049188164448181235,
+            -0.013289023529536752
+          ],
+          "min": [
+            0.018920615651351322,
+            0.0378669619859586,
+            -0.02529635487483478
+          ]
+        },
+        "local_pool_genus_jaccard_weighted_mean": [
+          0.1481398810599281,
+          0.3204948350617267
+        ],
+        "local_pool_species_jaccard_weighted_mean": [
+          0.11029479465720018,
+          0.1940819840772506
+        ],
+        "minimum_exclusive_partners": 1,
+        "nulls": {
+          "genus": {
+            "draws": 199,
+            "mobility_gate": true,
+            "movable_partner_species": [
+              {
+                "species": 158,
+                "strata": 48
+              },
+              {
+                "species": 195,
+                "strata": 23
+              }
+            ],
+            "results": [
+              {
+                "centered_two_sided_tail": 0.82,
+                "endpoint": "plant_focal_bee_traits",
+                "expected": 0.025116336377697456,
+                "observed": 0.023649930353558453,
+                "range95": [
+                  0.01606221906335587,
+                  0.03767441059887737
+                ],
+                "residual": -0.0014664060241390033
+              },
+              {
+                "centered_two_sided_tail": 0.175,
+                "endpoint": "bee_focal_plant_traits",
+                "expected": 0.04606558266947553,
+                "observed": 0.04389374612213858,
+                "range95": [
+                  0.04298363410868361,
+                  0.048814529996659264
+                ],
+                "residual": -0.00217183654733695
+              },
+              {
+                "centered_two_sided_tail": 0.935,
+                "endpoint": "paired_difference",
+                "expected": -0.020949246291778092,
+                "observed": -0.02024381576858013,
+                "range95": [
+                  -0.030897129246041252,
+                  -0.006291041688108099
+                ],
+                "residual": 0.0007054305231979641
+              }
+            ],
+            "status": "descriptive_reference"
+          },
+          "genus_frequency": {
+            "draws": 199,
+            "mobility_gate": true,
+            "movable_partner_species": [
+              {
+                "species": 84,
+                "strata": 35
+              },
+              {
+                "species": 169,
+                "strata": 36
+              }
+            ],
+            "results": [
+              {
+                "centered_two_sided_tail": 0.955,
+                "endpoint": "plant_focal_bee_traits",
+                "expected": 0.023843157135070604,
+                "observed": 0.023649930353558453,
+                "range95": [
+                  0.014803568720994746,
+                  0.03382293516570693
+                ],
+                "residual": -0.00019322678151215134
+              },
+              {
+                "centered_two_sided_tail": 0.195,
+                "endpoint": "bee_focal_plant_traits",
+                "expected": 0.04593468939029251,
+                "observed": 0.04389374612213858,
+                "range95": [
+                  0.04326642998196325,
+                  0.04831446925945581
+                ],
+                "residual": -0.002040943268153926
+              },
+              {
+                "centered_two_sided_tail": 0.76,
+                "endpoint": "paired_difference",
+                "expected": -0.022091532255221896,
+                "observed": -0.02024381576858013,
+                "range95": [
+                  -0.031573651601694196,
+                  -0.012307544645224218
+                ],
+                "residual": 0.0018477164866417678
+              }
+            ],
+            "status": "descriptive_reference"
+          }
+        },
+        "observed": {
+          "bee_focal_plant_traits": {
+            "joint": {
+              "exchange": 0.602623313543258,
+              "gain": 0.026451394731949684,
+              "relative": 0.04389374612213858,
+              "same": 0.5761719188113084
+            },
+            "partner_genus": {
+              "exchange": 0.9965815570034714,
+              "gain": 0.0018866988385242145,
+              "relative": 0.0018931705340776666,
+              "same": 0.9946948581649472
+            },
+            "partner_patristic": {
+              "exchange": 218.8762855797513,
+              "gain": 7.74713589425707,
+              "relative": 0.03539504461955185,
+              "same": 211.12914968549424
+            },
+            "shape": {
+              "exchange": 0.7989973892866772,
+              "gain": 0.028325245560111845,
+              "relative": 0.0354509863735598,
+              "same": 0.7706721437265653
+            },
+            "symmetry": {
+              "exchange": 0.42840216940202164,
+              "gain": 0.05154228693417384,
+              "relative": 0.12031285230445571,
+              "same": 0.3768598824678478
+            },
+            "tube": {
+              "exchange": 0.21323894592155576,
+              "gain": 0.012614762322956302,
+              "relative": 0.05915787225658532,
+              "same": 0.20062418359859946
+            }
+          },
+          "plant_focal_bee_traits": {
+            "ITD": {
+              "exchange": 0.323264090907014,
+              "gain": 0.02314395755174986,
+              "relative": 0.07159458227114732,
+              "same": 0.30012013335526416
+            },
+            "hair_density": {
+              "exchange": 0.2871697735982631,
+              "gain": 0.00015215872198598435,
+              "relative": 0.0005298563288169986,
+              "same": 0.28701761487627714
+            },
+            "hair_length": {
+              "exchange": 0.31983683568176796,
+              "gain": 0.007430690401249662,
+              "relative": 0.02323275361766982,
+              "same": 0.3124061452805183
+            },
+            "joint": {
+              "exchange": 0.3469077703289277,
+              "gain": 0.008204344607387393,
+              "relative": 0.023649930353558453,
+              "same": 0.33870342572154033
+            },
+            "partner_genus": {
+              "exchange": 0.8647786807455161,
+              "gain": 0.01569241749893502,
+              "relative": 0.018146166005626733,
+              "same": 0.8490862632465811
+            },
+            "partner_patristic": {
+              "exchange": 189.1179326639933,
+              "gain": 4.2272180683058025,
+              "relative": 0.022352285733877604,
+              "same": 184.89071459568748
+            }
+          }
+        },
+        "paired_relative_gain_difference": [
+          0.023649930353558127,
+          0.04389374612213948,
+          -0.020243815768581357
+        ],
+        "panel": "two_tree_architecture_500_pooled",
+        "plant_axes": [
+          "tube",
+          "shape",
+          "symmetry"
+        ],
+        "plant_species": 389,
+        "provenance_rows": 8128,
+        "scale_km": 500,
+        "source_labels": 17,
+        "status": "descriptive_common_support",
+        "support": {
+          "common_geographic_pairs": 350,
+          "focal_genera_by_direction": [
+            126,
+            28
+          ],
+          "focal_species_by_direction": [
+            169,
+            118
+          ],
+          "geographic_blocks": 10,
+          "pairs_shared_reference_doi": 2,
+          "quartets_by_direction": [
+            11200,
+            14903
+          ],
+          "source_labels_in_common_pairs": 10,
+          "unique_geographic_cell_pairs": 350,
+          "weight_groups": 40
+        },
+        "tree_composition_adjustment": {
+          "groups": 40,
+          "held_group_MSE_gain": 0.44606058967002904,
+          "held_groups_completed": 40,
+          "note": "Intercept at weighted mean covariates, not a phylogenetically independent effect. Relative distances depend on axis encoding.",
+          "pairs": 350,
+          "predictor_means": [
+            0.013172618891372475,
+            -0.01623707930076806,
+            0.08378718942005055,
+            0.17235495400179854,
+            8.182291493972743
+          ],
+          "predictors": [
+            "relative_genus_gain_difference",
+            "relative_patristic_gain_difference",
+            "recorded_pool_species_jaccard_difference",
+            "recorded_pool_genus_jaccard_difference",
+            "log_geographic_distance"
+          ],
+          "standardized_coefficients": [
+            -0.02126843508240741,
+            -0.0021116119570947917,
+            0.11416048394925243,
+            -0.017031072734238907,
+            0.02371659242708249,
+            0.0008835424227092952
+          ],
+          "status": "descriptive_paired_model"
+        }
+      }
+    },
+    {
+      "marker": "FD_ARCHITECTURE_PANEL",
+      "data": {
+        "bee_species": 205,
+        "block_deletion": {
+          "deletions": 9,
+          "max": [
+            0.05984333430697735,
+            0.09343326187061331,
+            0.03319457383260151
+          ],
+          "min": [
+            0.03055668509760557,
+            0.026648760474375845,
+            -0.06287657677300773
+          ]
+        },
+        "complete_carrier_edges": 3100,
+        "eligible_graphs": 60,
+        "flow": {
+          "both_direction_pairs": 200,
+          "candidate_focal_pairs_side0": 11955,
+          "candidate_focal_pairs_side1": 8562,
+          "candidate_geographic_pairs": 466,
+          "eligible_geographic_pairs_side0": 302,
+          "eligible_geographic_pairs_side1": 340,
+          "sampled_focal_pairs_side0": 11955,
+          "sampled_focal_pairs_side1": 8562
+        },
+        "gate": false,
+        "grain": "source_cell",
+        "group_deletion": {
+          "deletions": 3,
+          "max": [
+            0.04305362098703391,
+            0.11392035573714682,
+            -0.01108281757071624
+          ],
+          "min": [
+            0.025592015634456414,
+            0.053938089927485985,
+            -0.0883283401026904
+          ]
+        },
+        "local_pool_genus_jaccard_weighted_mean": [
+          0.17344820189847224,
+          0.2550379437012728
+        ],
+        "local_pool_species_jaccard_weighted_mean": [
+          0.15484894833567098,
+          0.1963776920253656
+        ],
+        "minimum_exclusive_partners": 1,
+        "nulls": {
+          "genus": {
+            "draws": 199,
+            "mobility_gate": true,
+            "movable_partner_species": [
+              {
+                "species": 157,
+                "strata": 48
+              },
+              {
+                "species": 193,
+                "strata": 23
+              }
+            ],
+            "results": [
+              {
+                "centered_two_sided_tail": 0.59,
+                "endpoint": "plant_focal_bee_traits",
+                "expected": 0.035535467346155376,
+                "observed": 0.03859460574215208,
+                "range95": [
+                  0.025321908202567012,
+                  0.04668185305809804
+                ],
+                "residual": 0.0030591383959967036
+              },
+              {
+                "centered_two_sided_tail": 0.7,
+                "endpoint": "bee_focal_plant_traits",
+                "expected": 0.0856575055968578,
+                "observed": 0.08625251653667398,
+                "range95": [
+                  0.0833637257294427,
+                  0.08825869939165429
+                ],
+                "residual": 0.0005950109398161901
+              },
+              {
+                "centered_two_sided_tail": 0.65,
+                "endpoint": "paired_difference",
+                "expected": -0.05012203825070234,
+                "observed": -0.047657910794521904,
+                "range95": [
+                  -0.061570642681639476,
+                  -0.03896960794830956
+                ],
+                "residual": 0.002464127456180437
+              }
+            ],
+            "status": "descriptive_reference"
+          },
+          "genus_frequency": {
+            "draws": 199,
+            "mobility_gate": true,
+            "movable_partner_species": [
+              {
+                "species": 87,
+                "strata": 37
+              },
+              {
+                "species": 167,
+                "strata": 36
+              }
+            ],
+            "results": [
+              {
+                "centered_two_sided_tail": 0.75,
+                "endpoint": "plant_focal_bee_traits",
+                "expected": 0.04021864531596415,
+                "observed": 0.03859460574215208,
+                "range95": [
+                  0.030663241526521307,
+                  0.05083710101763314
+                ],
+                "residual": -0.001624039573812068
+              },
+              {
+                "centered_two_sided_tail": 0.49,
+                "endpoint": "bee_focal_plant_traits",
+                "expected": 0.08673756539646459,
+                "observed": 0.08625251653667398,
+                "range95": [
+                  0.08548770781771622,
+                  0.08791403066513422
+                ],
+                "residual": -0.00048504885979060164
+              },
+              {
+                "centered_two_sided_tail": 0.865,
+                "endpoint": "paired_difference",
+                "expected": -0.04651892008050044,
+                "observed": -0.047657910794521904,
+                "range95": [
+                  -0.056219382164709536,
+                  -0.035695450588502785
+                ],
+                "residual": -0.0011389907140214664
+              }
+            ],
+            "status": "descriptive_reference"
+          }
+        },
+        "observed": {
+          "bee_focal_plant_traits": {
+            "joint": {
+              "exchange": 0.6183420306739613,
+              "gain": 0.053333556226026424,
+              "relative": 0.08625251653667398,
+              "same": 0.5650084744479349
+            },
+            "partner_genus": {
+              "exchange": 0.9965618104532243,
+              "gain": 0.000935168569587197,
+              "relative": 0.0009383949492926018,
+              "same": 0.9956266418836371
+            },
+            "partner_patristic": {
+              "exchange": 213.02184091305787,
+              "gain": 6.295632870576412,
+              "relative": 0.02955393138840582,
+              "same": 206.72620804248146
+            },
+            "shape": {
+              "exchange": 0.8064822721104709,
+              "gain": 0.05306162324476371,
+              "relative": 0.06579391150893817,
+              "same": 0.7534206488657071
+            },
+            "symmetry": {
+              "exchange": 0.46748536220763764,
+              "gain": 0.10385778202705898,
+              "relative": 0.2221626395671607,
+              "same": 0.36362758018057867
+            },
+            "tube": {
+              "exchange": 0.2304518009451261,
+              "gain": 0.013293262242511372,
+              "relative": 0.05768348169983141,
+              "same": 0.21715853870261473
+            }
+          },
+          "plant_focal_bee_traits": {
+            "ITD": {
+              "exchange": 0.2605167226090111,
+              "gain": 0.01634001385778258,
+              "relative": 0.06272155466313774,
+              "same": 0.24417670875122852
+            },
+            "hair_density": {
+              "exchange": 0.22355309009776028,
+              "gain": 0.0019483007444441036,
+              "relative": 0.008715159086336527,
+              "same": 0.22160478935331618
+            },
+            "hair_length": {
+              "exchange": 0.23699590951005442,
+              "gain": 0.010262277679879361,
+              "relative": 0.04330149706420983,
+              "same": 0.22673363183017506
+            },
+            "joint": {
+              "exchange": 0.2685015047758794,
+              "gain": 0.01036270971799963,
+              "relative": 0.03859460574215208,
+              "same": 0.2581387950578798
+            },
+            "partner_genus": {
+              "exchange": 0.6387827517565103,
+              "gain": 0.025037574646731064,
+              "relative": 0.0391957587738293,
+              "same": 0.6137451771097793
+            },
+            "partner_patristic": {
+              "exchange": 152.01501398247788,
+              "gain": 5.470414868615194,
+              "relative": 0.03598601694202222,
+              "same": 146.5445991138627
+            }
+          }
+        },
+        "paired_relative_gain_difference": [
+          0.03859460574215169,
+          0.08625251653667428,
+          -0.047657910794522584
+        ],
+        "panel": "two_tree_architecture_500_source_cell",
+        "plant_axes": [
+          "tube",
+          "shape",
+          "symmetry"
+        ],
+        "plant_species": 389,
+        "provenance_rows": 8128,
+        "scale_km": 500,
+        "source_labels": 17,
+        "status": "descriptive_below_support_gate",
+        "support": {
+          "common_geographic_pairs": 200,
+          "focal_genera_by_direction": [
+            103,
+            24
+          ],
+          "focal_species_by_direction": [
+            128,
+            85
+          ],
+          "geographic_blocks": 9,
+          "pairs_shared_reference_doi": 2,
+          "quartets_by_direction": [
+            2948,
+            5078
+          ],
+          "source_labels_in_common_pairs": 3,
+          "unique_geographic_cell_pairs": 179,
+          "weight_groups": 3
+        },
+        "tree_composition_adjustment": {
+          "pairs": 200,
+          "status": "insufficient_matched_pairs_or_groups"
+        }
+      }
+    },
+    {
+      "marker": "FD_ARCHITECTURE_PANEL",
+      "data": {
+        "bee_species": 205,
+        "block_deletion": {
+          "deletions": 11,
+          "max": [
+            0.042753067589083336,
+            0.07410366584155494,
+            -0.0036852069888625508
+          ],
+          "min": [
+            0.005837494983880846,
+            0.0463811414456769,
+            -0.05728423494357086
+          ]
+        },
+        "complete_carrier_edges": 3100,
+        "eligible_graphs": 22,
+        "flow": {
+          "both_direction_pairs": 93,
+          "candidate_focal_pairs_side0": 22106,
+          "candidate_focal_pairs_side1": 3359,
+          "candidate_geographic_pairs": 168,
+          "eligible_geographic_pairs_side0": 128,
+          "eligible_geographic_pairs_side1": 126,
+          "sampled_focal_pairs_side0": 22106,
+          "sampled_focal_pairs_side1": 3359
+        },
+        "gate": true,
+        "grain": "pooled",
+        "group_deletion": {
+          "deletions": 41,
+          "max": [
+            0.03016030533693078,
+            0.06797836370974496,
+            -0.029161034334978637
+          ],
+          "min": [
+            0.018972924151172486,
+            0.05353146022275643,
+            -0.043893499389233634
+          ]
+        },
+        "local_pool_genus_jaccard_weighted_mean": [
+          0.15657865822450007,
+          0.3197618890985301
+        ],
+        "local_pool_species_jaccard_weighted_mean": [
+          0.10603654530537733,
+          0.16071410826800847
+        ],
+        "minimum_exclusive_partners": 1,
+        "nulls": {
+          "genus": {
+            "draws": 199,
+            "mobility_gate": true,
+            "movable_partner_species": [
+              {
+                "species": 164,
+                "strata": 50
+              },
+              {
+                "species": 195,
+                "strata": 23
+              }
+            ],
+            "results": [
+              {
+                "centered_two_sided_tail": 0.545,
+                "endpoint": "plant_focal_bee_traits",
+                "expected": 0.017563514542519167,
+                "observed": 0.024136462213871262,
+                "range95": [
+                  -0.00018304093771082515,
+                  0.03494590580327976
+                ],
+                "residual": 0.006572947671352095
+              },
+              {
+                "centered_two_sided_tail": 0.295,
+                "endpoint": "bee_focal_plant_traits",
+                "expected": 0.06268830445148735,
+                "observed": 0.06026958830899862,
+                "range95": [
+                  0.059041114554627655,
+                  0.0662566432864311
+                ],
+                "residual": -0.0024187161424887305
+              },
+              {
+                "centered_two_sided_tail": 0.355,
+                "endpoint": "paired_difference",
+                "expected": -0.04512478990896821,
+                "observed": -0.03613312609512735,
+                "range95": [
+                  -0.06305891089392472,
+                  -0.026116043967930297
+                ],
+                "residual": 0.00899166381384086
+              }
+            ],
+            "status": "descriptive_reference"
+          },
+          "genus_frequency": {
+            "draws": 199,
+            "mobility_gate": true,
+            "movable_partner_species": [
+              {
+                "species": 80,
+                "strata": 33
+              },
+              {
+                "species": 181,
+                "strata": 39
+              }
+            ],
+            "results": [
+              {
+                "centered_two_sided_tail": 0.94,
+                "endpoint": "plant_focal_bee_traits",
+                "expected": 0.024588491611165747,
+                "observed": 0.024136462213871262,
+                "range95": [
+                  0.010900449559812831,
+                  0.04131948113465298
+                ],
+                "residual": -0.00045202939729448513
+              },
+              {
+                "centered_two_sided_tail": 0.155,
+                "endpoint": "bee_focal_plant_traits",
+                "expected": 0.06294528729637439,
+                "observed": 0.06026958830899862,
+                "range95": [
+                  0.05955369767801015,
+                  0.0656862192155819
+                ],
+                "residual": -0.0026756989873757686
+              },
+              {
+                "centered_two_sided_tail": 0.76,
+                "endpoint": "paired_difference",
+                "expected": -0.03835679568520872,
+                "observed": -0.03613312609512735,
+                "range95": [
+                  -0.053874596229835946,
+                  -0.023129558627801552
+                ],
+                "residual": 0.0022236695900813702
+              }
+            ],
+            "status": "descriptive_reference"
+          }
+        },
+        "observed": {
+          "bee_focal_plant_traits": {
+            "joint": {
+              "exchange": 0.6106490950846382,
+              "gain": 0.036803569562013694,
+              "relative": 0.06026958830899862,
+              "same": 0.5738455255226245
+            },
+            "partner_genus": {
+              "exchange": 0.9979274493797456,
+              "gain": 0.0024217492298962418,
+              "relative": 0.00242677885191099,
+              "same": 0.9955057001498494
+            },
+            "partner_patristic": {
+              "exchange": 219.42581367583415,
+              "gain": 6.0847381215687335,
+              "relative": 0.02773027484613976,
+              "same": 213.34107555426542
+            },
+            "shape": {
+              "exchange": 0.8004231870806067,
+              "gain": 0.037963511029268315,
+              "relative": 0.04742929945312191,
+              "same": 0.7624596760513384
+            },
+            "symmetry": {
+              "exchange": 0.45983387176416596,
+              "gain": 0.07698163446385009,
+              "relative": 0.1674118397770652,
+              "same": 0.38285223730031587
+            },
+            "tube": {
+              "exchange": 0.21510996935748275,
+              "gain": 0.012771122767202936,
+              "relative": 0.0593702040186669,
+              "same": 0.20233884659027981
+            }
+          },
+          "plant_focal_bee_traits": {
+            "ITD": {
+              "exchange": 0.33087034354010925,
+              "gain": 0.015041163342984276,
+              "relative": 0.04545938805531217,
+              "same": 0.31582918019712497
+            },
+            "hair_density": {
+              "exchange": 0.2616198228467314,
+              "gain": 0.002577249295400985,
+              "relative": 0.009851123922329284,
+              "same": 0.2590425735513304
+            },
+            "hair_length": {
+              "exchange": 0.3481300102162192,
+              "gain": 0.0011527111875769824,
+              "relative": 0.003311151448451824,
+              "same": 0.3469772990286422
+            },
+            "joint": {
+              "exchange": 0.3536033425031513,
+              "gain": 0.008534733715025888,
+              "relative": 0.024136462213871262,
+              "same": 0.3450686087881254
+            },
+            "partner_genus": {
+              "exchange": 0.9211603836634116,
+              "gain": 0.013366283425581105,
+              "relative": 0.014510267335232137,
+              "same": 0.9077941002378305
+            },
+            "partner_patristic": {
+              "exchange": 198.11745866179848,
+              "gain": 2.4862243859500666,
+              "relative": 0.012549244285402631,
+              "same": 195.6312342758484
+            }
+          }
+        },
+        "paired_relative_gain_difference": [
+          0.024136462213871425,
+          0.06026958830899862,
+          -0.03613312609512719
+        ],
+        "panel": "two_tree_architecture_1000_pooled",
+        "plant_axes": [
+          "tube",
+          "shape",
+          "symmetry"
+        ],
+        "plant_species": 389,
+        "provenance_rows": 8128,
+        "scale_km": 1000,
+        "source_labels": 17,
+        "status": "descriptive_common_support",
+        "support": {
+          "common_geographic_pairs": 93,
+          "focal_genera_by_direction": [
+            101,
+            22
+          ],
+          "focal_species_by_direction": [
+            130,
+            75
+          ],
+          "geographic_blocks": 11,
+          "pairs_shared_reference_doi": 0,
+          "quartets_by_direction": [
+            3714,
+            2345
+          ],
+          "source_labels_in_common_pairs": 10,
+          "unique_geographic_cell_pairs": 93,
+          "weight_groups": 41
+        },
+        "tree_composition_adjustment": {
+          "groups": 41,
+          "held_group_MSE_gain": 0.3501268782708383,
+          "held_groups_completed": 41,
+          "note": "Intercept at weighted mean covariates, not a phylogenetically independent effect. Relative distances depend on axis encoding.",
+          "pairs": 93,
+          "predictor_means": [
+            0.012172430127141963,
+            -0.015120891952088867,
+            0.05467756296263115,
+            0.16318323087402997,
+            8.50195880476562
+          ],
+          "predictors": [
+            "relative_genus_gain_difference",
+            "relative_patristic_gain_difference",
+            "recorded_pool_species_jaccard_difference",
+            "recorded_pool_genus_jaccard_difference",
+            "log_geographic_distance"
+          ],
+          "standardized_coefficients": [
+            -0.031079354501558673,
+            -0.02709533053357717,
+            0.12299989181117696,
+            -0.02978378673914912,
+            0.02210620723036467,
+            -0.008992253028684694
+          ],
+          "status": "descriptive_paired_model"
+        }
+      }
+    },
+    {
+      "marker": "FD_ARCHITECTURE_PANEL",
+      "data": {
+        "bee_species": 205,
+        "block_deletion": {
+          "deletions": 9,
+          "max": [
+            0.1957693426508307,
+            0.11455067901048022,
+            0.08121866364035049
+          ],
+          "min": [
+            0.041926295218530855,
+            0.04650860733626902,
+            -0.03140343763254636
+          ]
+        },
+        "complete_carrier_edges": 3100,
+        "eligible_graphs": 36,
+        "flow": {
+          "both_direction_pairs": 47,
+          "candidate_focal_pairs_side0": 7111,
+          "candidate_focal_pairs_side1": 1361,
+          "candidate_geographic_pairs": 133,
+          "eligible_geographic_pairs_side0": 88,
+          "eligible_geographic_pairs_side1": 85,
+          "sampled_focal_pairs_side0": 7111,
+          "sampled_focal_pairs_side1": 1361
+        },
+        "gate": false,
+        "grain": "source_cell",
+        "group_deletion": {
+          "deletions": 2,
+          "max": [
+            0.14476577586647352,
+            0.10273011065276647,
+            0.10868633702514542
+          ],
+          "min": [
+            0.04316265467775983,
+            0.036079438841328096,
+            -0.059567455975006636
+          ]
+        },
+        "local_pool_genus_jaccard_weighted_mean": [
+          0.1517932500924444,
+          0.3589183813439201
+        ],
+        "local_pool_species_jaccard_weighted_mean": [
+          0.11234776080709355,
+          0.17774253095586887
+        ],
+        "minimum_exclusive_partners": 1,
+        "nulls": {
+          "genus": {
+            "draws": 199,
+            "mobility_gate": true,
+            "movable_partner_species": [
+              {
+                "species": 162,
+                "strata": 49
+              },
+              {
+                "species": 193,
+                "strata": 23
+              }
+            ],
+            "results": [
+              {
+                "centered_two_sided_tail": 0.495,
+                "endpoint": "plant_focal_bee_traits",
+                "expected": 0.08054184140216898,
+                "observed": 0.1018778336819616,
+                "range95": [
+                  0.02709152727216328,
+                  0.12909953285974285
+                ],
+                "residual": 0.021335992279792618
+              },
+              {
+                "centered_two_sided_tail": 0.97,
+                "endpoint": "bee_focal_plant_traits",
+                "expected": 0.07137706794689609,
+                "observed": 0.07128203188902235,
+                "range95": [
+                  0.0678370745403984,
+                  0.0752534048127754
+                ],
+                "residual": -0.00009503605787374025
+              },
+              {
+                "centered_two_sided_tail": 0.49,
+                "endpoint": "paired_difference",
+                "expected": 0.00916477345527288,
+                "observed": 0.030595801792939248,
+                "range95": [
+                  -0.04551047406133413,
+                  0.054804247150947845
+                ],
+                "residual": 0.02143102833766637
+              }
+            ],
+            "status": "descriptive_reference"
+          },
+          "genus_frequency": {
+            "draws": 199,
+            "mobility_gate": true,
+            "movable_partner_species": [
+              {
+                "species": 84,
+                "strata": 34
+              },
+              {
+                "species": 180,
+                "strata": 39
+              }
+            ],
+            "results": [
+              {
+                "centered_two_sided_tail": 0.62,
+                "endpoint": "plant_focal_bee_traits",
+                "expected": 0.08463173212933285,
+                "observed": 0.1018778336819616,
+                "range95": [
+                  0.03638555863042111,
+                  0.12433139262898169
+                ],
+                "residual": 0.017246101552628748
+              },
+              {
+                "centered_two_sided_tail": 0.64,
+                "endpoint": "bee_focal_plant_traits",
+                "expected": 0.07235242595439935,
+                "observed": 0.07128203188902235,
+                "range95": [
+                  0.06917857073016476,
+                  0.07659455021472504
+                ],
+                "residual": -0.0010703940653769978
+              },
+              {
+                "centered_two_sided_tail": 0.59,
+                "endpoint": "paired_difference",
+                "expected": 0.012279306174933512,
+                "observed": 0.030595801792939248,
+                "range95": [
+                  -0.03398952751239623,
+                  0.05283899530459638
+                ],
+                "residual": 0.018316495618005735
+              }
+            ],
+            "status": "descriptive_reference"
+          }
+        },
+        "observed": {
+          "bee_focal_plant_traits": {
+            "joint": {
+              "exchange": 0.6094744889368726,
+              "gain": 0.04344457995594375,
+              "relative": 0.07128203188902235,
+              "same": 0.5660299089809289
+            },
+            "partner_genus": {
+              "exchange": 0.9975075341667439,
+              "gain": -0.0002932510782919229,
+              "relative": -0.0002939838229260962,
+              "same": 0.9978007852450358
+            },
+            "partner_patristic": {
+              "exchange": 216.39517570637153,
+              "gain": 7.305919646453077,
+              "relative": 0.033761934029280495,
+              "same": 209.08925605991845
+            },
+            "shape": {
+              "exchange": 0.7950511161117877,
+              "gain": 0.04497673247440381,
+              "relative": 0.05657086892018134,
+              "same": 0.7500743836373839
+            },
+            "symmetry": {
+              "exchange": 0.46245112671248956,
+              "gain": 0.08357074420958044,
+              "relative": 0.18071259725038402,
+              "same": 0.3788803825029091
+            },
+            "tube": {
+              "exchange": 0.215338241141872,
+              "gain": 0.014283872800010672,
+              "relative": 0.06633226278931098,
+              "same": 0.20105436834186133
+            }
+          },
+          "plant_focal_bee_traits": {
+            "ITD": {
+              "exchange": 0.37310156263499655,
+              "gain": 0.06647106498042804,
+              "relative": 0.17815809859112372,
+              "same": 0.3066304976545685
+            },
+            "hair_density": {
+              "exchange": 0.2750874220588221,
+              "gain": 0.0035701753168315697,
+              "relative": 0.012978329907312729,
+              "same": 0.2715172467419905
+            },
+            "hair_length": {
+              "exchange": 0.3673157389425515,
+              "gain": 0.03963378674841889,
+              "relative": 0.10790113939173634,
+              "same": 0.3276819521941326
+            },
+            "joint": {
+              "exchange": 0.3722258195253203,
+              "gain": 0.037921560133732435,
+              "relative": 0.1018778336819616,
+              "same": 0.33430425939158787
+            },
+            "partner_genus": {
+              "exchange": 0.8886999689833913,
+              "gain": 0.08127599422386278,
+              "relative": 0.09145493086585416,
+              "same": 0.8074239747595285
+            },
+            "partner_patristic": {
+              "exchange": 197.25851621355963,
+              "gain": 12.82387232787434,
+              "relative": 0.06501048762827925,
+              "same": 184.4346438856853
+            }
+          }
+        },
+        "paired_relative_gain_difference": [
+          0.10187783368196232,
+          0.07128203188902249,
+          0.03059580179293983
+        ],
+        "panel": "two_tree_architecture_1000_source_cell",
+        "plant_axes": [
+          "tube",
+          "shape",
+          "symmetry"
+        ],
+        "plant_species": 389,
+        "provenance_rows": 8128,
+        "scale_km": 1000,
+        "source_labels": 17,
+        "status": "descriptive_below_support_gate",
+        "support": {
+          "common_geographic_pairs": 47,
+          "focal_genera_by_direction": [
+            70,
+            19
+          ],
+          "focal_species_by_direction": [
+            84,
+            55
+          ],
+          "geographic_blocks": 9,
+          "pairs_shared_reference_doi": 0,
+          "quartets_by_direction": [
+            1297,
+            841
+          ],
+          "source_labels_in_common_pairs": 2,
+          "unique_geographic_cell_pairs": 41,
+          "weight_groups": 2
+        },
+        "tree_composition_adjustment": {
+          "pairs": 47,
+          "status": "insufficient_matched_pairs_or_groups"
+        }
+      }
+    },
+    {
+      "marker": "FD_ARCHITECTURE_COMPLETE",
+      "data": {
+        "panels": 16
+      }
+    }
+  ]
+}
