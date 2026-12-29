@@ -1,7 +1,7 @@
 {
   "date": "2026-12-09",
   "base_commit": "957576fd99bafd7f293abbe3748e4f3afe49e431",
-  "scope": "First targeted scientific crosswalk, not full scientific admission, not original-artifact reanalysis; all imported variants inventoried; title triage is not evidence review",
+  "scope": "Targeted scientific crosswalk in two passes, not full scientific admission, not original-artifact reanalysis; all imported variants inventoried; filename triage is not evidence review; source versions and overlapped datasets are not independent replication.",
   "ledger": [
     {
       "id": "VIS01",
@@ -653,28 +653,398 @@
       "reported_original_runs": [],
       "fd_disposition": "plant-side context; distinct from FD function",
       "verification_level": "reviewed archived source report; not rerun or independently re-extracted numerical artifacts in this audit"
+    },
+    {
+      "id": "GUILD01",
+      "family": "guild_morphology",
+      "status": "source_specific_association",
+      "stage": "Stage125",
+      "endpoint": "Within-network rank of documented maximum corolla tube length by visitor guild",
+      "support": "EuPPollNet/NHM; 300 plants, 8,161 joined plant-network-year rows; Bombus vs other bees 275 networks/27 literal source groups; bees vs Diptera 286/32",
+      "result": "Bombus minus other bees +0.141181 rank units (26/27 positive; descriptive group-resample [.09909,.18526]); incidence +.122497; same-genus +.328679 in 22 groups. Bees minus Diptera +.159041 but same-genus -.062716; Lepidoptera minus bees +.007896 and Coleoptera minus bees -.147226 uncertain.",
+      "limit": "Recorded visits, not standardized abundance or selection; different cohorts in genus sensitivity; shared EuPPollNet, literal source groups not publications. Established morphology/guild specificity, not cue preference.",
+      "source_reports": [
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE125_GLOBAL_RECEIVER_PORTFOLIOS_20261129.md",
+          "git_blob": "7646a24fc81e45ce91664090b55c3240ecf7553c"
+        },
+        {
+          "path": "imports/adaptive_gain_empirical/variants/db6fca077ecc4710a4a26d1cf61c1ada05b9ac29/docs/FLORAL_STAGE125_GLOBAL_RECEIVER_PORTFOLIOS_20261129.md",
+          "git_blob": "db6fca077ecc4710a4a26d1cf61c1ada05b9ac29"
+        }
+      ],
+      "reported_original_runs": [
+        46275499245
+      ],
+      "fd_disposition": "Contextual morphology–guild association; variant is earlier version, not a replicate.",
+      "verification_level": "reviewed archived source report; not rerun or independently re-extracted numerical artifacts in this audit"
+    },
+    {
+      "id": "GUILD02",
+      "family": "guild_morphology",
+      "status": "sensitivity_failure",
+      "stage": "Stage126–127",
+      "endpoint": "Cross-network portability of the Bombus–other bee tube-bin histogram contrast",
+      "support": "500 km species-disjoint 216 pairs/39 literal source pairs/14 sources; genus-disjoint 86/20/12",
+      "result": "Species-disjoint dot-product contrast +.0256961, source deletion [.0126134,.0321843]; genus-disjoint +.0288089 [.0156818,.0370467]. Arbitrary species-label null upper tail .0005 in both; genus-conditioned centered two-sided tails .242/.700, genus×occurrence-frequency .7085/.696. 1000km species-disjoint +.0118746 (13 pairs of sources); genus-disjoint +.0412818 (3).",
+      "limit": "Half dot product of guild differences, not absolute portfolio similarity. Genus-frequency null has only 31/24 movable species in the two 500km cohorts. No lineage-independent portability identified, no joint hue/tube carriers under gates.",
+      "source_reports": [
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE126_CROSS_NETWORK_TURNOVER_20261130.md",
+          "git_blob": "36387398534d838fbdf09444b61d2ff549981d14"
+        },
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE127_GUILD_LINEAGE_NULL_20261130.md",
+          "git_blob": "0aeb815657d33e08665f4329b52247343c00fa1b"
+        }
+      ],
+      "reported_original_runs": [
+        46280745736
+      ],
+      "fd_disposition": "Retain association and falsification jointly; no independent confirmation of FD morphology result.",
+      "verification_level": "reviewed archived source report; not rerun or independently re-extracted numerical artifacts in this audit"
+    },
+    {
+      "id": "PORT01",
+      "family": "receiver_portfolios",
+      "status": "support_failure",
+      "stage": "Stage125; Stage128 final receipt",
+      "endpoint": "Same receiver across distant cells with disjoint plant species, joint trait-state profiles",
+      "support": "Original GloBI 981,982 rows; 70,966 native matches, 45,518 provenance-deduplicated checkpoint rows, 26,246 direct; 5350 native/accepted trait-state rows; fixed >=20 bees/5 genera/5 cell pairs",
+      "result": "All eight panels fail: author direct 500/1000km 13/4 and 12/5 bee species/genera; broad 18/4 and 16/6; NHM direct 1/1 both scales, broad 3/3 and 5/3.",
+      "limit": "Source acquisition and serialization failures repaired; terminal reason is biological comparison support, not an estimated zero effect. Direct records not surveys; family-conditioned documented cue profile not true availability.",
+      "source_reports": [
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE125_GLOBAL_RECEIVER_PORTFOLIOS_20261129.md",
+          "git_blob": "7646a24fc81e45ce91664090b55c3240ecf7553c"
+        },
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE128_LOCAL_REPERTOIRE_FD_BRIDGE_20261202.md",
+          "git_blob": "cf14aba271a3974d588898a1e65b7246597a4fd4"
+        }
+      ],
+      "reported_original_runs": [
+        46836382880,
+        46837773168
+      ],
+      "fd_disposition": "Archive terminal support failure; no relaxed thresholds or portfolio conservation claim.",
+      "verification_level": "reviewed archived source report; not rerun or independently re-extracted numerical artifacts in this audit"
+    },
+    {
+      "id": "PORT02",
+      "family": "receiver_portfolios",
+      "status": "unsupported",
+      "stage": "Stage128–129",
+      "endpoint": "Within-source-cell dispersion of a bee's documented partner traits vs fixed binary margins",
+      "support": "Joint author 65/44 cells and 7 labels; joint NHM 22/19 cells and 6 labels (500/1000km)",
+      "result": "Author relative distance reductions .0362224/.0394839; NHM .0162281/.0173672. Genus-conditioned centered tails .953/.735/.204/.260; every panel fails >=10 source labels. Author 500km genus null mean gain .0180298 vs observed .0181234.",
+      "limit": "Selected opportunistic source-cell graphs, traits not local measured perception; chain mixing not certified; source exclusions do not certify independence. FD PR102 reciprocal result on 555 common pairs likewise does not identify lineage-independent asymmetry (four-bin centered tail .565); do not double count.",
+      "source_reports": [
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE128_LOCAL_REPERTOIRE_FD_BRIDGE_20261202.md",
+          "git_blob": "cf14aba271a3974d588898a1e65b7246597a4fd4"
+        },
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE129_SINGLE_CUE_GLOBAL_TURNOVER_20261202.md",
+          "git_blob": "8b4a37716ab07f5028cd13cfc236eedcdcc708f1"
+        }
+      ],
+      "reported_original_runs": [
+        46837773168,
+        46841148622,
+        46837998435
+      ],
+      "fd_disposition": "Link as plant-partner counterpart to FD visitor dispersion; not a new independent replication.",
+      "verification_level": "reviewed archived source report; not rerun or independently re-extracted numerical artifacts in this audit"
+    },
+    {
+      "id": "PORT03",
+      "family": "receiver_portfolios",
+      "status": "unsupported",
+      "stage": "Stage129 final reported in Stage130",
+      "endpoint": "Cross-geographic same-receiver single-trait portfolio alignment",
+      "support": "Expanded 126,659 provenance-deduplicated rows; 500km hue/tube/shape/symmetry n=12/35/38/38 receivers",
+      "result": "Equal-bee-genus gains -.00188155/+.02766058/-.00044488/+.00052854; tube 1000km n=40 +.02764878, within-genus two-sided tails .309/.203 at 500/1000km. All source-disjoint panels fail >=10 source labels; shape/symmetry null mobility insufficient.",
+      "limit": "Different carrier cohorts; single-trait state labels not joint profiles. Descriptive same-receiver alignment not selection; insufficient independent source coverage, no established lineage-independent conservation.",
+      "source_reports": [
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE129_SINGLE_CUE_GLOBAL_TURNOVER_20261202.md",
+          "git_blob": "8b4a37716ab07f5028cd13cfc236eedcdcc708f1"
+        },
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE130_REPERTOIRE_LOSS_20261202.md",
+          "git_blob": "0a296f7e7c9ea8bde7e59fcc447bd2ff5b1f7ab6"
+        }
+      ],
+      "reported_original_runs": [
+        46843847985
+      ],
+      "fd_disposition": "Record negative generalization; keep tube positive raw contrast with null and support limits.",
+      "verification_level": "reviewed archived source report; not rerun or independently re-extracted numerical artifacts in this audit"
+    },
+    {
+      "id": "PORT04",
+      "family": "receiver_portfolios",
+      "status": "unsupported",
+      "stage": "Stage130–131",
+      "endpoint": "Expected retained documented states vs retained fraction under virtual 50% independent plant loss",
+      "support": "4 joint + 8 single-trait source-cell panels, all fail >=10 source labels; degree>=3 rosters",
+      "result": "All four joint panels: initial and surviving absolute richness lower, fraction higher (+.002607,+.002210,+.015792,+.004736), same-initial-breadth deltas all negative (-.000587,-.000282,-.000345,-.000572). All eight expanded single-trait panels have fewer retained classes; seven have higher fraction; same-breadth hue small positive, tube/shape/symmetry nonpositive. Symmetry matched -.001550/-.001408.",
+      "limit": "Conditional on nonempty virtual roster; no partner probability fixed by degree; constructed deletions, not observed loss, real resource availability, pollination or functional equivalence. Matched breadth subset differs.",
+      "source_reports": [
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE130_REPERTOIRE_LOSS_20261202.md",
+          "git_blob": "0a296f7e7c9ea8bde7e59fcc447bd2ff5b1f7ab6"
+        },
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE131_REGIONAL_FLORAL_CONVERSION_20261202.md",
+          "git_blob": "9d48ed654856ca25fed749da94cce0e097fefeae"
+        }
+      ],
+      "reported_original_runs": [
+        46845304158
+      ],
+      "fd_disposition": "Distinguish absolute from proportional buffering in FD; archive empirical-table-based descriptive result without importing theoretical proof.",
+      "verification_level": "reviewed archived source report; not rerun or independently re-extracted numerical artifacts in this audit"
+    },
+    {
+      "id": "PORT05",
+      "family": "receiver_portfolios",
+      "status": "support_limit",
+      "stage": "Stage131",
+      "endpoint": "Rarefied documented state richness among recorded partners vs local recorded plant pool",
+      "support": "Direct source-cell graphs, >=20 plants, >=5 bees each with >=5 partners; 500km hue/tube/shape/symmetry 18/35/36/37 cells and 4/6/5/5 labels",
+      "result": "At m=5, mean bee/pool richness ratios .90930,.94814,.98282,.95423; exclusion of Lanuza and iNaturalist .8546,.9186,1.0062,.9505. At 500km ratio of recorded binary-edge information I(B;class)/I(B;species) .30234,.28051,.29068,.08207.",
+      "limit": "Trait categories and cohorts differ, category ceilings matter, source dependence, all eight panels fail source gate. Ratios depend on encoding, not sensory discrimination, information acquisition or resource selection.",
+      "source_reports": [
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE131_REGIONAL_FLORAL_CONVERSION_20261202.md",
+          "git_blob": "9d48ed654856ca25fed749da94cce0e097fefeae"
+        }
+      ],
+      "reported_original_runs": [
+        46843847985
+      ],
+      "fd_disposition": "Descriptive roster resolution context; do not infer geographic signal or effect ranking across traits.",
+      "verification_level": "reviewed archived source report; not rerun or independently re-extracted numerical artifacts in this audit"
+    },
+    {
+      "id": "PAL01",
+      "family": "native_palette",
+      "status": "descriptive_association",
+      "stage": "Stage131 final in Stage132",
+      "endpoint": "Rarefied lexical hue richness of native documented vs directly recorded plants, same TDWG regions",
+      "support": "27 hue regions; m=20; 26/27 total gaps negative; only 3 regions after EuPP/iNat exclusion",
+      "result": "Native R20 5.92798172; recorded 4.95183733; genus-count matched 5.04715179; total -.97614440 = composition -.88082993 + within-genus -.09531447 (90.2% arithmetic composition share). Tube 48 regions +.01167229, shape 53 +.03234603, symmetry 53 +.00624198.",
+      "limit": "Documented source subsets not complete/coflowering flora; repeated taxa/regions; hue source-exclusion support weak; other traits different class counts and cohorts. No causal filtering or geographic effect; all recorded-to-native geography gates fail.",
+      "source_reports": [
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE131_REGIONAL_FLORAL_CONVERSION_20261202.md",
+          "git_blob": "9d48ed654856ca25fed749da94cce0e097fefeae"
+        },
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE132_EXTERNAL_HOST_POOL_20261202.md",
+          "git_blob": "89913f9b921e3797ed20e6c1c28f8003636af913"
+        }
+      ],
+      "reported_original_runs": [
+        46852787380
+      ],
+      "fd_disposition": "Plant-side external-only contextual composition; ownership/dependency and overlap review before admission.",
+      "verification_level": "reviewed archived source report; not rerun or independently re-extracted numerical artifacts in this audit"
+    },
+    {
+      "id": "PAL02",
+      "family": "native_palette",
+      "status": "sensitivity_failure",
+      "stage": "Stage132–133",
+      "endpoint": "External-record candidate palette vs native richness, and green/brown sensitivity",
+      "support": "195 TDWG regions for external candidates; 194 common mask regions; 25 common actual-recorded regions",
+      "result": "External candidates R20 5.953367→4.975925, gap -.977442 (191/195 negative). On 194 matched regions no green/brown: gap -.986756→-.386195. On 25 matched actual-recorded regions -.995103→-.067272. 19 common recorded regions decomposed total -.993380 = external candidate -1.018614 + local genus .138024 + within genus -.040429 + local-only -.072362; source-label-disjoint hue support zero.",
+      "limit": "External record elsewhere not local availability or independence. Green/brown lexical classes not pollination mode; Stage89 separate GIFT compilation m5 262 regions animal 2.829855 vs wind 3.043553, contrasting with any assumption of fewer wind-mode hue categories; different source, not pooled.",
+      "source_reports": [
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE132_EXTERNAL_HOST_POOL_20261202.md",
+          "git_blob": "89913f9b921e3797ed20e6c1c28f8003636af913"
+        },
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE133_PALETTE_RANGE_LINEAGE_20261202.md",
+          "git_blob": "30c95e9edd0ddabbf3ea06a49f2671757c1f7504"
+        }
+      ],
+      "reported_original_runs": [
+        46855305778
+      ],
+      "fd_disposition": "Contextual native composition and recording opportunity, not evidence of receiver sensory simplification.",
+      "verification_level": "reviewed archived source report; not rerun or independently re-extracted numerical artifacts in this audit"
+    },
+    {
+      "id": "PAL03",
+      "family": "native_palette",
+      "status": "descriptive_association",
+      "stage": "Stage133 final in Stage134",
+      "endpoint": "Accounting of external-record hue gap by native family, genus and region-incidence strata",
+      "support": "195 external candidate regions; exact m=20 standardization; median 4 candidate species movable in genus-range strata",
+      "result": "R20 native 5.953367→family 5.480725→genus 5.101286→genus×range 5.042616→external 4.975925. Components -.472643,-.379439,-.058669,-.066691 (~93.2% accounting). Excluding green/brown 194 regions gap -.386195 residual -.026585; both hue and graminoid masks 192 gap -.373856 residual -.028091; source+both masks 95 gap -.570315 residual -.028704.",
+      "limit": "Arithmetic stratification not causal mediation or phylogeny; range-region incidence not area or local flowering; low null mobility; no independent regional inference. External-only reported source identity, no own island flora, admission not audited.",
+      "source_reports": [
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE133_PALETTE_RANGE_LINEAGE_20261202.md",
+          "git_blob": "30c95e9edd0ddabbf3ea06a49f2671757c1f7504"
+        },
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE134_HOST_TRANSFER_20261202.md",
+          "git_blob": "2e5f1109afb5b6c61d303567f411b0dec8e8ec60"
+        }
+      ],
+      "reported_original_runs": [
+        46867020529
+      ],
+      "fd_disposition": "Plant-side contextual decomposition; do not turn residual into a selection coefficient.",
+      "verification_level": "reviewed archived source report; not rerun or independently re-extracted numerical artifacts in this audit"
+    },
+    {
+      "id": "PORT06",
+      "family": "receiver_portfolios",
+      "status": "unsupported",
+      "stage": "Stage134–135",
+      "endpoint": "Incremental floral traits in held-source-and-region fixed-degree link orientation prediction",
+      "support": "Four trait panels; training excludes test region, literal source label and all focal graph plant species; eleven panels replayed; every source gate fails",
+      "result": "Reported raw log-loss improvements hue -.0610648, tube -.0338520, shape -.0297151, symmetry +.0011529. Post-result fixed .55 confidence skill increment -.005977,-.002810,-.000525,-.000076 respectively. Same-genus tube conditional subset +.020674 on 7 graphs/4 labels/41 bees/131 swaps.",
+      "limit": "Orientation relative to crossed unrecorded links, not real absences; .55 diagnostic posthoc, different subset and support; no fitted preference nor prospective calibration.",
+      "source_reports": [
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE134_HOST_TRANSFER_20261202.md",
+          "git_blob": "2e5f1109afb5b6c61d303567f411b0dec8e8ec60"
+        },
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE135_RECEIVER_TRANSFER_20261202.md",
+          "git_blob": "998d21d59812d8d1a589f33d18e39ce2365f03d9"
+        }
+      ],
+      "reported_original_runs": [
+        46867902635
+      ],
+      "fd_disposition": "Retain predictive failure, not infer sensory or trait-based preference from selected subset.",
+      "verification_level": "reviewed archived source report; not rerun or independently re-extracted numerical artifacts in this audit"
+    },
+    {
+      "id": "PORT07",
+      "family": "receiver_portfolios",
+      "status": "unsupported",
+      "stage": "Stage135",
+      "endpoint": "Species-specific recorded-host transfer vs pooled congeneric donor",
+      "support": "Hue/tube/shape/symmetry graphs 7/24/38/38, literal labels 4/6/6/6; identical matched swaps per trait",
+      "result": "Species minus congeneric capped skill -.020539,+.009970,+.000860,+.001358; same-plant-genus tube only 3 graphs/3 labels/22 bees/37 swaps, accuracy .4101 vs .4182.",
+      "limit": "Donor training rosters may be larger; all panels below fixed source support; no reliable species-specific transfer established or independence from FD shared source.",
+      "source_reports": [
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE135_RECEIVER_TRANSFER_20261202.md",
+          "git_blob": "998d21d59812d8d1a589f33d18e39ce2365f03d9"
+        }
+      ],
+      "reported_original_runs": [
+        46867902635
+      ],
+      "fd_disposition": "Distinct empirical scoring diagnostic; preserve relatedness/transfer limitation.",
+      "verification_level": "reviewed archived source report; not rerun or independently re-extracted numerical artifacts in this audit"
+    },
+    {
+      "id": "CUE02",
+      "family": "cue_coverage",
+      "status": "support_limit",
+      "stage": "Stage164–165",
+      "endpoint": "Joint hue/tube coverage vs separate trait coverage in recorded bee species repertoires",
+      "support": "1,414 nonholdout regional links, 80 regions, 30 eligible pooled regions/5 blocks; no-iNat 5/4",
+      "result": "Virtual uniform m=5 bee subset: joint .785996, within-one-bee split .026690, between-bee-only split .030783, missing .156531. Equal-state joint .692937. m1 genus×degree joint residual .000246914; only 12 movable plant incidences; no-iNat zero movable. All four geography panels fail.",
+      "limit": "Constructed uniform subsets, not real receivers encountering flowers, pollination, measured access or loss; lexical hue/tube categories, no causal linkage; near-zero residual not evidence of absence under degenerate null.",
+      "source_reports": [
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE164_RECEIVER_REPERTOIRE_20261205.md",
+          "git_blob": "a0b1b8bd8b54cf1b5e8529893d9ccf968b5b2370"
+        },
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE165_ORIGINAL_MULTITRAIT_INTAKE_20261205.md",
+          "git_blob": "ea17c7bc8fe2ca433cee1e33078aec5055c054d6"
+        }
+      ],
+      "reported_original_runs": [
+        47472535436
+      ],
+      "fd_disposition": "Link empirical roster support and coverage ceiling; retain theory derivations AG.",
+      "verification_level": "reviewed archived source report; not rerun or independently re-extracted numerical artifacts in this audit"
+    },
+    {
+      "id": "CUE03",
+      "family": "cue_coverage",
+      "status": "support_failure",
+      "stage": "Stage165",
+      "endpoint": "Exact overlap of measured VOC presence records with hue/tube documentation in direct regional links",
+      "support": "280 VOC-positive original literal species; 7 VOC+hue+tube literal trait carriers; 37 prior holdout regions excluded",
+      "result": "Direct VOC 40 plants/60 regions/579 links; VOC+hue 8/8/33; VOC+tube 11/28/206; triple 1/1/1. Excluding iNaturalist triple 0/0/0.",
+      "limit": "Measurements differ by year/population, lexical hue not receptor contrast; absent VOC record not scentless; no joint sensory trait association identifiable.",
+      "source_reports": [
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE165_ORIGINAL_MULTITRAIT_INTAKE_20261205.md",
+          "git_blob": "ea17c7bc8fe2ca433cee1e33078aec5055c054d6"
+        }
+      ],
+      "reported_original_runs": [
+        47472535436
+      ],
+      "fd_disposition": "Distinct direct-link support audit extends CUE01; no effect estimate.",
+      "verification_level": "reviewed archived source report; not rerun or independently re-extracted numerical artifacts in this audit"
+    },
+    {
+      "id": "CUE04",
+      "family": "cue_coverage",
+      "status": "source_audit_only",
+      "stage": "Stage165–166",
+      "endpoint": "Original hummingbird multitraits intake and schema ceiling; Mexico/Erica availability",
+      "support": "Verified birds Zenodo version 16760450: 103 actual network matrices, 1,928 plant row incidences, 747 receiver column incidences, 182 normalized literal receiver headers, 1,031 trait rows",
+      "result": "70 matrices meet raw size >=5 plants/5 birds; 92 >=5/2, pre-trait/positive-link eligibility. Nonmissing length 852, nectar 592, colour 987, code 986; joint completeness unknown. Mexico source lacks full pair matrix/original trait measures; Erica title check failed before file acquisition. New joint-state analysis specified, no original empirical outcome in this report.",
+      "limit": "Published 1030 plants/181 birds and shared Dalsgaard sources distinct from schema census; not independent networks or bee trait measures; no actual link count from schema; future fixed virtual subset not evidence yet.",
+      "source_reports": [
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE165_ORIGINAL_MULTITRAIT_INTAKE_20261205.md",
+          "git_blob": "ea17c7bc8fe2ca433cee1e33078aec5055c054d6"
+        },
+        {
+          "path": "imports/adaptive_gain_empirical/snapshot/docs/FLORAL_STAGE166_HUMMINGBIRD_REPERTOIRE_20261205.md",
+          "git_blob": "c9679886e3eeab92b3f537e9fb99ad9597865e19"
+        }
+      ],
+      "reported_original_runs": [
+        47473723123
+      ],
+      "fd_disposition": "Source/schema only; no scientific admission or new effect; retain prospective design and source gaps.",
+      "verification_level": "reviewed archived source report; not rerun or independently re-extracted numerical artifacts in this audit"
     }
   ],
   "summary": {
-    "entries": 27,
-    "unique_reviewed_source_reports": 36,
+    "entries": 42,
+    "unique_reviewed_source_reports": 51,
     "inventory_total": 1397,
     "by_status": {
-      "descriptive_association": 1,
+      "descriptive_association": 3,
       "descriptive_direction_stable": 2,
       "descriptive_direction_stable_effort_sensitive": 1,
       "descriptive_predictive_asymmetry": 1,
       "not_generalized": 1,
-      "sensitivity_failure": 3,
-      "source_specific_association": 4,
+      "sensitivity_failure": 5,
+      "source_audit_only": 1,
+      "source_specific_association": 5,
       "source_specific_association_external_transfer_unsupported": 1,
-      "support_failure": 1,
-      "support_limit": 1,
-      "unsupported": 11
+      "support_failure": 3,
+      "support_limit": 3,
+      "unsupported": 16
     },
     "by_family": {
       "cognition": 5,
-      "cue_coverage": 1,
+      "cue_coverage": 4,
+      "guild_morphology": 2,
+      "native_palette": 3,
+      "receiver_portfolios": 7,
       "reward": 5,
       "visual_geography": 5,
       "wind_behavior": 4,
@@ -684,7 +1054,21 @@
       "code_or_inert_workflow": 1073,
       "data_or_receipt": 81,
       "report_or_protocol": 243
-    }
+    },
+    "remaining_report_or_protocol": 192,
+    "review_passes": [
+      {
+        "date": "2026-12-09",
+        "new_rows": 27,
+        "new_source_report_blobs": 36
+      },
+      {
+        "date": "2026-12-29",
+        "new_rows": 15,
+        "new_source_report_blobs": 15,
+        "scope": "receiver portfolios, guild morphology, native palette, joint trait support; includes earlier variant and source-only intake, no additional effect implied by them"
+      }
+    ]
   },
   "remaining": [
     "All other original source reports, receipts, data and dependencies must receive individual dispositions; path triage not review.",
@@ -692,5 +1076,6 @@
     "Plant-side independent composition results require ownership decision under FD/island boundary; no own-flora transfer.",
     "AG #223 latest result already archived in FD; compare missing code/report version separately. AG #255 latest seven files are mixed observed-count/constructed order analyses: theory stays AG, empirical support can be linked rather than importing proof/simulation.",
     "No main/active manuscript changes; no new effect or inferred independent replication."
-  ]
+  ],
+  "last_review_date": "2026-12-29"
 }
