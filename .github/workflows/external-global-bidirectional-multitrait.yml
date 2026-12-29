@@ -1,0 +1,40 @@
+name: FD global bidirectional multi-trait turnover
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    paths:
+      - scripts/external_global_bidirectional_multitrait.py
+      - .github/workflows/external-global-bidirectional-multitrait.yml
+      - docs/EXTERNAL_GLOBAL_BIDIRECTIONAL_MULTITRAIT_20261229.md
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  macro:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install numerical and tree readers
+        run: |
+          python -m pip install numpy pandas scipy pyshp pyproj "shapely>=2,<3" biopython
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends r-base-core
+      - run: python scripts/check_external_source_boundary.py
+      - run: python scripts/external_global_bidirectional_multitrait.py --self-test
+      - name: Replay pinned sources and compute paired regional endpoints
+        run: python -u scripts/external_global_bidirectional_multitrait.py --out /tmp/global_bidirectional_multitrait.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: global-bidirectional-multitrait
+          path: /tmp/global_bidirectional_multitrait.json
+          if-no-files-found: warn
