@@ -1,0 +1,1084 @@
+{
+  "scope": "Exact compact JSON records extracted from successful Actions job log; full per-fold artifact not independently downloaded.",
+  "run_id": 52556318642,
+  "job_id": 162611592125,
+  "head_sha": "311581dc9294b52d8c73f2b4252148a1e4eba348",
+  "artifact": {
+    "artifacts": [
+      {
+        "id": 18158619286,
+        "name": "global-joint-pairing",
+        "size_in_bytes": 38456,
+        "url": "https://api.github.com/repos/zuizui0223/fd/actions/artifacts/18158619286",
+        "archive_download_url": "https://api.github.com/repos/zuizui0223/fd/actions/artifacts/18158619286/zip",
+        "expired": false,
+        "created_at": "2026-12-29T15:58:29Z",
+        "expires_at": "2027-03-29T15:48:15Z",
+        "updated_at": "2026-12-29T15:58:29Z",
+        "digest": "sha256:18f040c1a1d84959e993a9b7e8dc6372a7ade4a6be3c56d9840099b764a29f55",
+        "workflow_run": {
+          "id": 52556318642,
+          "repository_id": 1449897440,
+          "head_repository_id": 1449897440,
+          "head_branch": "analysis/global-joint-trait-pairing-20261230",
+          "head_sha": "311581dc9294b52d8c73f2b4252148a1e4eba348"
+        }
+      }
+    ]
+  },
+  "records": {
+    "FD_ARCHITECTURE_SOURCE": [
+      {
+        "article_doi": "10.1002/ajb2.70125",
+        "bytes": 384391,
+        "complete_tube_shape_symmetry": 1872,
+        "delimiter": ",",
+        "encoding": "cp1252",
+        "member": "AJB2-112-e70125-s001.csv",
+        "sha256": "e42b1d0a8a0b6f332e6843c4a16bd5af9c3afa6f0270cd9b9a867df7ad7c3bd3",
+        "shape_levels": {
+          "bell": 69,
+          "dish": 522,
+          "flag": 200,
+          "funnel": 319,
+          "gullet": 220,
+          "tube": 542
+        },
+        "source_rows": 5332,
+        "symmetry_levels": {
+          "bilateral": 598,
+          "radial": 1274
+        },
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12640470/supplementaryFiles",
+        "valid_taxonomic_rows": 5291,
+        "valid_taxonomic_species": 4637
+      }
+    ],
+    "FD_GLOBAL_COMMON_CARRIER_FLOW": [
+      {
+        "bee_family_agree_rows": 3,
+        "bees": 1,
+        "both_complete_name_rows": 4,
+        "coordinate_valid_rows": 5,
+        "direct_label_counts": {
+          "visitsFlowersOf": 7
+        },
+        "direct_label_rows": 7,
+        "distinct_nonempty_reference_doi": 1,
+        "nonempty_source_rows": 2,
+        "original_rows": 8,
+        "plants": 1,
+        "provenance_deduplicated_rows": 1,
+        "source_labels": 1,
+        "source_row_counts": {
+          "fixture": 2
+        },
+        "strict_named_bee_flower_rows": 6
+      },
+      {
+        "bee_family_agree_rows": 42926,
+        "bees": 231,
+        "both_complete_name_rows": 42926,
+        "coordinate_valid_rows": 217322,
+        "direct_label_counts": {
+          "pollinates": 194082,
+          "visitsflowersof": 230806
+        },
+        "direct_label_rows": 424888,
+        "distinct_nonempty_reference_doi": 86,
+        "nonempty_source_rows": 42926,
+        "original_rows": 981982,
+        "plants": 459,
+        "provenance_deduplicated_rows": 9408,
+        "source_labels": 17,
+        "source_row_counts": {
+          "Allen Perkins et al. 2022": 54,
+          "Balfour et al. 2022": 16295,
+          "Del Risco et al. 2021": 8,
+          "Ecdysis": 3,
+          "Groom et al. 2020": 8,
+          "Guzman et al. 2022": 1644,
+          "LaManna et al. 2020": 93,
+          "Lanuza et al. 2025": 15107,
+          "Miller, 2015a": 1,
+          "Miller, 2016a": 5,
+          "Muschett & Fontúrbel, 2022": 4,
+          "Otto et al. 2020": 1683,
+          "Pocock et al. 2012": 18,
+          "Seltmann et al. 2020": 6,
+          "UCSB": 3,
+          "Web of Life": 396,
+          "iNaturalist": 7598
+        },
+        "strict_named_bee_flower_rows": 352142
+      }
+    ],
+    "FD_JOINT_PAIRING_PANEL": [
+      {
+        "eligible_graphs": 39,
+        "grain": "pooled",
+        "graphs_with_switches": 39,
+        "region_and_both_genus_holdout": {
+          "planned": 40,
+          "summary": {
+            "all": {
+              "axis_increment_beyond_lineage": 0.015617334629598245,
+              "completed_evaluation_units": 10,
+              "completed_folds_with_endpoint": 29,
+              "eight_unit_descriptive_replication_gate": true,
+              "endpoint_switches": 9987,
+              "equal_unit_accuracy": {
+                "axis_pair": 0.529855593403252,
+                "chance": 0.5,
+                "lineage": 0.473483868795776,
+                "lineage_axis": 0.4790594833145259,
+                "lineage_joint": 0.4720338794485496
+              },
+              "equal_unit_logloss": {
+                "axis_pair": 0.7047995987666902,
+                "chance": 0.6931471805599454,
+                "lineage": 0.7165893695918549,
+                "lineage_axis": 0.7053981536149261,
+                "lineage_joint": 0.7130044295948758
+              },
+              "fold_graph_counts_sum": 120,
+              "folds_joint_beats_lineage_axis": 7,
+              "full_gain_vs_chance": -0.02864795470839132,
+              "joint_increment_beyond_lineage_axis": -0.010782954195400318
+            },
+            "both_within_genus": {
+              "axis_increment_beyond_lineage": -0.012116329196126152,
+              "completed_evaluation_units": 6,
+              "completed_folds_with_endpoint": 11,
+              "eight_unit_descriptive_replication_gate": false,
+              "endpoint_switches": 47,
+              "equal_unit_accuracy": {
+                "axis_pair": 0.3541666666666667,
+                "chance": 0.5,
+                "lineage": 0.5722222222222223,
+                "lineage_axis": 0.34027777777777773,
+                "lineage_joint": 0.3958333333333333
+              },
+              "equal_unit_logloss": {
+                "axis_pair": 0.7158417436605591,
+                "chance": 0.6931471805599453,
+                "lineage": 0.6931472559531485,
+                "lineage_axis": 0.7015456562876684,
+                "lineage_joint": 0.6994508256568631
+              },
+              "fold_graph_counts_sum": 13,
+              "folds_joint_beats_lineage_axis": 6,
+              "full_gain_vs_chance": -0.00909423752084737,
+              "joint_increment_beyond_lineage_axis": 0.0029860218105980385
+            },
+            "natural_unseen_all_genera": {
+              "status": "no_supported_folds"
+            },
+            "natural_unseen_all_species": {
+              "axis_increment_beyond_lineage": 0.05324793211704082,
+              "completed_evaluation_units": 2,
+              "completed_folds_with_endpoint": 3,
+              "eight_unit_descriptive_replication_gate": false,
+              "endpoint_switches": 6,
+              "equal_unit_accuracy": {
+                "axis_pair": 0.8333333333333333,
+                "chance": 0.5,
+                "lineage": 0.6666666666666666,
+                "lineage_axis": 0.5833333333333333,
+                "lineage_joint": 0.5833333333333333
+              },
+              "equal_unit_logloss": {
+                "axis_pair": 0.6818737887022481,
+                "chance": 0.6931471805599453,
+                "lineage": 0.6509990606398754,
+                "lineage_axis": 0.616334706850666,
+                "lineage_joint": 0.6117633332199657
+              },
+              "fold_graph_counts_sum": 3,
+              "folds_joint_beats_lineage_axis": 1,
+              "full_gain_vs_chance": 0.11741207296585299,
+              "joint_increment_beyond_lineage_axis": 0.007417031005862218
+            },
+            "novel_four_edges": {
+              "axis_increment_beyond_lineage": -0.04222453256002434,
+              "completed_evaluation_units": 8,
+              "completed_folds_with_endpoint": 25,
+              "eight_unit_descriptive_replication_gate": true,
+              "endpoint_switches": 2067,
+              "equal_unit_accuracy": {
+                "axis_pair": 0.5004298603904778,
+                "chance": 0.5,
+                "lineage": 0.5177830614172565,
+                "lineage_axis": 0.42106745599431183,
+                "lineage_joint": 0.4397411254371708
+              },
+              "equal_unit_logloss": {
+                "axis_pair": 0.7399943433902652,
+                "chance": 0.6931471805599454,
+                "lineage": 0.7059511936216932,
+                "lineage_axis": 0.7357596527825605,
+                "lineage_joint": 0.7551851671113101
+              },
+              "fold_graph_counts_sum": 91,
+              "folds_joint_beats_lineage_axis": 6,
+              "full_gain_vs_chance": -0.08950189554439025,
+              "joint_increment_beyond_lineage_axis": -0.026401983657685646
+            }
+          }
+        },
+        "regional_holdout": {
+          "planned": 10,
+          "summary": {
+            "all": {
+              "axis_increment_beyond_lineage": 0.01704878376318908,
+              "completed_evaluation_units": 10,
+              "completed_folds_with_endpoint": 10,
+              "eight_unit_descriptive_replication_gate": true,
+              "endpoint_switches": 31568,
+              "equal_unit_accuracy": {
+                "axis_pair": 0.557584881703289,
+                "chance": 0.49999999999999983,
+                "lineage": 0.6235139514670515,
+                "lineage_axis": 0.6030993067431358,
+                "lineage_joint": 0.6087391135262388
+              },
+              "equal_unit_logloss": {
+                "axis_pair": 0.6735334706404414,
+                "chance": 0.6931471805599453,
+                "lineage": 0.6469540539024509,
+                "lineage_axis": 0.6359242741327494,
+                "lineage_joint": 0.6339339536014984
+              },
+              "fold_graph_counts_sum": 39,
+              "folds_joint_beats_lineage_axis": 4,
+              "full_gain_vs_chance": 0.08542662888798402,
+              "joint_increment_beyond_lineage_axis": 0.003129807450683253
+            },
+            "both_within_genus": {
+              "axis_increment_beyond_lineage": 0.004421185613333267,
+              "completed_evaluation_units": 6,
+              "completed_folds_with_endpoint": 6,
+              "eight_unit_descriptive_replication_gate": false,
+              "endpoint_switches": 47,
+              "equal_unit_accuracy": {
+                "axis_pair": 0.47519841269841273,
+                "chance": 0.5,
+                "lineage": 0.5406746031746031,
+                "lineage_axis": 0.48908730158730157,
+                "lineage_joint": 0.5009920634920634
+              },
+              "equal_unit_logloss": {
+                "axis_pair": 0.6902357768231083,
+                "chance": 0.6931471805599454,
+                "lineage": 0.6931473623182995,
+                "lineage_axis": 0.690082829172098,
+                "lineage_joint": 0.6875176072392848
+              },
+              "fold_graph_counts_sum": 9,
+              "folds_joint_beats_lineage_axis": 4,
+              "full_gain_vs_chance": 0.008121757512037697,
+              "joint_increment_beyond_lineage_axis": 0.0037172667169399487
+            },
+            "natural_unseen_all_genera": {
+              "status": "no_supported_folds"
+            },
+            "natural_unseen_all_species": {
+              "axis_increment_beyond_lineage": 0.03161373783695609,
+              "completed_evaluation_units": 2,
+              "completed_folds_with_endpoint": 2,
+              "eight_unit_descriptive_replication_gate": false,
+              "endpoint_switches": 16,
+              "equal_unit_accuracy": {
+                "axis_pair": 0.5833333333333333,
+                "chance": 0.5,
+                "lineage": 0.4583333333333333,
+                "lineage_axis": 0.5833333333333333,
+                "lineage_joint": 0.5416666666666666
+              },
+              "equal_unit_logloss": {
+                "axis_pair": 0.6684127614944193,
+                "chance": 0.6931471805599454,
+                "lineage": 0.6677517471417436,
+                "lineage_axis": 0.6466416184674351,
+                "lineage_joint": 0.6492025065564644
+              },
+              "fold_graph_counts_sum": 2,
+              "folds_joint_beats_lineage_axis": 1,
+              "full_gain_vs_chance": 0.06339876325830407,
+              "joint_increment_beyond_lineage_axis": -0.003960289619308277
+            },
+            "novel_four_edges": {
+              "axis_increment_beyond_lineage": 0.01059041287678697,
+              "completed_evaluation_units": 9,
+              "completed_folds_with_endpoint": 9,
+              "eight_unit_descriptive_replication_gate": true,
+              "endpoint_switches": 6739,
+              "equal_unit_accuracy": {
+                "axis_pair": 0.6239956528061092,
+                "chance": 0.4999999999999999,
+                "lineage": 0.6402617780825836,
+                "lineage_axis": 0.6613023076727073,
+                "lineage_joint": 0.6605106350174998
+              },
+              "equal_unit_logloss": {
+                "axis_pair": 0.6774455654959577,
+                "chance": 0.6931471805599454,
+                "lineage": 0.6493609677516264,
+                "lineage_axis": 0.6424839669970668,
+                "lineage_joint": 0.6424730602088056
+              },
+              "fold_graph_counts_sum": 36,
+              "folds_joint_beats_lineage_axis": 4,
+              "full_gain_vs_chance": 0.07310730213199979,
+              "joint_increment_beyond_lineage_axis": 0.00001697596955174685
+            }
+          }
+        },
+        "sampling": {
+          "candidate_universe": 1429723,
+          "checked": 223786,
+          "eligible_sample": 80109
+        },
+        "scale_km": 500,
+        "status": "completed",
+        "switches": 31568
+      },
+      {
+        "eligible_graphs": 60,
+        "grain": "source_cell",
+        "graphs_with_switches": 60,
+        "regional_holdout": {
+          "planned": 10,
+          "summary": {
+            "all": {
+              "axis_increment_beyond_lineage": 0.014378235924957128,
+              "completed_evaluation_units": 10,
+              "completed_folds_with_endpoint": 10,
+              "eight_unit_descriptive_replication_gate": true,
+              "endpoint_switches": 39303,
+              "equal_unit_accuracy": {
+                "axis_pair": 0.5585046593357519,
+                "chance": 0.5,
+                "lineage": 0.6161508005809591,
+                "lineage_axis": 0.5989102605902292,
+                "lineage_joint": 0.600184954657011
+              },
+              "equal_unit_logloss": {
+                "axis_pair": 0.6746988387758505,
+                "chance": 0.6931471805599452,
+                "lineage": 0.649183918678474,
+                "lineage_axis": 0.6398497991370268,
+                "lineage_joint": 0.6404447873613736
+              },
+              "fold_graph_counts_sum": 60,
+              "folds_joint_beats_lineage_axis": 4,
+              "full_gain_vs_chance": 0.07603348131055965,
+              "joint_increment_beyond_lineage_axis": -0.000929887334729651
+            },
+            "both_within_genus": {
+              "axis_increment_beyond_lineage": 0.009587507923683902,
+              "completed_evaluation_units": 6,
+              "completed_folds_with_endpoint": 6,
+              "eight_unit_descriptive_replication_gate": false,
+              "endpoint_switches": 70,
+              "equal_unit_accuracy": {
+                "axis_pair": 0.46079094516594515,
+                "chance": 0.5,
+                "lineage": 0.5804924242424243,
+                "lineage_axis": 0.4481421356421356,
+                "lineage_joint": 0.488568722943723
+              },
+              "equal_unit_logloss": {
+                "axis_pair": 0.6864600959618908,
+                "chance": 0.6931471805599454,
+                "lineage": 0.6931475229401199,
+                "lineage_axis": 0.6865019655716497,
+                "lineage_joint": 0.6816025215442966
+              },
+              "fold_graph_counts_sum": 17,
+              "folds_joint_beats_lineage_axis": 4,
+              "full_gain_vs_chance": 0.01665542231063044,
+              "joint_increment_beyond_lineage_axis": 0.00713682447110453
+            },
+            "natural_unseen_all_genera": {
+              "status": "no_supported_folds"
+            },
+            "natural_unseen_all_species": {
+              "axis_increment_beyond_lineage": 0.09362875960120942,
+              "completed_evaluation_units": 1,
+              "completed_folds_with_endpoint": 1,
+              "eight_unit_descriptive_replication_gate": false,
+              "endpoint_switches": 12,
+              "equal_unit_accuracy": {
+                "axis_pair": 0.75,
+                "chance": 0.5,
+                "lineage": 0.3333333333333333,
+                "lineage_axis": 0.75,
+                "lineage_joint": 0.8333333333333334
+              },
+              "equal_unit_logloss": {
+                "axis_pair": 0.6079592752170128,
+                "chance": 0.6931471805599454,
+                "lineage": 0.6927923676806006,
+                "lineage_axis": 0.627927077633481,
+                "lineage_joint": 0.6011955404681177
+              },
+              "fold_graph_counts_sum": 1,
+              "folds_joint_beats_lineage_axis": 1,
+              "full_gain_vs_chance": 0.13265817516208644,
+              "joint_increment_beyond_lineage_axis": 0.04257108527013764
+            },
+            "novel_four_edges": {
+              "axis_increment_beyond_lineage": 0.008202810066983424,
+              "completed_evaluation_units": 10,
+              "completed_folds_with_endpoint": 10,
+              "eight_unit_descriptive_replication_gate": true,
+              "endpoint_switches": 7752,
+              "equal_unit_accuracy": {
+                "axis_pair": 0.5819603807403178,
+                "chance": 0.4999999999999999,
+                "lineage": 0.5908991017113807,
+                "lineage_axis": 0.5540364305600416,
+                "lineage_joint": 0.5427934444891515
+              },
+              "equal_unit_logloss": {
+                "axis_pair": 0.6761353520848279,
+                "chance": 0.6931471805599453,
+                "lineage": 0.672263851267961,
+                "lineage_axis": 0.666749398581111,
+                "lineage_joint": 0.675175093066502
+              },
+              "fold_graph_counts_sum": 54,
+              "folds_joint_beats_lineage_axis": 2,
+              "full_gain_vs_chance": 0.0259282415012132,
+              "joint_increment_beyond_lineage_axis": -0.012636973506570115
+            }
+          }
+        },
+        "sampling": {
+          "candidate_universe": 1143156,
+          "checked": 248173,
+          "eligible_sample": 83463
+        },
+        "scale_km": 500,
+        "source_region_doi_purged_holdout": {
+          "planned": 6,
+          "summary": {
+            "all": {
+              "axis_increment_beyond_lineage": 0.04114642455236084,
+              "completed_evaluation_units": 6,
+              "completed_folds_with_endpoint": 6,
+              "eight_unit_descriptive_replication_gate": false,
+              "endpoint_switches": 39303,
+              "equal_unit_accuracy": {
+                "axis_pair": 0.610713612689752,
+                "chance": 0.4999999999999996,
+                "lineage": 0.5843440295361076,
+                "lineage_axis": 0.5944901401854183,
+                "lineage_joint": 0.5918599987526739
+              },
+              "equal_unit_logloss": {
+                "axis_pair": 0.6443230544146469,
+                "chance": 0.6931471805599468,
+                "lineage": 0.6614081766905693,
+                "lineage_axis": 0.6341935950500562,
+                "lineage_joint": 0.6332970902440063
+              },
+              "fold_graph_counts_sum": 60,
+              "folds_joint_beats_lineage_axis": 3,
+              "full_gain_vs_chance": 0.08634542849556182,
+              "joint_increment_beyond_lineage_axis": 0.0014136137814182437
+            },
+            "both_within_genus": {
+              "axis_increment_beyond_lineage": -0.000755351373266766,
+              "completed_evaluation_units": 3,
+              "completed_folds_with_endpoint": 3,
+              "eight_unit_descriptive_replication_gate": false,
+              "endpoint_switches": 70,
+              "equal_unit_accuracy": {
+                "axis_pair": 0.432363602006459,
+                "chance": 0.49999999999999983,
+                "lineage": 0.5063131313131312,
+                "lineage_axis": 0.46014137978423686,
+                "lineage_joint": 0.5016190819762247
+              },
+              "equal_unit_logloss": {
+                "axis_pair": 0.6943664801025552,
+                "chance": 0.6931471805599454,
+                "lineage": 0.6931469638649674,
+                "lineage_axis": 0.6936705333759986,
+                "lineage_joint": 0.6930887881988897
+              },
+              "fold_graph_counts_sum": 17,
+              "folds_joint_beats_lineage_axis": 2,
+              "full_gain_vs_chance": 0.00008424236972059962,
+              "joint_increment_beyond_lineage_axis": 0.00083864767078623
+            },
+            "natural_unseen_all_genera": {
+              "axis_increment_beyond_lineage": -0.004678273693970558,
+              "completed_evaluation_units": 2,
+              "completed_folds_with_endpoint": 2,
+              "eight_unit_descriptive_replication_gate": false,
+              "endpoint_switches": 116,
+              "equal_unit_accuracy": {
+                "axis_pair": 0.5652378671775224,
+                "chance": 0.5,
+                "lineage": 0.4563811348294108,
+                "lineage_axis": 0.5130427841634738,
+                "lineage_joint": 0.5148946360153257
+              },
+              "equal_unit_logloss": {
+                "axis_pair": 0.7273995035649472,
+                "chance": 0.6931471805599454,
+                "lineage": 0.6953083907892621,
+                "lineage_axis": 0.6985612337430885,
+                "lineage_joint": 0.6976077102177072
+              },
+              "fold_graph_counts_sum": 18,
+              "folds_joint_beats_lineage_axis": 1,
+              "full_gain_vs_chance": -0.006435184016991169,
+              "joint_increment_beyond_lineage_axis": 0.001364982022080019
+            },
+            "natural_unseen_all_species": {
+              "axis_increment_beyond_lineage": 0.01439766798037645,
+              "completed_evaluation_units": 3,
+              "completed_folds_with_endpoint": 3,
+              "eight_unit_descriptive_replication_gate": false,
+              "endpoint_switches": 1701,
+              "equal_unit_accuracy": {
+                "axis_pair": 0.6237351140525152,
+                "chance": 0.5,
+                "lineage": 0.48688929112197643,
+                "lineage_axis": 0.6272736283837373,
+                "lineage_joint": 0.6528320090565628
+              },
+              "equal_unit_logloss": {
+                "axis_pair": 0.6866658942605571,
+                "chance": 0.6931471805599453,
+                "lineage": 0.6742786422431881,
+                "lineage_axis": 0.6645706022259117,
+                "lineage_joint": 0.6632674717698961
+              },
+              "fold_graph_counts_sum": 38,
+              "folds_joint_beats_lineage_axis": 1,
+              "full_gain_vs_chance": 0.04310730769461035,
+              "joint_increment_beyond_lineage_axis": 0.001960860819980481
+            },
+            "novel_four_edges": {
+              "axis_increment_beyond_lineage": 0.016088981001724845,
+              "completed_evaluation_units": 5,
+              "completed_folds_with_endpoint": 5,
+              "eight_unit_descriptive_replication_gate": false,
+              "endpoint_switches": 25306,
+              "equal_unit_accuracy": {
+                "axis_pair": 0.5744105562074399,
+                "chance": 0.5000000000000002,
+                "lineage": 0.6381190193577282,
+                "lineage_axis": 0.637899688948302,
+                "lineage_joint": 0.6243140738702636
+              },
+              "equal_unit_logloss": {
+                "axis_pair": 0.6760179026680833,
+                "chance": 0.6931471805599461,
+                "lineage": 0.6537637104810179,
+                "lineage_axis": 0.6432453185634717,
+                "lineage_joint": 0.6447703955105479
+              },
+              "fold_graph_counts_sum": 59,
+              "folds_joint_beats_lineage_axis": 2,
+              "full_gain_vs_chance": 0.06979294788491686,
+              "joint_increment_beyond_lineage_axis": -0.00237091029357539
+            }
+          }
+        },
+        "status": "completed",
+        "switches": 39303
+      },
+      {
+        "eligible_graphs": 22,
+        "grain": "pooled",
+        "graphs_with_switches": 22,
+        "region_and_both_genus_holdout": {
+          "planned": 44,
+          "summary": {
+            "all": {
+              "axis_increment_beyond_lineage": -0.023223456162978273,
+              "completed_evaluation_units": 11,
+              "completed_folds_with_endpoint": 31,
+              "eight_unit_descriptive_replication_gate": true,
+              "endpoint_switches": 6809,
+              "equal_unit_accuracy": {
+                "axis_pair": 0.4789899248657163,
+                "chance": 0.49999999999999994,
+                "lineage": 0.48442232963755655,
+                "lineage_axis": 0.4608056827736453,
+                "lineage_joint": 0.4724120039831462
+              },
+              "equal_unit_logloss": {
+                "axis_pair": 0.746710624413755,
+                "chance": 0.6931471805599453,
+                "lineage": 0.7255403520929232,
+                "lineage_axis": 0.7423899066542251,
+                "lineage_joint": 0.746668633922534
+              },
+              "fold_graph_counts_sum": 66,
+              "folds_joint_beats_lineage_axis": 15,
+              "full_gain_vs_chance": -0.07721513534737667,
+              "joint_increment_beyond_lineage_axis": -0.005763450216601296
+            },
+            "both_within_genus": {
+              "axis_increment_beyond_lineage": -0.012198018822761059,
+              "completed_evaluation_units": 6,
+              "completed_folds_with_endpoint": 10,
+              "eight_unit_descriptive_replication_gate": false,
+              "endpoint_switches": 35,
+              "equal_unit_accuracy": {
+                "axis_pair": 0.35654761904761906,
+                "chance": 0.5,
+                "lineage": 0.6089285714285715,
+                "lineage_axis": 0.48154761904761906,
+                "lineage_joint": 0.5589285714285714
+              },
+              "equal_unit_logloss": {
+                "axis_pair": 0.7085430519590513,
+                "chance": 0.6931471805599453,
+                "lineage": 0.693147207500103,
+                "lineage_axis": 0.7016022301841335,
+                "lineage_joint": 0.7111209319203563
+              },
+              "fold_graph_counts_sum": 10,
+              "folds_joint_beats_lineage_axis": 6,
+              "full_gain_vs_chance": -0.02593064195383632,
+              "joint_increment_beyond_lineage_axis": -0.013567091617888272
+            },
+            "natural_unseen_all_genera": {
+              "status": "no_supported_folds"
+            },
+            "natural_unseen_all_species": {
+              "axis_increment_beyond_lineage": -0.1492681914000482,
+              "completed_evaluation_units": 2,
+              "completed_folds_with_endpoint": 2,
+              "eight_unit_descriptive_replication_gate": false,
+              "endpoint_switches": 3,
+              "equal_unit_accuracy": {
+                "axis_pair": 0.25,
+                "chance": 0.5,
+                "lineage": 0.25,
+                "lineage_axis": 0.25,
+                "lineage_joint": 0.25
+              },
+              "equal_unit_logloss": {
+                "axis_pair": 0.7700475316181563,
+                "chance": 0.6931471805599453,
+                "lineage": 0.6749838961336312,
+                "lineage_axis": 0.7757375215336564,
+                "lineage_joint": 0.8318174939284297
+              },
+              "fold_graph_counts_sum": 2,
+              "folds_joint_beats_lineage_axis": 0,
+              "full_gain_vs_chance": -0.20005897341523116,
+              "joint_increment_beyond_lineage_axis": -0.07229245825817676
+            },
+            "novel_four_edges": {
+              "axis_increment_beyond_lineage": -0.012286527138916092,
+              "completed_evaluation_units": 9,
+              "completed_folds_with_endpoint": 27,
+              "eight_unit_descriptive_replication_gate": true,
+              "endpoint_switches": 1379,
+              "equal_unit_accuracy": {
+                "axis_pair": 0.46525741483119076,
+                "chance": 0.5,
+                "lineage": 0.4761342002259392,
+                "lineage_axis": 0.46619698721140046,
+                "lineage_joint": 0.4852907556292993
+              },
+              "equal_unit_logloss": {
+                "axis_pair": 0.7363725526950253,
+                "chance": 0.6931471805599453,
+                "lineage": 0.7132896156554593,
+                "lineage_axis": 0.7220534678761171,
+                "lineage_joint": 0.7239515815350585
+              },
+              "fold_graph_counts_sum": 54,
+              "folds_joint_beats_lineage_axis": 11,
+              "full_gain_vs_chance": -0.04444135652435088,
+              "joint_increment_beyond_lineage_axis": -0.0026287716123356564
+            }
+          }
+        },
+        "regional_holdout": {
+          "planned": 11,
+          "summary": {
+            "all": {
+              "axis_increment_beyond_lineage": 0.01471951017631945,
+              "completed_evaluation_units": 11,
+              "completed_folds_with_endpoint": 11,
+              "eight_unit_descriptive_replication_gate": true,
+              "endpoint_switches": 21064,
+              "equal_unit_accuracy": {
+                "axis_pair": 0.5572681374754467,
+                "chance": 0.5000000000000001,
+                "lineage": 0.627379830239691,
+                "lineage_axis": 0.6143768447304555,
+                "lineage_joint": 0.6099091125872843
+              },
+              "equal_unit_logloss": {
+                "axis_pair": 0.6796753545971664,
+                "chance": 0.6931471805599453,
+                "lineage": 0.6533473175492589,
+                "lineage_axis": 0.6437303650599215,
+                "lineage_joint": 0.643006520516307
+              },
+              "fold_graph_counts_sum": 22,
+              "folds_joint_beats_lineage_axis": 6,
+              "full_gain_vs_chance": 0.07233768159185627,
+              "joint_increment_beyond_lineage_axis": 0.0011244530053311497
+            },
+            "both_within_genus": {
+              "axis_increment_beyond_lineage": 0.003943433635679949,
+              "completed_evaluation_units": 6,
+              "completed_folds_with_endpoint": 6,
+              "eight_unit_descriptive_replication_gate": false,
+              "endpoint_switches": 35,
+              "equal_unit_accuracy": {
+                "axis_pair": 0.3888888888888889,
+                "chance": 0.5,
+                "lineage": 0.5387464387464387,
+                "lineage_axis": 0.3888888888888889,
+                "lineage_joint": 0.5222222222222223
+              },
+              "equal_unit_logloss": {
+                "axis_pair": 0.690553878429573,
+                "chance": 0.6931471805599453,
+                "lineage": 0.6931470470160784,
+                "lineage_axis": 0.690413667636403,
+                "lineage_joint": 0.6864778288970718
+              },
+              "fold_graph_counts_sum": 8,
+              "folds_joint_beats_lineage_axis": 5,
+              "full_gain_vs_chance": 0.009621840569972173,
+              "joint_increment_beyond_lineage_axis": 0.005700696443054709
+            },
+            "natural_unseen_all_genera": {
+              "status": "no_supported_folds"
+            },
+            "natural_unseen_all_species": {
+              "axis_increment_beyond_lineage": 0.07599874624947256,
+              "completed_evaluation_units": 2,
+              "completed_folds_with_endpoint": 2,
+              "eight_unit_descriptive_replication_gate": false,
+              "endpoint_switches": 7,
+              "equal_unit_accuracy": {
+                "axis_pair": 0.75,
+                "chance": 0.5,
+                "lineage": 0.5833333333333333,
+                "lineage_axis": 1,
+                "lineage_joint": 1
+              },
+              "equal_unit_logloss": {
+                "axis_pair": 0.635000230796579,
+                "chance": 0.6931471805599453,
+                "lineage": 0.6489264800581351,
+                "lineage_axis": 0.5996088811656335,
+                "lineage_joint": 0.5898163849567251
+              },
+              "fold_graph_counts_sum": 2,
+              "folds_joint_beats_lineage_axis": 1,
+              "full_gain_vs_chance": 0.14907482638787695,
+              "joint_increment_beyond_lineage_axis": 0.01633147292593784
+            },
+            "novel_four_edges": {
+              "axis_increment_beyond_lineage": 0.029226703506051166,
+              "completed_evaluation_units": 10,
+              "completed_folds_with_endpoint": 10,
+              "eight_unit_descriptive_replication_gate": true,
+              "endpoint_switches": 4594,
+              "equal_unit_accuracy": {
+                "axis_pair": 0.5813260664922252,
+                "chance": 0.5000000000000001,
+                "lineage": 0.5999056458985768,
+                "lineage_axis": 0.6294573100698716,
+                "lineage_joint": 0.6306636415429134
+              },
+              "equal_unit_logloss": {
+                "axis_pair": 0.6752555527979276,
+                "chance": 0.6931471805599452,
+                "lineage": 0.6603826008122404,
+                "lineage_axis": 0.6410817943377461,
+                "lineage_joint": 0.6403201794937203
+              },
+              "fold_graph_counts_sum": 20,
+              "folds_joint_beats_lineage_axis": 5,
+              "full_gain_vs_chance": 0.0762132524632787,
+              "joint_increment_beyond_lineage_axis": 0.0011880150875483997
+            }
+          }
+        },
+        "sampling": {
+          "candidate_universe": 1883365,
+          "checked": 176885,
+          "eligible_sample": 53001
+        },
+        "scale_km": 1000,
+        "status": "completed",
+        "switches": 21064
+      },
+      {
+        "eligible_graphs": 36,
+        "grain": "source_cell",
+        "graphs_with_switches": 36,
+        "regional_holdout": {
+          "planned": 11,
+          "summary": {
+            "all": {
+              "axis_increment_beyond_lineage": 0.017202103714866634,
+              "completed_evaluation_units": 11,
+              "completed_folds_with_endpoint": 11,
+              "eight_unit_descriptive_replication_gate": true,
+              "endpoint_switches": 28888,
+              "equal_unit_accuracy": {
+                "axis_pair": 0.5725619989875285,
+                "chance": 0.49999999999999994,
+                "lineage": 0.6148233799065258,
+                "lineage_axis": 0.6086359013871451,
+                "lineage_joint": 0.6087302014451239
+              },
+              "equal_unit_logloss": {
+                "axis_pair": 0.6709417997006452,
+                "chance": 0.693147180559945,
+                "lineage": 0.6555583504799238,
+                "lineage_axis": 0.6442813677438213,
+                "lineage_joint": 0.6425606177801856
+              },
+              "fold_graph_counts_sum": 36,
+              "folds_joint_beats_lineage_axis": 8,
+              "full_gain_vs_chance": 0.07298098325797753,
+              "joint_increment_beyond_lineage_axis": 0.002670805101289031
+            },
+            "both_within_genus": {
+              "axis_increment_beyond_lineage": 0.011942006359677793,
+              "completed_evaluation_units": 6,
+              "completed_folds_with_endpoint": 6,
+              "eight_unit_descriptive_replication_gate": false,
+              "endpoint_switches": 46,
+              "equal_unit_accuracy": {
+                "axis_pair": 0.41944444444444445,
+                "chance": 0.5,
+                "lineage": 0.5439814814814815,
+                "lineage_axis": 0.41944444444444445,
+                "lineage_joint": 0.41944444444444445
+              },
+              "equal_unit_logloss": {
+                "axis_pair": 0.6856488408348979,
+                "chance": 0.6931471805599454,
+                "lineage": 0.693147717219666,
+                "lineage_axis": 0.6848701427724325,
+                "lineage_joint": 0.6765574547371159
+              },
+              "fold_graph_counts_sum": 12,
+              "folds_joint_beats_lineage_axis": 2,
+              "full_gain_vs_chance": 0.023933915174303544,
+              "joint_increment_beyond_lineage_axis": 0.01213761195905827
+            },
+            "natural_unseen_all_genera": {
+              "status": "no_supported_folds"
+            },
+            "natural_unseen_all_species": {
+              "axis_increment_beyond_lineage": 0.078957981237611,
+              "completed_evaluation_units": 1,
+              "completed_folds_with_endpoint": 1,
+              "eight_unit_descriptive_replication_gate": false,
+              "endpoint_switches": 12,
+              "equal_unit_accuracy": {
+                "axis_pair": 0.8333333333333334,
+                "chance": 0.5,
+                "lineage": 0.49999999999999994,
+                "lineage_axis": 0.6666666666666666,
+                "lineage_joint": 0.75
+              },
+              "equal_unit_logloss": {
+                "axis_pair": 0.6429928496218266,
+                "chance": 0.6931471805599454,
+                "lineage": 0.6943869952855204,
+                "lineage_axis": 0.6395595999401252,
+                "lineage_joint": 0.6126126607668906
+              },
+              "fold_graph_counts_sum": 1,
+              "folds_joint_beats_lineage_axis": 1,
+              "full_gain_vs_chance": 0.1161867523258141,
+              "joint_increment_beyond_lineage_axis": 0.04213358563573655
+            },
+            "novel_four_edges": {
+              "axis_increment_beyond_lineage": 0.028092458709378487,
+              "completed_evaluation_units": 11,
+              "completed_folds_with_endpoint": 11,
+              "eight_unit_descriptive_replication_gate": true,
+              "endpoint_switches": 6398,
+              "equal_unit_accuracy": {
+                "axis_pair": 0.5871021271917514,
+                "chance": 0.5,
+                "lineage": 0.556268849567204,
+                "lineage_axis": 0.5830321821030208,
+                "lineage_joint": 0.560502252417363
+              },
+              "equal_unit_logloss": {
+                "axis_pair": 0.6618079690400693,
+                "chance": 0.6931471805599453,
+                "lineage": 0.6715534533124069,
+                "lineage_axis": 0.6526878656540875,
+                "lineage_joint": 0.6537473069371739
+              },
+              "fold_graph_counts_sum": 32,
+              "folds_joint_beats_lineage_axis": 6,
+              "full_gain_vs_chance": 0.05684200228722425,
+              "joint_increment_beyond_lineage_axis": -0.0016231974559917095
+            }
+          }
+        },
+        "sampling": {
+          "candidate_universe": 1332346,
+          "checked": 236986,
+          "eligible_sample": 81269
+        },
+        "scale_km": 1000,
+        "source_region_doi_purged_holdout": {
+          "planned": 6,
+          "summary": {
+            "all": {
+              "axis_increment_beyond_lineage": 0.05401146701268689,
+              "completed_evaluation_units": 5,
+              "completed_folds_with_endpoint": 5,
+              "eight_unit_descriptive_replication_gate": false,
+              "endpoint_switches": 17770,
+              "equal_unit_accuracy": {
+                "axis_pair": 0.6179466008195919,
+                "chance": 0.5000000000000002,
+                "lineage": 0.5802837556059002,
+                "lineage_axis": 0.5777756006212805,
+                "lineage_joint": 0.5641010963704179
+              },
+              "equal_unit_logloss": {
+                "axis_pair": 0.6430448732141889,
+                "chance": 0.6931471805599461,
+                "lineage": 0.6844244183568728,
+                "lineage_axis": 0.6474576514621132,
+                "lineage_joint": 0.6445712974861939
+              },
+              "fold_graph_counts_sum": 17,
+              "folds_joint_beats_lineage_axis": 2,
+              "full_gain_vs_chance": 0.07008018561730323,
+              "joint_increment_beyond_lineage_axis": 0.004457981104094233
+            },
+            "both_within_genus": {
+              "axis_increment_beyond_lineage": 0.007520375163336257,
+              "completed_evaluation_units": 2,
+              "completed_folds_with_endpoint": 2,
+              "eight_unit_descriptive_replication_gate": false,
+              "endpoint_switches": 37,
+              "equal_unit_accuracy": {
+                "axis_pair": 0.44444444444444436,
+                "chance": 0.5,
+                "lineage": 0.38449074074074074,
+                "lineage_axis": 0.4481481481481481,
+                "lineage_joint": 0.39027777777777767
+              },
+              "equal_unit_logloss": {
+                "axis_pair": 0.6882288835407788,
+                "chance": 0.6931471805599452,
+                "lineage": 0.693147368605934,
+                "lineage_axis": 0.687934640350538,
+                "lineage_joint": 0.6803230506176211
+              },
+              "fold_graph_counts_sum": 7,
+              "folds_joint_beats_lineage_axis": 2,
+              "full_gain_vs_chance": 0.01850130867150679,
+              "joint_increment_beyond_lineage_axis": 0.011064408283086857
+            },
+            "natural_unseen_all_genera": {
+              "axis_increment_beyond_lineage": 0.006979740907645748,
+              "completed_evaluation_units": 1,
+              "completed_folds_with_endpoint": 1,
+              "eight_unit_descriptive_replication_gate": false,
+              "endpoint_switches": 17,
+              "equal_unit_accuracy": {
+                "axis_pair": 0.4083333333333333,
+                "chance": 0.49999999999999994,
+                "lineage": 0.41547619047619044,
+                "lineage_axis": 0.6130952380952381,
+                "lineage_joint": 0.4654761904761905
+              },
+              "equal_unit_logloss": {
+                "axis_pair": 0.717274331977551,
+                "chance": 0.6931471805599453,
+                "lineage": 0.7205880958870988,
+                "lineage_axis": 0.7155585776766731,
+                "lineage_joint": 0.7230709817477573
+              },
+              "fold_graph_counts_sum": 4,
+              "folds_joint_beats_lineage_axis": 0,
+              "full_gain_vs_chance": -0.04317091957820374,
+              "joint_increment_beyond_lineage_axis": -0.010498657000906908
+            },
+            "natural_unseen_all_species": {
+              "axis_increment_beyond_lineage": 0.02029819205936556,
+              "completed_evaluation_units": 3,
+              "completed_folds_with_endpoint": 3,
+              "eight_unit_descriptive_replication_gate": false,
+              "endpoint_switches": 550,
+              "equal_unit_accuracy": {
+                "axis_pair": 0.5203534924166172,
+                "chance": 0.5,
+                "lineage": 0.511867993504132,
+                "lineage_axis": 0.5444019533187853,
+                "lineage_joint": 0.5394359584803822
+              },
+              "equal_unit_logloss": {
+                "axis_pair": 0.6824960069746506,
+                "chance": 0.6931471805599454,
+                "lineage": 0.6956776649756029,
+                "lineage_axis": 0.6815566661205171,
+                "lineage_joint": 0.6770424868550128
+              },
+              "fold_graph_counts_sum": 12,
+              "folds_joint_beats_lineage_axis": 1,
+              "full_gain_vs_chance": 0.023234161743141857,
+              "joint_increment_beyond_lineage_axis": 0.006623336678957981
+            },
+            "novel_four_edges": {
+              "axis_increment_beyond_lineage": 0.01572115004070551,
+              "completed_evaluation_units": 4,
+              "completed_folds_with_endpoint": 4,
+              "eight_unit_descriptive_replication_gate": false,
+              "endpoint_switches": 10579,
+              "equal_unit_accuracy": {
+                "axis_pair": 0.5612755247717337,
+                "chance": 0.5000000000000004,
+                "lineage": 0.6230330453929648,
+                "lineage_axis": 0.6263387195424132,
+                "lineage_joint": 0.6136523207500075
+              },
+              "equal_unit_logloss": {
+                "axis_pair": 0.675858552034875,
+                "chance": 0.6931471805599457,
+                "lineage": 0.6488140857570746,
+                "lineage_axis": 0.6386139821663644,
+                "lineage_joint": 0.6411161212785759
+              },
+              "fold_graph_counts_sum": 16,
+              "folds_joint_beats_lineage_axis": 2,
+              "full_gain_vs_chance": 0.07506495119743128,
+              "joint_increment_beyond_lineage_axis": -0.003918077558720867
+            }
+          }
+        },
+        "status": "completed",
+        "switches": 28888
+      }
+    ],
+    "FD_JOINT_PAIRING_COMPLETE": [
+      {
+        "panels": 4
+      }
+    ]
+  }
+}
