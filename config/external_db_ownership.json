@@ -75,6 +75,7 @@
     ".github/workflows/external-gift-continuous-flower-space.yml",
     ".github/workflows/external-gift-floral-replication-coverage.yml",
     ".github/workflows/external-gift-length-holdout.yml",
+    ".github/workflows/external-global-backup-structure.yml",
     ".github/workflows/external-global-bee-local-dispersion.yml",
     ".github/workflows/external-global-bee-primary-source-audit.yml",
     ".github/workflows/external-global-bee-replication-intake.yml",
@@ -232,6 +233,7 @@
     "docs/EXTERNAL_FLORAL_RESOURCE_NICHE_ALIGNMENT_20261206.md",
     "docs/EXTERNAL_FLORAL_REWARD_NICHE_ALIGNMENT_20261206.md",
     "docs/EXTERNAL_FUNCTIONAL_BACKUP_SOURCE_INTAKE_20261204.md",
+    "docs/EXTERNAL_GLOBAL_BACKUP_STRUCTURE_20261230.md",
     "docs/EXTERNAL_GLOBAL_BEE_LOCAL_DISPERSION_20261129.md",
     "docs/EXTERNAL_GLOBAL_BEE_PRIMARY_SOURCE_AUDIT_20261129.md",
     "docs/EXTERNAL_GLOBAL_BEE_REPLICATION_INTAKE_20261129.md",
@@ -1908,6 +1910,7 @@
     "results/20261209_ag_empirical_correlation_audit/source_inventory.json",
     "results/20261230_global_bidirectional/verified_context_job_log.json",
     "results/20261230_global_bidirectional/verified_joint_pairing_job_log.json",
+    "results/20261230_global_bidirectional/verified_local_trait_backup_job_log.json",
     "results/20261230_global_bidirectional/verified_parent_job_log.json",
     "results/20261230_global_bidirectional/verified_turnover_factorial_job_log.json",
     "results/20261230_global_bidirectional/verified_turnover_novelty_job_log.json",
@@ -1993,6 +1996,7 @@
     "scripts/external_gift_floral_replication_coverage.py",
     "scripts/external_gift_length_holdout.py",
     "scripts/external_gift_native_flora_roster.py",
+    "scripts/external_global_backup_structure.py",
     "scripts/external_global_bee_local_dispersion.py",
     "scripts/external_global_bee_primary_source_audit.py",
     "scripts/external_global_bee_replication_intake.py",
@@ -4995,6 +4999,16 @@
       ".github/workflows/external-global-local-trait-backup.yml",
       "docs/EXTERNAL_GLOBAL_LOCAL_TRAIT_BACKUP_20261230.md",
       "results/20261230_global_bidirectional/verified_turnover_novelty_job_log.json",
+      "config/external_db_ownership.json"
+    ]
+  },
+  "external_global_backup_structure_20261230": {
+    "scope": "External-only pinned GloBI, author floral architecture, EuPollTrait and both trees; structural degree and exact species-by-partner-genus degree nulls with fixed local community; verified PR185 compact job log. No island-derived data.",
+    "paths": [
+      "scripts/external_global_backup_structure.py",
+      ".github/workflows/external-global-backup-structure.yml",
+      "docs/EXTERNAL_GLOBAL_BACKUP_STRUCTURE_20261230.md",
+      "results/20261230_global_bidirectional/verified_local_trait_backup_job_log.json",
       "config/external_db_ownership.json"
     ]
   }
