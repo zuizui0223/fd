@@ -2,6 +2,7 @@
 """Separate pinned floral architecture sensitivity on the unchanged FD exchange estimand."""
 import argparse
 import csv
+from contextlib import redirect_stdout
 from collections import Counter
 import hashlib
 import io
@@ -9,8 +10,9 @@ import json
 import math
 from pathlib import Path
 import tempfile
-import time
 import urllib.request
+from urllib.parse import quote
+import xml.etree.ElementTree as ET
 import zipfile
 
 import pandas as pd
@@ -23,6 +25,17 @@ from external_global_bidirectional_multitrait import (
 URL="https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12640470/supplementaryFiles"
 MEMBER="AJB2-112-e70125-s001.csv"
 SHA="e42b1d0a8a0b6f332e6843c4a16bd5af9c3afa6f0270cd9b9a867df7ad7c3bd3"
+# Same article, independent official distribution endpoints. Do not accept
+# a different version/encoding, even if it appears to contain similar data.
+PMC_BUCKET="https://pmc-oa-opendata.s3.amazonaws.com/"
+PMC_LIST=PMC_BUCKET+"?list-type=2&prefix=PMC12640470."
+PMC_FILE=PMC_BUCKET+"PMC12640470.1/"+MEMBER
+PUBLISHER_FILE=("https://bsapubs.onlinelibrary.wiley.com/doi/suppl/10.1002/ajb2.70125/"
+                "supinfo/ajb270125-sup-0001-Appendix-S1-Flower-traits1.csv")
+ZENODO_API="https://zenodo.org/api/records/17157828"
+ZENODO_BASE="https://zenodo.org/records/17157828/files/"
+MAX_MEMBER=2_000_000
+MAX_ARCHIVE=80_000_000
 
 def parse_author(raw):
     for enc in ("utf-8-sig","cp1252"):
@@ -67,35 +80,119 @@ def parse_author(raw):
          "symmetry_levels":dict(Counter(complete.symmetry))}
     return values,out
 
-def author_source(work):
-    # The member hash is the immutable identity, not the changing outer archive.
-    error=None
-    for attempt in range(3):
+def read_bounded(url,limit):
+    req=urllib.request.Request(url,headers={"User-Agent":"FD external source verification"})
+    with urllib.request.urlopen(req,timeout=90) as response:
+        raw=response.read(limit+1)
+    if len(raw)>limit:raise ValueError("response exceeds source size bound")
+    return raw
+
+
+def verify_author_member(raw,expected=SHA):
+    if not 0<len(raw)<=MAX_MEMBER or hashlib.sha256(raw).hexdigest()!=expected:
+        raise ValueError("author morphology member SHA/size mismatch")
+    return raw
+
+
+def extract_author_member(archive,expected=SHA):
+    with zipfile.ZipFile(io.BytesIO(archive)) as z:
+        matches=[x for x in z.infolist() if Path(x.filename).name.casefold()==MEMBER.casefold()]
+        if len(matches)!=1 or matches[0].file_size>MAX_MEMBER:
+            raise ValueError("exact bounded author morphology member not found")
+        return verify_author_member(z.read(matches[0]),expected)
+
+
+def pmc_candidates(fetcher):
+    listing=ET.fromstring(fetcher(PMC_LIST,2_000_000))
+    keys=[n.text or "" for n in listing.findall(".//{*}Key")]
+    # Only the exact supplementary member within this article's version
+    # prefixes: never follow arbitrary URLs or other articles.
+    return [PMC_BUCKET+quote(k,safe="/") for k in keys
+            if k.startswith("PMC12640470.") and Path(k).name==MEMBER][:8]
+
+
+def zenodo_candidates(fetcher):
+    record=json.loads(fetcher(ZENODO_API,2_000_000))
+    if int(record["id"])!=17157828:raise ValueError("Zenodo record ID mismatch")
+    candidates=[]
+    for f in record.get("files",[]):
+        k=f.get("key","")
+        if (k and Path(k).name==k and k.lower().endswith(".csv") and
+                0<int(f.get("size",0))<=MAX_MEMBER):
+            if "flower" in k.casefold() or "trait" in k.casefold():
+                candidates.append(ZENODO_BASE+quote(k,safe="")+"?download=1")
+    return candidates[:8]
+
+
+def retrieve_author_member(fetcher=read_bounded,expected=SHA):
+    """Try independent official routes; every accepted byte is hash-pinned."""
+    attempted=set();errors=[]
+    def attempt(url,kind):
+        if url in attempted:return None
+        attempted.add(url)
         try:
-            r=urllib.request.Request(URL,headers={"User-Agent":"FD external source verification"})
-            path=work/"author-morphology.zip"
-            n=0
-            with urllib.request.urlopen(r,timeout=120) as src,path.open("wb") as dst:
-                while True:
-                    b=src.read(1024*1024)
-                    if not b:break
-                    n+=len(b)
-                    if n>80_000_000:raise ValueError("author supplement archive exceeds bound")
-                    dst.write(b)
-            with zipfile.ZipFile(path) as z:
-                members=[x for x in z.namelist() if Path(x).name.casefold()==MEMBER.casefold()]
-                if len(members)!=1:raise ValueError("exact author morphology member not found")
-                raw=z.read(members[0])
-            if hashlib.sha256(raw).hexdigest()!=SHA:raise ValueError("author morphology member SHA drift")
-            break
-        except (OSError,zipfile.BadZipFile) as e:
-            error=e
-            emit("FD_ARCHITECTURE_SOURCE_ATTEMPT",{"attempt":attempt+1,"error":str(e)[:250]})
-            if attempt==2:raise
-            time.sleep(3*(attempt+1))
+            if kind=="zip":
+                raw=extract_author_member(fetcher(url,MAX_ARCHIVE),expected)
+            else:
+                raw=verify_author_member(fetcher(url,MAX_MEMBER),expected)
+            emit("FD_ARCHITECTURE_SOURCE_ROUTE",{"url":url,"status":"verified","kind":kind})
+            return raw,{"retrieval_url":url,"retrieval_method":kind,"cache_reused":False}
+        except (OSError,ValueError,zipfile.BadZipFile) as exc:
+            errors.append(f"{url}: {type(exc).__name__}: {exc}"[:350])
+            emit("FD_ARCHITECTURE_SOURCE_ROUTE",{"url":url,"status":"rejected",
+                                                "error":f"{type(exc).__name__}: {exc}"[:250]})
+            return None
+    # Prior successful source plus new independent direct PMC S3 object.
+    for url,kind in ((URL,"zip"),(PMC_FILE,"direct_csv")):
+        result=attempt(url,kind)
+        if result is not None:return result
+    # Discover any alternate article version, accepting only the same member.
+    for discover in (pmc_candidates,):
+        try:urls=discover(fetcher)
+        except (OSError,ValueError,ET.ParseError,KeyError,TypeError) as exc:
+            errors.append(f"PMC listing: {exc}"[:250])
+            emit("FD_ARCHITECTURE_SOURCE_DISCOVERY",{"route":"PMC listing","error":str(exc)[:250]})
+            urls=[]
+        for url in urls:
+            result=attempt(url,"direct_csv")
+            if result is not None:return result
+    result=attempt(PUBLISHER_FILE,"direct_csv")
+    if result is not None:return result
+    # Authors deposit the same study on Zenodo. The deposit is a candidate
+    # route, not a substitute data source: pin verification is still mandatory.
+    try:urls=zenodo_candidates(fetcher)
+    except (OSError,ValueError,KeyError,TypeError) as exc:
+        errors.append(f"Zenodo listing: {exc}"[:250])
+        emit("FD_ARCHITECTURE_SOURCE_DISCOVERY",{"route":"Zenodo listing","error":str(exc)[:250]})
+        urls=[]
+    for url in urls:
+        result=attempt(url,"direct_csv")
+        if result is not None:return result
+    raise RuntimeError("No approved route returned the pinned original author member: "+"; ".join(errors)[:1400])
+
+
+def cached_author_member(cache_path=None,fetcher=read_bounded,expected=SHA):
+    if cache_path is not None and cache_path.exists():
+        if cache_path.stat().st_size>MAX_MEMBER:
+            raise ValueError("cached author morphology exceeds bound")
+        raw=verify_author_member(cache_path.read_bytes(),expected)
+        return raw,{"retrieval_url":None,"retrieval_method":"sha256_verified_cache","cache_reused":True}
+    raw,route=retrieve_author_member(fetcher,expected)
+    if cache_path is not None:
+        cache_path.parent.mkdir(parents=True,exist_ok=True)
+        # Do not publish unverified bytes. Atomic local write before cache/save.
+        with tempfile.NamedTemporaryFile(dir=cache_path.parent,delete=False) as f:
+            tmp=Path(f.name);f.write(raw)
+        try:tmp.replace(cache_path)
+        finally:tmp.unlink(missing_ok=True)
+    return raw,route
+
+
+def author_source(work,cache_path=None):
+    raw,route=cached_author_member(cache_path)
     v,q=parse_author(raw)
     if len(v)!=1872:raise ValueError("pinned original author 1872-species complete panel did not replay: "+str(len(v)))
-    q.update(url=URL,article_doi="10.1002/ajb2.70125",member=MEMBER,sha256=SHA,bytes=len(raw))
+    q.update(url=URL,article_doi="10.1002/ajb2.70125",member=MEMBER,sha256=SHA,bytes=len(raw),**route)
     emit("FD_ARCHITECTURE_SOURCE",q)
     return rank_table(v,[False,True,True]),q
 
@@ -174,6 +271,53 @@ def self_test():
     assert q["complete_tube_shape_symmetry"]==2
     x=relabel({"observed":{"bee_focal_plant_traits":{"hue":1}}},True)
     assert x["observed"]["bee_focal_plant_traits"]=={"shape":1}
+    expected=hashlib.sha256(raw).hexdigest()
+    archive=io.BytesIO()
+    with zipfile.ZipFile(archive,"w") as z:z.writestr(MEMBER,raw)
+    assert extract_author_member(archive.getvalue(),expected)==raw
+    for wrong in (b"not the original",b""):
+        try:verify_author_member(wrong,expected)
+        except ValueError:pass
+        else:raise AssertionError("wrong member accepted")
+    calls=[]
+    def fake(url,limit):
+        calls.append(url)
+        if url==URL:raise OSError("simulated HTTP 500")
+        if url==PMC_FILE:return b"wrong hash"
+        if url==PMC_LIST:
+            return ("<ListBucketResult><Contents><Key>PMC12640470.2/"+MEMBER+
+                    "</Key></Contents><Contents><Key>PMC999.1/"+MEMBER+
+                    "</Key></Contents></ListBucketResult>").encode()
+        if url==PMC_BUCKET+"PMC12640470.2/"+MEMBER:return raw
+        raise AssertionError("unexpected fixture URL "+url)
+    with tempfile.TemporaryDirectory() as td:
+        cache=Path(td)/"member.csv"
+        with redirect_stdout(io.StringIO()):
+            got,route=cached_author_member(cache,fake,expected)
+        assert got==raw and route["retrieval_url"]==PMC_BUCKET+"PMC12640470.2/"+MEMBER
+        assert calls==[URL,PMC_FILE,PMC_LIST,PMC_BUCKET+"PMC12640470.2/"+MEMBER]
+        calls.clear()
+        got,route=cached_author_member(cache,fake,expected)
+        assert got==raw and route["cache_reused"] and not calls
+        cache.write_bytes(b"tampered")
+        try:cached_author_member(cache,fake,expected)
+        except ValueError:pass
+        else:raise AssertionError("corrupt cache accepted")
+        assert not calls
+    def unavailable(url,limit):
+        raise OSError("fixture source unavailable")
+    with redirect_stdout(io.StringIO()):
+        try:retrieve_author_member(unavailable,expected)
+        except RuntimeError as exc:assert "No approved route" in str(exc)
+        else:raise AssertionError("all-source failure silently accepted")
+    def zenodo_fixture(url,limit):
+        if url==ZENODO_API:
+            return json.dumps({"id":17157828,"files":[{"key":"Flower traits.csv","size":len(raw)}]}).encode()
+        if url==ZENODO_BASE+"Flower%20traits.csv?download=1":return raw
+        raise OSError("fixture source unavailable")
+    with redirect_stdout(io.StringIO()):
+        got,route=retrieve_author_member(zenodo_fixture,expected)
+    assert got==raw and route["retrieval_url"]==ZENODO_BASE+"Flower%20traits.csv?download=1"
     print("FD_ARCHITECTURE_SELF_TEST_PASS",flush=True)
 
 if __name__=="__main__":

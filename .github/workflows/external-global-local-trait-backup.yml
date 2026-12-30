@@ -1,0 +1,80 @@
+name: FD global local other-genus trait backup
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    paths:
+      - scripts/external_global_local_trait_backup.py
+      - scripts/external_global_bidirectional_flower_architecture.py
+      - .github/workflows/external-global-local-trait-backup.yml
+      - docs/EXTERNAL_GLOBAL_LOCAL_TRAIT_BACKUP_20261230.md
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  macro:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install numerical and tree readers
+        run: |
+          python -m pip install numpy pandas scipy pyshp pyproj "shapely>=2,<3" biopython
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends r-base-core
+      - run: python scripts/check_external_source_boundary.py
+      - run: |
+          python scripts/external_global_bidirectional_multitrait.py --self-test
+          python scripts/external_global_bidirectional_flower_architecture.py --self-test
+          python scripts/external_global_bidirectional_source_context.py --self-test
+          python scripts/external_global_joint_trait_pairing.py --self-test
+          python scripts/external_global_turnover_factorial.py --self-test
+          python scripts/external_global_local_trait_backup.py --self-test
+          python scripts/external_global_turnover_novelty.py --self-test
+      - uses: actions/cache/restore@v4
+        id: author_cache
+        with:
+          path: /tmp/fd_verified_author_morphology.csv
+          key: fd-author-morphology-e42b1d0a8a0b6f332e6843c4a16bd5af9c3afa6f0270cd9b9a867df7ad7c3bd3
+      - name: Verify pinned original author morphology before large downloads
+        run: |
+          PYTHONPATH=scripts python - <<'PYSOURCE'
+          from pathlib import Path
+          import tempfile
+          from external_global_bidirectional_flower_architecture import author_source
+          with tempfile.TemporaryDirectory() as td:
+              p, receipt = author_source(Path(td), cache_path=Path("/tmp/fd_verified_author_morphology.csv"))
+              assert len(p) == 1872
+          PYSOURCE
+      - uses: actions/cache/save@v4
+        if: steps.author_cache.outputs.cache-hit != 'true'
+        with:
+          path: /tmp/fd_verified_author_morphology.csv
+          key: fd-author-morphology-e42b1d0a8a0b6f332e6843c4a16bd5af9c3afa6f0270cd9b9a867df7ad7c3bd3
+      - uses: actions/cache/restore@v4
+        id: source_cache
+        with:
+          path: /tmp/fd_verified_public_globi.csv
+          key: fd-globi-18303036-d4b2ddbf988a02095
+      - name: Verify original public GloBI bytes
+        run: PYTHONPATH=scripts python -c 'from pathlib import Path; from external_global_bidirectional_flower_architecture import source_path; print(source_path(Path("/tmp/fd_verified_public_globi.csv")))'
+      - uses: actions/cache/save@v4
+        if: steps.source_cache.outputs.cache-hit != 'true'
+        with:
+          path: /tmp/fd_verified_public_globi.csv
+          key: fd-globi-18303036-d4b2ddbf988a02095
+      - name: Compare observed local backup species to degree and phylogeny matched local candidates
+        run: python -u scripts/external_global_local_trait_backup.py --globi /tmp/fd_verified_public_globi.csv --author-cache /tmp/fd_verified_author_morphology.csv --out /tmp/global_local_trait_backup.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: global-local-trait-backup
+          path: /tmp/global_local_trait_backup.json
+          if-no-files-found: warn
