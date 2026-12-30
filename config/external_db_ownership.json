@@ -83,6 +83,7 @@
     ".github/workflows/external-global-bidirectional-source-context.yml",
     ".github/workflows/external-global-joint-trait-pairing.yml",
     ".github/workflows/external-global-turnover-factorial.yml",
+    ".github/workflows/external-global-turnover-novelty.yml",
     ".github/workflows/external-grass-dopi-readiness.yml",
     ".github/workflows/external-grass-measured-case.yml",
     ".github/workflows/external-hiraiwa-link-provenance.yml",
@@ -238,6 +239,7 @@
     "docs/EXTERNAL_GLOBAL_BIDIRECTIONAL_SOURCE_CONTEXT_20261230.md",
     "docs/EXTERNAL_GLOBAL_JOINT_TRAIT_PAIRING_20261230.md",
     "docs/EXTERNAL_GLOBAL_TURNOVER_FACTORIAL_20261230.md",
+    "docs/EXTERNAL_GLOBAL_TURNOVER_NOVELTY_20261230.md",
     "docs/EXTERNAL_GRASS_DOPI_READINESS_20261202.md",
     "docs/EXTERNAL_GRASS_MEASURED_CASE_20261202.md",
     "docs/EXTERNAL_HOST_PORTFOLIO_FIXED_MARGINALS_20261206.md",
@@ -1905,6 +1907,7 @@
     "results/20261230_global_bidirectional/verified_context_job_log.json",
     "results/20261230_global_bidirectional/verified_joint_pairing_job_log.json",
     "results/20261230_global_bidirectional/verified_parent_job_log.json",
+    "results/20261230_global_bidirectional/verified_turnover_factorial_job_log.json",
     "scripts/audit_mdd_bat_diet_metadata.py",
     "scripts/backup_trait_specificity.py",
     "scripts/bat_mdd_synonym_audit.py",
@@ -1995,6 +1998,7 @@
     "scripts/external_global_bidirectional_source_context.py",
     "scripts/external_global_joint_trait_pairing.py",
     "scripts/external_global_turnover_factorial.py",
+    "scripts/external_global_turnover_novelty.py",
     "scripts/external_grass_dopi_readiness.py",
     "scripts/external_grass_measured_case.py",
     "scripts/external_hiraiwa_link_provenance.py",
@@ -4967,6 +4971,16 @@
       ".github/workflows/external-global-turnover-factorial.yml",
       "docs/EXTERNAL_GLOBAL_TURNOVER_FACTORIAL_20261230.md",
       "results/20261230_global_bidirectional/verified_joint_pairing_job_log.json",
+      "config/external_db_ownership.json"
+    ]
+  },
+  "external_global_turnover_novelty_20261230": {
+    "scope": "External-only pinned GloBI, author flower architecture, EuPollTrait and both trees; replay matched directional genus-purge and compare common trait/phylogenetic novelty support; verified PR183 aggregate job log. No island-derived data.",
+    "paths": [
+      "scripts/external_global_turnover_novelty.py",
+      ".github/workflows/external-global-turnover-novelty.yml",
+      "docs/EXTERNAL_GLOBAL_TURNOVER_NOVELTY_20261230.md",
+      "results/20261230_global_bidirectional/verified_turnover_factorial_job_log.json",
       "config/external_db_ownership.json"
     ]
   }
