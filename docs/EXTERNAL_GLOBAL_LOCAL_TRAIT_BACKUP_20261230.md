@@ -107,3 +107,36 @@ no overlap, same-edge directional matching, region gate and no backup.
 Full anonymous aggregate graph diagnostics and source receipts are
 uploaded; compact summaries appear in job logs. This branch is stacked
 on PR184 and leaves main and the manuscript unchanged.
+
+
+## Source-recovery checkpoint (2026-12-30)
+
+The first PR185 macro run 52709999058/job 163129597902 failed before
+the analysis: three HTTP 500 responses from the Europe PMC supplement
+archive endpoint. The synthetic analyses, source boundary (run
+52709998907), and GloBI byte check passed. Artifact 18224048694 is an
+incomplete error checkpoint, not biological results. No parameter,
+carrier, trait, or region threshold was changed.
+
+The shared floral-architecture loader now tries independent official
+distribution routes for PMC12640470 / DOI 10.1002/ajb2.70125:
+the original Europe PMC archive, the NCBI/NLM PMC OA public AWS S3
+article-version objects (documented at https://pmc.ncbi.nlm.nih.gov/tools/pmcaws/),
+the publisher's named Appendix S1, and author-deposited Zenodo record
+17157828 cited in the article. The S3 list enumerates only exact named
+members for this article. Other candidate CSVs must match the same original
+byte SHA-256 and maximum member bound: no relaxed hash, reconstruction,
+alternative encoding, or new cohort is accepted. Each attempted route is
+logged and all-source failure stops the analysis. The accepted data must
+also reproduce 1,872 complete plant species.
+
+The retry verifies the original supplemental member before large source
+downloads, saves only verified source bytes in the SHA-keyed Actions
+cache, and verifies the same hash again before parsing in the macro.
+The macro still asserts 389 plants, 205 bees, 8,128 rows and all four
+parent graph counts. Corrupt restored cache fails closed. The original
+raw supplement is not committed to the repository. Synthetic tests
+cover archive hash, simulated failed archive, rejected wrong direct
+file, discovery of a valid article-version file, cache replay,
+corrupted cache, complete route failure, and Zenodo fallback; these
+tests are not evidence that any live fallback has worked yet.

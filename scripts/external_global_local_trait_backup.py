@@ -227,7 +227,7 @@ def main(args):
     save(args.out,out)
     try:
         with tempfile.TemporaryDirectory() as td:
-            work=Path(td);pt,pr=author_source(work);bt,family,tax,br=load_bees()
+            work=Path(td);pt,pr=author_source(work,cache_path=args.author_cache);bt,family,tax,br=load_bees()
             gp=args.globi if args.globi else work/"globi.csv";gr=source_path(gp)
             d,flow=read_globi(gp,pt,bt,family)
             assert (flow["plants"],flow["bees"],flow["provenance_deduplicated_rows"])==(459,231,9408)
@@ -285,6 +285,7 @@ def self_test():
 
 if __name__=="__main__":
     p=argparse.ArgumentParser();p.add_argument("--self-test",action="store_true");p.add_argument("--globi",type=Path)
+    p.add_argument("--author-cache",type=Path)
     p.add_argument("--out",type=Path,default=Path("/tmp/global_local_trait_backup.json"))
     args=p.parse_args()
     if args.self_test:self_test()

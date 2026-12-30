@@ -4,6 +4,7 @@ on:
     types: [opened, synchronize, reopened]
     paths:
       - scripts/external_global_local_trait_backup.py
+      - scripts/external_global_bidirectional_flower_architecture.py
       - .github/workflows/external-global-local-trait-backup.yml
       - docs/EXTERNAL_GLOBAL_LOCAL_TRAIT_BACKUP_20261230.md
   workflow_dispatch:
@@ -38,6 +39,26 @@ jobs:
           python scripts/external_global_local_trait_backup.py --self-test
           python scripts/external_global_turnover_novelty.py --self-test
       - uses: actions/cache/restore@v4
+        id: author_cache
+        with:
+          path: /tmp/fd_verified_author_morphology.csv
+          key: fd-author-morphology-e42b1d0a8a0b6f332e6843c4a16bd5af9c3afa6f0270cd9b9a867df7ad7c3bd3
+      - name: Verify pinned original author morphology before large downloads
+        run: |
+          PYTHONPATH=scripts python - <<'PYSOURCE'
+          from pathlib import Path
+          import tempfile
+          from external_global_bidirectional_flower_architecture import author_source
+          with tempfile.TemporaryDirectory() as td:
+              p, receipt = author_source(Path(td), cache_path=Path("/tmp/fd_verified_author_morphology.csv"))
+              assert len(p) == 1872
+          PYSOURCE
+      - uses: actions/cache/save@v4
+        if: steps.author_cache.outputs.cache-hit != 'true'
+        with:
+          path: /tmp/fd_verified_author_morphology.csv
+          key: fd-author-morphology-e42b1d0a8a0b6f332e6843c4a16bd5af9c3afa6f0270cd9b9a867df7ad7c3bd3
+      - uses: actions/cache/restore@v4
         id: source_cache
         with:
           path: /tmp/fd_verified_public_globi.csv
@@ -50,7 +71,7 @@ jobs:
           path: /tmp/fd_verified_public_globi.csv
           key: fd-globi-18303036-d4b2ddbf988a02095
       - name: Compare observed local backup species to degree and phylogeny matched local candidates
-        run: python -u scripts/external_global_local_trait_backup.py --globi /tmp/fd_verified_public_globi.csv --out /tmp/global_local_trait_backup.json
+        run: python -u scripts/external_global_local_trait_backup.py --globi /tmp/fd_verified_public_globi.csv --author-cache /tmp/fd_verified_author_morphology.csv --out /tmp/global_local_trait_backup.json
       - uses: actions/upload-artifact@v4
         if: always()
         with:
